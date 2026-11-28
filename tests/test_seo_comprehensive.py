@@ -3,6 +3,7 @@ import re
 import xml.etree.ElementTree as ET
 import pytest
 from datetime import datetime
+import datetime as _dt
 from fastapi.testclient import TestClient
 
 from app.main import app
@@ -70,7 +71,9 @@ def test_sitemap_valid_distinct_lastmod_dates():
         lm = u.find("ns:lastmod", ns)
         assert lm is not None, f"Missing lastmod in {loc}"
         lastmod = lm.text.strip()
-        assert lastmod in ["2026-11-11", "2026-11-12", "2026-11-15", "2026-11-19"]
+        # Real W3C date, not in the future (values come from scripts/update_sitemap_lastmod.py)
+        d = _dt.date.fromisoformat(lastmod)
+        assert _dt.date(2026, 9, 1) <= d <= _dt.date.today(), f"Bad lastmod {lastmod} in {loc}"
 
 def test_sitemap_has_clean_xsl_stylesheet():
     res = client.get("/sitemap.xml")
