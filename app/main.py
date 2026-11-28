@@ -24,6 +24,24 @@ app = FastAPI(
     version="1.0.0"
 )
 
+from starlette.exceptions import HTTPException as StarletteHTTPException
+from fastapi.responses import JSONResponse
+
+NOT_FOUND_HTML = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, follow"><title>Page not found | YT4MP3</title>
+<style>body{font-family:system-ui,sans-serif;background:#f8fafc;color:#0f172a;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:16px}
+a{color:#dc2626;font-weight:700;text-decoration:none;margin:0 8px}</style></head>
+<body><main><h1>404 - Page not found</h1><p>The page you are looking for does not exist or has moved.</p>
+<p><a href="/">Home</a><a href="/youtube-to-mp3">YouTube to MP3</a><a href="/youtube-to-mp4">YouTube to MP4</a><a href="/blog">Blog</a></p></main></body></html>"""
+
+@app.exception_handler(StarletteHTTPException)
+async def html_404_handler(request: Request, exc: StarletteHTTPException):
+    # Real HTML 404 page for crawlers and visitors; JSON stays for /api/* clients.
+    if exc.status_code == 404 and not request.url.path.startswith("/api/"):
+        return HTMLResponse(NOT_FOUND_HTML, status_code=404)
+    return JSONResponse({"detail": exc.detail}, status_code=exc.status_code, headers=getattr(exc, "headers", None))
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -730,20 +748,9 @@ async def trigger_indexnow(key: str = "8f9b3e1c4a2d7e5f9a0b1c2d3e4f5a6b"):
         "results": results
     }
 
-@app.on_event("startup")
-async def start_auto_indexnow_scheduler():
-    import asyncio
-    async def _auto_index_loop():
-        # Wait 90 seconds after server startup before initial run
-        await asyncio.sleep(90)
-        while True:
-            try:
-                await trigger_indexnow()
-            except Exception as e:
-                print(f"[AUTO_INDEXNOW_WARN] {e}")
-            # Automatically push all URLs to Bing/IndexNow every 4 hours (14,400 seconds)
-            await asyncio.sleep(14400)
-    asyncio.create_task(_auto_index_loop())
+# NOTE: the old "submit every URL every 4 hours" startup loop was removed.
+# Re-submitting unchanged URLs is treated as spam by IndexNow/Bing. URLs are now
+# submitted only when pages actually change (see .github/workflows/indexnow-auto-index.yml).
 
 _LAST_PROXY_ALERT_TIME = 0
 

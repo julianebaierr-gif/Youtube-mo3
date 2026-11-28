@@ -1,74 +1,83 @@
-name: Auto IndexNow Sitemap Submission (Every 4 Hours)
+name: IndexNow - submit changed pages
 
+# Submits ONLY the pages that changed in a push (Bing, Yandex, Seznam, Naver, Yep).
+# Re-sending every URL on a timer without real changes is treated as spam.
+# Google does not use IndexNow; for Google use Search Console + sitemap.
 on:
-  schedule:
-    # Runs automatically every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)
-    - cron: '0 */4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - "public/pages/**"
   workflow_dispatch:
+    inputs:
+      submit_all:
+        description: "Submit every sitemap URL (use only after a site-wide content change)"
+        type: boolean
+        default: false
 
 jobs:
-  submit-sitemap-indexnow:
+  submit-indexnow:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Submit all Sitemap URLs to Non-Google Search Engines (IndexNow, Bing, Yandex, Seznam, Naver, Yep)
+      - name: Collect changed URLs and submit
+        env:
+          SUBMIT_ALL: ${{ github.event.inputs.submit_all }}
+          BEFORE_SHA: ${{ github.event.before }}
         run: |
           python3 - << 'EOF'
-          import json
-          import re
-          import urllib.request
-          import urllib.error
+          import json, os, re, subprocess, urllib.request, urllib.error
 
-          with open("public/sitemap.xml", "r", encoding="utf-8") as f:
-              xml_content = f.read()
+          HOST = "https://www.yt4mp3.com"
+          LEGAL = {"contact-us", "terms-of-service", "privacy-policy", "about-us", "dmca-policy", "editorial-policy"}
+          sitemap_urls = re.findall(r"<loc>\s*(https?://[^<\s]+)\s*</loc>", open("public/sitemap.xml", encoding="utf-8").read())
 
-          urls = re.findall(r"<loc>\s*(https?://[^<\s]+)\s*</loc>", xml_content, re.I)
-          print(f"Found {len(urls)} URLs in public/sitemap.xml")
+          def file_to_url(f):
+              m = re.fullmatch(r"public/pages/(\w+)/(.+)\.html", f)
+              if not m:
+                  return None
+              lang, rest = m.groups()
+              if lang == "legal":
+                  return f"{HOST}/{rest}" if rest in LEGAL else None
+              prefix = "" if lang == "en" else f"/{lang}"
+              if rest == "index":
+                  return f"{HOST}{prefix}/"
+              if rest == "blog":
+                  return f"{HOST}{prefix}/blog" + ("" if lang == "en" else "/")
+              return f"{HOST}{prefix}/{rest}"
 
-          payload = {
+          if os.environ.get("SUBMIT_ALL") == "true":
+              urls = sitemap_urls
+          else:
+              before = os.environ.get("BEFORE_SHA") or ""
+              rng = f"{before}..HEAD" if before and not set(before) <= {"0"} else "HEAD~1..HEAD"
+              changed = subprocess.run(["git", "diff", "--name-only", rng, "--", "public/pages"],
+                                       capture_output=True, text=True).stdout.split()
+              urls = sorted({u for u in map(file_to_url, changed) if u and u in sitemap_urls})
+
+          print(f"{len(urls)} URL(s) to submit")
+          for u in urls:
+              print("  ", u)
+          if not urls:
+              raise SystemExit(0)
+
+          data = json.dumps({
               "host": "www.yt4mp3.com",
               "key": "8f9b3e1c4a2d7e5f9a0b1c2d3e4f5a6b",
-              "keyLocation": "https://www.yt4mp3.com/8f9b3e1c4a2d7e5f9a0b1c2d3e4f5a6b.txt",
-              "urlList": urls
-          }
-          data = json.dumps(payload).encode("utf-8")
+              "keyLocation": f"{HOST}/8f9b3e1c4a2d7e5f9a0b1c2d3e4f5a6b.txt",
+              "urlList": urls,
+          }).encode("utf-8")
 
-          endpoints = [
-              "https://api.indexnow.org/indexnow",
-              "https://www.bing.com/indexnow",
-              "https://yandex.com/indexnow",
-              "https://search.seznam.cz/indexnow",
-              "https://searchadvisor.naver.com/indexnow",
-              "https://indexnow.yep.com/indexnow"
-          ]
-
-          for ep in endpoints:
-              try:
-                  req = urllib.request.Request(
-                      ep,
-                      data=data,
-                      headers={
-                          "Content-Type": "application/json; charset=utf-8",
-                          "User-Agent": "YT4MP3-AutoIndexer/2.0 (+https://www.yt4mp3.com)"
-                      }
-                  )
-                  with urllib.request.urlopen(req, timeout=15) as res:
-                      print(f"[OK] {ep} -> HTTP {res.status}")
-              except urllib.error.HTTPError as he:
-                  print(f"[HTTP {he.code}] {ep} -> {he.reason}")
-              except Exception as e:
-                  print(f"[WARN] {ep} -> {e}")
-
-          # Also ping the live /api/indexnow endpoint on yt4mp3.com
+          # api.indexnow.org shares submissions with every participating engine.
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=data,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
           try:
-              req_live = urllib.request.Request(
-                  "https://www.yt4mp3.com/api/indexnow",
-                  headers={"User-Agent": "YT4MP3-GitHubCron/2.0"}
-              )
-              with urllib.request.urlopen(req_live, timeout=20) as res_live:
-                  print("[LIVE ENDPOINT]", res_live.read().decode("utf-8"))
-          except Exception as e:
-              print("[LIVE ENDPOINT WARN]", e)
+              with urllib.request.urlopen(req, timeout=20) as res:
+                  print("IndexNow ->", res.status)
+          except urllib.error.HTTPError as he:
+              print("IndexNow ->", he.code, he.reason)
           EOF
