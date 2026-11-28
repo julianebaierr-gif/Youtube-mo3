@@ -60,3 +60,4 @@ scratch/
 # Cookies & Auth Secrets
 cookies.txt
 *cookies*.txt
+.env*
