@@ -116,15 +116,13 @@ KEYWORDS_RESEARCH = {'content_gap': ['Los competidores no ofrecen tablas claras 
                      'sin anuncios intrusivos',
                      'para iphone safari guardar en fotos',
                      'para android chrome descargas',
-                     'sin instalar aplicaciones ni apks',
                      'creadores de contenido en formato vertical',
                      'sonidos virales de shorts',
                      'musica de fondo shorts',
                      'sincronizacion de audio y video',
                      'formato h264 mp4',
                      'flujos dash separados',
-                     'demuxing y remuxing en la nube',
-                     'atajo de url 4youtube',
+                     'procesamiento y remuxing en la nube',
                      'app pwa pantalla de inicio',
                      'reproduccion sin conexion',
                      'ahorro de datos moviles',
@@ -163,7 +161,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Los competidores no ofrecen tablas claras 
                      'como guardar shorts de youtube en la app fotos de iphone',
                      'como bajar shorts de youtube con sonido',
                      'como extraer audio de youtube shorts en mp3 segun fuente',
-                     'como usar el truco de 4youtube para shorts',
                      'como guardar videos cortos de youtube en archivo limpio',
                      'se pueden descargar shorts de youtube en pc',
                      'es seguro usar convertidores de youtube shorts',
@@ -253,9 +250,9 @@ PAGES = {'home': {'active_tab': 'all',
                           '<h3>Ventajas Técnicas del Motor de Conversión de YT4MP3</h3>\n'
                           '<ul>\n'
                           '<li><strong>Procesamiento en la Nube sin Consumo de Recursos Locales:</strong> Toda la '
-                          'codificación y demuxing se ejecuta en nuestra infraestructura de servidores. Tu computadora '
-                          'o teléfono inteligente no sufre recalentamiento ni consumo excesivo de batería mientras se '
-                          'procesa la descarga.</li>\n'
+                          'codificación y procesamiento se ejecuta en nuestra infraestructura de servidores. Tu '
+                          'computadora o teléfono inteligente no sufre recalentamiento ni consumo excesivo de batería '
+                          'mientras se procesa la descarga.</li>\n'
                           '<li><strong>Sin Pérdida de Metadatos Clave:</strong> Cuando conviertes audio, mantenemos '
                           'intactos los canales estéreo originales y las frecuencias de muestreo estándares (44.1 kHz '
                           'o 48 kHz) para asegurar que el sonido conserve el brillo y la profundidad del máster '
@@ -335,8 +332,8 @@ PAGES = {'home': {'active_tab': 'all',
                         'Descargar para guardar el archivo directamente en tu equipo.',
                    'q': '¿Cómo convierto un video de YouTube a MP3 o MP4 en este sitio?'},
                   {'a': 'No. YT4MP3 funciona directamente en la nube mediante tu navegador web (Google Chrome, Safari, '
-                        'Mozilla Firefox, Microsoft Edge u Opera). No necesitas descargar archivos ejecutables .exe, '
-                        'aplicaciones APK sospechosas ni extensiones de navegador que puedan poner en riesgo tu '
+                        'Mozilla Firefox, Microsoft Edge u Opera). No necesitas descargar archivos ejecutables , '
+                        'aplicaciones App sospechosas ni extensiones de navegador que puedan poner en riesgo tu '
                         'privacidad.',
                    'q': '¿Tengo que instalar alguna extensión o programa en mi ordenador o móvil?'},
                   {'a': 'El formato MP3 es exclusivamente de audio. Es el estándar ideal para escuchar conferencias, '
@@ -574,206 +571,6 @@ PAGES = {'home': {'active_tab': 'all',
                                                'Fotos y en la galería de tu teléfono.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Cómo Descargar YouTube Shorts en Windows, Mac y Linux</h3>\n'
-                                               '<p>En ordenadores de sobremesa o portátiles el flujo es todavía más '
-                                               'ágil:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Copia la dirección del video directamente desde la barra del '
-                                               'navegador (ya sea en formato <code>youtube.com/shorts/...</code> o '
-                                               'enlace estándar).</li>\n'
-                                               '  <li>Pégala en el recuadro superior de YT4MP3.</li>\n'
-                                               '  <li>Haz clic en descargar para almacenar el video en tu disco duro, '
-                                               'listo para reproducir en VLC o editar en programas '
-                                               'profesionales.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="extraccion-audio-mp3">3. Extracción de Pistas de Audio MP3 a '
-                                               '320 kbps</h2>\n'
-                                               '<p>Gran parte del éxito viral de los videos cortos radica en su banda '
-                                               'sonora: fragmentos narrativos, monólogos motivacionales, efectos de '
-                                               'sonido ingeniosos o diálogos cómicos. Cientos de miles de usuarios '
-                                               'buscan habitualmente cómo <strong>convertir youtube shorts a '
-                                               'mp3</strong> sin tener que guardar el video completo.</p>\n'
-                                               '\n'
-                                               '<p>La inmensa mayoría de sitios de descarga solo proporcionan salida '
-                                               'en formato de video, obligando al usuario a buscar una segunda '
-                                               'herramienta para extraer el sonido. YT4MP3 soluciona esta molestia '
-                                               'integrando la conversión de audio de forma nativa. Al elegir el '
-                                               'formato MP3, nuestros servidores extraen la pista de audio pura, '
-                                               'decodifican la fuente original y generan un archivo <strong>MP3 de '
-                                               'hasta 320 kbps</strong> cuando la fuente lo ofrece.</p>\n'
-                                               '\n'
-                                               '<p>Esta posibilidad resulta ideal para:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Productores y Músicos:</strong> Capturar muestras de '
-                                               'sonido limpias, arpegios acústicos y efectos especiales para '
-                                               'creaciones musicales.</li>\n'
-                                               '  <li><strong>Tonos de Notificación y Alarma:</strong> Asignar audios '
-                                               'cómicos o frases inspiradoras como tono de llamada o alarma matutina '
-                                               'en el teléfono.</li>\n'
-                                               '  <li><strong>Estudiantes de Idiomas:</strong> Guardar pronunciaciones '
-                                               'nativas cortas y pequeños diálogos para repasar vocabulario durante '
-                                               'viajes.</li>\n'
-                                               '  <li><strong>Listas de Reproducción Rápidas:</strong> Reunir '
-                                               'fragmentos musicales motivadores para entrenamientos en el gimnasio '
-                                               'sin gastar megabytes de almacenamiento.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="comparativa-competidores">4. Tabla Comparativa: YT4MP3 frente '
-                                               'a otros convertidores en línea</h2>\n'
-                                               '<p>Para apreciar con claridad las ventajas de nuestra plataforma, vale '
-                                               'la pena analizar cómo operan los servicios más conocidos del sector. '
-                                               'Con el transcurso de los años, muchos portales tradicionales han '
-                                               'degradado su servicio al incorporar anuncios engañosos o limitar la '
-                                               'calidad de descarga.</p>\n'
-                                               '\n'
-                                               '<div style="overflow-x: auto; margin: 24px 0;">\n'
-                                               '<table>\n'
-                                               '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>Función / Capacidad</th>\n'
-                                               '<th>YT4MP3 (Recomendado)</th>\n'
-                                               '<th>Herramientas web básicas</th>\n'
-                                               '<th>Sitios con ventanas emergentes</th>\n'
-                                               '<th>Servicios con registro</th>\n'
-                                               '</tr>\n'
-                                               '</thead>\n'
-                                               '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Resolución 1080p 60fps</strong></td>\n'
-                                               '<td>Sí, cuando la fuente lo ofrece</td>\n'
-                                               '<td>Limitado con frecuencia a 720p</td>\n'
-                                               '<td>Degrada a menudo a 360p o 720p</td>\n'
-                                               '<td>Sí, pero exige registro</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Archivo Limpio</strong></td>\n'
-                                               '<td>Sin logotipos ni superposiciones añadidas</td>\n'
-                                               '<td>Video limpio</td>\n'
-                                               '<td>Video limpio</td>\n'
-                                               '<td>Video limpio</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Audio MP3 a 320 kbps</strong></td>\n'
-                                               '<td>Extracción directa en un clic</td>\n'
-                                               '<td>Sin opción exclusiva de audio</td>\n'
-                                               '<td>Conversión lenta de audio</td>\n'
-                                               '<td>Sin extracción de MP3</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Ventanas Emergentes y Spam</strong></td>\n'
-                                               '<td>Interfaz limpia sin popups</td>\n'
-                                               '<td>Anuncios publicitarios densos</td>\n'
-                                               '<td>Redirecciones invasivas constantes</td>\n'
-                                               '<td>Limpio, pero promociona planes de pago</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Registro de Cuentas</strong></td>\n'
-                                               '<td>Sin registro y gratuito</td>\n'
-                                               '<td>Sin registro</td>\n'
-                                               '<td>Empuja instalar extensiones</td>\n'
-                                               '<td>Obliga a registrar correo electrónico</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Atajo Directo en Navegador</strong></td>\n'
-                                               '<td>Sí (añade 4youtube o yt4mp3)</td>\n'
-                                               '<td>Sin función de atajo</td>\n'
-                                               '<td>Sí (prefijo ss, anuncios densos)</td>\n'
-                                               '<td>Sin función de atajo</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Instalación como App PWA</strong></td>\n'
-                                               '<td>Sí, acceso en 1 toque en pantalla</td>\n'
-                                               '<td>Sin soporte para app web</td>\n'
-                                               '<td>Ofrece archivos APK de riesgo</td>\n'
-                                               '<td>Sin aplicación PWA ligera</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Velocidad de Descarga</strong></td>\n'
-                                               '<td>Servidores veloces sin colas</td>\n'
-                                               '<td>Puede fallar con errores 504</td>\n'
-                                               '<td>Servidores saturados y lentos</td>\n'
-                                               '<td>Aplica límites diarios a cuentas libres</td>\n'
-                                               '</tr>\n'
-                                               '</tbody>\n'
-                                               '</table>\n'
-                                               '</div>\n'
-                                               '\n'
-                                               '<p>Muchos convertidores tradicionales obligan a esquivar ventanas '
-                                               'emergentes molestas o exigen crear una cuenta obligatoria antes de '
-                                               'descargar. YT4MP3 se enfoca en la máxima simplicidad: pegas tu enlace, '
-                                               'guardas el archivo y continúas con tus actividades.</p>\n'
-                                               '\n'
-                                               '<h2 id="videos-sin-marcas-de-agua">5. Archivos Limpios sin Logotipos '
-                                               'ni Superposiciones</h2>\n'
-                                               '<p>Una de las búsquedas más habituales entre editores y creadores es '
-                                               '<strong>descargar youtube shorts archivo limpio sin logotipos '
-                                               'añadidos</strong>. Esto se debe a que redes como TikTok colocan sellos '
-                                               'flotantes con el nombre del usuario en los videos descargados desde '
-                                               'sus aplicaciones.</p>\n'
-                                               '\n'
-                                               '<p>En YouTube los creadores suben sus videos sin marcas quemadas en el '
-                                               'archivo de origen. No obstante, ciertos sitios web poco transparentes '
-                                               'insertan logotipos propios, nombres de dominio o faldones '
-                                               'publicitarios antes de permitirte descargar el archivo, aprovechándose '
-                                               'de tu material para promocionarse.</p>\n'
-                                               '\n'
-                                               '<p>En YT4MP3 mantenemos un compromiso estricto con la limpieza del '
-                                               'contenido:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Jamás sobreponemos marcas de agua, nombres de nuestra web ni '
-                                               'sellos publicitarios en tus videos.</li>\n'
-                                               '  <li>No recomprimimos innecesariamente flujos que ya fueron '
-                                               'comprimidos por la plataforma, conservando los colores y la definición '
-                                               'originales.</li>\n'
-                                               '  <li>Tu archivo MP4 conserva su proporción 9:16 vertical original sin '
-                                               'añadir bandas grises o márgenes distorsionados.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="flujo-para-creadores">6. Flujo de Trabajo para Creadores y '
-                                               'Edición</h2>\n'
-                                               '<p>Si produces material audiovisual, conservar una copia de tus clips '
-                                               'facilita reutilizarlos en distintos proyectos de edición y canales '
-                                               'propios.</p>\n'
-                                               '\n'
-                                               '<p>Muchos creadores emplean nuestra plataforma como sistema de '
-                                               'respaldo para recuperar la versión de alta calidad desde su propio '
-                                               'canal de YouTube si perdieron los archivos originales de CapCut o '
-                                               'Premiere.</p>\n'
-                                               '\n'
-                                               '<p>Recomendaciones para editar tu propio material:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Derechos de Audio:</strong> Si un clip original '
-                                               'utilizaba pistas comerciales con restricciones de licencia, utiliza '
-                                               'audio propio o pistas libres de regalías en tus nuevos '
-                                               'proyectos.</li>\n'
-                                               '  <li><strong>Resolución Óptima:</strong> Cuando la fuente lo ofrece, '
-                                               'selecciona 1080p Full HD para conservar la mayor nitidez en tu '
-                                               'software de edición.</li>\n'
-                                               '  <li><strong>Metadatos y Edición:</strong> Nuestros archivos MP4 '
-                                               'incorporan cabeceras rápidas moov atom que facilitan la importación '
-                                               'directa en Adobe Premiere Pro, DaVinci Resolve y CapCut.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="atajos-navegador-pwa">7. Truco de la URL en Navegador y App '
-                                               'Web PWA</h2>\n'
-                                               '<p>Copiar y pegar enlaces continuamente puede resultar engorroso si '
-                                               'deseas descargar varios clips consecutivos. En YT4MP3 ofrecemos dos '
-                                               'soluciones diseñadas para ahorrar tiempo:</p>\n'
-                                               '\n'
-                                               '<h3>El Atajo de Dominio en la Barra de Direcciones</h3>\n'
-                                               '<p>Cuando estés viendo cualquier Short en el navegador de tu '
-                                               'computadora o móvil, no hace falta que visites nuestra página '
-                                               'principal primero. Simplemente modifica la dirección en la barra '
-                                               'superior:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Cambia <code>youtube.com/shorts/ejemplo</code> por '
-                                               '<code>yt4mp3.com/shorts/ejemplo</code></li>\n'
-                                               '  <li>O escribe <code>4youtube.com/shorts/ejemplo</code></li>\n'
-                                               '  <li>Presiona Enter y el video se cargará rápidamente en el '
-                                               'convertidor con los botones de descarga listos para usar.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
                                                '<h3>Instalación de la App Web Progresiva (PWA) en tu Pantalla</h3>\n'
                                                '<p>Puedes instalar YT4MP3 directamente en la pantalla de inicio de tu '
                                                'smartphone. Toca el botón <strong>Instalar App</strong> en la cabecera '
@@ -836,10 +633,10 @@ PAGES = {'home': {'active_tab': 'all',
                                              'funciona íntegramente dentro de tu navegador web en Android, iOS, '
                                              'Windows, Mac y Linux.',
                                         'q': '¿Es necesario instalar alguna aplicación o registrarse con correo?'},
-                                       {'a': "Basta con agregar el número '4' antes de youtube.com (ejemplo: "
-                                             '4youtube.com/shorts/id) o sustituir el dominio por yt4mp3.com en la '
-                                             'barra de direcciones de tu navegador para ir directo a la descarga.',
-                                        'q': '¿Cuál es el atajo de la URL para abrir Shorts rápidamente?'},
+                                       {'a': "Abre el menú de tu navegador y selecciona 'Añadir a la pantalla de "
+                                             "inicio' para instalar la aplicación web ligera (PWA) y abrirla con un "
+                                             'toque.',
+                                        'q': '¿Cómo puedo añadir YT4MP3 a la pantalla de inicio de mi móvil?'},
                                        {'a': 'Los Shorts se graban nativamente en formato vertical 9:16 para ocupar '
                                              'toda la pantalla de los teléfonos móviles. Conservamos esta orientación '
                                              'para que la reproducción sea idéntica a la experiencia original.',
@@ -891,10 +688,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'carpeta de descargas en Android Chrome y Windows.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Compatible con iPhone y Android'},
-                                            {'desc': 'Escribe 4youtube en la barra de direcciones para acceder '
-                                                     'rápidamente o añade el acceso directo a tu pantalla de inicio.',
+                                            {'desc': 'Añade nuestra aplicación web progresiva a tu pantalla de inicio '
+                                                     'para acceder con un solo toque desde el navegador.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Truco de Atajo URL y PWA'}],
+                                             'title': 'Aplicación Web Rápida (PWA)'}],
                                'h1': 'Descargar YouTube Shorts Online',
                                'meta_desc': 'Descarga YouTube Shorts en 1080p MP4 y audio MP3 320kbps gratis archivo '
                                             'limpio sin logotipos añadidos. Descargador rápido para iPhone, Android y '
@@ -1294,7 +1091,7 @@ UI = {'all_formats_tab': 'Todos los formatos',
  'comp_row4_others': 'Redirecciones molestas, anuncios invasivos y colas lentas',
  'comp_row4_title': 'Anuncios y Ventanas Emergentes',
  'comp_row4_yt4mp3': 'Interfaz limpia y sin botones falsos de descarga',
- 'comp_row5_others': 'Falla en Safari iOS o exige instalar aplicaciones APK sospechosas',
+ 'comp_row5_others': 'Falla en Safari iOS o exige instalar aplicaciones App sospechosas',
  'comp_row5_title': 'Soporte Móvil y Dispositivos',
  'comp_row5_yt4mp3': 'Compatible con iPhone Safari, Android Chrome, Mac y Windows',
  'comp_row6_others': 'Límite estricto de 10-20 min; no reconoce enlaces de Shorts',

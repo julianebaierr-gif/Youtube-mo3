@@ -6,7 +6,7 @@ import json, os, re, pprint, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 S = os.path.join(ROOT, "scratch", "new_content")
-TODAY = "2026-11-19"
+TODAY = "2026-11-29"
 LEGAL_ONLY = "--legal-only" in sys.argv
 LANGS = ["ar", "es", "pt", "fr", "de", "id", "it", "ru", "tr", "vi", "ja", "ko", "hi", "my"]
 NEW = [

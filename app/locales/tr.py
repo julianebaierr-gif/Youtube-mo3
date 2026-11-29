@@ -115,8 +115,7 @@ KEYWORDS_RESEARCH = {'content_gap': ['Gerçek 320 kbps ses ayrıştırma ile ara
                      'ses ve video senkronizasyonu',
                      'h264 mp4 dosya formatı',
                      'ayrık dash akışları',
-                     'bulut demuxing ve remuxing',
-                     '4youtube url kısayolu',
+                     'bulut procesamiento ve remuxing',
                      'pwa ana ekran uygulaması',
                      'internetsiz çevrimdışı oynatma',
                      'mobil veri tasarrufu',
@@ -155,7 +154,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Gerçek 320 kbps ses ayrıştırma ile ara
                      'youtube shorts iphone da fotoğraflar uygulamasına nasıl kaydedilir',
                      'ses kayması olmadan shorts nasıl indirilir',
                      'youtube shorts sesleri mp3 320kbps olarak nasıl kaydedilir',
-                     'shorts için 4youtube kısayolu nasıl kullanılır',
                      'temiz youtube shorts videosu nasıl kaydedilir',
                      'bilgisayara youtube shorts videosu indirilir mi',
                      'online shorts dönüştürücü kullanmak güvenli mi',
@@ -263,7 +261,7 @@ PAGES = {'home': {'active_tab': 'all',
                         'dosyayı cihazınıza kaydedin.',
                    'q': 'YouTube videosunu MP3 veya MP4 olarak nasıl indirebilirim?'},
                   {'a': 'Hayır. YT4MP3 tamamen web tarayıcısı üzerinden çevrimiçi çalışır. Cihazınızı yavaşlatan veya '
-                        'güvenlik riski oluşturan harici program ve APK dosyaları yüklemenize gerek yoktur.',
+                        'güvenlik riski oluşturan harici program ve App dosyaları yüklemenize gerek yoktur.',
                    'q': 'Bilgisayarıma veya telefonuma program yüklemem gerekiyor mu?'},
                   {'a': "iPhone'unuzda Safari tarayıcısını açıp sitemize girin. Linki yapıştırıp İndir dediğinizde "
                         'Safari sağ üstte mavi indirme simgesi gösterir. Dosya otomatik olarak telefonunuzdaki yerel '
@@ -554,17 +552,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                '<td>E-posta ile kayıt zorunlu</td>\n'
                                                '</tr>\n'
                                                '<tr>\n'
-                                               '<td><strong>Adres Çubuğu Kısayolu</strong></td>\n'
-                                               '<td>Evet (4youtube veya yt4mp3)</td>\n'
-                                               '<td>Kısayol desteği yok</td>\n'
-                                               '<td>Evet (ss ön eki, çok reklamlı)</td>\n'
-                                               '<td>Kısayol desteği yok</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
                                                '<td><strong>Hafif PWA Web Uygulaması</strong></td>\n'
                                                '<td>Evet, ana ekrana 1 dokunuşla</td>\n'
                                                '<td>Web uygulaması yok</td>\n'
-                                               '<td>Riskli APK dosyaları önerir</td>\n'
+                                               '<td>Riskli App dosyaları önerir</td>\n'
                                                '<td>PWA desteği yok</td>\n'
                                                '</tr>\n'
                                                '<tr>\n'
@@ -635,17 +626,6 @@ PAGES = {'home': {'active_tab': 'all',
                                                'kopyalayıp yapıştırmak zahmetli olabilir. YT4MP3 bu süreci hızlandıran '
                                                'iki pratik yöntem sunar:</p>\n'
                                                '\n'
-                                               '<h3>Adres Çubuğunda Kolay URL Kısayolu</h3>\n'
-                                               '<p>Bir Shorts videosunu tarayıcıda izlerken ana sayfamızı açmanıza '
-                                               'gerek yoktur. Adres çubuğundaki linki doğrudan düzenleyin:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><code>youtube.com/shorts/kod</code> yerine '
-                                               '<code>yt4mp3.com/shorts/kod</code> yazın</li>\n'
-                                               '  <li>Veya <code>4youtube.com/shorts/kod</code> yazın</li>\n'
-                                               '  <li>Enter tuşuna basın ve dönüştürme seçenekleriyle karşınıza '
-                                               'gelsin!</li>\n'
-                                               '</ul>\n'
-                                               '\n'
                                                '<h3>PWA Web Uygulamasını Ana Ekrana Ekleyin</h3>\n'
                                                "<p>YT4MP3'ü telefonunuzun ana ekranına bir uygulama gibi "
                                                'ekleyebilirsiniz. Sayfa başındaki <strong>Uygulamayı Yükle</strong> '
@@ -702,10 +682,9 @@ PAGES = {'home': {'active_tab': 'all',
                                              'yoktur. Sistem Android, iOS, Windows, Mac ve Linux tarayıcılarında '
                                              'doğrudan çalışır.',
                                         'q': 'Bir uygulama yüklemem ya da kayıt olmam gerekiyor mu?'},
-                                       {'a': "Tarayıcı adres çubuğunda youtube.com'un önüne '4' eklemeniz (örn: "
-                                             '4youtube.com/shorts/id) veya adresi yt4mp3.com ile değiştirmeniz indirme '
-                                             'sayfasını hemen açar.',
-                                        'q': 'Doğrudan indirme için URL kısayolu nedir?'},
+                                       {'a': "Tarayıcı menüsünden 'Ana Ekrana Ekle' seçeneğine dokunarak YT4MP3'ü "
+                                             'hafif bir web uygulaması (PWA) olarak tek dokunuşla açabilirsiniz.',
+                                        'q': "YT4MP3'ü telefonumun ana ekranına nasıl ekleyebilirim?"},
                                        {'a': 'YouTube Shorts, akıllı telefon ekranını kaplamak üzere 9:16 dikey '
                                              'formatta çekilir. En iyi mobil seyir deneyimi için bu orijinal oranı '
                                              'aynen koruyoruz.',
@@ -753,10 +732,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                      "Chrome ve PC'de ise İndirilenler klasörüne kaydeder.",
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'iPhone ve Android Uyumlu'},
-                                            {'desc': 'Anında indirmek için adres çubuğuna 4youtube yazın veya ana '
-                                                     'ekranınıza 1 dokunuşla çalışan web uygulamasını ekleyin.',
+                                            {'desc': 'Tek dokunuşla hızlı erişim için hafif web uygulamamızı '
+                                                     'telefonunuzun veya bilgisayarınızın ana ekranına ekleyin.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'URL Kısayolu ve PWA Uygulama'}],
+                                             'title': 'Ana Ekran PWA Uygulaması'}],
                                'h1': 'YouTube Shorts Online İndir',
                                'meta_desc': 'YouTube Shorts videolarını kaynak sunduğunda 1080p Full HD MP4 ve 320kbps '
                                             'MP3 ses olarak ücretsiz kaydedin; hizmetimiz videoya logo veya ek katman '
@@ -1076,7 +1055,7 @@ UI = {'all_formats_tab': 'Tüm Formatlar',
  'comp_row4_others': 'Spam yönlendirmeler, açılır pencereler ve yavaş kuyruklar',
  'comp_row4_title': 'Rahatsız Edici Reklamlar & Pop-up',
  'comp_row4_yt4mp3': 'Temiz arayüz: Açılır pencere ve sahte indirme butonu yok',
- 'comp_row5_others': "iOS Safari'de hata verir veya şüpheli APK yüklemesi ister",
+ 'comp_row5_others': "iOS Safari'de hata verir veya şüpheli App yüklemesi ister",
  'comp_row5_title': 'Mobil ve Cihaz Uyumluluğu',
  'comp_row5_yt4mp3': 'iPhone Safari, Android Chrome, Mac ve Windows tarayıcılarıyla uyumlu',
  'comp_row6_others': '10-20 dakikalık katı sınır; Shorts bağlantılarını tanımaz',

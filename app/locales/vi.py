@@ -114,7 +114,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Giảm thiểu cửa sổ quảng cáo b�
                      'không pop up khó chịu',
                      'lưu vào cuộn camera iphone safari',
                      'thư mục tải về android chrome',
-                     'không cần cài đặt app và apk',
                      'nhà sáng tạo video ngắn',
                      'âm thanh và nhạc nền viral',
                      'nhạc nền shorts',
@@ -122,7 +121,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Giảm thiểu cửa sổ quảng cáo b�
                      'định dạng tệp h264 mp4',
                      'luồng dash riêng biệt',
                      'tách và ghép luồng đám mây',
-                     'mẹo url rút gọn 4youtube',
                      'ứng dụng pwa màn hình chính',
                      'phát ngoại tuyến không cần mạng',
                      'tiết kiệm dữ liệu di động',
@@ -161,7 +159,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Giảm thiểu cửa sổ quảng cáo b�
                      'cách lưu shorts youtube vào ứng dụng ảnh trên iphone',
                      'cách tải shorts không bị lệch tiếng so với hình',
                      'cách tách âm thanh từ youtube shorts định dạng mp3 320kbps',
-                     'cách dùng mẹo 4youtube để tải shorts nhanh',
                      'cách tải video ngắn youtube bản sạch không chèn thêm lớp phủ',
                      'có thể tải youtube shorts về máy tính pc không',
                      'dùng trang web tải shorts youtube online có an toàn không',
@@ -554,17 +551,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                '<td>Bắt buộc đăng ký bằng email</td>\n'
                                                '</tr>\n'
                                                '<tr>\n'
-                                               '<td><strong>Mẹo Gõ Tắt Trên Trình Duyệt</strong></td>\n'
-                                               '<td>Có (dùng 4youtube hoặc yt4mp3)</td>\n'
-                                               '<td>Không có tính năng này</td>\n'
-                                               '<td>Có (thêm ss, nhiều quảng cáo)</td>\n'
-                                               '<td>Không có tính năng này</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
                                                '<td><strong>Ứng Dụng Web Tiện Lợi (PWA)</strong></td>\n'
                                                '<td>Có, 1 chạm trên màn hình</td>\n'
                                                '<td>Không có ứng dụng web</td>\n'
-                                               '<td>Giới thiệu file APK tiềm ẩn rủi ro</td>\n'
+                                               '<td>Giới thiệu file App tiềm ẩn rủi ro</td>\n'
                                                '<td>Không hỗ trợ PWA</td>\n'
                                                '</tr>\n'
                                                '<tr>\n'
@@ -632,18 +622,6 @@ PAGES = {'home': {'active_tab': 'all',
                                                'cần tải liên tiếp nhiều video. YT4MP3 mang đến hai giải pháp nhanh '
                                                'chóng giúp bạn tiết kiệm tối đa thời gian:</p>\n'
                                                '\n'
-                                               '<h3>Mẹo Thay Đổi Đường Link Trên Thanh Địa Chỉ</h3>\n'
-                                               '<p>Khi đang xem bất kỳ video Shorts nào trên trình duyệt của điện '
-                                               'thoại hoặc máy tính, bạn không cần phải quay lại trang chủ của chúng '
-                                               'tôi. Chỉ cần chỉnh sửa đường dẫn ngay trên thanh địa chỉ:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Đổi <code>youtube.com/shorts/id</code> thành '
-                                               '<code>yt4mp3.com/shorts/id</code></li>\n'
-                                               '  <li>Hoặc nhập <code>4youtube.com/shorts/id</code></li>\n'
-                                               '  <li>Nhấn Enter và video sẽ hiển thị ngay với đầy đủ các nút bấm tải '
-                                               'xuống thuận tiện!</li>\n'
-                                               '</ul>\n'
-                                               '\n'
                                                '<h3>Cài Ứng Dụng Web (PWA) Lên Màn Hình Chính</h3>\n'
                                                '<p>Bạn có thể đưa biểu tượng YT4MP3 ra màn hình chính của điện thoại '
                                                'giống như một ứng dụng thông thường. Nhấn vào nút <strong>Cài Đặt Ứng '
@@ -700,10 +678,9 @@ PAGES = {'home': {'active_tab': 'all',
                                        {'a': 'Bạn không cần cài ứng dụng hay đăng ký tài khoản. Mọi thao tác đều thực '
                                              'hiện trực tiếp trên trình duyệt web của điện thoại và máy tính.',
                                         'q': 'Tôi có cần cài đặt phần mềm hay tạo tài khoản không?'},
-                                       {'a': "Bạn chỉ cần thêm số '4' vào trước youtube.com (ví dụ: "
-                                             '4youtube.com/shorts/id) hoặc đổi tên miền thành yt4mp3.com trên thanh '
-                                             'địa chỉ để mở ngay trang tải xuống.',
-                                        'q': 'Mẹo gõ tắt URL để tải Shorts nhanh là gì?'},
+                                       {'a': "Bạn chỉ cần mở menu trình duyệt và chọn 'Thêm vào màn hình chính' để cài "
+                                             'đặt ứng dụng web nhẹ (PWA) giúp truy cập nhanh bằng một chạm.',
+                                        'q': 'Làm thế nào để thêm YT4MP3 vào màn hình chính điện thoại?'},
                                        {'a': 'YouTube Shorts được quay theo tỷ lệ dọc 9:16 nhằm lấp đầy toàn bộ màn '
                                              'hình điện thoại. Chúng tôi giữ nguyên tỷ lệ này để mang lại trải nghiệm '
                                              'xem trọn vẹn nhất.',
@@ -750,10 +727,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'về trên Chrome Android cũng như máy tính.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Tương Thích iPhone & Android'},
-                                            {'desc': 'Gõ 4youtube vào thanh địa chỉ để mở nhanh trang chuyển đổi hoặc '
-                                                     'cài đặt ứng dụng web ngay trên màn hình chính.',
+                                            {'desc': 'Cài đặt ứng dụng web nhẹ ngay trên màn hình chính để mở nhanh '
+                                                     'công cụ chuyển đổi chỉ với một chạm.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Mẹo URL Nhanh & Ứng Dụng PWA'}],
+                                             'title': 'Ứng Dụng Web PWA Tiện Lợi'}],
                                'h1': 'Tải YouTube Shorts Trực Tuyến',
                                'meta_desc': 'Chuyển đổi YouTube Shorts sang MP4 (tới 1080p khi nguồn hỗ trợ) và MP3 '
                                             '(tới 320kbps) miễn phí. Tệp sạch không chèn thêm logo, hỗ trợ iPhone, '
@@ -877,7 +854,7 @@ PAGES = {'home': {'active_tab': 'all',
                                  {'desc': 'Bảo vệ thiết bị của bạn bằng việc xử lý hoàn toàn trên nền tảng đám mây an '
                                           'toàn.',
                                   'icon': 'fa-solid fa-shield-halved',
-                                  'title': 'Không cần cài đặt phần mềm độc hại'},
+                                  'title': 'Không cần cài đặt tiện ích mở rộng không cần thiết'},
                                  {'desc': 'Chép các tệp âm thanh cá nhân vào USB để nghe trong những chuyến đi đường '
                                           'dài không có sóng mạng.',
                                   'icon': 'fa-solid fa-car',
@@ -1060,7 +1037,7 @@ UI = {'all_formats_tab': 'Tất cả định dạng',
  'comp_row4_others': 'Chuyển hướng phiền phức, quảng cáo bật lên & hàng đợi chậm',
  'comp_row4_title': 'Quảng cáo & Cửa sổ bật lên',
  'comp_row4_yt4mp3': 'Sạch & an toàn: Không pop-under, không nút tải giả mạo',
- 'comp_row5_others': 'Thường lỗi trên iOS Safari hoặc bắt cài file APK lạ',
+ 'comp_row5_others': 'Thường lỗi trên iOS Safari hoặc bắt cài file App lạ',
  'comp_row5_title': 'Hỗ trợ Điện thoại & Thiết bị',
  'comp_row5_yt4mp3': 'Mượt mà trên iPhone Safari, Android Chrome, Mac & Windows',
  'comp_row6_others': 'Giới hạn 10-20 phút; không nhận diện được link Shorts',

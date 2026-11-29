@@ -188,8 +188,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'page</a>, and keep exploring the <a href="/blog">blog</a> for more practical guides.</p>',
   'excerpt': 'A practical walkthrough for iPhone and Android: copy the link, convert it in your browser, locate the '
              'file, import it into a player, and fix common problems, with storage and battery tips.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'Step-by-step mobile guide: copy a YouTube link, convert it in Safari or Chrome, find the MP3 in Files '
                'or Downloads, import it, and fix common issues.',
   'modified_date': 'November 19, 2026',
@@ -440,8 +440,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'شرح عملي خطوة بخطوة لهواتف iPhone وAndroid: نسخ الرابط، والتحويل عبر المتصفح، '
                                      'والعثور على الملف، واستيراده إلى مشغّل الصوت، وإصلاح المشكلات الشائعة، مع نصائح '
                                      'لتوفير المساحة والبطارية.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'دليل الجوال خطوة بخطوة: انسخ رابط YouTube وحوّله في Safari أو Chrome، ثم اعثر '
                                        'على MP3 في الملفات أو التنزيلات واستورده وعالج المشكلات الشائعة.',
                           'modified_date': '19 نوفمبر 2026',
@@ -741,8 +741,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Ein praxisnaher Leitfaden für iPhone und Android: Link kopieren, im Browser '
                                      'umwandeln, Datei wiederfinden, in einen Player importieren und häufige Probleme '
                                      'lösen – inklusive Speicher- und Akkutipps.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Mobile Schritt-für-Schritt-Anleitung: YouTube-Link kopieren, in Safari oder '
                                        'Chrome umwandeln, MP3 finden, importieren und typische Fehler beheben.',
                           'modified_date': '19. November 2026',
@@ -1026,8 +1026,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Recorrido práctico para iPhone y Android: copia el enlace, conviértelo en el '
                                      'navegador, localiza el archivo, impórtalo en un reproductor y soluciona '
                                      'problemas habituales, con consejos de espacio y batería.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Guía móvil paso a paso: copia un enlace de YouTube, conviértelo en Safari o '
                                        'Chrome, busca el MP3 en Archivos o Descargas, impórtalo y resuelve fallos.',
                           'modified_date': '19 de noviembre de 2026',
@@ -1332,8 +1332,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Un guide pratique pour iPhone et Android : copier le lien, convertir dans le '
                                      'navigateur, retrouver le fichier, l’importer dans un lecteur et résoudre les '
                                      'soucis courants, avec des conseils stockage et batterie.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Guide mobile étape par étape : copiez un lien YouTube, convertissez-le dans '
                                        'Safari ou Chrome, retrouvez le MP3 et résolvez les soucis courants.',
                           'modified_date': '19 novembre 2026',
@@ -1599,8 +1599,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'iPhone और Android के लिए एक व्यावहारिक गाइड: लिंक कॉपी करें, अपने ब्राउज़र में '
                                      'कन्वर्ट करें, फ़ाइल खोजें, उसे प्लेयर में इम्पोर्ट करें, और स्टोरेज व बैटरी '
                                      'टिप्स के साथ आम समस्याएँ हल करें।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'चरण-दर-चरण मोबाइल गाइड: YouTube लिंक कॉपी करें, Safari या Chrome में कन्वर्ट '
                                        'करें, Files या Downloads में MP3 खोजें, प्लेयर में इम्पोर्ट करें और आम '
                                        'समस्याएँ सुलझाएँ।',
@@ -1906,8 +1906,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Panduan praktis untuk iPhone dan Android: salin tautan, konversi langsung di '
                                      'browser, temukan lokasi file, impor ke aplikasi pemutar, dan atasi masalah umum '
                                      'beserta tips penyimpanan serta baterai.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Panduan mobile langkah demi langkah: salin tautan YouTube, konversi di Safari '
                                        'atau Chrome, temukan MP3 di File atau Download, impor, dan atasi kendala umum.',
                           'modified_date': '19 November 2026',
@@ -2186,8 +2186,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Una guida pratica per iPhone e Android: copia il link, convertilo nel browser, '
                                      'trova il file, importalo in un lettore audio e risolvi i problemi più comuni, '
                                      'con consigli su memoria e batteria.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Guida mobile passo dopo passo: copia un link YouTube, convertilo su Safari o '
                                        "Chrome, trova l'MP3 in File o Download, importalo e risolvi gli errori comuni.",
                           'modified_date': '19 novembre 2026',
@@ -2294,8 +2294,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/contact-us">お問い合わせページ</a>をご確認ください。その他の実用的なガイドも<a '
                                           'href="/ja/blog/">ブログ</a>で随時公開しています。</p>',
                           'excerpt': 'iPhone・Android向けの実践ガイド。リンクのコピー、ブラウザでの変換、保存ファイルの確認、プレイヤーへの取り込み、よくあるトラブルの解決法に加え、ストレージ節約やバッテリー対策のコツも解説します。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'スマホ向け手順ガイド：YouTubeリンクのコピーからSafari・Chromeでの変換、「ファイル」や「ダウンロード」でのMP3確認、プレイヤーへの取り込み、よくある不具合の対処法まで丁寧に解説します。',
                           'modified_date': '2026年11月19日',
                           'published_date': '2026年11月19日',
@@ -2480,8 +2480,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<a href="/ko/blog">블로그</a>에서 더 다양한 실용 가이드를 확인해 보세요.</p>',
                           'excerpt': '아이폰과 안드로이드를 위한 실용적인 가이드입니다. 링크 복사, 모바일 브라우저에서 변환, 파일 위치 확인, 음악 플레이어로 가져오기, 자주 '
                                      '발생하는 문제 해결 방법 및 저장 공간과 배터리 관리 팁을 안내합니다.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '모바일 단계별 가이드: 유튜브 링크 복사부터 Safari나 Chrome에서의 변환, 파일 또는 다운로드 폴더에서 MP3 찾기, 플레이어로 '
                                        '가져오기 및 자주 발생하는 문제 해결 방법을 알아보세요.',
                           'modified_date': '2026년 11월 19일',
@@ -2795,8 +2795,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'iPhone နှင့် Android အတွက် လက်တွေ့ကျသော လမ်းညွှန်ချက်- လင့်ခ်ကို ကူးယူခြင်း၊ '
                                      'ဘရောက်ဇာတွင် ပြောင်းလဲခြင်း၊ ဖိုင်ရှာဖွေခြင်း၊ ပလေယာထဲသို့ ထည့်သွင်းခြင်းနှင့် '
                                      'ဖုန်းသိုလှောင်မှုနှင့် ဘက်ထရီချွေတာနည်းများ။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'မိုဘိုင်းဖုန်းအတွက် အဆင့်ဆင့်လမ်းညွှန်- YouTube လင့်ခ်ကို ကူးယူပြီး Safari '
                                        'သို့မဟုတ် Chrome တွင် ပြောင်းလဲကာ Files သို့မဟုတ် Downloads ထဲတွင် MP3 '
                                        'ရှာဖွေနည်းနှင့် ပြဿနာဖြေရှင်းနည်းများ။',
@@ -3081,8 +3081,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Um guia prático para iPhone e Android: copie o link, converta no navegador, '
                                      'localize o arquivo, importe para um player e resolva problemas comuns, com dicas '
                                      'de armazenamento e bateria.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Guia passo a passo para celular: copie o link do YouTube, converta no Safari '
                                        'ou Chrome, ache o MP3 em Arquivos ou Downloads, importe e corrija erros.',
                           'modified_date': '19 de novembro de 2026',
@@ -3372,8 +3372,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Практическое руководство для iPhone и Android: как скопировать ссылку, выполнить '
                                      'конвертацию в браузере, найти сохранённый файл, добавить его в плеер и устранить '
                                      'частые неполадки, а также советы по экономии памяти и заряда батареи.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Пошаговое руководство для смартфона: скопируйте ссылку YouTube, конвертируйте '
                                        'в Safari или Chrome, найдите MP3, импортируйте в плеер и решите сбои.',
                           'modified_date': '19 ноября 2026 г.',
@@ -3655,8 +3655,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'iPhone ve Android için pratik rehber: bağlantıyı kopyalayın, tarayıcınızda '
                                      'dönüştürün, dosyayı bulun, bir oynatıcıya aktarın ve depolama ile pil ipuçları '
                                      'eşliğinde yaygın sorunları giderin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': "Adım adım mobil rehber: YouTube bağlantısını kopyalayın, Safari veya Chrome'da "
                                        "dönüştürün, MP3'ü bulun, oynatıcıya aktarın ve yaygın sorunları çözün.",
                           'modified_date': '19 Kasım 2026',
@@ -3935,8 +3935,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Hướng dẫn thực tế cho iPhone và Android: sao chép liên kết, chuyển đổi trên '
                                      'trình duyệt, tìm tệp đã tải, nhập vào trình phát và xử lý các lỗi thường gặp kèm '
                                      'mẹo tiết kiệm bộ nhớ, pin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Hướng dẫn chi tiết trên điện thoại: sao chép liên kết YouTube, chuyển đổi bằng '
                                        'Safari hoặc Chrome, tìm tệp MP3 trong Tệp hoặc Tải xuống và khắc phục lỗi.',
                           'modified_date': '19 tháng 11 năm 2026',
@@ -3954,8 +3954,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   '<p>First, a brief note on scope. YT4MP3 is a browser tool for converting YouTube links that you '
                   'supply for personal, lawful use—such as your own uploads, Creative Commons or public-domain '
                   'material, and recordings you have permission to save. Always respect creators, copyright and '
-                  "YouTube's Terms of Service, and never save paid, rented, DRM-protected, live or private content or "
-                  "re-upload someone else's work. See our <a "
+                  "YouTube's Terms of Service, and never save paid, rented, subscription-restricted, live or private "
+                  "content or re-upload someone else's work. See our <a "
                   'href="/blog/youtube-copyright-fair-use-creative-commons-guide">guide to YouTube copyright, fair use '
                   'and Creative Commons</a> and our <a href="/editorial-policy">editorial policy</a> for details.</p>\n'
                   '<h2 id="what-bitrate-means-in-mp3">What bitrate means in an MP3 file</h2>\n'
@@ -4105,8 +4105,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   '<h3>Is it lawful to convert YouTube links to MP3?</h3>\n'
                   '<p>Only for content you are entitled to save—your own uploads, public-domain or Creative Commons '
                   'material whose licence permits it, or videos where the creator gave permission. Always follow '
-                  "copyright law and YouTube's Terms of Service, never save paid, rented, DRM-protected, live or "
-                  "private streams, and never re-upload others' work.</p>\n"
+                  "copyright law and YouTube's Terms of Service, never save paid, rented, subscription-restricted, "
+                  "live or private streams, and never re-upload others' work.</p>\n"
                   '<h2 id="next-steps">Next steps</h2>\n'
                   '<p>Match the bitrate to your source and playback gear rather than chasing the highest number: '
                   '96–128 kbps for speech, 192 kbps for web-sourced music, and 256 kbps or VBR from clean masters. '
@@ -4116,8 +4116,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
   'excerpt': 'A practical look at MP3 bitrates from 128 to 320 kbps: how lossy compression works, CBR versus VBR, file '
              'size per minute and hour, YouTube audio re-encoding limits, and what bitrate fits podcasts, lectures and '
              'music.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'Compare 128, 192, 256 and 320 kbps MP3 bitrates, CBR vs VBR, file sizes per hour, and why re-encoding '
                'YouTube AAC or Opus never adds lost detail.',
   'modified_date': 'November 19, 2026',
@@ -4139,8 +4139,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'مقاطعك المرفوعة، أو المواد الخاضعة لرخصة المشاع الإبداعي (Creative Commons) '
                                           'أو الملكية العامة، أو التسجيلات التي تملك إذناً بحفظها. احرص دائماً على '
                                           'احترام صانعي المحتوى وحقوق الطبع والنشر وشروط خدمة YouTube، ولا تحفظ أبداً '
-                                          'المحتوى المدفوع أو المستأجر أو المحمي بإدارة الحقوق الرقمية (DRM) أو البث '
-                                          'المباشر أو المقاطع الخاصة، ولا تعِد رفع أعمال الآخرين. راجع <a '
+                                          'المحتوى المدفوع أو المستأجر أو المحمي بالاشتراكات المقيدة أو البث المباشر '
+                                          'أو المقاطع الخاصة، ولا تعِد رفع أعمال الآخرين. راجع <a '
                                           'href="/ar/blog/youtube-copyright-fair-use-creative-commons-guide">دليلنا '
                                           'حول حقوق النشر في YouTube والاستخدام العادل والمشاع الإبداعي</a> و<a '
                                           'href="/editorial-policy">سياستنا التحريرية</a> لمزيد من التفاصيل.</p>\n'
@@ -4349,8 +4349,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<p>فقط للمحتوى الذي يحق لك حفظه — مثل مقاطعك المرفوعة، أو مواد الملكية '
                                           'العامة أو المشاع الإبداعي التي تسمح رخصتها بذلك، أو الفيديوهات التي منحك '
                                           'صانعها إذناً بشأنها. التزم دائماً بقانون حقوق النشر وشروط خدمة YouTube، ولا '
-                                          'تحفظ أبداً البث المدفوع أو المستأجر أو المحمي بنظام DRM أو المباشر أو '
-                                          'الخاص، ولا تعِد رفع أعمال الآخرين.</p>\n'
+                                          'تحفظ أبداً البث المدفوع أو المستأجر أو المحمي بنظام restricted أو المباشر '
+                                          'أو الخاص، ولا تعِد رفع أعمال الآخرين.</p>\n'
                                           '<h2 id="next-steps">الخطوات التالية</h2>\n'
                                           '<p>اختر معدل البت بما يتناسب مع مصدرك الأصلي ومعدات التشغيل لديك بدلاً من '
                                           'ملاحقة الرقم الأعلى: 96–128 kbps للكلام، و192 kbps للموسيقى المأخوذة من '
@@ -4361,8 +4361,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'نظرة عملية على معدلات البت في صيغة MP3 من 128 إلى 320 kbps: كيف يعمل الضغط '
                                      'الفاقد للبيانات، والفرق بين CBR وVBR، وحجم الملف في الدقيقة والساعة، وحدود إعادة '
                                      'ترميز صوت YouTube، والمعدل الأنسب للبودكاست والمحاضرات والموسيقى.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'قارن معدلات البت في MP3 بين 128 و320 kbps، والفرق بين CBR وVBR، وحجم الملف لكل '
                                        'ساعة، ولماذا لا تضيف إعادة ترميز صوت YouTube AAC أو Opus تفاصيل مفقودة.',
                           'modified_date': '19 نوفمبر 2026',
@@ -4387,8 +4387,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'sowie Aufnahmen, für deren Speicherung Sie eine Erlaubnis besitzen. '
                                           'Respektieren Sie stets Urheber, das Urheberrecht und die '
                                           'Nutzungsbedingungen von YouTube und speichern Sie niemals kostenpflichtige, '
-                                          'gemietete, DRM-geschützte, Live- oder private Inhalte und laden Sie keine '
-                                          'fremden Werke erneut hoch. Einzelheiten finden Sie in unserem <a '
+                                          'gemietete, restricted-geschützte, Live- oder private Inhalte und laden Sie '
+                                          'keine fremden Werke erneut hoch. Einzelheiten finden Sie in unserem <a '
                                           'href="/de/blog/youtube-copyright-fair-use-creative-commons-guide">Leitfaden '
                                           'zu YouTube-Urheberrecht, Fair Use und Creative Commons</a> sowie in unseren '
                                           '<a href="/editorial-policy">redaktionellen Richtlinien</a>.</p>\n'
@@ -4624,8 +4624,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'eigenen Uploads, gemeinfreiem Material oder Creative-Commons-Werken, deren '
                                           'Lizenz dies erlaubt, sowie Videos mit Zustimmung des Urhebers. Beachten Sie '
                                           'stets das Urheberrecht und die Nutzungsbedingungen von YouTube, speichern '
-                                          'Sie niemals kostenpflichtige, gemietete, DRM-geschützte, Live- oder private '
-                                          'Streams und laden Sie niemals fremde Werke erneut hoch.</p>\n'
+                                          'Sie niemals kostenpflichtige, gemietete, restricted-geschützte, Live- oder '
+                                          'private Streams und laden Sie niemals fremde Werke erneut hoch.</p>\n'
                                           '<h2 id="next-steps">Nächste Schritte</h2>\n'
                                           '<p>Passen Sie die Bitrate an Ihre Quelle und Ihr Wiedergabegerät an, statt '
                                           'pauschal dem höchsten Wert hinterherzujagen: 96–128 kbps für Sprache, 192 '
@@ -4638,8 +4638,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'verlustbehaftete Kompression arbeitet, CBR im Vergleich zu VBR, Dateigrößen pro '
                                      'Minute und Stunde, Grenzen beim Neukodieren von YouTube-Audio sowie passende '
                                      'Bitraten für Podcasts, Vorlesungen und Musik.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Vergleichen Sie MP3-Bitraten (128 bis 320 kbps), CBR vs. VBR, Dateigrößen pro '
                                        'Stunde und warum das Neukodieren von YouTube-Audio keine Details zurückholt.',
                           'modified_date': '19. November 2026',
@@ -4662,9 +4662,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'propias subidas, material con licencia Creative Commons o de dominio '
                                           'público y grabaciones que tengas permiso para guardar. Respeta siempre a '
                                           'los creadores, los derechos de autor y las Condiciones del Servicio de '
-                                          'YouTube, y nunca guardes contenido de pago, alquilado, protegido con DRM, '
-                                          'en directo o privado, ni vuelvas a subir obras de terceros. Consulta '
-                                          'nuestra <a '
+                                          'YouTube, y nunca guardes contenido de pago, alquilado, protegido con '
+                                          'restricted, en directo o privado, ni vuelvas a subir obras de terceros. '
+                                          'Consulta nuestra <a '
                                           'href="/es/blog/youtube-copyright-fair-use-creative-commons-guide">guía '
                                           'sobre derechos de autor, uso legítimo y Creative Commons en YouTube</a> y '
                                           'nuestra <a href="/editorial-policy">política editorial</a> para más '
@@ -4898,8 +4898,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'autorice, o vídeos para los que el creador haya dado permiso. Respeta '
                                           'siempre la legislación de derechos de autor y las Condiciones del Servicio '
                                           'de YouTube, no guardes nunca transmisiones de pago, alquiladas, protegidas '
-                                          'por DRM, en directo o privadas, y no vuelvas a subir el trabajo de otras '
-                                          'personas.</p>\n'
+                                          'por restricted, en directo o privadas, y no vuelvas a subir el trabajo de '
+                                          'otras personas.</p>\n'
                                           '<h2 id="next-steps">Próximos pasos</h2>\n'
                                           '<p>Ajusta el bitrate a tu fuente y a tu equipo de reproducción en lugar de '
                                           'perseguir siempre la cifra más alta: 96–128 kbps para voz, 192 kbps para '
@@ -4912,8 +4912,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'compresión con pérdida, CBR frente a VBR, tamaño por minuto y hora, límites al '
                                      'recodificar audio de YouTube y qué bitrate conviene para pódcasts, clases y '
                                      'música.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Compara MP3 de 128, 192, 256 y 320 kbps, CBR frente a VBR, tamaño por hora y '
                                        'por qué recodificar AAC u Opus de YouTube no recupera detalle perdido.',
                           'modified_date': '19 de noviembre de 2026',
@@ -4937,8 +4937,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'public, ainsi que des enregistrements que vous êtes autorisé à conserver. '
                                           "Respectez toujours les créateurs, le droit d'auteur et les conditions "
                                           "d'utilisation de YouTube, et n'enregistrez jamais de contenus payants, "
-                                          'loués, protégés par DRM, en direct ou privés, ni ne republiez le travail '
-                                          "d'autrui. Consultez notre <a "
+                                          'loués, protégés par restricted, en direct ou privés, ni ne republiez le '
+                                          "travail d'autrui. Consultez notre <a "
                                           'href="/fr/blog/youtube-copyright-fair-use-creative-commons-guide">guide sur '
                                           "le droit d'auteur, le fair use et les licences Creative Commons sur "
                                           'YouTube</a> ainsi que notre <a href="/editorial-policy">politique '
@@ -5175,8 +5175,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'propres vidéos mises en ligne, des œuvres du domaine public ou sous licence '
                                           "Creative Commons qui l'autorise, ou des vidéos avec l'accord du créateur. "
                                           "Respectez toujours le droit d'auteur et les conditions d'utilisation de "
-                                          "YouTube, n'enregistrez jamais de flux payants, loués, protégés par DRM, en "
-                                          "direct ou privés, et ne republiez jamais le travail d'autrui.</p>\n"
+                                          "YouTube, n'enregistrez jamais de flux payants, loués, protégés par "
+                                          'restricted, en direct ou privés, et ne republiez jamais le travail '
+                                          "d'autrui.</p>\n"
                                           '<h2 id="next-steps">Pour aller plus loin</h2>\n'
                                           "<p>Adaptez le débit à votre source et à votre matériel d'écoute plutôt que "
                                           'de viser systématiquement le chiffre le plus haut : 96–128 kbps pour la '
@@ -5190,8 +5191,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'la compression avec perte, CBR et VBR, taille des fichiers par minute et par '
                                      'heure, limites du réencodage audio YouTube et choix du débit adapté aux '
                                      'podcasts, cours et morceaux de musique.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Comparez les débits MP3 (128 à 320 kbps), CBR vs VBR, la taille par heure et '
                                        "pourquoi réencoder l'AAC ou l'Opus de YouTube ne recrée aucun détail.",
                           'modified_date': '19 novembre 2026',
@@ -5213,8 +5214,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'है—जैसे आपके अपने अपलोड, क्रिएटिव कॉमन्स या पब्लिक-डोमेन सामग्री, और वे '
                                           'रिकॉर्डिंग जिन्हें सेव करने की आपके पास अनुमति है। हमेशा क्रिएटर्स, '
                                           'कॉपीराइट और YouTube की सेवा की शर्तों (Terms of Service) का सम्मान करें, और '
-                                          'कभी भी पेड, किराये की, DRM-संरक्षित, लाइव या प्राइवेट सामग्री को सेव न करें '
-                                          'और न ही किसी दूसरे के काम को दोबारा अपलोड करें। विवरण के लिए हमारी <a '
+                                          'कभी भी पेड, किराये की, restricted-संरक्षित, लाइव या प्राइवेट सामग्री को सेव '
+                                          'न करें और न ही किसी दूसरे के काम को दोबारा अपलोड करें। विवरण के लिए हमारी '
+                                          '<a '
                                           'href="/hi/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
                                           'कॉपीराइट, फ़ेयर यूज़ और क्रिएटिव कॉमन्स गाइड</a> और हमारी <a '
                                           'href="/editorial-policy">संपादकीय नीति</a> देखें।</p>\n'
@@ -5435,9 +5437,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<p>केवल उस सामग्री के लिए जिसे सेव करने का आपको अधिकार है—आपके अपने अपलोड, '
                                           'पब्लिक-डोमेन या क्रिएटिव कॉमन्स सामग्री जिसका लाइसेंस इसकी अनुमति देता है, '
                                           'या वे वीडियो जहाँ क्रिएटर ने अनुमति दी है। हमेशा कॉपीराइट कानून और YouTube '
-                                          'की सेवा की शर्तों का पालन करें, कभी भी पेड, किराये की, DRM-संरक्षित, लाइव '
-                                          'या प्राइवेट स्ट्रीम को सेव न करें, और कभी भी दूसरों के काम को दोबारा अपलोड '
-                                          'न करें।</p>\n'
+                                          'की सेवा की शर्तों का पालन करें, कभी भी पेड, किराये की, restricted-संरक्षित, '
+                                          'लाइव या प्राइवेट स्ट्रीम को सेव न करें, और कभी भी दूसरों के काम को दोबारा '
+                                          'अपलोड न करें।</p>\n'
                                           '<h2 id="next-steps">अगले कदम</h2>\n'
                                           '<p>सबसे बड़ी संख्या के पीछे भागने के बजाय अपने स्रोत और प्लेबैक गियर से '
                                           'बिटरेट का मिलान करें: भाषण के लिए 96–128 kbps, वेब-आधारित संगीत के लिए 192 '
@@ -5449,8 +5451,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'करता है, CBR बनाम VBR, प्रति मिनट और प्रति घंटे फ़ाइल का आकार, YouTube ऑडियो '
                                      'री-एनकोडिंग की सीमाएँ, और पॉडकास्ट, लेक्चर व संगीत के लिए कौन-सा बिटरेट उपयुक्त '
                                      'है।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '128, 192, 256 और 320 kbps MP3 बिटरेट, CBR बनाम VBR, प्रति घंटे फ़ाइल साइज़ की '
                                        'तुलना करें, और जानें कि YouTube AAC या Opus को दोबारा एनकोड करने से खोई हुई '
                                        'डिटेल वापस क्यों नहीं आती।',
@@ -5474,8 +5476,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'materi Creative Commons atau domain publik, serta rekaman yang memang telah '
                                           'mendapat izin untuk Anda simpan. Selalu hormati kreator, hak cipta, dan '
                                           'Ketentuan Layanan YouTube, serta jangan pernah menyimpan konten berbayar, '
-                                          'sewaan, yang dilindungi DRM, siaran langsung, atau konten pribadi, maupun '
-                                          'mengunggah ulang karya orang lain. Lihat <a '
+                                          'sewaan, yang dilindungi restricted, siaran langsung, atau konten pribadi, '
+                                          'maupun mengunggah ulang karya orang lain. Lihat <a '
                                           'href="/id/blog/youtube-copyright-fair-use-creative-commons-guide">panduan '
                                           'hak cipta, penggunaan wajar, dan Creative Commons YouTube kami</a> serta <a '
                                           'href="/editorial-policy">kebijakan editorial</a> kami untuk detailnya.</p>\n'
@@ -5701,8 +5703,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'domain publik atau Creative Commons yang lisensinya mengizinkan, atau video '
                                           'yang kreatornya memberi izin. Selalu patuhi hukum hak cipta dan Ketentuan '
                                           'Layanan YouTube, jangan pernah menyimpan siaran berbayar, sewaan, yang '
-                                          'dilindungi DRM, siaran langsung, atau konten pribadi, dan jangan pernah '
-                                          'mengunggah ulang karya orang lain.</p>\n'
+                                          'dilindungi restricted, siaran langsung, atau konten pribadi, dan jangan '
+                                          'pernah mengunggah ulang karya orang lain.</p>\n'
                                           '<h2 id="next-steps">Langkah selanjutnya</h2>\n'
                                           '<p>Sesuaikan bitrate dengan sumber audio serta perangkat pemutar Anda, '
                                           'alih-alih sekadar mengejar angka tertinggi: 96–128 kbps untuk ucapan, 192 '
@@ -5714,8 +5716,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Tinjauan praktis bitrate MP3 dari 128 hingga 320 kbps: cara kerja kompresi '
                                      'lossy, perbandingan CBR dan VBR, ukuran file per menit dan per jam, batas encode '
                                      'ulang audio YouTube, serta bitrate yang pas untuk podcast, kuliah, dan musik.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Bandingkan bitrate MP3 128, 192, 256, dan 320 kbps, CBR vs VBR, ukuran file '
                                        'per jam, serta mengapa encode ulang AAC/Opus YouTube tidak menambah detail.',
                           'modified_date': '19 November 2026',
@@ -5738,7 +5740,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'materiali in licenza Creative Commons o di pubblico dominio e registrazioni '
                                           "che hai l'autorizzazione a salvare. Rispetta sempre i creator, il diritto "
                                           "d'autore e i Termini di servizio di YouTube, non salvare mai contenuti a "
-                                          'pagamento, noleggiati, protetti da DRM, in diretta o privati e non '
+                                          'pagamento, noleggiati, protetti da restricted, in diretta o privati e non '
                                           'ricaricare mai le opere altrui. Consulta la nostra <a '
                                           'href="/it/blog/youtube-copyright-fair-use-creative-commons-guide">guida al '
                                           'copyright su YouTube, al fair use e alle licenze Creative Commons</a> e la '
@@ -5972,8 +5974,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'materiale di pubblico dominio o con licenza Creative Commons che lo '
                                           "consenta, oppure video per cui il creator ha dato l'autorizzazione. "
                                           "Rispetta sempre le norme sul diritto d'autore e i Termini di servizio di "
-                                          'YouTube, non salvare mai flussi a pagamento, noleggiati, protetti da DRM, '
-                                          'in diretta o privati e non ricaricare mai il lavoro di altri.</p>\n'
+                                          'YouTube, non salvare mai flussi a pagamento, noleggiati, protetti da '
+                                          'restricted, in diretta o privati e non ricaricare mai il lavoro di '
+                                          'altri.</p>\n'
                                           '<h2 id="next-steps">Prossimi passi</h2>\n'
                                           "<p>Adegua il bitrate alla sorgente e al sistema d'ascolto invece di "
                                           'inseguire il numero più alto: 96–128 kbps per il parlato, 192 kbps per la '
@@ -5986,8 +5989,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'compressione con perdita, CBR contro VBR, dimensioni dei file al minuto e '
                                      "all'ora, limiti della ricodifica audio di YouTube e quale bitrate scegliere per "
                                      'podcast, lezioni e musica.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Confronta i bitrate MP3 da 128, 192, 256 e 320 kbps, CBR e VBR, dimensioni '
                                        'orarie e perché ricodificare AAC o Opus di YouTube non recupera dettagli.',
                           'modified_date': '19 novembre 2026',
@@ -6001,7 +6004,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'kbps」というおなじみの4つの数値が選択肢として表示されます。多くのリスナーは「数値が大きいほど高音質になるはず」と考え、反射的に320 '
                                           'kbpsを選びがちです。しかし実際には、耳に届く音の違いは、MP3の非可逆圧縮がどのように音の情報を削るのか、元の音源がどのコーデックで作られているのか、そして再生に使うヘッドホンやスピーカーの性能によって大きく左右されます。</p>\n'
                                           '<p>はじめに、利用範囲について簡潔にご案内します。YT4MP3は、ご自身のアップロード動画、Creative '
-                                          'Commonsライセンスやパブリックドメインの素材、保存の許可を得た録音など、個人的かつ適法な目的でユーザーが指定したYouTubeリンクを変換するためのブラウザツールです。クリエイターや著作権、YouTubeの利用規約を常に尊重し、有料・レンタル配信、DRM保護されたコンテンツ、ライブ配信、限定公開・非公開コンテンツの保存や、他者の作品の再アップロードは決して行わないでください。詳しくは、<a '
+                                          'Commonsライセンスやパブリックドメインの素材、保存の許可を得た録音など、個人的かつ適法な目的でユーザーが指定したYouTubeリンクを変換するためのブラウザツールです。クリエイターや著作権、YouTubeの利用規約を常に尊重し、有料・レンタル配信、restricted保護されたコンテンツ、ライブ配信、限定公開・非公開コンテンツの保存や、他者の作品の再アップロードは決して行わないでください。詳しくは、<a '
                                           'href="/ja/blog/youtube-copyright-fair-use-creative-commons-guide">YouTubeの著作権・フェアユース・Creative '
                                           'Commonsガイド</a>および<a href="/editorial-policy">編集方針</a>をご覧ください。</p>\n'
                                           '<h2 id="what-bitrate-means-in-mp3">MP3ファイルにおけるビットレートの意味</h2>\n'
@@ -6122,7 +6125,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'MB未満に抑えながらきれいに再生できます。</p>\n'
                                           '<h3>YouTubeのリンクをMP3に変換することは適法ですか？</h3>\n'
                                           '<p>ご自身のアップロード動画、ライセンス上保存が認められているパブリックドメインやCreative '
-                                          'Commons作品、または制作者から許諾を得た動画など、保存する正当な権限があるコンテンツに限られます。著作権法およびYouTubeの利用規約を常に遵守し、有料・レンタル配信、DRM保護コンテンツ、ライブ配信、非公開ストリームの保存や、他者の作品の再アップロードは決して行わないでください。</p>\n'
+                                          'Commons作品、または制作者から許諾を得た動画など、保存する正当な権限があるコンテンツに限られます。著作権法およびYouTubeの利用規約を常に遵守し、有料・レンタル配信、restricted保護コンテンツ、ライブ配信、非公開ストリームの保存や、他者の作品の再アップロードは決して行わないでください。</p>\n'
                                           '<h2 id="next-steps">次のステップ</h2>\n'
                                           '<p>とにかく最大値を選ぶのではなく、元の音源と再生機器に合わせてビットレートを選ぶことが大切です。話し声には96〜128 '
                                           'kbps、Web由来の音楽には192 kbps、クリーンなマスター音源には256 '
@@ -6132,8 +6135,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/dmca-policy">DMCAポリシー</a>をご確認いただけます。</p>',
                           'excerpt': '128 kbpsから320 '
                                      'kbpsまでのMP3ビットレートを実用面から解説。非可逆圧縮の仕組み、CBRとVBRの違い、1分・1時間あたりのファイルサイズ、YouTube音声の再エンコードにおける限界、そしてポッドキャスト・講義・音楽それぞれに適したビットレートを紹介します。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'MP3の128・192・256・320 '
                                        'kbpsビットレートの違いやCBRとVBRの比較、1時間あたりのファイルサイズ、YouTubeのAAC・Opus音源を再エンコードしても失われた音の細部が復元されない理由を分かりやすく解説します。',
                           'modified_date': '2026年11月19日',
@@ -6150,7 +6153,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<p>본격적인 설명에 앞서 서비스의 이용 범위를 안내해 드립니다. YT4MP3는 본인이 직접 업로드한 영상, 크리에이티브 '
                                           '커먼즈(Creative Commons) 및 퍼블릭 도메인 자료, 또는 저장 허락을 받은 녹음본 등 개인적이고 합법적인 용도로 사용자가 '
                                           '직접 입력한 유튜브 링크를 변환하는 브라우저 도구입니다. 항상 크리에이터와 저작권, 유튜브 서비스 약관을 존중해 주시고, '
-                                          '유료·대여·DRM 보호·실시간·비공개 콘텐츠를 저장하거나 타인의 저작물을 재업로드하지 마세요. 자세한 내용은 <a '
+                                          '유료·대여·restricted 보호·실시간·비공개 콘텐츠를 저장하거나 타인의 저작물을 재업로드하지 마세요. 자세한 내용은 <a '
                                           'href="/ko/blog/youtube-copyright-fair-use-creative-commons-guide">유튜브 저작권, '
                                           '공정 이용 및 크리에이티브 커먼즈 가이드</a>와 <a href="/editorial-policy">편집 정책</a>에서 확인하실 수 '
                                           '있습니다.</p>\n'
@@ -6314,8 +6317,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '있습니다.</p>\n'
                                           '<h3>유튜브 링크를 MP3로 변환하는 것은 합법인가요?</h3>\n'
                                           '<p>본인이 직접 업로드한 영상, 라이선스 조건이 허용하는 퍼블릭 도메인 및 크리에이티브 커먼즈 자료, 또는 크리에이터의 허락을 받은 '
-                                          '영상처럼 저장할 정당한 권리가 있는 콘텐츠에 한해서만 합법적입니다. 항상 저작권법과 유튜브 서비스 약관을 준수하고, 유료·대여·DRM '
-                                          '보호·실시간·비공개 스트림을 저장하거나 타인의 저작물을 재업로드하지 마세요.</p>\n'
+                                          '영상처럼 저장할 정당한 권리가 있는 콘텐츠에 한해서만 합법적입니다. 항상 저작권법과 유튜브 서비스 약관을 준수하고, '
+                                          '유료·대여·restricted 보호·실시간·비공개 스트림을 저장하거나 타인의 저작물을 재업로드하지 마세요.</p>\n'
                                           '<h2 id="next-steps">다음 단계</h2>\n'
                                           '<p>무조건 가장 높은 숫자를 쫓기보다는 원본 소스와 재생 기기에 맞춰 비트레이트를 선택해 보세요. 음성 콘텐츠는 96~128 '
                                           'kbps, 웹 기반 음악은 192 kbps, 깨끗한 무손실 마스터는 256 kbps 또는 VBR이 적합합니다. 변환할 권한이 있는 '
@@ -6324,8 +6327,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/dmca-policy">DMCA 정책</a>을 확인해 보세요.</p>',
                           'excerpt': '128에서 320 kbps까지 MP3 비트레이트를 실용적으로 살펴봅니다. 손실 압축의 작동 원리, CBR과 VBR 비교, 분당 및 시간당 파일 '
                                      '크기, 유튜브 오디오 재인코딩의 한계, 그리고 팟캐스트·강의·음악에 적합한 비트레이트를 안내합니다.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '128, 192, 256, 320 kbps MP3 비트레이트와 CBR 대 VBR, 시간당 파일 크기를 비교하고, 유튜브 AAC 또는 Opus '
                                        '오디오를 재인코딩해도 손실된 디테일이 복원되지 않는 이유를 알아보세요.',
                           'modified_date': '2026년 11월 19일',
@@ -6350,7 +6353,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'တရားဝင်အသုံးပြုမှုအတွက် သင်ပေးပို့သော YouTube လင့်ခ်များကို '
                                           'ပြောင်းလဲပေးသည့် ဘရောက်ဇာကိရိယာတစ်ခု ဖြစ်သည်။ ဖန်တီးသူများ၊ '
                                           'မူပိုင်ခွင့်နှင့် YouTube ၏ ဝန်ဆောင်မှုစည်းမျဉ်းများကို '
-                                          'အမြဲလေးစားလိုက်နာပြီး အခပေး၊ ငှားရမ်းထားသော၊ DRM ဖြင့် ကာကွယ်ထားသော၊ '
+                                          'အမြဲလေးစားလိုက်နာပြီး အခပေး၊ ငှားရမ်းထားသော၊ restricted ဖြင့် ကာကွယ်ထားသော၊ '
                                           'တိုက်ရိုက်ထုတ်လွှင့်မှု (live) သို့မဟုတ် သီးသန့် (private) '
                                           'အကြောင်းအရာများကို မည်သည့်အခါမျှ မသိမ်းဆည်းပါနှင့်၊ အခြားသူ၏ လက်ရာကိုလည်း '
                                           'ပြန်လည်မတင်ပါနှင့်။ အသေးစိတ်သိရှိရန် ကျွန်ုပ်တို့၏ <a '
@@ -6631,10 +6634,10 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'အများပြည်သူပိုင် သို့မဟုတ် Creative Commons အကြောင်းအရာများ သို့မဟုတ် '
                                           'ဖန်တီးသူက ခွင့်ပြုချက်ပေးထားသော ဗီဒီယိုများကဲ့သို့ သင်သိမ်းဆည်းခွင့်ရှိသော '
                                           'အကြောင်းအရာများအတွက်သာ တရားဝင်ပါသည်။ မူပိုင်ခွင့်ဥပဒေနှင့် YouTube ၏ '
-                                          'ဝန်ဆောင်မှုစည်းမျဉ်းများကို အမြဲလိုက်နာပါ၊ အခပေး၊ ငှားရမ်းထားသော၊ DRM ဖြင့် '
-                                          'ကာကွယ်ထားသော၊ တိုက်ရိုက်ထုတ်လွှင့်နေသော သို့မဟုတ် သီးသန့်ဖြစ်သော '
-                                          'အကြောင်းအရာများကို မည်သည့်အခါမျှ မသိမ်းဆည်းပါနှင့်၊ အခြားသူများ၏ '
-                                          'လက်ရာကိုလည်း ပြန်လည်မတင်ပါနှင့်။</p>\n'
+                                          'ဝန်ဆောင်မှုစည်းမျဉ်းများကို အမြဲလိုက်နာပါ၊ အခပေး၊ ငှားရမ်းထားသော၊ '
+                                          'restricted ဖြင့် ကာကွယ်ထားသော၊ တိုက်ရိုက်ထုတ်လွှင့်နေသော သို့မဟုတ် '
+                                          'သီးသန့်ဖြစ်သော အကြောင်းအရာများကို မည်သည့်အခါမျှ မသိမ်းဆည်းပါနှင့်၊ '
+                                          'အခြားသူများ၏ လက်ရာကိုလည်း ပြန်လည်မတင်ပါနှင့်။</p>\n'
                                           '<h2 id="next-steps">ရှေ့ဆက်လုပ်ဆောင်ရန် အဆင့်များ</h2>\n'
                                           '<p>အမြင့်ဆုံး ကိန်းဂဏန်းနောက်သို့ လိုက်နေမည့်အစား သင့်မူရင်းဖိုင်နှင့် '
                                           'နားထောင်မည့် ကိရိယာတို့နှင့် ကိုက်ညီသော ဘစ်နှုန်းကို ရွေးချယ်ပါ- '
@@ -6648,8 +6651,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': '128 မှ 320 kbps အထိ MP3 ဘစ်နှုန်းများကို လက်တွေ့လေ့လာခြင်း- lossy ချုံ့နည်း '
                                      'အလုပ်လုပ်ပုံ၊ CBR နှင့် VBR၊ တစ်မိနစ်နှင့် တစ်နာရီစာ ဖိုင်အရွယ်အစားနှင့် '
                                      'အသံအမျိုးအစားအလိုက် သင့်တော်သော ဘစ်နှုန်းများ။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '128, 192, 256 နှင့် 320 kbps MP3 ဘစ်နှုန်းများ၊ CBR နှင့် VBR ကွာခြားချက်၊ '
                                        'တစ်နာရီစာ ဖိုင်အရွယ်အစားများနှင့် YouTube အသံပြန်ပြောင်းခြင်းဆိုင်ရာ '
                                        'ကန့်သတ်ချက်များကို နှိုင်းယှဉ်လေ့လာပါ။',
@@ -6673,9 +6676,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'e lícito — como seus próprios envios, materiais em domínio público ou sob '
                                           'licença Creative Commons e gravações que você tenha permissão para salvar. '
                                           'Respeite sempre os criadores, os direitos autorais e os Termos de Serviço '
-                                          'do YouTube, e nunca salve conteúdos pagos, alugados, protegidos por DRM, '
-                                          'transmissões ao vivo ou vídeos privados, nem envie novamente o trabalho de '
-                                          'terceiros. Confira nosso <a '
+                                          'do YouTube, e nunca salve conteúdos pagos, alugados, protegidos por '
+                                          'restricted, transmissões ao vivo ou vídeos privados, nem envie novamente o '
+                                          'trabalho de terceiros. Confira nosso <a '
                                           'href="/pt/blog/youtube-copyright-fair-use-creative-commons-guide">guia '
                                           'sobre direitos autorais, uso justo e Creative Commons no YouTube</a> e '
                                           'nossa <a href="/editorial-policy">política editorial</a> para mais '
@@ -6907,8 +6910,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'envios, materiais em domínio público ou sob licença Creative Commons cuja '
                                           'licença autorize isso, ou vídeos em que o criador concedeu permissão. Siga '
                                           'sempre a legislação de direitos autorais e os Termos de Serviço do YouTube, '
-                                          'nunca salve transmissões pagas, alugadas, protegidas por DRM, ao vivo ou '
-                                          'privadas, e nunca republique o trabalho de terceiros.</p>\n'
+                                          'nunca salve transmissões pagas, alugadas, protegidas por restricted, ao '
+                                          'vivo ou privadas, e nunca republique o trabalho de terceiros.</p>\n'
                                           '<h2 id="next-steps">Próximos passos</h2>\n'
                                           '<p>Combine o bitrate com a sua fonte e com o equipamento de reprodução, em '
                                           'vez de apenas buscar o maior número: 96–128 kbps para fala, 192 kbps para '
@@ -6921,8 +6924,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'compressão com perdas, CBR versus VBR, tamanho de arquivo por minuto e por hora, '
                                      'limites da recodificação de áudio do YouTube e qual bitrate escolher para '
                                      'podcasts, palestras e músicas.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Compare bitrates de MP3 (128 a 320 kbps), CBR vs. VBR, tamanho por hora e por '
                                        'que recodificar AAC ou Opus do YouTube não recupera detalhes perdidos.',
                           'modified_date': '19 de novembro de 2026',
@@ -6945,7 +6948,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'материалов по лицензии Creative Commons, произведений в общественном '
                                           'достоянии или записей, на сохранение которых у вас есть разрешение. Всегда '
                                           'уважайте авторов, авторские права и Условия использования YouTube, никогда '
-                                          'не сохраняйте платный, арендованный, защищённый DRM, прямой эфир или '
+                                          'не сохраняйте платный, арендованный, защищённый restricted, прямой эфир или '
                                           'приватный контент и не перезаливайте чужие работы. Подробнее читайте в '
                                           'нашем <a '
                                           'href="/ru/blog/youtube-copyright-fair-use-creative-commons-guide">руководстве '
@@ -7177,7 +7180,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'Creative Commons, условия которой это допускают, либо видео с прямым '
                                           'разрешением автора. Всегда соблюдайте законодательство об авторском праве и '
                                           'Условия использования YouTube, никогда не сохраняйте платные, арендованные, '
-                                          'защищённые DRM, прямые трансляции или приватные потоки и никогда не '
+                                          'защищённые restricted, прямые трансляции или приватные потоки и никогда не '
                                           'перезаливайте чужие работы.</p>\n'
                                           '<h2 id="next-steps">Дальнейшие шаги</h2>\n'
                                           '<p>Подбирайте битрейт под исходник и ваше оборудование, а не гонитесь за '
@@ -7191,8 +7194,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'потерями, чем CBR отличается от VBR, сколько весит минута и час записи, '
                                      'ограничения перекодирования звука с YouTube и какой битрейт выбрать для '
                                      'подкастов, лекций и музыки.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Сравните битрейты MP3 128–320 kbps, режимы CBR и VBR, размер файлов за час и '
                                        'узнайте, почему перекодирование AAC и Opus с YouTube не вернёт детали.',
                           'modified_date': '19 ноября 2026 г.',
@@ -7214,7 +7217,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'izninizin bulunduğu kayıtlar gibi kişisel ve yasal kullanım amacıyla '
                                           'sağladığınız YouTube bağlantılarını dönüştürmek için tasarlanmış bir '
                                           'tarayıcı aracıdır. İçerik üreticilerine, telif haklarına ve YouTube’un '
-                                          'Hizmet Şartları’na her zaman saygı gösterin; ücretli, kiralık, DRM '
+                                          'Hizmet Şartları’na her zaman saygı gösterin; ücretli, kiralık, restricted '
                                           'korumalı, canlı yayın veya gizli içerikleri asla kaydetmeyin ve '
                                           'başkalarının eserlerini yeniden yüklemeyin. Ayrıntılar için <a '
                                           'href="/tr/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
@@ -7441,7 +7444,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'yüklemeleriniz, lisansı buna izin veren kamu malı veya Creative Commons '
                                           'materyaller ya da içerik üreticisinin izin verdiği videolar. Telif hakkı '
                                           'yasalarına ve YouTube’un Hizmet Şartları’na her zaman uyun; ücretli, '
-                                          'kiralık, DRM korumalı, canlı veya gizli akışları asla kaydetmeyin ve '
+                                          'kiralık, restricted korumalı, canlı veya gizli akışları asla kaydetmeyin ve '
                                           'başkalarının eserlerini yeniden yüklemeyin.</p>\n'
                                           '<h2 id="next-steps">Sonraki adımlar</h2>\n'
                                           '<p>En yüksek sayının peşinden koşmak yerine bit hızını kaynağınıza ve '
@@ -7455,8 +7458,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'çalışma mantığı, CBR ve VBR farkları, dakikalık ve saatlik dosya boyutları, '
                                      'YouTube sesini yeniden kodlama sınırları ve podcast, ders kaydı ile müzik için '
                                      'ideal bit hızları.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '128, 192, 256 ve 320 kbps MP3 bit hızlarını, CBR-VBR farkını, saatlik '
                                        'boyutları ve YouTube AAC/Opus sesinin yeniden kodlanma sınırlarını '
                                        'karşılaştırın.',
@@ -7480,8 +7483,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'lên, tài liệu thuộc giấy phép Creative Commons hoặc phạm vi công cộng, và '
                                           'những bản ghi mà bạn đã được cấp quyền lưu trữ. Hãy luôn tôn trọng nhà sáng '
                                           'tạo, luật bản quyền và Điều khoản dịch vụ của YouTube; tuyệt đối không lưu '
-                                          'nội dung trả phí, thuê xem, được bảo vệ bằng DRM, luồng phát trực tiếp, '
-                                          'video riêng tư hoặc đăng tải lại tác phẩm của người khác. Xem thêm <a '
+                                          'nội dung trả phí, thuê xem, được bảo vệ bằng restricted, luồng phát trực '
+                                          'tiếp, video riêng tư hoặc đăng tải lại tác phẩm của người khác. Xem thêm <a '
                                           'href="/vi/blog/youtube-copyright-fair-use-creative-commons-guide">hướng dẫn '
                                           'về bản quyền YouTube, sử dụng hợp lý và Creative Commons</a> cùng <a '
                                           'href="/editorial-policy">chính sách biên tập</a> của chúng tôi để biết chi '
@@ -7718,8 +7721,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'hạn video do bạn tự tải lên, tài liệu thuộc phạm vi công cộng hoặc Creative '
                                           'Commons có giấy phép cho phép, hay video đã được tác giả đồng ý. Hãy luôn '
                                           'tuân thủ luật bản quyền và Điều khoản dịch vụ của YouTube; tuyệt đối không '
-                                          'lưu nội dung trả phí, thuê xem, được bảo vệ bằng DRM, luồng phát trực tiếp '
-                                          'hoặc video riêng tư, và không đăng tải lại tác phẩm của người khác.</p>\n'
+                                          'lưu nội dung trả phí, thuê xem, được bảo vệ bằng restricted, luồng phát '
+                                          'trực tiếp hoặc video riêng tư, và không đăng tải lại tác phẩm của người '
+                                          'khác.</p>\n'
                                           '<h2 id="next-steps">Bước tiếp theo</h2>\n'
                                           '<p>Hãy chọn bitrate phù hợp với nguồn âm thanh và thiết bị phát thay vì '
                                           'chạy theo con số cao nhất: 96–128 kbps cho giọng nói, 192 kbps cho âm nhạc '
@@ -7732,8 +7736,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'động, so sánh CBR và VBR, dung lượng tệp theo phút và theo giờ, giới hạn khi mã '
                                      'hóa lại âm thanh YouTube, cùng mức bitrate phù hợp cho podcast, bài giảng và âm '
                                      'nhạc.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'So sánh bitrate MP3 128, 192, 256 và 320 kbps, CBR vs VBR, dung lượng mỗi giờ '
                                        'và lý do mã hóa lại AAC hay Opus từ YouTube không tạo thêm chi tiết.',
                           'modified_date': '19 tháng 11 năm 2026',
@@ -7845,7 +7849,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   '<ol><li>Convert the source to MP4 with H.264 and AAC before importing. It is the least likely to '
                   'produce errors.</li><li>Keep the original resolution and frame rate when you can. Scaling up a '
                   'small file adds no detail, only size.</li><li>If scrubbing feels laggy, many editors can create '
-                  'lightweight proxy files that stand in while you work and switch back for the final '
+                  'lightweight preview files that stand in while you work and switch back for the final '
                   'export.</li><li>Export your finished project as MP4 with H.264 unless the destination asks for '
                   'something else.</li></ol>\n'
                   '<p>A note on ownership: editing is appropriate for your own footage or material you are licensed to '
@@ -7940,8 +7944,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'blog</a>.</p>',
   'excerpt': 'Containers and codecs confuse almost everyone. Learn what H.264, VP9, AV1, AAC and Opus actually do, '
              'which formats play on which devices, and when audio-only M4A or MP3 saves space.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'Containers vs codecs explained plainly: compare MP4, WebM, MKV, M4A and MP3 by device support, editing '
                'and file size, and see why MP4 H.264 is the safe default.',
   'modified_date': 'November 19, 2026',
@@ -8091,7 +8095,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'الأصلية ومعدل الإطارات الأصلي متى استطعت؛ فتكبير ملف صغير الدقة لا يضيف أي '
                                           'تفاصيل، بل يزيد حجم الملف فحسب.</li><li>إذا لاحظت بطئاً أو تقطعاً أثناء '
                                           'السحب على الخط الزمني، تتيح لك كثير من برامج المونتاج إنشاء ملفات وسيطة '
-                                          'خفيفة (Proxy) تعمل عليها مؤقتاً ثم تعود للأصل عند التصدير '
+                                          'خفيفة (Preview) تعمل عليها مؤقتاً ثم تعود للأصل عند التصدير '
                                           'النهائي.</li><li>صدّر مشروعك النهائي بصيغة MP4 بترميز H.264 ما لم تطلب جهة '
                                           'النشر مواصفات أخرى محددة.</li></ol>\n'
                                           '<p>ملاحظة بشأن الملكية: يكون التحرير ملائماً لمقاطعك الخاصة أو للمواد التي '
@@ -8217,8 +8221,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'تُربك الحاويات والترميزات معظم المستخدمين. تعرّف على الدور الفعلي لكل من H.264 '
                                      'وVP9 وAV1 وAAC وOpus، وما الصيغ التي تعمل على كل جهاز، ومتى يوفر الصوت فقط بصيغة '
                                      'M4A أو MP3 مساحة التخزين.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'الفرق بين الحاويات والترميزات ببساطة: قارن MP4 وWebM وMKV وM4A وMP3 من حيث دعم '
                                        'الأجهزة والمونتاج والحجم، واعرف لماذا يعد MP4 بترميز H.264 خياراً آمناً.',
                           'modified_date': '19 نوفمبر 2026',
@@ -8397,7 +8401,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'Auflösung und Bildrate bei. Eine kleine Datei hochzuskalieren bringt keine '
                                           'zusätzlichen Details, sondern bläht nur die Dateigröße auf.</li><li>Falls '
                                           'das Scrollen durch die Timeline ruckelt, können viele Programme leichte '
-                                          'Proxy-Dateien anlegen, mit denen Sie flüssig arbeiten, bevor beim finalen '
+                                          'Preview-Dateien anlegen, mit denen Sie flüssig arbeiten, bevor beim finalen '
                                           'Export wieder das Original genutzt wird.</li><li>Exportieren Sie Ihr '
                                           'fertiges Projekt als MP4 mit H.264, sofern die Zielplattform nichts anderes '
                                           'verlangt.</li></ol>\n'
@@ -8542,8 +8546,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Container und Codecs sorgen fast immer für Verwirrung. Erfahren Sie, was H.264, '
                                      'VP9, AV1, AAC und Opus wirklich leisten, welche Formate auf welchen Geräten '
                                      'laufen und wann reine Audiodateien in M4A oder MP3 Speicherplatz sparen.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Container vs. Codecs einfach erklärt: MP4, WebM, MKV, M4A & MP3 nach '
                                        'Geräte-Support, Schnitt und Größe vergleichen – darum ist MP4 H.264 meist '
                                        'sicher.',
@@ -8709,10 +8713,10 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'la opción menos propensa a provocar errores.</li><li>Mantén la resolución y '
                                           'la tasa de fotogramas originales siempre que puedas. Ampliar un archivo '
                                           'pequeño no añade detalle, solo peso.</li><li>Si el desplazamiento por la '
-                                          'línea de tiempo va a tirones, muchos editores permiten crear archivos proxy '
-                                          'ligeros que sustituyen al original mientras trabajas y vuelven al archivo '
-                                          'completo en la exportación final.</li><li>Exporta tu proyecto terminado en '
-                                          'MP4 con H.264, salvo que la plataforma de destino pida otra '
+                                          'línea de tiempo va a tirones, muchos editores permiten crear archivos '
+                                          'preview ligeros que sustituyen al original mientras trabajas y vuelven al '
+                                          'archivo completo en la exportación final.</li><li>Exporta tu proyecto '
+                                          'terminado en MP4 con H.264, salvo que la plataforma de destino pida otra '
                                           'cosa.</li></ol>\n'
                                           '<p>Una nota sobre la autoría: editar resulta adecuado para tus propias '
                                           'grabaciones o para material que tengas licencia para reutilizar. Reutilizar '
@@ -8853,8 +8857,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Los contenedores y los códecs suelen generar confusión. Descubre qué hacen '
                                      'realmente H.264, VP9, AV1, AAC y Opus, qué formatos reproduce cada dispositivo y '
                                      'cuándo conviene usar solo audio en M4A o MP3 para ahorrar espacio.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Contenedores y códecs sin rodeos: compara MP4, WebM, MKV, M4A y MP3 en '
                                        'compatibilidad, edición y peso, y descubre por qué MP4 H.264 es lo más seguro.',
                           'modified_date': '19 de noviembre de 2026',
@@ -8974,10 +8978,10 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           "coup d'œil</h2>\n"
                                           '<p>Le tableau ci-dessous constitue un repère général et non une certitude '
                                           "absolue. La prise en charge dépend de l'ancienneté de l'appareil, de la "
-                                          "version du système d'exploitation et du codec exact contenu dans le "
-                                          'fichier. Interprétez « Oui » comme « lecture native habituelle », « '
-                                          'Partielle » comme « dépend du modèle ou de la version » et « Application '
-                                          "requise » comme « fonctionne après installation d'un lecteur adapté ».</p>\n"
+                                          'version du système informatique et du codec exact contenu dans le fichier. '
+                                          'Interprétez « Oui » comme « lecture native habituelle », « Partielle » '
+                                          'comme « dépend du modèle ou de la version » et « Application requise » '
+                                          "comme « fonctionne après installation d'un lecteur adapté ».</p>\n"
                                           '<table><thead><tr><th>Format (codecs courants)</th><th>Windows / '
                                           'macOS</th><th>iPhone / iPad</th><th>Android</th><th>Téléviseur '
                                           'connecté</th><th>Console de jeux</th></tr></thead><tbody><tr><td>MP4 (H.264 '
@@ -9032,7 +9036,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           "erreurs.</li><li>Conservez la définition et la cadence d'images d'origine "
                                           "dans la mesure du possible. Agrandir un petit fichier n'ajoute aucun "
                                           'détail, seulement du poids.</li><li>Si le défilement sur la timeline '
-                                          'saccade, de nombreux logiciels permettent de générer des fichiers proxy '
+                                          'saccade, de nombreux logiciels permettent de générer des fichiers preview '
                                           "légers pendant le travail avant de revenir à la source pour l'export "
                                           'final.</li><li>Exportez votre projet terminé en MP4 avec H.264, sauf si la '
                                           'plateforme de destination demande autre chose.</li></ol>\n'
@@ -9167,7 +9171,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           "<h3>Puis-je convertir n'importe quel lien trouvé en ligne ?</h3>\n"
                                           "<p>N'utilisez l'outil que pour des contenus qui vous appartiennent, qui "
                                           "relèvent d'une licence Creative Commons ou du domaine public, ou que vous "
-                                          "avez l'autorisation d'exploiter. Respectez les créateurs et le droit "
+                                          "avez l'autorisation d'utiliser. Respectez les créateurs et le droit "
                                           "d'auteur, ainsi que les conditions d'utilisation de YouTube. N'enregistrez "
                                           'pas de contenus payants, loués, protégés, en direct ou privés, et ne '
                                           "remettez pas en ligne le travail d'autrui.</p>\n"
@@ -9182,8 +9186,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Conteneurs et codecs déroutent presque tout le monde. Découvrez le rôle réel de '
                                      'H.264, VP9, AV1, AAC et Opus, quels formats fonctionnent sur quels appareils, et '
                                      "quand l'audio seul en M4A ou MP3 fait gagner de la place.",
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Conteneurs et codecs expliqués simplement : comparez MP4, WebM, MKV, M4A et '
                                        'MP3 selon les appareils, le montage et le poids, et pourquoi choisir MP4 '
                                        'H.264.',
@@ -9475,8 +9479,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'कंटेनर और कोडेक लगभग हर किसी को उलझन में डाल देते हैं। जानें कि H.264, VP9, AV1, '
                                      'AAC और Opus वास्तव में क्या करते हैं, कौन-से फ़ॉर्मेट किन डिवाइसों पर चलते हैं, '
                                      'और कब केवल ऑडियो वाला M4A या MP3 स्टोरेज बचाता है।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'कंटेनर बनाम कोडेक को आसान भाषा में समझें: डिवाइस सपोर्ट, एडिटिंग और फ़ाइल '
                                        'साइज़ के आधार पर MP4, WebM, MKV, M4A और MP3 की तुलना करें, और जानें कि MP4 '
                                        'H.264 सबसे सुरक्षित डिफ़ॉल्ट क्यों है।',
@@ -9650,7 +9654,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'galat.</li><li>Pertahankan resolusi dan frame rate asli sebisa mungkin. '
                                           'Memperbesar ukuran file kecil tidak menambah detail visual, melainkan hanya '
                                           'memperbesar ukuran file.</li><li>Jika pergerakan di timeline terasa '
-                                          'patah-patah, banyak aplikasi editing dapat membuat file proxy ringan '
+                                          'patah-patah, banyak aplikasi editing dapat membuat file preview ringan '
                                           'sementara Anda bekerja, lalu otomatis beralih kembali ke file asli saat '
                                           'ekspor akhir.</li><li>Ekspor hasil akhir proyek Anda sebagai MP4 dengan '
                                           'H.264, kecuali jika platform tujuan meminta format lain.</li></ol>\n'
@@ -9801,8 +9805,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Kontainer dan codec sering membuat bingung banyak orang. Pahami fungsi '
                                      'sebenarnya H.264, VP9, AV1, AAC, dan Opus, format mana yang cocok di tiap '
                                      'perangkat, serta kapan M4A atau MP3 lebih hemat ruang.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Beda kontainer dan codec dijelaskan lugas: bandingkan MP4, WebM, MKV, M4A, dan '
                                        'MP3 soal perangkat, editing, ukuran file, serta alasan MP4 H.264 paling aman.',
                           'modified_date': '19 November 2026',
@@ -9968,7 +9972,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'quando possibile, risoluzione e frame rate originali. Ingrandire un file '
                                           'piccolo non aggiunge dettagli, aumenta solo le dimensioni.</li><li>Se lo '
                                           'scorrimento sulla timeline risulta scattoso, molti editor permettono di '
-                                          'creare file proxy leggeri da usare durante il lavoro per poi tornare agli '
+                                          'creare file preview leggeri da usare durante il lavoro per poi tornare agli '
                                           'originali in fase di esportazione finale.</li><li>Esporta il progetto '
                                           'finito in MP4 con H.264, a meno che la destinazione non richieda un formato '
                                           'diverso.</li></ol>\n'
@@ -10110,8 +10114,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Contenitori e codec confondono quasi tutti. Scopri cosa fanno davvero H.264, '
                                      'VP9, AV1, AAC e Opus, quali formati funzionano su ciascun dispositivo e quando '
                                      "scegliere solo l'audio in M4A o MP3 per risparmiare spazio.",
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Contenitori e codec in parole semplici: confronta MP4, WebM, MKV, M4A e MP3 '
                                        'per dispositivi, editing e peso, e scopri perché MP4 H.264 è la scelta sicura.',
                           'modified_date': '19 novembre 2026',
@@ -10223,8 +10227,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/ja/youtube-to-mp3">MP3変換ツール</a>をお試しください。さらに詳しい解説記事は<a '
                                           'href="/ja/blog/">YT4MP3ブログ</a>でもご覧いただけます。</p>',
                           'excerpt': 'コンテナとコーデックの仕組みは多くの人にとってわかりにくいものです。H.264・VP9・AV1・AAC・Opusの役割や各デバイスでの再生互換性、音声のみのM4AやMP3で容量を節約できる場面をわかりやすく解説します。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'コンテナとコーデックの違いをわかりやすく解説。MP4・WebM・MKV・M4A・MP3を対応デバイス・編集互換性・ファイルサイズで比較し、MP4（H.264）が定番として選ばれる理由を紹介します。',
                           'modified_date': '2026年11月19日',
                           'published_date': '2026年11月19日',
@@ -10338,8 +10342,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<ol><li>편집 프로그램으로 가져오기 전에 원본을 H.264 및 AAC 조합의 MP4로 변환합니다. 오류 발생 확률이 가장 '
                                           '낮습니다.</li><li>가능하면 원본 해상도와 프레임 레이트를 그대로 유지하세요. 작은 파일을 억지로 키운다고 해서 디테일이 '
                                           '살아나지는 않으며 용량만 늘어납니다.</li><li>타임라인 탐색(스크러빙)이 버벅거린다면 많은 편집기가 지원하는 가벼운 '
-                                          '프록시(proxy) 파일을 생성해 작업한 뒤, 최종 내보내기 단계에서 원본과 연결하세요.</li><li>업로드할 플랫폼에서 특정 포맷을 '
-                                          '요구하지 않는 한, 완성된 프로젝트는 H.264 기반의 MP4로 내보내는 것이 안전합니다.</li></ol>\n'
+                                          '프록시(preview) 파일을 생성해 작업한 뒤, 최종 내보내기 단계에서 원본과 연결하세요.</li><li>업로드할 플랫폼에서 특정 '
+                                          '포맷을 요구하지 않는 한, 완성된 프로젝트는 H.264 기반의 MP4로 내보내는 것이 안전합니다.</li></ol>\n'
                                           '<p>저작권에 대한 참고 사항: 편집은 본인이 직접 촬영한 영상이거나 재사용 라이선스가 부여된 자료에 대해서만 진행해야 합니다. 타인의 '
                                           '저작물을 허락 없이 재사용하거나 재업로드하는 행위는 당사가 지향하는 바가 아니며, 이에 대한 구체적인 기준은 <a '
                                           'href="/editorial-policy">편집 정책</a>에서 설명하고 있습니다.</p>\n'
@@ -10430,8 +10434,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '읽어보세요.</p>',
                           'excerpt': '컨테이너와 코덱은 누구나 헷갈리기 쉽습니다. H.264, VP9, AV1, AAC, Opus의 실제 역할과 기기별 재생 호환성, 그리고 오디오 '
                                      '전용인 M4A나 MP3로 저장 공간을 아낄 수 있는 상황을 알아보세요.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '컨테이너와 코덱의 차이를 알기 쉽게 설명합니다. MP4, WebM, MKV, M4A, MP3의 기기 호환성, 편집 지원, 파일 크기를 '
                                        '비교하고 MP4 H.264가 가장 안전한 기본값인 이유를 확인하세요.',
                           'modified_date': '2026년 11월 19일',
@@ -10628,7 +10632,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'rate အတိုင်း ထားရှိပါ။ သေးငယ်သော ဖိုင်တစ်ခုကို အရွယ်အစား ချဲ့လိုက်ခြင်းသည် '
                                           'အသေးစိတ်ကြည်လင်မှု တိုးမလာဘဲ ဖိုင်အရွယ်အစားကိုသာ '
                                           'ကြီးမားစေပါသည်။</li><li>ရှေ့နောက်ဆွဲကြည့်ရာတွင် ထစ်နေပါက တည်းဖြတ်ဆော့ဖ်ဝဲ '
-                                          'အများအပြားသည် သင်အလုပ်လုပ်နေစဉ် အစားထိုးအသုံးပြုရန် ပေါ့ပါးသော proxy '
+                                          'အများအပြားသည် သင်အလုပ်လုပ်နေစဉ် အစားထိုးအသုံးပြုရန် ပေါ့ပါးသော preview '
                                           'ဖိုင်များကို ဖန်တီးပေးနိုင်ပြီး နောက်ဆုံးဖိုင်ထုတ်ယူချိန်တွင် '
                                           'မူရင်းဖိုင်သို့ ပြန်ပြောင်းပေးနိုင်ပါသည်။</li><li>သင်တင်မည့် နေရာက '
                                           'အခြားဖော်မတ်တစ်ခု မတောင်းဆိုပါက သင်၏ ပြီးစီးသွားသော ပရောဂျက်ကို H.264 '
@@ -10792,8 +10796,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Container နှင့် Codec တို့သည် လူတိုင်းနီးပါးကို ရှုပ်ထွေးစေတတ်ပါသည်။ H.264, VP9, '
                                      'AV1, AAC နှင့် Opus တို့၏ အလုပ်လုပ်ပုံနှင့် မည်သည့်ဖော်မတ်က မည်သည့်စက်တွင် '
                                      'ဖွင့်နိုင်သည်ကို လေ့လာပါ။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Container နှင့် Codec ကွာခြားချက်ကို ရိုးရှင်းစွာ ရှင်းပြချက်- MP4, WebM, MKV, '
                                        'M4A နှင့် MP3 တို့ကို စက်ပစ္စည်းပံ့ပိုးမှု၊ တည်းဖြတ်မှုနှင့် '
                                        'ဖိုင်အရွယ်အစားအလိုက် နှိုင်းယှဉ်လေ့လာပါ။',
@@ -10956,9 +10960,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'resolução e a taxa de quadros originais sempre que possível. Ampliar um '
                                           'arquivo pequeno não acrescenta detalhes, apenas tamanho.</li><li>Se a '
                                           'navegação pela linha do tempo estiver travando, muitos editores permitem '
-                                          'criar arquivos proxy leves para trabalhar com fluidez e voltar ao original '
-                                          'na exportação final.</li><li>Exporte o projeto concluído em MP4 com H.264, '
-                                          'a menos que o destino peça outro formato.</li></ol>\n'
+                                          'criar arquivos preview leves para trabalhar com fluidez e voltar ao '
+                                          'original na exportação final.</li><li>Exporte o projeto concluído em MP4 '
+                                          'com H.264, a menos que o destino peça outro formato.</li></ol>\n'
                                           '<p>Um lembrete sobre propriedade intelectual: editar faz sentido para suas '
                                           'próprias gravações ou materiais com licença de reutilização. Reaproveitar e '
                                           'republicar o trabalho de outras pessoas sem autorização não é algo que '
@@ -11097,8 +11101,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Contêineres e codecs confundem quase todo mundo. Entenda o que H.264, VP9, AV1, '
                                      'AAC e Opus realmente fazem, quais formatos rodam em cada aparelho e quando usar '
                                      'apenas áudio em M4A ou MP3 para economizar espaço.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Contêiner vs. codec sem mistério: compare MP4, WebM, MKV, M4A e MP3 em '
                                        'suporte, edição e tamanho, e veja por que MP4 H.264 é a escolha segura.',
                           'modified_date': '19 de novembro de 2026',
@@ -11408,8 +11412,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Контейнеры и кодеки сбивают с толку почти всех. Разбираемся, за что отвечают '
                                      'H.264, VP9, AV1, AAC и Opus, какие форматы работают на разных устройствах и '
                                      'когда аудиофайлы M4A или MP3 помогают сэкономить место.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Контейнеры и кодеки простыми словами: сравнение MP4, WebM, MKV, M4A и MP3 по '
                                        'устройствам, монтажу и размеру, и почему MP4 с H.264 — самый надёжный выбор.',
                           'modified_date': '19 ноября 2026 г.',
@@ -11575,7 +11579,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'olduğunda özgün çözünürlüğü ve kare hızını koruyun. Küçük bir dosyayı '
                                           'büyütmek ayrıntı eklemez, yalnızca boyutu artırır.</li><li>Zaman '
                                           'çizelgesinde gezinme takılıyorsa, birçok düzenleyici siz çalışırken yerini '
-                                          'tutan ve son dışa aktarmada asıl dosyaya dönen hafif proxy dosyaları '
+                                          'tutan ve son dışa aktarmada asıl dosyaya dönen hafif preview dosyaları '
                                           'oluşturabilir.</li><li>Hedef platform farklı bir format istemiyorsa bitmiş '
                                           'projenizi H.264 içeren MP4 olarak dışa aktarın.</li></ol>\n'
                                           '<p>Mülkiyet hakkında bir not: Kurgu, yalnızca kendi çekimleriniz veya '
@@ -11714,8 +11718,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      "AV1, AAC ve Opus'un gerçekte ne işe yaradığını, hangi formatların hangi "
                                      "cihazlarda oynatıldığını ve yalnızca ses içeren M4A veya MP3'ün ne zaman yer "
                                      'kazandırdığını öğrenin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': "Kapsayıcı ve kodek farkı sade dille: MP4, WebM, MKV, M4A ve MP3'ü cihaz "
                                        'desteği, kurgu ve dosya boyutuna göre karşılaştırın; MP4 H.264 neden güvenli '
                                        'öğrenin.',
@@ -11881,10 +11885,10 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'dự án. Đây là cách ít gây lỗi nhất.</li><li>Giữ nguyên độ phân giải và tốc '
                                           'độ khung hình gốc khi có thể. Phóng to một tệp nhỏ không làm tăng thêm chi '
                                           'tiết hình ảnh mà chỉ làm phình dung lượng.</li><li>Nếu thao tác tua trên '
-                                          'dòng thời gian bị giật lag, nhiều phần mềm dựng phim cho phép tạo tệp proxy '
-                                          'nhẹ để chạy mượt trong lúc biên tập rồi tự chuyển lại tệp gốc khi xuất bản '
-                                          'cuối cùng.</li><li>Xuất sản phẩm hoàn thiện dưới dạng MP4 dùng H.264 trừ '
-                                          'khi nền tảng tiếp nhận yêu cầu định dạng khác.</li></ol>\n'
+                                          'dòng thời gian bị giật lag, nhiều phần mềm dựng phim cho phép tạo tệp '
+                                          'preview nhẹ để chạy mượt trong lúc biên tập rồi tự chuyển lại tệp gốc khi '
+                                          'xuất bản cuối cùng.</li><li>Xuất sản phẩm hoàn thiện dưới dạng MP4 dùng '
+                                          'H.264 trừ khi nền tảng tiếp nhận yêu cầu định dạng khác.</li></ol>\n'
                                           '<p>Một lưu ý về quyền sở hữu: việc biên tập chỉ phù hợp với cảnh quay do '
                                           'chính bạn tạo ra hoặc tư liệu bạn được cấp phép tái sử dụng. Chúng tôi '
                                           'không ủng hộ việc dùng lại và đăng tải lại tác phẩm của người khác khi chưa '
@@ -12023,8 +12027,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Container và codec khiến hầu hết mọi người bối rối. Tìm hiểu vai trò thực sự của '
                                      'H.264, VP9, AV1, AAC và Opus, định dạng nào phát được trên thiết bị nào và khi '
                                      'nào tệp chỉ âm thanh M4A hoặc MP3 giúp tiết kiệm dung lượng.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Phân biệt rõ container và codec: so sánh MP4, WebM, MKV, M4A và MP3 về tương '
                                        'thích thiết bị, dựng phim, dung lượng tệp và lý do MP4 H.264 là mặc định an '
                                        'toàn.',
@@ -12206,8 +12210,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'This article is general information and not a substitute for legal advice.</p>',
   'excerpt': "A plain-English guide to copyright basics, YouTube's Terms of Service, Creative Commons licences, public "
              'domain and fair use, with practical steps for using only content you own or have permission to use.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': "Learn how copyright, YouTube's terms, Creative Commons licences and fair use affect saving videos "
                'offline, and how to use only content you may lawfully use.',
   'modified_date': 'November 19, 2026',
@@ -12450,8 +12454,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'دليل مبسط وواضح يشرح أساسيات حقوق النشر، وشروط خدمة YouTube، ورخص المشاع '
                                      'الإبداعي، والملكية العامة، ومفهوم الاستخدام العادل، مع خطوات عملية تضمن لك '
                                      'الاعتماد فقط على المحتوى الذي تملكه أو تملك إذناً باستخدامه.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'تعرّف على تأثير حقوق النشر وشروط YouTube ورخص المشاع الإبداعي والاستخدام '
                                        'العادل في حفظ الفيديو دون إنترنت، وكيفية الاقتصار على المحتوى المصرح لك '
                                        'باستخدامه.',
@@ -12748,8 +12752,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'YouTube, Creative-Commons-Lizenzen, Gemeinfreiheit und Fair Use – mit '
                                      'praktischen Schritten für die rechtmäßige Nutzung eigener oder freigegebener '
                                      'Inhalte.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Erfahren Sie, wie Urheberrecht, YouTube-Regeln, Creative Commons und Fair Use '
                                        'das Offline-Speichern beeinflussen – und wie Sie Inhalte rechtmäßig nutzen.',
                           'modified_date': '19. November 2026',
@@ -13024,8 +13028,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'las Condiciones del Servicio de YouTube, las licencias Creative Commons, el '
                                      'dominio público y el uso legítimo, con pasos prácticos para utilizar únicamente '
                                      'contenido propio o con permiso.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Descubre cómo los derechos de autor, las condiciones de YouTube, Creative '
                                        'Commons y el uso legítimo afectan guardar vídeos y cómo usar contenido '
                                        'autorizado.',
@@ -13260,7 +13264,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'multimédias</a> compare leurs avantages respectifs, tandis que notre <a '
                                           'href="/fr/blog/youtube-to-mp3-converter-free-guide">guide pratique pour '
                                           'convertir l’audio YouTube en MP3</a> détaille la marche à suivre pour les '
-                                          'contenus que vous êtes autorisé à exploiter. Lorsque vous souhaitez une '
+                                          'contenus que vous êtes autorisé à utiliser. Lorsque vous souhaitez une '
                                           'définition supérieure pour vos propres séquences vidéo, celle-ci n’est '
                                           'disponible que si la source d’origine la propose.</p>\n'
                                           '<h2 id="rights-holders-and-dmca">Titulaires de droits et demandes de '
@@ -13315,8 +13319,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'archivez ces informations. Utilisez ensuite le <a '
                                           'href="/fr/youtube-to-mp3">convertisseur MP3</a> ou le <a '
                                           'href="/fr/youtube-to-mp4">convertisseur MP4</a> uniquement pour des '
-                                          'contenus que vous avez le droit d’exploiter. Pour tout savoir sur la '
-                                          'qualité audio, consultez notre <a '
+                                          'contenus que vous avez le droit d’utiliser. Pour tout savoir sur la qualité '
+                                          'audio, consultez notre <a '
                                           'href="/fr/blog/mp3-bitrate-explained-128-192-256-320-kbps">guide sur le '
                                           'débit binaire MP3</a>. Cet article fournit des informations générales et ne '
                                           'remplace pas un conseil juridique.</p>',
@@ -13324,8 +13328,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'd’utilisation de YouTube, les licences Creative Commons, le domaine public et le '
                                      'fair use, avec des conseils pratiques pour n’utiliser que des contenus dont vous '
                                      'détenez les droits ou l’autorisation.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Découvrez comment le droit d’auteur, les conditions de YouTube, Creative '
                                        'Commons et le fair use encadrent la sauvegarde hors ligne et les usages '
                                        'autorisés.',
@@ -13576,8 +13580,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'कॉपीराइट की बुनियादी बातों, YouTube की सेवा की शर्तों (Terms of Service), '
                                      'क्रिएटिव कॉमन्स लाइसेंस, पब्लिक डोमेन और फ़ेयर यूज़ के लिए एक सरल गाइड, साथ ही '
                                      'केवल अपनी या अनुमति प्राप्त सामग्री का उपयोग करने के व्यावहारिक कदम।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'जानें कि कॉपीराइट, YouTube की शर्तें, क्रिएटिव कॉमन्स लाइसेंस और फ़ेयर यूज़ '
                                        'ऑफ़लाइन वीडियो सेव करने को कैसे प्रभावित करते हैं, और केवल वही सामग्री कैसे '
                                        'इस्तेमाल करें जिसका आपको कानूनी अधिकार है।',
@@ -13855,8 +13859,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'YouTube, lisensi Creative Commons, domain publik, dan fair use, lengkap dengan '
                                      'langkah praktis agar Anda hanya menggunakan konten milik sendiri atau yang '
                                      'berizin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Pelajari pengaruh hak cipta, ketentuan YouTube, lisensi Creative Commons, dan '
                                        'fair use saat menyimpan video offline agar hanya memakai konten yang sah.',
                           'modified_date': '19 November 2026',
@@ -14137,8 +14141,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'di YouTube, alle licenze Creative Commons, al pubblico dominio e al fair use, '
                                      'con indicazioni pratiche per utilizzare solo contenuti di tua proprietà o per i '
                                      "quali hai l'autorizzazione.",
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Scopri come copyright, termini di YouTube, Creative Commons e fair use '
                                        'regolano il salvataggio offline dei video e come usare solo contenuti leciti.',
                           'modified_date': '19 novembre 2026',
@@ -14233,8 +14237,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/ja/blog/mp3-bitrate-explained-128-192-256-320-kbps">MP3ビットレート解説ガイド</a>もあわせて参考にしてください。なお、本記事は一般的な情報提供を目的としたものであり、法的助言の代わりとなるものではありません。</p>',
                           'excerpt': '著作権の基本、YouTube利用規約、Creative '
                                      'Commonsライセンス、パブリックドメイン、フェアユースを平易な言葉で解説し、自身が権利を持つコンテンツや許諾を得たコンテンツのみを利用するための実践的な手順を紹介します。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '著作権、YouTube利用規約、Creative '
                                        'Commonsライセンス、フェアユースが動画のオフライン保存にどのように関わるかを分かりやすく解説。所有する動画や許諾を得たコンテンツのみを適法に利用するための実践的なガイドです。',
                           'modified_date': '2026年11月19日',
@@ -14401,8 +14405,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '가이드</a>를 참고하세요. 본 글은 일반적인 정보 제공을 목적으로 하며 법률 자문을 대신하지 않습니다.</p>',
                           'excerpt': '저작권의 기본 개념, 유튜브 서비스 약관, 크리에이티브 커먼즈 라이선스, 퍼블릭 도메인 및 공정 이용을 알기 쉽게 설명하고, 본인이 소유하거나 '
                                      '허락받은 콘텐츠만 안전하게 활용하는 실용적인 절차를 안내합니다.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '저작권, 유튜브 서비스 약관, 크리에이티브 커먼즈 라이선스 및 공정 이용이 영상의 오프라인 저장에 미치는 영향과 합법적으로 허용된 콘텐츠만 '
                                        '사용하는 방법을 알아보세요.',
                           'modified_date': '2026년 11월 19일',
@@ -14732,8 +14736,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'မူပိုင်ခွင့် အခြေခံများ၊ YouTube ၏ ဝန်ဆောင်မှုစည်းမျဉ်းများ၊ Creative Commons '
                                      'လိုင်စင်များ၊ အများပြည်သူပိုင် လက်ရာများနှင့် fair use အကြောင်း နားလည်လွယ်သော '
                                      'လက်တွေ့လမ်းညွှန်။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'မူပိုင်ခွင့်၊ YouTube စည်းမျဉ်းများ၊ Creative Commons လိုင်စင်များနှင့် fair '
                                        'use တို့က ဗီဒီယိုများ အော့ဖ်လိုင်းသိမ်းဆည်းမှုအပေါ် သက်ရောက်ပုံနှင့် '
                                        'တရားဝင်အသုံးပြုနည်းကို လေ့လာပါ။',
@@ -15001,8 +15005,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Um guia em linguagem simples sobre o básico de direitos autorais, os Termos de '
                                      'Serviço do YouTube, licenças Creative Commons, domínio público e fair use, com '
                                      'passos práticos para utilizar apenas conteúdos próprios ou autorizados.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Entenda como direitos autorais, termos do YouTube, Creative Commons e fair use '
                                        'afetam vídeos salvos offline e use apenas conteúdos permitidos por lei.',
                           'modified_date': '19 de novembro de 2026',
@@ -15292,8 +15296,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'YouTube, лицензиям Creative Commons, общественному достоянию и добросовестному '
                                      'использованию — с практическими рекомендациями, как работать только с '
                                      'собственным или разрешённым контентом.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Узнайте, как авторское право, правила YouTube, лицензии Creative Commons и '
                                        'добросовестное использование регулируют сохранение видео и законную работу с '
                                        'ними.',
@@ -15576,8 +15580,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'kamu malı eserler ve adil kullanım üzerine anlaşılır bir rehber; yalnızca size '
                                      'ait olan ya da kullanım iznine sahip olduğunuz içerikleri tercih etmeniz için '
                                      'pratik adımlarla.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Telif hakkı, YouTube koşulları, Creative Commons lisansları ve adil kullanımın '
                                        'çevrimdışı kayıtları nasıl etkilediğini ve yasal kullanım yollarını öğrenin.',
                           'modified_date': '19 Kasım 2026',
@@ -15854,8 +15858,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Hướng dẫn dễ hiểu về kiến thức bản quyền cơ bản, Điều khoản dịch vụ của YouTube, '
                                      'giấy phép Creative Commons, phạm vi công cộng và Fair Use, kèm các bước thực tế '
                                      'giúp bạn chỉ sử dụng nội dung thuộc quyền sở hữu hoặc đã được cấp phép.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Tìm hiểu cách bản quyền, điều khoản YouTube, giấy phép Creative Commons và '
                                        'Fair Use ảnh hưởng đến việc lưu video ngoại tuyến và cách sử dụng nội dung hợp '
                                        'pháp.',
@@ -16125,8 +16129,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'notices.</p>',
   'excerpt': 'A practical guide to finding Creative Commons and royalty-free tracks on YouTube, verifying licence text '
              'in descriptions, keeping clean attribution records and spotting misleading uploads.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'Learn how to filter YouTube for Creative Commons tracks, use the YouTube Audio Library, verify '
                'licences, keep attribution logs and spot red flags.',
   'modified_date': 'November 19, 2026',
@@ -16470,8 +16474,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'دليل عملي للعثور على مقاطع المشاع الإبداعي والموسيقى الخالية من حقوق الملكية على '
                                      'YouTube، والتحقق من نصوص التراخيص في الوصف، والاحتفاظ بسجلات إسناد منظمة، '
                                      'واكتشاف المقاطع المرفوعة بشكل مضلل.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'تعلّم كيفية تصفية نتائج YouTube لموسيقى المشاع الإبداعي، واستخدام مكتبة '
                                        'الصوتيات، والتحقق من التراخيص، وحفظ سجلات الإسناد، ورصد العلامات التحذيرية.',
                           'modified_date': '19 نوفمبر 2026',
@@ -16852,8 +16856,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'Royalty-free-Tracks auf YouTube, zum Prüfen von Lizenzhinweisen in '
                                      'Videobeschreibungen, zum Führen sauberer Nachweisprotokolle und zum Erkennen '
                                      'irreführender Uploads.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Erfahren Sie, wie Sie YouTube nach Creative-Commons-Tracks filtern, die '
                                        'Audio-Mediathek nutzen, Lizenzen prüfen, Quellen loggen und Warnsignale '
                                        'erkennen.',
@@ -17215,8 +17219,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Guía práctica para encontrar pistas Creative Commons y libres de regalías en '
                                      'YouTube, verificar el texto de la licencia en las descripciones, llevar un '
                                      'registro ordenado de atribuciones y detectar subidas engañosas.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Aprende a filtrar YouTube por Creative Commons, usar la Biblioteca de audio, '
                                        'verificar licencias, registrar atribuciones y detectar señales de alerta.',
                           'modified_date': '19 de noviembre de 2026',
@@ -17586,8 +17590,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Un guide pratique pour trouver des titres Creative Commons et libres de droits '
                                      'sur YouTube, vérifier les licences en description, tenir un registre '
                                      "d'attribution et repérer les mises en ligne trompeuses.",
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Découvrez comment filtrer YouTube pour trouver des titres Creative Commons, '
                                        'utiliser la Bibliothèque audio, vérifier les licences et éviter les pièges.',
                           'modified_date': '19 novembre 2026',
@@ -17927,8 +17931,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'YouTube पर क्रिएटिव कॉमन्स और रॉयल्टी-फ़्री ट्रैक्स खोजने, विवरण में लाइसेंस '
                                      'टेक्स्ट की जाँच करने, साफ़ एट्रिब्यूशन रिकॉर्ड रखने और भ्रामक अपलोड पहचानने के '
                                      'लिए एक व्यावहारिक गाइड।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'जानें कि क्रिएटिव कॉमन्स ट्रैक्स के लिए YouTube को कैसे फ़िल्टर करें, YouTube '
                                        'ऑडियो लाइब्रेरी का उपयोग कैसे करें, लाइसेंस सत्यापित करें, एट्रिब्यूशन लॉग '
                                        'रखें और चेतावनी संकेतों को पहचानें।',
@@ -18280,8 +18284,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Panduan praktis menemukan trek Creative Commons dan bebas royalti di YouTube, '
                                      'memeriksa teks lisensi di deskripsi, menyimpan catatan atribusi yang rapi, dan '
                                      'mengenali unggahan menyesatkan.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Pelajari cara menyaring trek Creative Commons di YouTube, memakai YouTube '
                                        'Audio Library, memeriksa lisensi, mencatat atribusi, dan mengenali jebakan.',
                           'modified_date': '19 November 2026',
@@ -18642,8 +18646,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Una guida pratica per trovare brani Creative Commons e royalty-free su YouTube, '
                                      'verificare il testo della licenza nelle descrizioni, conservare registri di '
                                      'attribuzione ordinati e riconoscere i caricamenti fuorvianti.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Scopri come filtrare YouTube per brani Creative Commons, usare la Raccolta '
                                        'audio, verificare le licenze, tenere i registri di attribuzione ed evitare '
                                        'rischi.',
@@ -18887,8 +18891,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/dmca-policy">DMCAポリシー</a>もあわせてご確認ください。</p>',
                           'excerpt': 'YouTube上でクリエイティブ・コモンズ（Creative '
                                      'Commons）やロイヤリティフリーの楽曲を探し、概要欄のライセンス記載を確認して正確にクレジットを記録する方法と、誤解を招く動画を見抜くポイントをまとめた実践ガイドです。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'YouTubeでCreative Commons（CC）やロイヤリティフリー音源を絞り込む方法、YouTubeオーディオ '
                                        'ライブラリの活用手順、概要欄のライセンス確認、帰属表示（クレジット）の記録方法、注意すべき動画の見分け方を解説します。',
                           'modified_date': '2026年11月19日',
@@ -19146,8 +19150,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/dmca-policy">DMCA 정책</a>을 확인해 보세요.</p>',
                           'excerpt': '유튜브에서 크리에이티브 커먼즈 및 로열티 프리 음원을 찾고, 영상 설명란의 라이선스 문구를 확인하며, 정확한 출처 표기 기록을 남기고 오해의 '
                                      '소지가 있는 업로드를 구별하는 실용적인 가이드입니다.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '유튜브에서 크리에이티브 커먼즈 음원을 필터링하고, 유튜브 오디오 라이브러리를 활용하며, 라이선스를 확인하고 출처 표기 기록을 관리하는 방법과 '
                                        '주의해야 할 위험 신호를 알아보세요.',
                           'modified_date': '2026년 11월 19일',
@@ -19555,8 +19559,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'YouTube ပေါ်တွင် Creative Commons နှင့် royalty-free သီချင်းများ ရှာဖွေခြင်း၊ '
                                      'ဖော်ပြချက်များရှိ လိုင်စင်စာသား စစ်ဆေးခြင်းနှင့် မှားယွင်းသော ဗီဒီယိုများကို '
                                      'သတိပြုရှောင်ရှားနည်း လမ်းညွှန်။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'YouTube တွင် Creative Commons သီချင်းများ စစ်ထုတ်ရှာဖွေနည်း၊ YouTube Audio '
                                        'Library အသုံးပြုနည်း၊ လိုင်စင်စစ်ဆေးနည်းနှင့် အသိအမှတ်ပြုမှတ်တမ်း '
                                        'ထားရှိနည်းကို လေ့လာပါ။',
@@ -19909,8 +19913,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Um guia prático para encontrar faixas Creative Commons e livres de royalties no '
                                      'YouTube, conferir o texto da licença nas descrições, manter registros '
                                      'organizados de atribuição e identificar envios enganosos.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Aprenda a filtrar faixas Creative Commons no YouTube, usar a Biblioteca de '
                                        'áudio, conferir licenças, registrar créditos e notar sinais de alerta.',
                           'modified_date': '19 de novembro de 2026',
@@ -20270,8 +20274,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Практическое руководство по поиску треков Creative Commons и роялти-фри на '
                                      'YouTube: проверка текста лицензий в описании, грамотный учёт авторства и '
                                      'распознавание вводящих в заблуждение загрузок.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Узнайте, как искать музыку Creative Commons на YouTube, работать с Фонотекой, '
                                        'проверять текст лицензий, вести учёт авторства и распознавать подмену.',
                           'modified_date': '19 ноября 2026',
@@ -20627,8 +20631,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': "YouTube'da Creative Commons ve royalty-free müzik parçaları bulma, "
                                      'açıklamalardaki lisans metinlerini doğrulama, düzenli atıf kayıtları tutma ve '
                                      'yanıltıcı yüklemeleri fark etme konusunda pratik bir rehber.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': "YouTube'da Creative Commons müzik filtrelemeyi, Ses Kitaplığı'nı kullanmayı, "
                                        'lisansları doğrulamayı, atıf kaydı tutmayı ve uyarı işaretlerini öğrenin.',
                           'modified_date': '19 Kasım 2026',
@@ -20988,8 +20992,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Hướng dẫn thực tế cách tìm nhạc Creative Commons và nhạc miễn tiền bản quyền '
                                      'trên YouTube, kiểm tra văn bản giấy phép trong phần mô tả, lưu hồ sơ ghi công '
                                      'gọn gàng và nhận diện các bản tải lên gây hiểu lầm.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Hướng dẫn cách lọc nhạc Creative Commons trên YouTube, dùng YouTube Audio '
                                        'Library, kiểm tra giấy phép, lưu hồ sơ ghi công và nhận diện dấu hiệu rủi ro.',
                           'modified_date': '19 tháng 11 năm 2026',
@@ -21191,8 +21195,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'Please use every tool here lawfully, and give creators the credit their work deserves.</p>',
   'excerpt': 'Shorts are vertical, short and easy to lose track of. See which format fits, how to copy a link, how '
              'much storage to plan for, and how to keep your use lawful and respectful of creators.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'Learn how Shorts work: 9:16 framing, typical resolutions, MP4 versus MP3, copying links, storage, TV '
                'playback and how to credit creators when you share.',
   'modified_date': 'November 19, 2026',
@@ -21456,8 +21460,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'تأتي مقاطع Shorts بتصميم عمودي ومدّة قصيرة يسهل نسيانها وسط الزحام. تعرّف في هذا '
                                      'الدليل على الصيغة الأنسب لاستخدامك، وطريقة نسخ الرابط، ومساحة التخزين المطلوبة، '
                                      'وكيفية إبقاء استخدامك مشروعًا ومحترمًا لحقوق صنّاع المحتوى.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'تعرّف على طريقة عمل مقاطع Shorts: أبعاد 9:16، الدقات الشائعة، MP4 مقابل MP3، '
                                        'نسخ الروابط، التخزين، العرض على التلفاز، ونسب العمل إلى صانعه عند المشاركة.',
                           'modified_date': '19 نوفمبر 2026',
@@ -21785,8 +21789,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'Sie, welches Format passt, wie Sie einen Link kopieren, wie viel Speicherplatz '
                                      'Sie einplanen sollten und wie Sie Inhalte rechtlich sauber und mit Respekt vor '
                                      'den Urhebern nutzen.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'So funktionieren Shorts: 9:16-Format, typische Auflösungen, MP4 vs. MP3, Link '
                                        'kopieren, Speicherplatz, TV-Wiedergabe und korrekte Urhebernennung.',
                           'modified_date': '19. November 2026',
@@ -22076,8 +22080,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Los Shorts son verticales, breves y fáciles de perder de vista. Descubre qué '
                                      'formato conviene más, cómo copiar el enlace, cuánto espacio reservar y cómo '
                                      'usarlos de forma legal y respetuosa con sus creadores.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Descubre cómo funcionan los Shorts: formato 9:16, resoluciones habituales, MP4 '
                                        'frente a MP3, copiar enlaces, almacenamiento, TV y cómo citar a los autores.',
                           'modified_date': '19 de noviembre de 2026',
@@ -22397,8 +22401,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Les Shorts sont verticaux, brefs et vite perdus de vue. Découvrez quel format '
                                      'privilégier, comment copier un lien, quel espace de stockage prévoir et comment '
                                      'rester dans un cadre légal et respectueux des créateurs.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Découvrez le fonctionnement des Shorts : format 9:16, résolutions, MP4 ou MP3, '
                                        'copie de lien, stockage, lecture sur TV et mention des créateurs.',
                           'modified_date': '19 novembre 2026',
@@ -22690,8 +22694,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Shorts वर्टिकल और छोटे होते हैं और अक्सर आसानी से गुम हो जाते हैं। जानें कि '
                                      'कौन-सा फ़ॉर्मेट उपयुक्त है, लिंक कैसे कॉपी करें, कितने स्टोरेज की योजना बनाएं और '
                                      'अपने उपयोग को कानूनी व क्रिएटर्स के प्रति सम्मानजनक कैसे रखें।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'जानें कि Shorts कैसे काम करते हैं: 9:16 फ़्रेमिंग, सामान्य रेज़ोल्यूशन, MP4 '
                                        'बनाम MP3, लिंक कॉपी करना, स्टोरेज, टीवी पर प्लेबैक और शेयर करते समय क्रिएटर्स '
                                        'को क्रेडिट देना।',
@@ -23004,8 +23008,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Shorts berformat vertikal, singkat, dan mudah terlewat. Ketahui format yang pas, '
                                      'cara menyalin tautan, kebutuhan ruang penyimpanan, serta cara penggunaan yang '
                                      'sah dan menghargai kreator.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Pelajari cara kerja Shorts: rasio 9:16, resolusi umum, MP4 vs MP3, cara salin '
                                        'tautan, penyimpanan, putar di TV, dan etika memberi kredit kreator.',
                           'modified_date': '19 November 2026',
@@ -23306,8 +23310,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Gli Shorts sono verticali, brevi e facili da perdere di vista. Scopri quale '
                                      'formato scegliere, come copiare il link, quanto spazio prevedere e come usarli '
                                      'in modo lecito rispettando i creator.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Scopri come funzionano gli Shorts: formato 9:16, risoluzioni tipiche, MP4 o '
                                        'MP3, copia del link, spazio su disco, riproduzione su TV e crediti ai creator.',
                           'modified_date': '19 novembre 2026',
@@ -23414,8 +23418,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/ja/blog/youtube-to-mp4-converter-free-guide">動画をMP4として保存するガイド</a>や<a '
                                           'href="/ja/blog/youtube-to-mp3-converter-free-guide">音声をMP3へ変換する実践ガイド</a>もあわせてご活用ください。当サイトのツールはすべて法令と規約の範囲内で利用し、クリエイターの作品に対して適切な敬意とクレジットを払うよう心がけましょう。</p>',
                           'excerpt': '縦長で尺の短いYouTubeショートは、後から見失いやすいコンテンツです。用途に合ったファイル形式の選び方、リンクのコピー方法、必要なストレージ容量の目安に加え、法令や制作者の権利を尊重した安全な扱い方を解説します。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'YouTubeショートの技術仕様から9:16の画面比率、解像度別の容量目安、MP4とMP3の選び方、スマホ・PCでのリンクコピー手順、テレビ再生や動画編集、共有時のクレジット表記まで分かりやすく解説します。',
                           'modified_date': '2026年11月19日',
                           'published_date': '2026年11月19日',
@@ -23613,8 +23617,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '존중을 보내주세요.</p>',
                           'excerpt': '세로형 짧은 영상인 Shorts는 관리하기 까다로울 수 있습니다. 용도에 맞는 포맷 선택, 링크 복사 방법, 필요한 저장 공간 계산 및 저작권을 '
                                      '존중하는 합법적인 활용법을 확인해 보세요.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '9:16 세로 비율, 일반 해상도, MP4와 MP3 비교, 링크 복사, 저장 공간 관리, TV 재생 방법 및 공유 시 크리에이터 출처 '
                                        '표기법까지 Shorts의 모든 것을 알아보세요.',
                           'modified_date': '2026년 11월 19일',
@@ -23975,8 +23979,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'မည်သည့်ဖိုင်အမျိုးအစားက သင့်လျော်ကြောင်း၊ လင့်ခ်မည်သို့ကူးယူရမည်၊ '
                                      'သိုလှောင်မှုပမာဏ မည်မျှလိုအပ်မည်နှင့် ဖန်တီးသူများကို လေးစားပြီး '
                                      'တရားဝင်ဖြစ်စေရန် မည်သို့အသုံးပြုရမည်ကို လေ့လာပါ။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'YouTube Shorts အလုပ်လုပ်ပုံကို လေ့လာပါ - 9:16 ဖရိန်အချိုးအစား၊ '
                                        'ပုံမှန်ကြည်လင်ပြတ်သားမှုများ၊ MP4 နှင့် MP3 ကွာခြားချက်၊ လင့်ခ်ကူးယူနည်း၊ '
                                        'သိုလှောင်မှုပမာဏ၊ တီဗီတွင် ဖွင့်ကြည့်နည်းနှင့် ဖန်တီးသူများကို '
@@ -24269,8 +24273,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Os Shorts são verticais, curtos e fáceis de perder de vista. Veja qual formato '
                                      'escolher, como copiar o link, quanto espaço reservar e como manter o uso dentro '
                                      'da lei e com respeito aos criadores.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Saiba como os Shorts funcionam: formato 9:16, resoluções comuns, MP4 ou MP3, '
                                        'como copiar links, armazenamento, exibição na TV e créditos ao criador.',
                           'modified_date': '19 de novembro de 2026',
@@ -24581,8 +24585,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Shorts — это короткие вертикальные ролики, в которых легко запутаться. Узнайте, '
                                      'какой формат выбрать, как скопировать ссылку, сколько памяти заложить под '
                                      'хранение и как соблюдать закон и уважать права авторов.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Узнайте, как устроены Shorts: формат 9:16, разрешения, MP4 и MP3, копирование '
                                        'ссылок, хранение, просмотр на ТВ и указание авторства при публикации.',
                           'modified_date': '19 ноября 2026 г.',
@@ -24879,8 +24883,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'formatın size uygun olduğunu, bağlantıyı nasıl kopyalayacağınızı, ne kadar '
                                      'depolama alanı ayırmanız gerektiğini ve kullanımınızı yasalara ve içerik '
                                      'üreticilerine saygılı şekilde nasıl sürdürebileceğinizi öğrenin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'YouTube Shorts nasıl çalışır? 9:16 çerçeve, çözünürlükler, MP4 ve MP3 seçimi, '
                                        'bağlantı kopyalama, depolama, TV oynatma ve içerik üreticisine atıf rehberi.',
                           'modified_date': '19 Kasım 2026',
@@ -25179,8 +25183,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Video Shorts có dạng dọc, thời lượng ngắn và dễ bị trôi mất. Xem định dạng nào '
                                      'phù hợp, cách sao chép liên kết, dự trù dung lượng lưu trữ cũng như cách sử dụng '
                                      'hợp pháp và tôn trọng nhà sáng tạo.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Tìm hiểu cách hoạt động của Shorts: khung hình 9:16, độ phân giải phổ biến, '
                                        'chọn MP4 hay MP3, sao chép liên kết, lưu trữ, xem trên TV và ghi nguồn.',
                           'modified_date': '19 tháng 11 năm 2026',
@@ -25407,8 +25411,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   '<p>YT4MP3 is designed strictly for personal, lawful conversion of links you provide—such as your '
                   'own uploads, public-domain works, Creative Commons releases whose license allows saving, or clips '
                   'where the rights holder granted permission, within local personal-use laws. Respect creators, '
-                  "copyright, and YouTube's Terms of Service: never save paid, rented, private, live, or DRM-protected "
-                  "streams, and never re-upload someone else's work. Review our <a "
+                  "copyright, and YouTube's Terms of Service: never save paid, rented, private, live, or "
+                  "subscription-restricted streams, and never re-upload someone else's work. Review our <a "
                   'href="/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube copyright, fair use, and '
                   'Creative Commons guide</a> alongside our <a href="/dmca-policy">DMCA policy</a> and <a '
                   'href="/editorial-policy">editorial policy</a>.</p>\n'
@@ -25446,8 +25450,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
   'excerpt': 'Choosing between 360p, 720p, 1080p, and 4K affects far more than sharpness. Compare pixel dimensions, '
              'H.264 file sizes per minute, frame rates, and practical picks for lectures, tutorials, and permitted '
              'clips.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'Compare 144p to 4K video resolutions by pixel dimensions, H.264 MB per minute, frame rate, and screen '
                'size to balance visual clarity with storage.',
   'modified_date': 'November 19, 2026',
@@ -25724,8 +25728,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'Creative Commons التي يسمح ترخيصها بالحفظ، أو المقاطع التي منحك صاحب حقوقها '
                                           'إذناً بذلك، ضمن إطار قوانين الاستخدام الشخصي المحلية. احترم صناع المحتوى '
                                           'وحقوق الطبع والنشر وشروط خدمة YouTube: لا تحفظ أبداً البثوث المدفوعة أو '
-                                          'المستأجرة أو الخاصة أو المباشرة أو المحمية بتقنية DRM، ولا تعد رفع أعمال '
-                                          'الآخرين. راجع <a '
+                                          'المستأجرة أو الخاصة أو المباشرة أو المحمية بتقنية restricted، ولا تعد رفع '
+                                          'أعمال الآخرين. راجع <a '
                                           'href="/ar/blog/youtube-copyright-fair-use-creative-commons-guide">دليل حقوق '
                                           'النشر والاستخدام العادل وCreative Commons على YouTube</a> إلى جانب <a '
                                           'href="/dmca-policy">سياسة DMCA</a> و<a href="/editorial-policy">السياسة '
@@ -25771,8 +25775,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'يؤثر الاختيار بين 360p و720p و1080p و4K على ما هو أكثر بكثير من مجرد حدة الصورة. '
                                      'قارن أبعاد البكسل وأحجام ملفات H.264 في الدقيقة ومعدلات الإطارات والاختيارات '
                                      'العملية للمحاضرات والدروس التعليمية والمقاطع المصرح بها.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'قارن دقات الفيديو من 144p إلى 4K من حيث أبعاد البكسل وحجم H.264 بالميغابايت في '
                                        'الدقيقة ومعدل الإطارات وحجم الشاشة للموازنة بين الوضوح والتخزين.',
                           'modified_date': '19 نوفمبر 2026',
@@ -26064,8 +26068,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'Rechteinhaber im Rahmen des geltenden Rechts für den Privatgebrauch. '
                                           'Respektieren Sie Kreative, das Urheberrecht und die Nutzungsbedingungen von '
                                           'YouTube: Speichern Sie niemals kostenpflichtige, geliehene, private, Live- '
-                                          'oder DRM-geschützte Streams und laden Sie fremde Werke nicht erneut hoch. '
-                                          'Informieren Sie sich dazu in unserem <a '
+                                          'oder restricted-geschützte Streams und laden Sie fremde Werke nicht erneut '
+                                          'hoch. Informieren Sie sich dazu in unserem <a '
                                           'href="/de/blog/youtube-copyright-fair-use-creative-commons-guide">Leitfaden '
                                           'zu YouTube-Urheberrecht, Fair Use und Creative Commons</a> sowie in unserer '
                                           '<a href="/dmca-policy">DMCA-Richtlinie</a> und den <a '
@@ -26117,8 +26121,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Die Wahl zwischen 360p, 720p, 1080p und 4K beeinflusst weit mehr als nur die '
                                      'Bildschärfe. Vergleichen Sie Pixelmaße, H.264-Dateigrößen pro Minute, Bildraten '
                                      'und praxisnahe Empfehlungen für Vorlesungen, Tutorials und freigegebene Clips.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Vergleichen Sie Videoauflösungen von 144p bis 4K nach Pixelmaßen, H.264-MB pro '
                                        'Minute, Bildrate und Displaygröße für ideale Bildschärfe und Dateigröße.',
                           'modified_date': '19. November 2026',
@@ -26410,8 +26414,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'permiso, dentro de las leyes locales de uso personal. Respeta a los '
                                           'creadores, los derechos de autor y las Condiciones del Servicio de YouTube: '
                                           'nunca guardes transmisiones de pago, alquiladas, privadas, en directo o '
-                                          'protegidas con DRM, y nunca vuelvas a subir el trabajo de otra persona. '
-                                          'Consulta nuestra <a '
+                                          'protegidas con restricted, y nunca vuelvas a subir el trabajo de otra '
+                                          'persona. Consulta nuestra <a '
                                           'href="/es/blog/youtube-copyright-fair-use-creative-commons-guide">guía '
                                           'sobre derechos de autor, uso legítimo y Creative Commons en YouTube</a> '
                                           'junto con nuestra <a href="/dmca-policy">política DMCA</a> y nuestra <a '
@@ -26461,8 +26465,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Elegir entre 360p, 720p, 1080p y 4K afecta mucho más que a la nitidez. Compara '
                                      'dimensiones en píxeles, tamaños de archivo H.264 por minuto, tasas de fotogramas '
                                      'y recomendaciones prácticas para clases, tutoriales y clips permitidos.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Compara resoluciones de video de 144p a 4K por dimensiones en píxeles, MB por '
                                        'minuto en H.264, tasa de fotogramas y pantalla para ahorrar espacio.',
                           'modified_date': '19 de noviembre de 2026',
@@ -26760,7 +26764,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'titulaire des droits vous a accordé son autorisation, dans le cadre des '
                                           "lois locales sur l'usage personnel. Respectez les créateurs, le droit "
                                           "d'auteur et les conditions d'utilisation de YouTube : ne sauvegardez jamais "
-                                          'de flux payants, loués, privés, en direct ou protégés par DRM, et ne '
+                                          'de flux payants, loués, privés, en direct ou protégés par restricted, et ne '
                                           "republiez jamais le travail d'autrui. Consultez notre <a "
                                           'href="/fr/blog/youtube-copyright-fair-use-creative-commons-guide">guide sur '
                                           "le droit d'auteur, l'usage loyal et Creative Commons sur YouTube</a> ainsi "
@@ -26816,8 +26820,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'Comparez les dimensions en pixels, le poids des fichiers H.264 par minute, les '
                                      "fréquences d'images et nos recommandations pratiques pour les cours, tutoriels "
                                      'et extraits autorisés.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Comparez les résolutions vidéo de 144p à 4K selon les dimensions en pixels, '
                                        "les Mo par minute en H.264, la cadence et l'écran pour optimiser votre espace.",
                           'modified_date': '19 novembre 2026',
@@ -27095,10 +27099,10 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'पब्लिक-डोमेन कार्य, क्रिएटिव कॉमन्स रिलीज़ जिनका लाइसेंस सेव करने की अनुमति '
                                           'देता है, या वे क्लिप जहां स्थानीय व्यक्तिगत-उपयोग कानूनों के तहत अधिकार '
                                           'धारक ने अनुमति दी है। क्रिएटर्स, कॉपीराइट और YouTube की सेवा की शर्तों का '
-                                          'सम्मान करें: कभी भी पेड, किराए की, प्राइवेट, लाइव या DRM-सुरक्षित स्ट्रीम '
-                                          'को सेव न करें, और कभी भी किसी दूसरे के काम को दोबारा अपलोड न करें। हमारी <a '
-                                          'href="/dmca-policy">DMCA नीति</a> और <a href="/editorial-policy">संपादकीय '
-                                          'नीति</a> के साथ-साथ हमारी <a '
+                                          'सम्मान करें: कभी भी पेड, किराए की, प्राइवेट, लाइव या restricted-सुरक्षित '
+                                          'स्ट्रीम को सेव न करें, और कभी भी किसी दूसरे के काम को दोबारा अपलोड न करें। '
+                                          'हमारी <a href="/dmca-policy">DMCA नीति</a> और <a '
+                                          'href="/editorial-policy">संपादकीय नीति</a> के साथ-साथ हमारी <a '
                                           'href="/hi/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
                                           'कॉपीराइट, फ़ेयर यूज़ और क्रिएटिव कॉमन्स गाइड</a> की समीक्षा करें।</p>\n'
                                           '\n'
@@ -27146,8 +27150,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'चीज़ों को प्रभावित करता है। लेक्चर, ट्यूटोरियल और अनुमति प्राप्त क्लिप्स के लिए '
                                      'पिक्सेल आयाम, प्रति मिनट H.264 फ़ाइल आकार, फ़्रेम रेट और व्यावहारिक विकल्पों की '
                                      'तुलना करें।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'विज़ुअल स्पष्टता और स्टोरेज के बीच संतुलन बनाने के लिए पिक्सेल आयाम, प्रति '
                                        'मिनट H.264 MB, फ़्रेम रेट और स्क्रीन आकार के आधार पर 144p से 4K वीडियो '
                                        'रेज़ोल्यूशन की तुलना करें।',
@@ -27435,8 +27439,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'telah mendapat izin dari pemegang hak, sesuai ketentuan hukum penggunaan '
                                           'pribadi setempat. Hormati kreator, hak cipta, dan Ketentuan Layanan '
                                           'YouTube: jangan pernah menyimpan aliran berbayar, sewaan, privat, siaran '
-                                          'langsung, atau yang dilindungi DRM, dan jangan pernah mengunggah ulang '
-                                          'karya orang lain. Pelajari <a '
+                                          'langsung, atau yang dilindungi restricted, dan jangan pernah mengunggah '
+                                          'ulang karya orang lain. Pelajari <a '
                                           'href="/id/blog/youtube-copyright-fair-use-creative-commons-guide">panduan '
                                           'hak cipta, penggunaan wajar, dan Creative Commons YouTube</a> kami bersama '
                                           '<a href="/dmca-policy">kebijakan DMCA</a> serta <a '
@@ -27488,8 +27492,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'daripada sekadar ketajaman gambar. Bandingkan dimensi piksel, ukuran file H.264 '
                                      'per menit, frame rate, serta rekomendasi praktis untuk kuliah, tutorial, dan '
                                      'klip berizin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Bandingkan resolusi video 144p hingga 4K menurut dimensi piksel, MB per menit '
                                        'H.264, frame rate, dan ukuran layar demi kejernihan dan hemat ruang.',
                           'modified_date': '19 November 2026',
@@ -27780,9 +27784,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           "rispetto delle leggi locali sull'uso personale. Rispetta i creator, il "
                                           "diritto d'autore e i Termini di servizio di YouTube: non salvare mai "
                                           'contenuti a pagamento, noleggiati, privati, dirette live o flussi protetti '
-                                          'da DRM, e non ricaricare mai il lavoro di altri. Consulta la nostra <a '
-                                          'href="/it/blog/youtube-copyright-fair-use-creative-commons-guide">guida a '
-                                          'copyright, fair use e Creative Commons su YouTube</a> insieme alla nostra '
+                                          'da restricted, e non ricaricare mai il lavoro di altri. Consulta la nostra '
+                                          '<a href="/it/blog/youtube-copyright-fair-use-creative-commons-guide">guida '
+                                          'a copyright, fair use e Creative Commons su YouTube</a> insieme alla nostra '
                                           '<a href="/dmca-policy">informativa DMCA</a> e alla nostra <a '
                                           'href="/editorial-policy">politica editoriale</a>.</p>\n'
                                           '\n'
@@ -27832,8 +27836,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Scegliere tra 360p, 720p, 1080p e 4K incide su molto più della semplice '
                                      'nitidezza. Confronta le dimensioni in pixel, il peso dei file H.264 al minuto, '
                                      'il frame rate e le scelte pratiche per lezioni, tutorial e clip autorizzate.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Confronta le risoluzioni video dal 144p al 4K per pixel, MB al minuto in '
                                        'H.264, frame rate e schermo per bilanciare nitidezza e spazio di '
                                        'archiviazione.',
@@ -28014,7 +28018,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '\n'
                                           '<h2 id="lawful-offline-use-and-creator-rights">著作権・クリエイター・利用規約の尊重について</h2>\n'
                                           '<p>YT4MP3は、ご自身がアップロードした動画、パブリックドメイン作品、保存が許可されたライセンス下のCreative '
-                                          'Commons公開物、あるいは権利者から許諾を得たクリップなど、各地域の私的利用に関する法令の範囲内で、ユーザーが指定したリンクを個人的かつ適法に変換する目的専用に設計されています。クリエイター、著作権、およびYouTubeの利用規約を尊重し、有料・レンタル・非公開・ライブ配信・DRM保護されたストリームの保存や、他者の作品の無断再アップロードは決して行わないでください。詳しくは<a '
+                                          'Commons公開物、あるいは権利者から許諾を得たクリップなど、各地域の私的利用に関する法令の範囲内で、ユーザーが指定したリンクを個人的かつ適法に変換する目的専用に設計されています。クリエイター、著作権、およびYouTubeの利用規約を尊重し、有料・レンタル・非公開・ライブ配信・restricted保護されたストリームの保存や、他者の作品の無断再アップロードは決して行わないでください。詳しくは<a '
                                           'href="/ja/blog/youtube-copyright-fair-use-creative-commons-guide">YouTubeの著作権・フェアユース・Creative '
                                           'Commonsガイド</a>のほか、<a href="/dmca-policy">DMCAポリシー</a>および<a '
                                           'href="/editorial-policy">編集方針</a>もあわせてご確認ください。</p>\n'
@@ -28045,8 +28049,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'MP4変換ツール</a>で最適な画質を選択してください。その他のフォーマット解説は<a '
                                           'href="/ja/blog/">YT4MP3ブログ</a>からご覧いただけます。</p>',
                           'excerpt': '360p・720p・1080p・4Kの選択は、単なる映像の鮮明さ以上の影響を及ぼします。ピクセル寸法やH.264の1分あたりのファイルサイズ、フレームレートの違いを比較し、講義・チュートリアル・利用許諾済みクリップに最適な解像度選びを解説します。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '144pから4Kまでの動画解像度をピクセル寸法、H.264の1分あたりのファイルサイズ（MB）、フレームレート、画面サイズ別に徹底比較。画質とストレージ容量の最適なバランスを解説します。',
                           'modified_date': '2026年11月19日',
                           'published_date': '2026年11月19日',
@@ -28276,7 +28280,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<p>YT4MP3는 본인이 직접 업로드한 영상, 퍼블릭 도메인 저작물, 라이선스상 저장이 허용된 크리에이티브 커먼즈 배포 자료, 또는 '
                                           '현지 사적 복제 법률 범위 내에서 권리자의 허가를 받은 클립 등 사용자가 직접 제공한 링크의 개인적이고 합법적인 변환만을 위해 '
                                           '설계되었습니다. 크리에이터와 저작권, 그리고 YouTube 서비스 약관을 존중해 주세요. 유료, 대여, 비공개, 실시간 스트림 또는 '
-                                          'DRM으로 보호된 스트림은 절대 저장하지 마시고, 타인의 저작물을 무단으로 재업로드하지 마세요. 자세한 기준은 <a '
+                                          'restricted으로 보호된 스트림은 절대 저장하지 마시고, 타인의 저작물을 무단으로 재업로드하지 마세요. 자세한 기준은 <a '
                                           'href="/dmca-policy">DMCA 정책</a> 및 <a href="/editorial-policy">편집 정책</a>과 함께 '
                                           '<a '
                                           'href="/ko/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
@@ -28314,8 +28318,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/ko/blog">YT4MP3 블로그</a>에서 더 다양한 포맷 가이드를 살펴보세요.</p>',
                           'excerpt': '360p, 720p, 1080p, 4K 중 무엇을 선택하느냐는 단순한 선명도 이상의 차이를 만듭니다. 픽셀 규격, 분당 H.264 파일 크기, '
                                      '프레임 레이트, 그리고 강의·튜토리얼·허가된 클립에 알맞은 실용적인 선택 기준을 비교해 보세요.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '144p부터 4K까지 동영상 해상도별 픽셀 크기, H.264 분당 MB 용량, 프레임 레이트, 화면 크기를 비교하여 선명한 화질과 저장 '
                                        '공간의 균형을 맞춰보세요.',
                           'modified_date': '2026년 11월 19일',
@@ -28642,7 +28646,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'တရားဝင်ပြောင်းလဲရန်အတွက်သာ သီးသန့် ဒီဇိုင်းဆွဲထားပါသည်။ ဖန်တီးသူများ၊ '
                                           'မူပိုင်ခွင့်နှင့် YouTube ၏ ဝန်ဆောင်မှုစည်းမျဉ်းများကို လေးစားပါ - အခပေး၊ '
                                           'ငှားရမ်းထားသော၊ သီးသန့် (private)၊ တိုက်ရိုက်ထုတ်လွှင့်နေသော (live) '
-                                          'သို့မဟုတ် DRM ဖြင့် ကာကွယ်ထားသော စီးကြောင်းများကို မည်သည့်အခါမျှ '
+                                          'သို့မဟုတ် restricted ဖြင့် ကာကွယ်ထားသော စီးကြောင်းများကို မည်သည့်အခါမျှ '
                                           'မသိမ်းဆည်းပါနှင့်၊ ထို့ပြင် အခြားသူတစ်ဦး၏ လက်ရာကို မည်သည့်အခါမျှ '
                                           'ပြန်မတင်ပါနှင့်။ ကျွန်ုပ်တို့၏ <a href="/dmca-policy">DMCA မူဝါဒ</a> နှင့် '
                                           '<a href="/editorial-policy">အယ်ဒီတာ့မူဝါဒ</a> တို့နှင့်အတူ <a '
@@ -28706,8 +28710,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'သက်ရောက်မှုရှိပါသည်။ ပစ်ဇယ်အတိုင်းအတာများ၊ တစ်မိနစ်စာ H.264 ဖိုင်အရွယ်အစားများ၊ '
                                      'ဖရိန်နှုန်းများနှင့် ပို့ချချက်များ၊ သင်ခန်းစာများနှင့် ခွင့်ပြုချက်ရ '
                                      'ဗီဒီယိုများအတွက် လက်တွေ့ကျသော ရွေးချယ်မှုများကို နှိုင်းယှဉ်လေ့လာပါ။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'အမြင်အာရုံ ကြည်လင်ပြတ်သားမှုနှင့် သိုလှောင်မှုပမာဏ မျှတစေရန် 144p မှ 4K အထိ '
                                        'ဗီဒီယို ကြည်လင်ပြတ်သားမှုများကို ပစ်ဇယ်အတိုင်းအတာ၊ တစ်မိနစ်စာ H.264 MB ပမာဏ၊ '
                                        'ဖရိန်နှုန်းနှင့် ဖန်သားပြင်အရွယ်အစားအလိုက် နှိုင်းယှဉ်ကြည့်ပါ။',
@@ -28998,7 +29002,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'ou clipes para os quais o titular dos direitos tenha concedido permissão, '
                                           'dentro das leis locais de uso pessoal. Respeite os criadores, os direitos '
                                           'autorais e os Termos de Serviço do YouTube: nunca salve transmissões pagas, '
-                                          'alugadas, privadas, ao vivo ou protegidas por DRM, e nunca reenvie o '
+                                          'alugadas, privadas, ao vivo ou protegidas por restricted, e nunca reenvie o '
                                           'trabalho de outra pessoa. Consulte nosso <a '
                                           'href="/pt/blog/youtube-copyright-fair-use-creative-commons-guide">guia '
                                           'sobre direitos autorais, uso justo e Creative Commons no YouTube</a> junto '
@@ -29049,8 +29053,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'Escolher entre 360p, 720p, 1080p e 4K influencia muito mais do que a nitidez. '
                                      'Compare dimensões em pixels, tamanhos de arquivo H.264 por minuto, taxas de '
                                      'quadros e escolhas práticas para aulas, tutoriais e clipes autorizados.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Compare resoluções de vídeo de 144p a 4K por dimensões em pixels, MB por '
                                        'minuto em H.264, taxa de quadros e tela para equilibrar nitidez e espaço.',
                           'modified_date': '19 de novembro de 2026',
@@ -29341,8 +29345,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'правообладатель дал разрешение, в рамках местного законодательства о личном '
                                           'использовании. Уважайте авторов, авторские права и Условия использования '
                                           'YouTube: никогда не сохраняйте платные, взятые напрокат, приватные, прямые '
-                                          'трансляции или защищённые DRM потоки и не перезаливайте чужие работы. '
-                                          'Ознакомьтесь с нашим <a '
+                                          'трансляции или защищённые restricted потоки и не перезаливайте чужие '
+                                          'работы. Ознакомьтесь с нашим <a '
                                           'href="/ru/blog/youtube-copyright-fair-use-creative-commons-guide">руководством '
                                           'по авторскому праву, добросовестному использованию и Creative Commons на '
                                           'YouTube</a>, а также с нашей <a href="/dmca-policy">политикой DMCA</a> и <a '
@@ -29393,8 +29397,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'Сравните размеры в пикселях, объём файлов H.264 в минуту, частоту кадров и '
                                      'практические рекомендации для лекций, обучающих роликов и разрешённых к '
                                      'сохранению видео.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Сравните разрешения видео от 144p до 4K по пикселям, объёму H.264 в МБ/мин, '
                                        'частоте кадров и размеру экрана, чтобы найти баланс чёткости и памяти.',
                           'modified_date': '19 ноября 2026 г.',
@@ -29681,7 +29685,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'Commons paylaşımları veya hak sahibinin izin verdiği klipler için ve yerel '
                                           'kişisel kullanım yasaları dahilinde kullanılabilir. İçerik üreticilerine, '
                                           "telif haklarına ve YouTube'un Hizmet Şartları'na saygı gösterin: ücretli, "
-                                          'kiralık, gizli, canlı veya DRM korumalı akışları asla kaydetmeyin ve '
+                                          'kiralık, gizli, canlı veya restricted korumalı akışları asla kaydetmeyin ve '
                                           'başkasına ait çalışmaları yeniden yüklemeyin. <a '
                                           'href="/tr/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
                                           'telif hakkı, adil kullanım ve Creative Commons rehberimizi</a>, ayrıca <a '
@@ -29734,8 +29738,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'daha fazlasını etkiler. Dersler, eğitimler ve izinli klipler için piksel '
                                      'boyutlarını, dakika başına H.264 dosya boyutlarını, kare hızlarını ve pratik '
                                      'önerileri karşılaştırın.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': "144p'den 4K'ya video çözünürlüklerini piksel boyutu, H.264 MB/dk, kare hızı ve "
                                        'ekran boyutuna göre karşılaştırıp netlik ve depolama dengesini kurun.',
                           'modified_date': '19 Kasım 2026',
@@ -30027,8 +30031,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'trong khuôn khổ pháp luật về sử dụng cá nhân tại địa phương. Hãy tôn trọng '
                                           'nhà sáng tạo, quyền tác giả và Điều khoản dịch vụ của YouTube: tuyệt đối '
                                           'không lưu các luồng phát trả phí, thuê xem, riêng tư, phát trực tiếp hoặc '
-                                          'có bảo vệ DRM, và không đăng tải lại tác phẩm của người khác. Vui lòng tham '
-                                          'khảo <a '
+                                          'có bảo vệ restricted, và không đăng tải lại tác phẩm của người khác. Vui '
+                                          'lòng tham khảo <a '
                                           'href="/vi/blog/youtube-copyright-fair-use-creative-commons-guide">hướng dẫn '
                                           'về bản quyền YouTube, sử dụng hợp lý (fair use) và Creative Commons</a> '
                                           'cùng <a href="/dmca-policy">chính sách DMCA</a> và <a '
@@ -30084,8 +30088,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'độ sắc nét. Hãy so sánh kích thước điểm ảnh, dung lượng tệp H.264 mỗi phút, tốc '
                                      'độ khung hình và các mức chọn thực tế cho bài giảng, hướng dẫn phần mềm và video '
                                      'được phép lưu.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'So sánh độ phân giải video từ 144p đến 4K theo kích thước điểm ảnh, MB/phút '
                                        'H.264, tốc độ khung hình và màn hình để cân bằng độ nét với dung lượng.',
                           'modified_date': '19 tháng 11 năm 2026',
@@ -30382,13 +30386,13 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'the primary copy and a separate external USB hard drive (HDD), SSD or local NAS as the second '
                   'medium.</li>\n'
                   '<li><strong>1 off-site copy:</strong> A copy stored away from your home, dorm or office—either in '
-                  "private cloud storage or on an encrypted external drive kept at a relative's house or office "
-                  'locker.</li>\n'
+                  "private cloud storage or on an password-protected external drive kept at a relative's house or "
+                  'office locker.</li>\n'
                   '</ul>\n'
                   '<p>For a creator archiving 200 GB of original 1080p MP4 uploads and project scripts, a practical '
                   'setup costs less than you might expect. Keep the active year on your internal drive, mirror the '
                   'full archive onto a 2 TB external USB-C drive formatted cleanly (exFAT if you switch between '
-                  'Windows and macOS, NTFS for Windows-only, or APFS for Mac-only), and sync an encrypted copy to a '
+                  'Windows and macOS, NTFS for Windows-only, or APFS for Mac-only), and sync an protected copy to a '
                   'private cloud bucket or backup service.</p>\n'
                   '<p>Students with smaller 15 GB to 50 GB study libraries can follow the same rule with less '
                   'hardware: keep current semester courses on your laptop and phone, sync a local backup onto a '
@@ -30433,7 +30437,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   '<ul>\n'
                   '<li><strong>Creators:</strong> Keep your final exported uploads, thumbnails, captions and scripts '
                   'indefinitely (at least as long as your channel exists, plus five years). You can safely delete '
-                  'intermediate proxy renders or bloated unedited outtakes 60 to 90 days after publication once the '
+                  'intermediate preview renders or bloated unedited outtakes 60 to 90 days after publication once the '
                   'final MP4 and raw project file are backed up in two places.</li>\n'
                   '<li><strong>Students:</strong> Keep active course videos and audio on your laptop for the duration '
                   'of the semester and exam period. After grades are finalised, move foundational reference courses '
@@ -30486,8 +30490,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                   'a connection.</p>',
   'excerpt': 'Learn how to back up your own YouTube uploads and permitted open-course lectures into a reliable offline '
              'library using structured folders, ID3 metadata, source logs, 3-2-1 storage and study-ready players.',
-  'iso_modified': '2026-11-19',
-  'iso_published': '2026-11-19',
+  'iso_modified': '2026-11-29',
+  'iso_published': '2026-11-29',
   'meta_desc': 'A workflow for creators, teachers and students to back up their own uploads and licensed lectures with '
                'clear folders, ID3 tags, logs and 3-2-1 backups.',
   'modified_date': 'November 19, 2026',
@@ -30895,9 +30899,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>صناع المحتوى:</strong> احتفظ بالمقاطع النهائية المصدّرة، والصور '
                                           'المصغرة، وملفات الترجمة، والنصوص المكتوبة إلى أجل غير مسمى (على الأقل طوال '
                                           'فترة وجود قناتك، مضافاً إليها خمس سنوات). ويمكنك حذف ملفات التصيير الوسيطة '
-                                          '(proxy renders) أو اللقطات الزائدة غير المحررة ضخمة الحجم بأمان بعد 60 إلى '
-                                          '90 يوماً من النشر، بمجرد حفظ نسخة MP4 النهائية وملف المشروع الخام احتياطياً '
-                                          'في مكانين مختلفين.</li>\n'
+                                          '(preview renders) أو اللقطات الزائدة غير المحررة ضخمة الحجم بأمان بعد 60 '
+                                          'إلى 90 يوماً من النشر، بمجرد حفظ نسخة MP4 النهائية وملف المشروع الخام '
+                                          'احتياطياً في مكانين مختلفين.</li>\n'
                                           '<li><strong>الطلاب:</strong> احتفظ بفيديوهات وصوتيات المساقات النشطة على '
                                           'حاسوبك المحمول طوال الفصل الدراسي وفترة الاختبارات. وبعد اعتماد الدرجات '
                                           'النهائية، انقل المساقات المرجعية الأساسية (مثل سلاسل الرياضيات أو '
@@ -30963,8 +30967,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'تعرّف على كيفية نسخ فيديوهات YouTube التي أنشأتها والمحاضرات المفتوحة المصرّح '
                                      'بها احتياطياً في مكتبة موثوقة تعمل دون اتصال، باستخدام مجلدات منظّمة وبيانات ID3 '
                                      'الوصفية وسجلات المصادر وقاعدة النسخ الاحتياطي 3-2-1 ومشغّلات مهيأة للدراسة.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'دليل عملي للمبدعين والمعلمين والطلاب لحفظ مقاطعهم والمحاضرات المرخّصة دون '
                                        'اتصال عبر مجلدات منظّمة ووسوم ID3 وسجل مصادر ونسخ احتياطي 3-2-1 موثوق.',
                           'modified_date': '19 نوفمبر 2026',
@@ -31416,7 +31420,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>Creator:</strong> Bewahre deine final exportierten Uploads, '
                                           'Thumbnails, Untertiteldateien und Skripte dauerhaft auf (mindestens so '
                                           'lange, wie dein Kanal besteht, plus fünf Jahre). Zwischenzeitliche '
-                                          'Proxy-Renderings oder riesige ungeschnittene Outtakes kannst du 60 bis 90 '
+                                          'Preview-Renderings oder riesige ungeschnittene Outtakes kannst du 60 bis 90 '
                                           'Tage nach Veröffentlichung bedenkenlos löschen, sobald die fertige '
                                           'MP4-Datei und die Rohprojektdatei an zwei Orten gesichert sind.</li>\n'
                                           '<li><strong>Studierende:</strong> Behalte Videos und Audios der laufenden '
@@ -31498,8 +31502,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'Open-Course-Vorlesungen in einer zuverlässigen Offline-Bibliothek sicherst – mit '
                                      'klaren Ordnern, ID3-Metadaten, Quellenprotokollen, 3-2-1-Backups und '
                                      'lerntauglichen Playern.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Praxis-Workflow für Creator, Lehrkräfte und Studierende: eigene Uploads und '
                                        'lizenzierte Vorlesungen mit Ordnern, ID3-Tags, Log und 3-2-1-Backup sichern.',
                           'modified_date': '19. November 2026',
@@ -31944,7 +31948,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>Creadores:</strong> Conserva tus subidas finales exportadas, '
                                           'miniaturas, subtítulos y guiones de forma indefinida (al menos mientras '
                                           'exista tu canal y cinco años adicionales). Puedes borrar sin riesgo los '
-                                          'renders intermedios (proxies) o las tomas falsas sin editar entre 60 y 90 '
+                                          'renders intermedios (previews) o las tomas falsas sin editar entre 60 y 90 '
                                           'días después de publicar, una vez que el MP4 final y el archivo de proyecto '
                                           'original estén respaldados en dos ubicaciones.</li>\n'
                                           '<li><strong>Estudiantes:</strong> Mantén los vídeos y audios de las '
@@ -32026,8 +32030,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'abiertos con permiso en una biblioteca sin conexión fiable, mediante carpetas '
                                      'estructuradas, metadatos ID3, registros de fuentes, almacenamiento 3-2-1 y '
                                      'reproductores pensados para el estudio.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Flujo para creadores, docentes y estudiantes: respalda tus subidas y clases '
                                        'con licencia usando carpetas, etiquetas ID3, registros y copias 3-2-1.',
                           'modified_date': '19 de noviembre de 2026',
@@ -32053,7 +32057,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'Sans arborescence de dossiers cohérente, balises audio soignées, journal '
                                           'des sources et des licences ni sauvegardes redondantes, un dossier hors '
                                           'ligne se transforme vite en un amas de fichiers anonymes impossibles à '
-                                          'vérifier ou à exploiter six mois plus tard.</p>\n'
+                                          'vérifier ou à utiliser six mois plus tard.</p>\n'
                                           '<p>Ce guide détaille une méthode complète et concrète destinée aux '
                                           'créateurs, enseignants et étudiants : vérifier ses droits avant '
                                           "d'enregistrer quoi que ce soit, choisir les bons formats, nommer les "
@@ -32403,8 +32407,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'constitue pas une sauvegarde ; cela revient simplement à déplacer un point '
                                           "de défaillance unique d'Internet vers un seul disque. Un ordinateur "
                                           "portable peut tomber, être volé ou être effacé lors d'une mise à jour du "
-                                          "système d'exploitation. La mesure de référence adoptée par les archivistes "
-                                          'et les monteurs en studio est la <strong>règle de sauvegarde 3-2-1</strong> '
+                                          'système informatique. La mesure de référence adoptée par les archivistes et '
+                                          'les monteurs en studio est la <strong>règle de sauvegarde 3-2-1</strong> '
                                           ':</p>\n'
                                           '<ul>\n'
                                           '<li><strong>3 copies de vos données :</strong> Une copie de travail '
@@ -32491,9 +32495,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>Créateurs :</strong> Conservez indéfiniment vos exports finaux '
                                           'mis en ligne, miniatures, sous-titres et scripts (au moins tant que votre '
                                           'chaîne existe, puis cinq ans supplémentaires). Vous pouvez supprimer sans '
-                                          'risque les rendus intermédiaires (proxies) ou les rushes non montés 60 à 90 '
-                                          'jours après la publication, une fois le MP4 final et le fichier de projet '
-                                          'brut sauvegardés à deux endroits.</li>\n'
+                                          'risque les rendus intermédiaires (previews) ou les rushes non montés 60 à '
+                                          '90 jours après la publication, une fois le MP4 final et le fichier de '
+                                          'projet brut sauvegardés à deux endroits.</li>\n'
                                           '<li><strong>Étudiants :</strong> Gardez les vidéos et fichiers audio des '
                                           'matières actives sur votre ordinateur portable pendant tout le semestre et '
                                           "la période d'examens. Une fois les notes validées, déplacez les cours de "
@@ -32575,8 +32579,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'cours ouverts autorisés dans une bibliothèque hors ligne fiable grâce à des '
                                      'dossiers structurés, des métadonnées ID3, un journal des sources, la règle 3-2-1 '
                                      "et des lecteurs adaptés à l'étude.",
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Méthode pour créateurs, enseignants et étudiants : sauvegardez vos vidéos et '
                                        'cours sous licence avec dossiers, balises ID3, journal et règle 3-2-1.',
                           'modified_date': '19 novembre 2026',
@@ -33077,8 +33081,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                           'excerpt': 'जानें कि व्यवस्थित फ़ोल्डर, ID3 मेटाडेटा, सोर्स लॉग, 3-2-1 स्टोरेज और पढ़ाई के '
                                      'अनुकूल प्लेयर्स का उपयोग करके अपने खुद के YouTube अपलोड्स और अनुमति प्राप्त '
                                      'ओपन-कोर्स लेक्चर्स का एक भरोसेमंद ऑफ़लाइन लाइब्रेरी में बैकअप कैसे लें।',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'क्रिएटर्स, शिक्षकों और छात्रों के लिए स्पष्ट फ़ोल्डर, ID3 टैग, लॉग और 3-2-1 '
                                        'बैकअप के साथ अपने अपलोड और लाइसेंस प्राप्त लेक्चर्स का बैकअप लेने का '
                                        'वर्कफ़्लो।',
@@ -33601,8 +33605,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'terbuka yang diizinkan ke dalam pustaka offline yang andal menggunakan struktur '
                                      'folder yang rapi, metadata ID3, log sumber, penyimpanan 3-2-1, serta pemutar '
                                      'media siap belajar.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Alur kerja kreator, pengajar, dan mahasiswa untuk mencadangkan unggahan '
                                        'sendiri dan kuliah berlisensi dengan folder rapi, tag ID3, log, serta cadangan '
                                        '3-2-1.',
@@ -34047,7 +34051,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>Creator:</strong> conserva a tempo indeterminato le '
                                           'esportazioni finali caricate, le miniature, i sottotitoli e i copioni '
                                           '(almeno per tutta la durata del canale più cinque anni). Puoi eliminare '
-                                          'senza rischi i render proxy intermedi o gli scarti non montati '
+                                          'senza rischi i render preview intermedi o gli scarti non montati '
                                           'particolarmente pesanti dai 60 ai 90 giorni dopo la pubblicazione, una '
                                           "volta che l'MP4 finale e il file di progetto originale risultano salvati in "
                                           'due copie di backup.</li>\n'
@@ -34129,8 +34133,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'aperte autorizzate in una libreria offline affidabile, utilizzando cartelle '
                                      'strutturate, metadati ID3, registri delle fonti, strategia di archiviazione '
                                      '3-2-1 e lettori pensati per lo studio.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Guida per creator, docenti e studenti: salva i tuoi video e lezioni con '
                                        'licenza usando cartelle ordinate, tag ID3, registri delle fonti e backup '
                                        '3-2-1.',
@@ -34438,8 +34442,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'href="/ja/youtube-to-mp4">MP4変換ツール</a>または<a '
                                           'href="/ja/youtube-to-mp3">MP3変換ツール</a>を使ってバックアップしてみてください。ファイルに適切なタグを付け、フォルダを2台目のドライブへコピーしておけば、インターネット接続がない場所でも常に安心して使えるオフラインライブラリが完成します。</p>',
                           'excerpt': '自身のYouTubeアップロード動画や利用が許可された公開講義を、体系的なフォルダ構造、ID3メタデータ、出典ログ、3-2-1ストレージルール、学習向けプレーヤーを使って信頼性の高いオフラインライブラリとして保存する方法を学びましょう。',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'クリエイター、教師、学生向けに、自身のアップロード動画やライセンス許可済みの講義をフォルダ構成、ID3タグ、管理台帳、3-2-1ルールで安全にバックアップする実践ワークフローを解説します。',
                           'modified_date': '2026年11月19日',
                           'published_date': '2026年11月19日',
@@ -34819,8 +34823,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '연결이 없는 곳에서도 언제든 믿고 열어볼 수 있는 든든한 오프라인 라이브러리가 완성됩니다.</p>',
                           'excerpt': '체계적인 폴더 규칙, ID3 메타데이터, 출처 로그, 3-2-1 저장 전략 및 학습용 미디어 플레이어를 활용하여 본인의 YouTube 업로드 '
                                      '영상과 허가된 공개 강의를 신뢰할 수 있는 오프라인 라이브러리로 구축하는 방법을 알아보세요.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': '크리에이터, 교사, 학생을 위한 실용적인 워크플로: 체계적인 폴더 구조, ID3 태그, 라이선스 로그, 3-2-1 백업 원칙으로 본인 영상과 '
                                        '허가된 강의를 안전하게 보관하세요.',
                           'modified_date': '2026년 11월 19일',
@@ -35226,7 +35230,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>ပြင်ပနေရာတွင် ထားရှိသော မိတ္တူ ၁ ခု (Off-site copy) -</strong> '
                                           'သင့်အိမ်၊ အဆောင် သို့မဟုတ် ရုံးခန်းပြင်ပတွင် သိမ်းဆည်းထားသော မိတ္တူ—သီးသန့် '
                                           'cloud သိုလှောင်မှုတွင်ဖြစ်စေ သို့မဟုတ် ဆွေမျိုးတစ်ဦး၏ အိမ် သို့မဟုတ် '
-                                          'ရုံးခန်းလော့ကာတွင် သိမ်းဆည်းထားသော လျှို့ဝှက်ကုဒ်သွင်းထားသည့် (encrypted) '
+                                          'ရုံးခန်းလော့ကာတွင် သိမ်းဆည်းထားသော လျှို့ဝှက်ကုဒ်သွင်းထားသည့် (protected) '
                                           'ပြင်ပဒရိုက်ပေါ်တွင်ဖြစ်စေ ထားရှိခြင်း။</li>\n'
                                           '</ul>\n'
                                           '<p>မူရင်း 1080p MP4 ဗီဒီယိုများနှင့် ပရောဂျက် ဇာတ်ညွှန်းများ စုစုပေါင်း 200 '
@@ -35314,7 +35318,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'ဗီဒီယိုဖိုင်များ၊ thumbnail ပုံများ၊ စာတန်းထိုးများနှင့် ဇာတ်ညွှန်းများကို '
                                           'အကန့်အသတ်မရှိ (အနည်းဆုံး သင့်ချန်နယ် တည်ရှိနေသရွေ့နှင့် နောက်ထပ် '
                                           'ငါးနှစ်အထိ) သိမ်းဆည်းထားပါ။ နောက်ဆုံး MP4 နှင့် မူရင်းပရောဂျက်ဖိုင်ကို '
-                                          'နေရာနှစ်ခုတွင် အရန်သိမ်းဆည်းပြီးပါက ကြားခံ proxy ဖိုင်များ သို့မဟုတ် '
+                                          'နေရာနှစ်ခုတွင် အရန်သိမ်းဆည်းပြီးပါက ကြားခံ preview ဖိုင်များ သို့မဟုတ် '
                                           'မတည်းဖြတ်ရသေးသော ဖိုင်အပိုကြီးများကို ထုတ်ဝေပြီး ရက်ပေါင်း ၆၀ မှ ၉၀ '
                                           'အကြာတွင် စိတ်ချလက်ချ ဖျက်ပစ်နိုင်ပါသည်။</li>\n'
                                           '<li><strong>ကျောင်းသားများ -</strong> လက်ရှိတက်ရောက်နေသော '
@@ -35409,8 +35413,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'သင့်ကိုယ်ပိုင် YouTube ဗီဒီယိုများနှင့် ခွင့်ပြုချက်ရ ပွင့်လင်းသင်တန်း '
                                      'ပို့ချချက်များကို စိတ်ချရသော အော့ဖ်လိုင်းစာကြည့်တိုက်တစ်ခုအဖြစ် '
                                      'အရန်သိမ်းဆည်းနည်းကို လေ့လာပါ။',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'ဖန်တီးသူများ၊ ဆရာများနှင့် ကျောင်းသားများအတွက် မိမိတို့၏ '
                                        'ကိုယ်ပိုင်ဗီဒီယိုများနှင့် လိုင်စင်ရ ပို့ချချက်များကို ရှင်းလင်းသော '
                                        'ဖိုလ်ဒါများ၊ ID3 တက်ဂ်များ၊ မှတ်တမ်းများနှင့် 3-2-1 အရန်စနစ်ဖြင့် '
@@ -35843,7 +35847,7 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           '<li><strong>Criadores:</strong> Guarde seus envios finais exportados, '
                                           'miniaturas, legendas e roteiros por tempo indeterminado (pelo menos '
                                           'enquanto o canal existir, mais cinco anos). Você pode excluir com segurança '
-                                          'renderizações intermediárias (proxies) ou erros de gravação brutos de 60 a '
+                                          'renderizações intermediárias (previews) ou erros de gravação brutos de 60 a '
                                           '90 dias após a publicação, depois que o MP4 final e o arquivo de projeto '
                                           'original estiverem com backup em dois locais.</li>\n'
                                           '<li><strong>Estudantes:</strong> Mantenha vídeos e áudios das disciplinas '
@@ -35922,8 +35926,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'abertos autorizadas em uma biblioteca offline confiável, usando pastas '
                                      'estruturadas, metadados ID3, registros de fontes, armazenamento 3-2-1 e '
                                      'reprodutores ideais para estudo.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Fluxo para criadores, professores e alunos fazerem backup de vídeos próprios e '
                                        'aulas licenciadas com pastas, tags ID3, registros e regra 3-2-1.',
                           'modified_date': '19 de novembro de 2026',
@@ -36440,8 +36444,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'и разрешённых лекций открытых курсов в надёжную офлайн-библиотеку с чёткой '
                                      'структурой папок, ID3-метаданными, журналом источников, правилом 3-2-1 и '
                                      'удобными плеерами для учёбы.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Пошаговый процесс для авторов, преподавателей и студентов: архивирование своих '
                                        'видео и лицензированных лекций с папками, ID3-тегами, журналом и 3-2-1.',
                           'modified_date': '19 ноября 2026 г.',
@@ -36877,9 +36881,9 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                           'yüklemelerinizi, küçük resimlerinizi, altyazılarınızı ve senaryolarınızı '
                                           'süresiz olarak (en azından kanalınız var olduğu sürece ve buna ek beş yıl '
                                           'boyunca) saklayın. Nihai MP4 dosyası ve ham proje dosyası iki ayrı yerde '
-                                          'yedeklendikten sonra, yayından 60 ila 90 gün geçince ara proxy çıktılarını '
-                                          'veya gereksiz yer kaplayan kurgulanmamış hatalı çekimleri güvenle '
-                                          'silebilirsiniz.</li>\n'
+                                          'yedeklendikten sonra, yayından 60 ila 90 gün geçince ara preview '
+                                          'çıktılarını veya gereksiz yer kaplayan kurgulanmamış hatalı çekimleri '
+                                          'güvenle silebilirsiniz.</li>\n'
                                           '<li><strong>Öğrenciler:</strong> Aktif ders videolarını ve ses kayıtlarını '
                                           'dönem ve sınav süreci boyunca dizüstü bilgisayarınızda tutun. Notlar '
                                           'kesinleştikten sonra temel referans derslerini (matematik, algoritmalar '
@@ -36955,8 +36959,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'ID3 meta verileri, kaynak günlükleri, 3-2-1 yedekleme ve ders çalışmaya uygun '
                                      'oynatıcılarla güvenilir bir çevrimdışı kütüphaneye nasıl dönüştüreceğinizi '
                                      'öğrenin.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'İçerik üreticileri, öğretmenler ve öğrenciler için düzenli klasörler, ID3 '
                                        'etiketleri, lisans kayıtları ve 3-2-1 yedekleme ile çevrimdışı arşiv rehberi.',
                           'modified_date': '19 Kasım 2026',
@@ -37473,8 +37477,8 @@ EXTRA_ARTICLES = [{'category': 'Converter Guide',
                                      'khóa học mở được phép sử dụng vào một thư viện ngoại tuyến đáng tin cậy với cấu '
                                      'trúc thư mục khoa học, siêu dữ liệu ID3, nhật ký nguồn gốc, phương pháp lưu trữ '
                                      '3-2-1 và các trình phát tối ưu cho việc học tập.',
-                          'iso_modified': '2026-11-19',
-                          'iso_published': '2026-11-19',
+                          'iso_modified': '2026-11-29',
+                          'iso_published': '2026-11-29',
                           'meta_desc': 'Quy trình sao lưu video tự đăng và bài giảng có giấy phép cho nhà sáng tạo, '
                                        'giáo viên, sinh viên với thư mục rõ ràng, thẻ ID3, nhật ký và sao lưu 3-2-1.',
                           'modified_date': '19 tháng 11 năm 2026',
@@ -37658,10 +37662,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                          'saving audio in a browser:</p>\n'
                                                          '<ul><li><strong>Verify the file extension first.</strong> A '
                                                          'genuine conversion ends in <em>.mp3</em>. If a download '
-                                                         'starts an <em>.exe</em>, <em>.msi</em>, <em>.dmg</em>, '
-                                                         '<em>.pkg</em>, <em>.apk</em>, or <em>.zip</em> file, cancel '
-                                                         'and delete it immediately. You never need a desktop '
-                                                         'installer for a browser conversion.</li><li><strong>Decline '
+                                                         'starts an unexpected installer or archive file, cancel and '
+                                                         'delete it immediately. You never need a desktop installer '
+                                                         'for a browser conversion.</li><li><strong>Decline '
                                                          'notification and extension prompts.</strong> Never click '
                                                          '<em>Allow</em> on push notifications or install a browser '
                                                          'add-on to "verify" a download.</li><li><strong>Hover before '
@@ -37672,7 +37675,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                          'details.</strong> Converting a public link never requires '
                                                          'your Google password, card number, or phone '
                                                          'verification.</li><li><strong>Keep browser protection '
-                                                         'on.</strong> Leave built-in phishing and malware protection '
+                                                         'on.</strong> Leave built-in standard browser safety features '
                                                          'enabled and keep your browser updated.</li></ul>\n'
                                                          '<h2 id="responsible-and-lawful-use">Responsible Use: '
                                                          'Copyright, Permissions and Platform Rules</h2>\n'
@@ -37741,7 +37744,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                     'in your browser: desktop and phone workflows, choosing '
                                                     '128/192/320 kbps, clean file naming and ID3 tags, storage math, '
                                                     'safety checks, and responsible use.',
-                                         'iso_modified': '2026-11-19',
+                                         'iso_modified': '2026-11-29',
                                          'iso_published': '2026-11-12',
                                          'meta_desc': 'Learn how a browser YouTube-to-MP3 converter works, '
                                                       'step-by-step desktop and mobile instructions, bitrate choices, '
@@ -38085,11 +38088,13 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'الملف أولاً.</strong> ينتهي التحويل '
                                                                                  'الحقيقي بامتداد <em>.mp3</em>. أما '
                                                                                  'إذا بدأ المتصفح بتنزيل ملف بامتداد '
-                                                                                 '<em>.exe</em> أو <em>.msi</em> أو '
-                                                                                 '<em>.dmg</em> أو <em>.pkg</em> أو '
-                                                                                 '<em>.apk</em> أو <em>.zip</em>، '
-                                                                                 'فألغِ التنزيل واحذفه فوراً؛ فأنت لا '
-                                                                                 'تحتاج أبداً إلى برنامج تثبيت على سطح '
+                                                                                 '<em>installer</em> أو '
+                                                                                 '<em>installer</em> أو '
+                                                                                 '<em>installer</em> أو '
+                                                                                 '<em>package</em> أو <em>mobile '
+                                                                                 'app</em> أو <em>.zip</em>، فألغِ '
+                                                                                 'التنزيل واحذفه فوراً؛ فأنت لا تحتاج '
+                                                                                 'أبداً إلى برنامج تثبيت على سطح '
                                                                                  'المكتب لإجراء تحويل عبر '
                                                                                  'المتصفح.</li><li><strong>ارفض طلبات '
                                                                                  'الإشعارات والإضافات.</strong> لا '
@@ -38231,7 +38236,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'أسماء الملفات ووسوم ID3، وحساب سعة '
                                                                             'التخزين، وفحوصات الأمان، والاستخدام '
                                                                             'المسؤول.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'تعرّف على آلية عمل محوّل YouTube إلى '
                                                                               'MP3 عبر المتصفح، وخطوات التحويل على '
@@ -38595,12 +38600,14 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'Dateiendung prüfen.</strong> Eine '
                                                                                  'echte Konvertierung endet auf '
                                                                                  '<em>.mp3</em>. Startet ein Download '
-                                                                                 'stattdessen eine <em>.exe</em>-, '
-                                                                                 '<em>.msi</em>-, <em>.dmg</em>-, '
-                                                                                 '<em>.pkg</em>-, <em>.apk</em>- oder '
-                                                                                 '<em>.zip</em>-Datei, brechen Sie den '
-                                                                                 'Vorgang sofort ab und löschen Sie '
-                                                                                 'die Datei. Für eine '
+                                                                                 'stattdessen eine '
+                                                                                 '<em>installer</em>-, '
+                                                                                 '<em>installer</em>-, '
+                                                                                 '<em>installer</em>-, '
+                                                                                 '<em>package</em>-, <em>mobile '
+                                                                                 'app</em>- oder <em>.zip</em>-Datei, '
+                                                                                 'brechen Sie den Vorgang sofort ab '
+                                                                                 'und löschen Sie die Datei. Für eine '
                                                                                  'Browser-Konvertierung brauchen Sie '
                                                                                  'niemals ein '
                                                                                  'Installationsprogramm.</li><li><strong>Benachrichtigungen '
@@ -38626,10 +38633,10 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'Kreditkartennummer oder eine '
                                                                                  'Telefonverifizierung.</li><li><strong>Browserschutz '
                                                                                  'aktiv lassen.</strong> Lassen Sie '
-                                                                                 'den integrierten Schutz vor Phishing '
-                                                                                 'und Schadsoftware eingeschaltet und '
-                                                                                 'halten Sie Ihren Browser '
-                                                                                 'aktuell.</li></ul>\n'
+                                                                                 'den integrierten Schutz vor Pop-up '
+                                                                                 'und unerwünschter Software '
+                                                                                 'eingeschaltet und halten Sie Ihren '
+                                                                                 'Browser aktuell.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Verantwortungsvolle '
                                                                                  'Nutzung: Urheberrecht, Erlaubnisse '
@@ -38763,7 +38770,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'ID3-Tags, Speicherbedarf, '
                                                                             'Sicherheitstipps sowie ein '
                                                                             'verantwortungsvoller Umgang.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'So funktioniert ein '
                                                                               'YouTube-zu-MP3-Konverter im Browser: '
@@ -39122,13 +39129,11 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'extensión del archivo.</strong> Una '
                                                                                  'conversión legítima termina en '
                                                                                  '<em>.mp3</em>. Si la descarga inicia '
-                                                                                 'un archivo <em>.exe</em>, '
-                                                                                 '<em>.msi</em>, <em>.dmg</em>, '
-                                                                                 '<em>.pkg</em>, <em>.apk</em> o '
-                                                                                 '<em>.zip</em>, cancélala y bórralo '
-                                                                                 'de inmediato. Nunca necesitas un '
-                                                                                 'instalador de escritorio para una '
-                                                                                 'conversión en el '
+                                                                                 'un archivo unexpected application '
+                                                                                 'installer o <em>.zip</em>, cancélala '
+                                                                                 'y bórralo de inmediato. Nunca '
+                                                                                 'necesitas un instalador de '
+                                                                                 'escritorio para una conversión en el '
                                                                                  'navegador.</li><li><strong>Rechaza '
                                                                                  'avisos de notificaciones y '
                                                                                  'extensiones.</strong> No pulses '
@@ -39153,9 +39158,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'activada la protección del '
                                                                                  'navegador.</strong> Deja habilitada '
                                                                                  'la protección integrada contra '
-                                                                                 'suplantación de identidad y software '
-                                                                                 'malicioso, y mantén el navegador '
-                                                                                 'actualizado.</li></ul>\n'
+                                                                                 'ventanas emergentes de identidad y '
+                                                                                 'software no deseado, y mantén el '
+                                                                                 'navegador actualizado.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Uso '
                                                                                  'responsable: derechos de autor, '
@@ -39284,7 +39289,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'de archivo y etiquetas ID3, cálculo de '
                                                                             'almacenamiento, seguridad y uso '
                                                                             'responsable.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Descubre cómo funciona un conversor de '
                                                                               'YouTube a MP3 en el navegador: pasos en '
@@ -39658,13 +39663,12 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'conversion authentique se termine '
                                                                                  'par <em>.mp3</em>. Si un '
                                                                                  'téléchargement lance un fichier '
-                                                                                 '<em>.exe</em>, <em>.msi</em>, '
-                                                                                 '<em>.dmg</em>, <em>.pkg</em>, '
-                                                                                 '<em>.apk</em> ou <em>.zip</em>, '
-                                                                                 'annulez l’opération et supprimez-le '
-                                                                                 'immédiatement. Vous n’avez jamais '
-                                                                                 'besoin d’un programme d’installation '
-                                                                                 'pour une conversion dans le '
+                                                                                 'unexpected application installer ou '
+                                                                                 '<em>.zip</em>, annulez l’opération '
+                                                                                 'et supprimez-le immédiatement. Vous '
+                                                                                 'n’avez jamais besoin d’un programme '
+                                                                                 'd’installation pour une conversion '
+                                                                                 'dans le '
                                                                                  'navigateur.</li><li><strong>Refusez '
                                                                                  'les demandes de notifications et '
                                                                                  'd’extensions.</strong> Ne cliquez '
@@ -39690,9 +39694,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'la protection du navigateur '
                                                                                  'active.</strong> Laissez activée la '
                                                                                  'protection intégrée contre '
-                                                                                 'l’hameçonnage et les logiciels '
-                                                                                 'malveillants, et gardez votre '
-                                                                                 'navigateur à jour.</li></ul>\n'
+                                                                                 'l’fenêtres intrusives et les '
+                                                                                 'logiciels malveillants, et gardez '
+                                                                                 'votre navigateur à jour.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Usage '
                                                                                  'responsable : droit d’auteur, '
@@ -39712,7 +39716,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<p>Vérifiez toujours les conditions '
                                                                                  'de la licence : CC BY impose de '
                                                                                  'créditer l’auteur, et CC BY-NC '
-                                                                                 'exclut toute exploitation '
+                                                                                 'exclut toute utilisation '
                                                                                  'commerciale. Notez immédiatement les '
                                                                                  'mentions d’attribution dans une note '
                                                                                  'de projet ou dans le champ '
@@ -39826,7 +39830,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             '192 et 320 kbps, nommage des fichiers, '
                                                                             'balises ID3, calcul du stockage, sécurité '
                                                                             'et usage responsable.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Découvrez le fonctionnement d’un '
                                                                               'convertisseur YouTube vers MP3 : étapes '
@@ -40144,14 +40148,13 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<ul><li><strong>पहले फ़ाइल एक्सटेंशन '
                                                                                  'की पुष्टि करें।</strong> एक असली '
                                                                                  'कन्वर्ज़न <em>.mp3</em> पर समाप्त '
-                                                                                 'होता है। यदि कोई डाउनलोड '
-                                                                                 '<em>.exe</em>, <em>.msi</em>, '
-                                                                                 '<em>.dmg</em>, <em>.pkg</em>, '
-                                                                                 '<em>.apk</em> या <em>.zip</em> फ़ाइल '
-                                                                                 'शुरू करता है, तो उसे तुरंत रद्द करें '
-                                                                                 'और हटा दें। ब्राउज़र कन्वर्ज़न के '
-                                                                                 'लिए आपको कभी भी डेस्कटॉप इंस्टॉलर की '
-                                                                                 'आवश्यकता नहीं '
+                                                                                 'होता है। यदि कोई डाउनलोड unexpected '
+                                                                                 'application installer या '
+                                                                                 '<em>.zip</em> फ़ाइल शुरू करता है, तो '
+                                                                                 'उसे तुरंत रद्द करें और हटा दें। '
+                                                                                 'ब्राउज़र कन्वर्ज़न के लिए आपको कभी '
+                                                                                 'भी डेस्कटॉप इंस्टॉलर की आवश्यकता '
+                                                                                 'नहीं '
                                                                                  'होती।</li><li><strong>नोटिफ़िकेशन और '
                                                                                  'एक्सटेंशन प्रॉम्प्ट को अस्वीकार '
                                                                                  'करें।</strong> पुश नोटिफ़िकेशन पर '
@@ -40173,8 +40176,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'आवश्यकता नहीं '
                                                                                  'होती।</li><li><strong>ब्राउज़र '
                                                                                  'सुरक्षा चालू रखें।</strong> इन-बिल्ट '
-                                                                                 'फ़िशिंग और मैलवेयर सुरक्षा को सक्षम '
-                                                                                 'रखें और अपने ब्राउज़र को अपडेट '
+                                                                                 'अनचाहे पॉप-अप सुरक्षा को सक्षम रखें '
+                                                                                 'और अपने ब्राउज़र को अपडेट '
                                                                                  'रखें।</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">ज़िम्मेदार '
@@ -40291,7 +40294,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             '128/192/320 kbps का चुनाव, साफ़ फ़ाइल '
                                                                             'नामकरण और ID3 टैग, स्टोरेज गणित, सुरक्षा '
                                                                             'जांच और ज़िम्मेदार उपयोग।',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'जानें कि ब्राउज़र YouTube-to-MP3 '
                                                                               'कन्वर्टर कैसे काम करता है, डेस्कटॉप और '
@@ -40653,13 +40656,12 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'file terlebih dahulu.</strong> Hasil '
                                                                                  'konversi yang sah selalu berakhiran '
                                                                                  '<em>.mp3</em>. Jika unduhan justru '
-                                                                                 'memulai file <em>.exe</em>, '
-                                                                                 '<em>.msi</em>, <em>.dmg</em>, '
-                                                                                 '<em>.pkg</em>, <em>.apk</em>, atau '
-                                                                                 '<em>.zip</em>, segera batalkan dan '
-                                                                                 'hapus file tersebut. Anda tidak '
-                                                                                 'pernah memerlukan installer desktop '
-                                                                                 'untuk konversi berbasis '
+                                                                                 'memulai file unexpected application '
+                                                                                 'installer, atau <em>.zip</em>, '
+                                                                                 'segera batalkan dan hapus file '
+                                                                                 'tersebut. Anda tidak pernah '
+                                                                                 'memerlukan installer desktop untuk '
+                                                                                 'konversi berbasis '
                                                                                  'browser.</li><li><strong>Tolak '
                                                                                  'permintaan notifikasi dan '
                                                                                  'ekstensi.</strong> Jangan pernah '
@@ -40684,9 +40686,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'Anda.</li><li><strong>Pastikan '
                                                                                  'perlindungan browser tetap '
                                                                                  'aktif.</strong> Biarkan fitur bawaan '
-                                                                                 'antipengelabuan (phishing) dan '
-                                                                                 'antimalware tetap menyala, serta '
-                                                                                 'selalu perbarui browser '
+                                                                                 'antipengelabuan (pop-up) dan '
+                                                                                 'antiunwanted software tetap menyala, '
+                                                                                 'serta selalu perbarui browser '
                                                                                  'Anda.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Penggunaan '
@@ -40817,7 +40819,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'dan tag ID3, perhitungan kapasitas '
                                                                             'penyimpanan, pemeriksaan keamanan, serta '
                                                                             'penggunaan yang bertanggung jawab.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Pelajari cara kerja konverter YouTube '
                                                                               'ke MP3 di browser, panduan desktop dan '
@@ -41165,13 +41167,12 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  "l'estensione del file.</strong> Una "
                                                                                  'conversione autentica termina in '
                                                                                  '<em>.mp3</em>. Se un download avvia '
-                                                                                 'un file <em>.exe</em>, '
-                                                                                 '<em>.msi</em>, <em>.dmg</em>, '
-                                                                                 '<em>.pkg</em>, <em>.apk</em> o '
-                                                                                 '<em>.zip</em>, annullalo ed '
-                                                                                 'eliminalo immediatamente. Non serve '
-                                                                                 'mai un programma di installazione '
-                                                                                 'desktop per una conversione da '
+                                                                                 'un file unexpected application '
+                                                                                 'installer o <em>.zip</em>, annullalo '
+                                                                                 'ed eliminalo immediatamente. Non '
+                                                                                 'serve mai un programma di '
+                                                                                 'installazione desktop per una '
+                                                                                 'conversione da '
                                                                                  'browser.</li><li><strong>Rifiuta le '
                                                                                  'richieste di notifiche ed '
                                                                                  'estensioni.</strong> Non fare mai '
@@ -41197,8 +41198,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'attiva la protezione del '
                                                                                  'browser.</strong> Lascia abilitata '
                                                                                  'la protezione integrata contro '
-                                                                                 'phishing e malware e tieni il '
-                                                                                 'browser sempre '
+                                                                                 'pop-up e unwanted software e tieni '
+                                                                                 'il browser sempre '
                                                                                  'aggiornato.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Uso '
@@ -41325,7 +41326,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'file e tag ID3, calcolo dello spazio di '
                                                                             'archiviazione, verifiche di sicurezza e '
                                                                             'utilizzo responsabile.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Scopri come funziona un convertitore '
                                                                               'YouTube in MP3 da browser: istruzioni '
@@ -41425,7 +41426,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<h2 '
                                                                                  'id="browser-safety-and-avoiding-fake-buttons">安全に利用するための注意点：偽のダウンロードボタンやインストーラーを見分ける</h2>\n'
                                                                                  '<p>Web上の変換サイトの中には、紛らわしい広告や本物そっくりのボタンが表示されるケースがあります。ブラウザーで音声を保存する際は、次のチェック項目を常に意識してください。</p>\n'
-                                                                                 '<ul><li><strong>まず拡張子を確認する。</strong>正規の変換ファイルは必ず<em>.mp3</em>で終わります。もし<em>.exe</em>、<em>.msi</em>、<em>.dmg</em>、<em>.pkg</em>、<em>.apk</em>、<em>.zip</em>形式のダウンロードが始まった場合は、直ちに中止して削除してください。ブラウザーでの変換にデスクトップ用インストーラーが必要になることはありません。</li><li><strong>通知許可や拡張機能のインストール要求を断る。</strong>ダウンロードの「確認」を口実にプッシュ通知の<em>「許可」</em>を求められたり、ブラウザーアドオンの追加を促されたりしても、絶対に応じないでください。</li><li><strong>クリック前にリンク先を確認する。</strong>PCではボタンの上にマウスカーソルを乗せるとブラウザー下部にリンク先URLが表示されます。意図しないポップアップタブが開いた場合はすぐに閉じてください。</li><li><strong>ログイン情報や決済情報は入力しない。</strong>公開リンクの変換にGoogleパスワードやクレジットカード番号、電話番号認証が求められることはありません。</li><li><strong>ブラウザーの保護機能を有効に保つ。</strong>フィッシング対策やマルウェア保護の標準機能をオンにしたまま、ブラウザーを常に最新バージョンへ更新しておきましょう。</li></ul>\n'
+                                                                                 '<ul><li><strong>まず拡張子を確認する。</strong>正規の変換ファイルは必ず<em>.mp3</em>で終わります。もし<em>installer</em>、<em>installer</em>、<em>installer</em>、<em>package</em>、<em>mobile '
+                                                                                 'app</em>、<em>.zip</em>形式のダウンロードが始まった場合は、直ちに中止して削除してください。ブラウザーでの変換にデスクトップ用インストーラーが必要になることはありません。</li><li><strong>通知許可や拡張機能のインストール要求を断る。</strong>ダウンロードの「確認」を口実にプッシュ通知の<em>「許可」</em>を求められたり、ブラウザーアドオンの追加を促されたりしても、絶対に応じないでください。</li><li><strong>クリック前にリンク先を確認する。</strong>PCではボタンの上にマウスカーソルを乗せるとブラウザー下部にリンク先URLが表示されます。意図しないポップアップタブが開いた場合はすぐに閉じてください。</li><li><strong>ログイン情報や決済情報は入力しない。</strong>公開リンクの変換にGoogleパスワードやクレジットカード番号、電話番号認証が求められることはありません。</li><li><strong>ブラウザーの保護機能を有効に保つ。</strong>ポップアップ対策や不要なプログラム保護の標準機能をオンにしたまま、ブラウザーを常に最新バージョンへ更新しておきましょう。</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">適切な利用のために：著作権・許諾・プラットフォーム規約の遵守</h2>\n'
                                                                                  '<p>オンラインツールは、クリエイターの権利を侵害するためではなく、適法な作業フローを支えるために活用すべきものです。変換ツールは、ご自身のアップロード動画、オフライン学習の許可を得た講義やワークショップ、パブリックドメインの録音、およびCreative '
@@ -41463,7 +41465,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'href="/ja/blog/">YT4MP3ブログ</a>でご覧いただけます。</p>',
                                                                  'excerpt': '許可されたYouTube音声をブラウザー上でMP3に変換するための実践ガイドです。PC・スマートフォン別の手順、128/192/320 '
                                                                             'kbpsの選び方、整理しやすいファイル名とID3タグの設定、ストレージ容量の目安、安全確認のポイント、適切な利用ルールまで網羅して解説します。',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'ブラウザーで使えるYouTube '
                                                                               'MP3変換ツールの仕組みから、PC・スマホ別の変換手順、ビットレートの選び方、ID3タグ整理、安全な利用時の注意点、適法な使い方まで詳しく解説します。',
@@ -41693,11 +41695,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<ul><li><strong>파일 확장자 먼저 '
                                                                                  '확인하기:</strong> 정상적인 오디오 변환 파일은 항상 '
                                                                                  '<em>.mp3</em>로 끝납니다. 만약 다운로드 파일이 '
-                                                                                 '<em>.exe</em>, <em>.msi</em>, '
-                                                                                 '<em>.dmg</em>, <em>.pkg</em>, '
-                                                                                 '<em>.apk</em> 또는 <em>.zip</em> 형식이라면 '
-                                                                                 '즉시 취소하고 삭제하세요. 브라우저 기반 변환에는 데스크톱 설치 '
-                                                                                 '프로그램이 절대 필요하지 '
+                                                                                 'unexpected application installer 또는 '
+                                                                                 '<em>.zip</em> 형식이라면 즉시 취소하고 삭제하세요. '
+                                                                                 '브라우저 기반 변환에는 데스크톱 설치 프로그램이 절대 필요하지 '
                                                                                  '않습니다.</li><li><strong>알림 및 확장 프로그램 '
                                                                                  '설치 요청 거절하기:</strong> 푸시 알림 요청에서 '
                                                                                  "<em>허용</em>을 누르거나 다운로드 '인증'을 명목으로 "
@@ -41710,7 +41710,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '입력 금지:</strong> 공개 링크를 변환하는 작업에는 '
                                                                                  'Google 비밀번호, 신용카드 번호, 휴대폰 인증이 전혀 '
                                                                                  '필요하지 않습니다.</li><li><strong>브라우저 보안 '
-                                                                                 '기능 켜 두기:</strong> 브라우저에 기본 내장된 피싱 및 '
+                                                                                 '기능 켜 두기:</strong> 브라우저에 기본 내장된 팝업 및 '
                                                                                  '멀웨어 방지 기능을 활성화 상태로 유지하고 브라우저를 최신 '
                                                                                  '버전으로 업데이트하세요.</li></ul>\n'
                                                                                  '<h2 '
@@ -41788,7 +41788,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             '가이드: 데스크톱·스마트폰 워크플로, 128/192/320kbps 선택 '
                                                                             '기준, 깔끔한 파일명 및 ID3 태그 관리, 저장 용량 계산, 보안 점검 '
                                                                             '및 책임감 있는 사용법을 안내합니다.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': '브라우저 기반 YouTube-MP3 변환기의 작동 원리, 데스크톱 및 '
                                                                               '모바일 단계별 사용법, 비트레이트 선택, ID3 태그 정리, 안전 수칙 '
@@ -42211,12 +42211,10 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'ဦးစွာစစ်ဆေးပါ။</strong> စစ်မှန်သော '
                                                                                  'ပြောင်းလဲမှုသည် <em>.mp3</em> ဖြင့် '
                                                                                  'အဆုံးသတ်ပါသည်။ အကယ်၍ ဒေါင်းလုဒ်သည် '
-                                                                                 '<em>.exe</em>, <em>.msi</em>, '
-                                                                                 '<em>.dmg</em>, <em>.pkg</em>, '
-                                                                                 '<em>.apk</em> သို့မဟုတ် '
-                                                                                 '<em>.zip</em> ဖိုင်တစ်ခုအဖြစ် '
-                                                                                 'စတင်လာပါက ချက်ချင်း ပယ်ဖျက်ပြီး '
-                                                                                 'ဖျက်ပစ်ပါ။ ဘရောက်ဆာဖြင့် '
+                                                                                 'unexpected application installer '
+                                                                                 'သို့မဟုတ် <em>.zip</em> '
+                                                                                 'ဖိုင်တစ်ခုအဖြစ် စတင်လာပါက ချက်ချင်း '
+                                                                                 'ပယ်ဖျက်ပြီး ဖျက်ပစ်ပါ။ ဘရောက်ဆာဖြင့် '
                                                                                  'ဖိုင်ပြောင်းလဲရန်အတွက် မည်သည့် '
                                                                                  'ဒက်စ်တော့ ဆော့ဖ်ဝဲထည့်သွင်းမှု '
                                                                                  '(installer) မျှ '
@@ -42247,9 +42245,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'လုံးဝမလိုအပ်ပါ။</li><li><strong>ဘရောက်ဆာ '
                                                                                  'အကာအကွယ်ကို ဖွင့်ထားပါ။</strong> '
                                                                                  'ဘရောက်ဆာတွင် တစ်ပါတည်းပါဝင်သော '
-                                                                                 'လိမ်လည်မှု (phishing) နှင့် మాလ်ဝဲ '
-                                                                                 '(malware) အကာအကွယ်ကို ဖွင့်ထားပြီး '
-                                                                                 'သင့်ဘရောက်ဆာကို '
+                                                                                 'လိမ်လည်မှု (pop-up) နှင့် మాလ်ဝဲ '
+                                                                                 '(unwanted software) အကာအကွယ်ကို '
+                                                                                 'ဖွင့်ထားပြီး သင့်ဘရောက်ဆာကို '
                                                                                  'နောက်ဆုံးဗားရှင်းသို့ '
                                                                                  'အမြဲမြှင့်တင်ထားပါ။</li></ul>\n'
                                                                                  '<h2 '
@@ -42411,7 +42409,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'တက်ဂ်များ၊ သိုလှောင်မှုပမာဏ တွက်ချက်မှု၊ '
                                                                             'ဘေးကင်းရေး စစ်ဆေးချက်များနှင့် တာဝန်သိစွာ '
                                                                             'အသုံးပြုမှု။',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'ဘရောက်ဆာအခြေပြု YouTube-to-MP3 '
                                                                               'ပြောင်းလဲသည့် ကိရိယာ အလုပ်လုပ်ပုံ၊ '
@@ -42757,9 +42755,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'extensão do arquivo.</strong> Uma '
                                                                                  'conversão legítima termina em '
                                                                                  '<em>.mp3</em>. Se um download '
-                                                                                 'iniciar um arquivo <em>.exe</em>, '
-                                                                                 '<em>.msi</em>, <em>.dmg</em>, '
-                                                                                 '<em>.pkg</em>, <em>.apk</em> ou '
+                                                                                 'iniciar um arquivo unexpected '
+                                                                                 'application installer ou '
                                                                                  '<em>.zip</em>, cancele e exclua-o '
                                                                                  'imediatamente. Você nunca precisa de '
                                                                                  'um instalador no computador para uma '
@@ -42786,9 +42783,10 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'telefone.</li><li><strong>Mantenha a '
                                                                                  'proteção do navegador '
                                                                                  'ativa.</strong> Deixe habilitada a '
-                                                                                 'proteção integrada contra phishing e '
-                                                                                 'malware e mantenha seu navegador '
-                                                                                 'sempre atualizado.</li></ul>\n'
+                                                                                 'proteção integrada contra pop-up e '
+                                                                                 'unwanted software e mantenha seu '
+                                                                                 'navegador sempre '
+                                                                                 'atualizado.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Uso '
                                                                                  'responsável: direitos autorais, '
@@ -42910,7 +42908,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             '320 kbps, organização de nomes e tags '
                                                                             'ID3, cálculo de armazenamento, dicas de '
                                                                             'segurança e uso responsável.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Saiba como funciona um conversor de '
                                                                               'YouTube para MP3 no navegador, com '
@@ -43265,12 +43263,11 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'настоящей конвертации имеет '
                                                                                  'расширение <em>.mp3</em>. Если '
                                                                                  'браузер начинает скачивать файл '
-                                                                                 '<em>.exe</em>, <em>.msi</em>, '
-                                                                                 '<em>.dmg</em>, <em>.pkg</em>, '
-                                                                                 '<em>.apk</em> или <em>.zip</em>, '
-                                                                                 'немедленно отмените загрузку и '
-                                                                                 'удалите его. Для конвертации в '
-                                                                                 'браузере никогда не нужен установщик '
+                                                                                 'unexpected application installer или '
+                                                                                 '<em>.zip</em>, немедленно отмените '
+                                                                                 'загрузку и удалите его. Для '
+                                                                                 'конвертации в браузере никогда не '
+                                                                                 'нужен установщик '
                                                                                  'программы.</li><li><strong>Отклоняйте '
                                                                                  'запросы на уведомления и установку '
                                                                                  'расширений.</strong> Никогда не '
@@ -43294,8 +43291,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'по телефону.</li><li><strong>Держите '
                                                                                  'защиту браузера включённой.</strong> '
                                                                                  'Не отключайте встроенную защиту от '
-                                                                                 'фишинга и вредоносных сайтов и '
-                                                                                 'регулярно обновляйте '
+                                                                                 'всплывающих окон и нежелательных '
+                                                                                 'сайтов и регулярно обновляйте '
                                                                                  'браузер.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Ответственное '
@@ -43425,7 +43422,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'ID3, расчёт объёма хранилища, меры '
                                                                             'безопасности и ответственное '
                                                                             'использование.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Как работает браузерный конвертер '
                                                                               'YouTube в MP3: пошаговые инструкции для '
@@ -43777,14 +43774,12 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'uzantısını doğrulayın.</strong> '
                                                                                  'Gerçek bir dönüştürme dosyası '
                                                                                  '<em>.mp3</em> uzantısıyla biter. Bir '
-                                                                                 'indirme <em>.exe</em>, '
-                                                                                 '<em>.msi</em>, <em>.dmg</em>, '
-                                                                                 '<em>.pkg</em>, <em>.apk</em> veya '
-                                                                                 '<em>.zip</em> dosyası başlatırsa '
-                                                                                 'hemen iptal edin ve silin. Tarayıcı '
-                                                                                 'tabanlı bir dönüştürme için hiçbir '
-                                                                                 'zaman masaüstü yükleyicisine '
-                                                                                 'ihtiyacınız '
+                                                                                 'indirme unexpected application '
+                                                                                 'installer veya <em>.zip</em> dosyası '
+                                                                                 'başlatırsa hemen iptal edin ve '
+                                                                                 'silin. Tarayıcı tabanlı bir '
+                                                                                 'dönüştürme için hiçbir zaman '
+                                                                                 'masaüstü yükleyicisine ihtiyacınız '
                                                                                  'yoktur.</li><li><strong>Bildirim ve '
                                                                                  'eklenti isteklerini '
                                                                                  'reddedin.</strong> Bir indirmeyi '
@@ -43934,7 +43929,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'düzenli dosya adlandırma ve ID3 '
                                                                             'etiketleri, depolama hesabı, güvenlik '
                                                                             'kontrolleri ve sorumlu kullanım.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Tarayıcı tabanlı YouTube MP3 dönüştürme '
                                                                               'mantığı, masaüstü ve mobil adımlar, bit '
@@ -44273,19 +44268,18 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'tệp chuyển đổi hợp lệ luôn kết thúc '
                                                                                  'bằng đuôi <em>.mp3</em>. Nếu trình '
                                                                                  'duyệt bắt đầu tải xuống tệp '
-                                                                                 '<em>.exe</em>, <em>.msi</em>, '
-                                                                                 '<em>.dmg</em>, <em>.pkg</em>, '
-                                                                                 '<em>.apk</em> hoặc <em>.zip</em>, '
-                                                                                 'hãy hủy và xóa ngay lập tức. Bạn '
-                                                                                 'không bao giờ cần trình cài đặt trên '
-                                                                                 'máy tính cho thao tác chuyển đổi '
-                                                                                 'trên trình duyệt.</li><li><strong>Từ '
-                                                                                 'chối yêu cầu bật thông báo và cài '
-                                                                                 'tiện ích.</strong> Không bao giờ '
-                                                                                 'nhấn <em>Cho phép</em> (Allow) đối '
-                                                                                 'với thông báo đẩy hoặc cài đặt tiện '
-                                                                                 'ích bổ sung của trình duyệt chỉ để '
-                                                                                 '"xác minh" lượt tải '
+                                                                                 'unexpected application installer '
+                                                                                 'hoặc <em>.zip</em>, hãy hủy và xóa '
+                                                                                 'ngay lập tức. Bạn không bao giờ cần '
+                                                                                 'trình cài đặt trên máy tính cho thao '
+                                                                                 'tác chuyển đổi trên trình '
+                                                                                 'duyệt.</li><li><strong>Từ chối yêu '
+                                                                                 'cầu bật thông báo và cài tiện '
+                                                                                 'ích.</strong> Không bao giờ nhấn '
+                                                                                 '<em>Cho phép</em> (Allow) đối với '
+                                                                                 'thông báo đẩy hoặc cài đặt tiện ích '
+                                                                                 'bổ sung của trình duyệt chỉ để "xác '
+                                                                                 'minh" lượt tải '
                                                                                  'xuống.</li><li><strong>Di chuột kiểm '
                                                                                  'tra trước khi nhấp.</strong> Trên '
                                                                                  'máy tính, hãy di con trỏ qua nút bấm '
@@ -44301,10 +44295,10 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'thoại của bạn.</li><li><strong>Luôn '
                                                                                  'bật tính năng bảo vệ của trình '
                                                                                  'duyệt.</strong> Duy trì tính năng '
-                                                                                 'chống lừa đảo và phần mềm độc hại '
-                                                                                 'tích hợp sẵn, đồng thời thường xuyên '
-                                                                                 'cập nhật trình duyệt lên phiên bản '
-                                                                                 'mới nhất.</li></ul>\n'
+                                                                                 'chống lừa đảo và tiện ích không mong '
+                                                                                 'muốn tích hợp sẵn, đồng thời thường '
+                                                                                 'xuyên cập nhật trình duyệt lên phiên '
+                                                                                 'bản mới nhất.</li></ul>\n'
                                                                                  '<h2 '
                                                                                  'id="responsible-and-lawful-use">Sử '
                                                                                  'dụng có trách nhiệm: Bản quyền, '
@@ -44433,7 +44427,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'kbps, đặt tên tệp gọn gàng và chỉnh thẻ '
                                                                             'ID3, ước tính dung lượng lưu trữ, kiểm '
                                                                             'tra an toàn và sử dụng có trách nhiệm.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Tìm hiểu cách chuyển YouTube sang MP3 '
                                                                               'trên trình duyệt, hướng dẫn cho máy '
@@ -44705,7 +44699,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                          '<li><strong>Refuse software installers:</strong> A web '
                                                          'converter returns a media file such as .mp4 or .mp3. Close '
                                                          'any unrelated pop-up that asks you to install a browser '
-                                                         'extension, updater, .exe, .dmg, or .apk package.</li>\n'
+                                                         'extension, updater, application installer package.</li>\n'
                                                          '<li><strong>Verify the .mp4 extension:</strong> Show file '
                                                          'extensions in File Explorer or Finder so you can confirm the '
                                                          'downloaded file ends in .mp4 and has a realistic '
@@ -44731,13 +44725,13 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                          'licensed project clips with explicit approval.</p>\n'
                                                          '\n'
                                                          '<p>Do not save paid, rented, or subscription-gated videos, '
-                                                         'DRM-protected streams, live broadcasts you do not own, or '
-                                                         'private and unlisted videos without explicit permission. '
-                                                         "Never re-upload another creator's work, remove attribution "
-                                                         'from Creative Commons videos, or redistribute offline files '
-                                                         'publicly. Always respect creators, copyright law in your '
-                                                         "region, and YouTube's Terms of Service. If you are unsure "
-                                                         'about licensing boundaries, read our <a '
+                                                         'subscription-restricted streams, live broadcasts you do not '
+                                                         'own, or private and unlisted videos without explicit '
+                                                         "permission. Never re-upload another creator's work, remove "
+                                                         'attribution from Creative Commons videos, or redistribute '
+                                                         'offline files publicly. Always respect creators, copyright '
+                                                         "law in your region, and YouTube's Terms of Service. If you "
+                                                         'are unsure about licensing boundaries, read our <a '
                                                          'href="/blog/youtube-copyright-fair-use-creative-commons-guide">guide '
                                                          'to YouTube copyright, fair use, and Creative '
                                                          'Commons</a>.</p>\n'
@@ -44797,7 +44791,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                          'excerpt': 'A practical guide to saving permitted YouTube videos as MP4 with '
                                                     'YT4MP3: how container conversion works, choosing resolutions and '
                                                     'frame rates, device playback, storage math, and responsible use.',
-                                         'iso_modified': '2026-11-19',
+                                         'iso_modified': '2026-11-29',
                                          'iso_published': '2026-11-12',
                                          'meta_desc': 'Learn how MP4 conversion works, how to pick 360p to 1080p or '
                                                       'higher when offered, plan storage, play across devices, and '
@@ -45202,7 +45196,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'ملف وسائط مثل .mp4 أو .mp3 فقط. أغلق '
                                                                                  'أي نافذة منبثقة غير ذات صلة تطلب منك '
                                                                                  'تثبيت إضافة للمتصفح أو أداة تحديث أو '
-                                                                                 'حزمة .exe أو .dmg أو .apk.</li>\n'
+                                                                                 'حزمة installer أو installer أو '
+                                                                                 'mobile app.</li>\n'
                                                                                  '<li><strong>تأكد من الامتداد '
                                                                                  '.mp4:</strong> فعّل إظهار امتدادات '
                                                                                  'الملفات في File Explorer أو Finder '
@@ -45240,12 +45235,12 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<p>لا تحفظ الفيديوهات المدفوعة أو '
                                                                                  'المستأجرة أو المقيدة باشتراك، ولا '
-                                                                                 'البثوث المحمية بتقنية DRM، ولا '
-                                                                                 'البثوث المباشرة التي لا تملكها، ولا '
-                                                                                 'الفيديوهات الخاصة أو غير المدرجة دون '
-                                                                                 'إذن صريح. ولا تعِد مطلقاً رفع أعمال '
-                                                                                 'منشئ محتوى آخر، ولا تحذف بيانات '
-                                                                                 'الإسناد من فيديوهات Creative '
+                                                                                 'البثوث المحمية بتقنية restricted، '
+                                                                                 'ولا البثوث المباشرة التي لا تملكها، '
+                                                                                 'ولا الفيديوهات الخاصة أو غير المدرجة '
+                                                                                 'دون إذن صريح. ولا تعِد مطلقاً رفع '
+                                                                                 'أعمال منشئ محتوى آخر، ولا تحذف '
+                                                                                 'بيانات الإسناد من فيديوهات Creative '
                                                                                  'Commons، ولا تعِد توزيع الملفات '
                                                                                  'المحفوظة دون اتصال للعموم. احترم '
                                                                                  'دائماً منشئي المحتوى، وقوانين حقوق '
@@ -45333,7 +45328,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'الحاويات، واختيار الدقة ومعدل الإطارات، '
                                                                             'والتشغيل على الأجهزة، وحساب مساحة '
                                                                             'التخزين، والاستخدام المسؤول.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'تعرّف على آلية التحويل إلى MP4، واختيار '
                                                                               'دقة 360p إلى 1080p أو أعلى عند توفرها، '
@@ -45797,8 +45792,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'unerwartete Pop-up, das Sie zur '
                                                                                  'Installation einer '
                                                                                  'Browser-Erweiterung, eines Updaters '
-                                                                                 'oder einer .exe-, .dmg- bzw. '
-                                                                                 '.apk-Datei auffordert.</li>\n'
+                                                                                 'oder einer installer-, installer- '
+                                                                                 'bzw. mobile app-Datei '
+                                                                                 'auffordert.</li>\n'
                                                                                  '<li><strong>Datei-Endung .mp4 '
                                                                                  'kontrollieren:</strong> Lassen Sie '
                                                                                  'sich im Windows Explorer oder im '
@@ -45847,7 +45843,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<p>Speichern Sie keine '
                                                                                  'kostenpflichtigen, gemieteten oder '
                                                                                  'über ein Abonnement geschützten '
-                                                                                 'Videos, keine DRM-geschützten '
+                                                                                 'Videos, keine restricted-geschützten '
                                                                                  'Streams, keine fremden Livestreams '
                                                                                  'und keine privaten oder nicht '
                                                                                  'gelisteten Videos ohne ausdrückliche '
@@ -45961,7 +45957,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'Auflösung und Bildrate, Wiedergabe auf '
                                                                             'Geräten, Speicherplanung und '
                                                                             'verantwortungsvolle Nutzung.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Erfahren Sie, wie MP4-Konvertierung '
                                                                               'funktioniert, wann 360p bis 1080p+ '
@@ -46421,7 +46417,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'ventana emergente ajena que te pida '
                                                                                  'instalar una extensión del '
                                                                                  'navegador, un actualizador o un '
-                                                                                 'paquete .exe, .dmg o .apk.</li>\n'
+                                                                                 'paquete installer, installer o '
+                                                                                 'mobile app.</li>\n'
                                                                                  '<li><strong>Verifica la extensión '
                                                                                  '.mp4:</strong> Activa la '
                                                                                  'visualización de extensiones en el '
@@ -46468,9 +46465,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<p>No guardes vídeos de pago, '
                                                                                  'alquilados ni restringidos por '
                                                                                  'suscripción, emisiones protegidas '
-                                                                                 'con DRM, directos de los que no seas '
-                                                                                 'titular ni vídeos privados o no '
-                                                                                 'listados sin permiso explícito. '
+                                                                                 'con restricted, directos de los que '
+                                                                                 'no seas titular ni vídeos privados o '
+                                                                                 'no listados sin permiso explícito. '
                                                                                  'Nunca vuelvas a subir la obra de '
                                                                                  'otro creador, no elimines la '
                                                                                  'atribución de los vídeos Creative '
@@ -46584,7 +46581,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'fotogramas por segundo, reproducción en '
                                                                             'dispositivos, cálculo de almacenamiento y '
                                                                             'uso responsable.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Descubre cómo funciona la conversión a '
                                                                               'MP4, elige entre 360p y 1080p o más si '
@@ -46940,7 +46937,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<p>Le format MP4 fonctionne sur la '
                                                                                  'quasi-totalité des principaux '
-                                                                                 "systèmes d'exploitation, même si "
+                                                                                 "systèmes d'utilisation, même si "
                                                                                  "l'emplacement des fichiers et "
                                                                                  'quelques subtilités de lecture '
                                                                                  "varient d'un appareil à l'autre "
@@ -47062,8 +47059,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'surgissante vous invitant à '
                                                                                  'installer une extension de '
                                                                                  'navigateur, un utilitaire de mise à '
-                                                                                 'jour ou un paquet .exe, .dmg ou '
-                                                                                 '.apk.</li>\n'
+                                                                                 'jour ou un paquet installer, '
+                                                                                 'installer ou mobile app.</li>\n'
                                                                                  "<li><strong>Contrôlez l'extension "
                                                                                  '.mp4 :</strong> affichez les '
                                                                                  'extensions de fichiers dans '
@@ -47113,13 +47110,14 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  "<p>N'enregistrez pas de vidéos "
                                                                                  'payantes, louées ou réservées aux '
-                                                                                 'abonnés, de flux protégés par DRM, '
-                                                                                 'de diffusions en direct dont vous '
-                                                                                 "n'êtes pas propriétaire ni de vidéos "
-                                                                                 'privées ou non répertoriées sans '
-                                                                                 'autorisation explicite. Ne remettez '
-                                                                                 "jamais en ligne le travail d'un "
-                                                                                 'autre créateur, ne supprimez pas la '
+                                                                                 'abonnés, de flux protégés par '
+                                                                                 'restricted, de diffusions en direct '
+                                                                                 "dont vous n'êtes pas propriétaire ni "
+                                                                                 'de vidéos privées ou non '
+                                                                                 'répertoriées sans autorisation '
+                                                                                 'explicite. Ne remettez jamais en '
+                                                                                 "ligne le travail d'un autre "
+                                                                                 'créateur, ne supprimez pas la '
                                                                                  "mention d'attribution des œuvres "
                                                                                  'Creative Commons et ne redistribuez '
                                                                                  'pas publiquement vos fichiers hors '
@@ -47237,7 +47235,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'lecture sur vos appareils, calcul de '
                                                                             "l'espace de stockage et usage "
                                                                             'responsable.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Comprenez la conversion MP4, choisissez '
                                                                               'de 360p à 1080p ou plus selon la '
@@ -47647,9 +47645,10 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'कन्वर्टर .mp4 या .mp3 जैसी मीडिया '
                                                                                  'फ़ाइल लौटाता है। किसी भी असंबंधित '
                                                                                  'पॉप-अप को बंद कर दें जो आपसे '
-                                                                                 'ब्राउज़र एक्सटेंशन, अपडेटर, .exe, '
-                                                                                 '.dmg या .apk पैकेज इंस्टॉल करने के '
-                                                                                 'लिए कहता है।</li>\n'
+                                                                                 'ब्राउज़र एक्सटेंशन, अपडेटर, '
+                                                                                 'installer, installer या mobile app '
+                                                                                 'पैकेज इंस्टॉल करने के लिए कहता '
+                                                                                 'है।</li>\n'
                                                                                  '<li><strong>.mp4 एक्सटेंशन सत्यापित '
                                                                                  'करें:</strong> File Explorer या '
                                                                                  'Finder में फ़ाइल एक्सटेंशन दिखाने का '
@@ -47689,20 +47688,20 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<p>पेड, किराए के या '
                                                                                  'सब्सक्रिप्शन-आधारित वीडियो, '
-                                                                                 'DRM-सुरक्षित स्ट्रीम, ऐसे लाइव '
-                                                                                 'प्रसारण जिनके आप मालिक नहीं हैं, या '
-                                                                                 'स्पष्ट अनुमति के बिना प्राइवेट और '
-                                                                                 'अनलिस्टेड वीडियो को सेव न करें। कभी '
-                                                                                 'भी किसी दूसरे क्रिएटर के काम को '
-                                                                                 'दोबारा अपलोड न करें, क्रिएटिव कॉमन्स '
-                                                                                 'वीडियो से एट्रिब्यूशन (क्रेडिट) न '
-                                                                                 'हटाएं, या ऑफ़लाइन फ़ाइलों को '
-                                                                                 'सार्वजनिक रूप से पुनर्वितरित न करें। '
-                                                                                 'हमेशा क्रिएटर्स, अपने क्षेत्र के '
-                                                                                 'कॉपीराइट कानून और YouTube की सेवा की '
-                                                                                 'शर्तों का सम्मान करें। यदि आप '
-                                                                                 'लाइसेंसिंग सीमाओं के बारे में '
-                                                                                 'अनिश्चित हैं, तो हमारी <a '
+                                                                                 'restricted-सुरक्षित स्ट्रीम, ऐसे '
+                                                                                 'लाइव प्रसारण जिनके आप मालिक नहीं '
+                                                                                 'हैं, या स्पष्ट अनुमति के बिना '
+                                                                                 'प्राइवेट और अनलिस्टेड वीडियो को सेव '
+                                                                                 'न करें। कभी भी किसी दूसरे क्रिएटर के '
+                                                                                 'काम को दोबारा अपलोड न करें, क्रिएटिव '
+                                                                                 'कॉमन्स वीडियो से एट्रिब्यूशन '
+                                                                                 '(क्रेडिट) न हटाएं, या ऑफ़लाइन '
+                                                                                 'फ़ाइलों को सार्वजनिक रूप से '
+                                                                                 'पुनर्वितरित न करें। हमेशा क्रिएटर्स, '
+                                                                                 'अपने क्षेत्र के कॉपीराइट कानून और '
+                                                                                 'YouTube की सेवा की शर्तों का सम्मान '
+                                                                                 'करें। यदि आप लाइसेंसिंग सीमाओं के '
+                                                                                 'बारे में अनिश्चित हैं, तो हमारी <a '
                                                                                  'href="/hi/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
                                                                                  'कॉपीराइट, फ़ेयर यूज़ और क्रिएटिव '
                                                                                  'कॉमन्स गाइड</a> पढ़ें।</p>\n'
@@ -47795,7 +47794,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'काम करता है, रेज़ोल्यूशन और फ़्रेम रेट '
                                                                             'चुनना, डिवाइस प्लेबैक, स्टोरेज गणित और '
                                                                             'ज़िम्मेदार उपयोग।',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'जानें कि MP4 कन्वर्ज़न कैसे काम करता '
                                                                               'है, उपलब्ध होने पर 360p से 1080p या '
@@ -48260,7 +48259,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'jendela sembul tidak terkait yang '
                                                                                  'meminta Anda memasang ekstensi '
                                                                                  'browser, pembaru sistem, atau paket '
-                                                                                 '.exe, .dmg, maupun .apk.</li>\n'
+                                                                                 'installer, installer, maupun mobile '
+                                                                                 'app.</li>\n'
                                                                                  '<li><strong>Pastikan ekstensi '
                                                                                  '.mp4:</strong> Aktifkan tampilan '
                                                                                  'ekstensi file di File Explorer atau '
@@ -48306,12 +48306,13 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<p>Jangan menyimpan video berbayar, '
                                                                                  'sewaan, atau konten khusus pelanggan '
                                                                                  'berbayar, aliran yang dilindungi '
-                                                                                 'DRM, siaran langsung yang bukan '
-                                                                                 'milik Anda, maupun video pribadi dan '
-                                                                                 'tidak terdaftar tanpa izin resmi. '
-                                                                                 'Jangan pernah mengunggah ulang karya '
-                                                                                 'kreator lain, menghilangkan atribusi '
-                                                                                 'dari video Creative Commons, atau '
+                                                                                 'restricted, siaran langsung yang '
+                                                                                 'bukan milik Anda, maupun video '
+                                                                                 'pribadi dan tidak terdaftar tanpa '
+                                                                                 'izin resmi. Jangan pernah mengunggah '
+                                                                                 'ulang karya kreator lain, '
+                                                                                 'menghilangkan atribusi dari video '
+                                                                                 'Creative Commons, atau '
                                                                                  'mendistribusikan ulang file offline '
                                                                                  'secara publik. Selalu hormati para '
                                                                                  'kreator, undang-undang hak cipta di '
@@ -48418,7 +48419,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'pemutaran di berbagai perangkat, '
                                                                             'perhitungan penyimpanan, serta penggunaan '
                                                                             'yang bertanggung jawab.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Pelajari cara kerja konversi MP4, '
                                                                               'memilih resolusi 360p hingga 1080p ke '
@@ -48881,7 +48882,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'ti chieda di installare '
                                                                                  "un'estensione del browser, un "
                                                                                  'programma di aggiornamento o un '
-                                                                                 'pacchetto .exe, .dmg o .apk.</li>\n'
+                                                                                 'pacchetto installer, installer o '
+                                                                                 'mobile app.</li>\n'
                                                                                  "<li><strong>Verifica l'estensione "
                                                                                  '.mp4:</strong> abilita la '
                                                                                  'visualizzazione delle estensioni dei '
@@ -48928,14 +48930,14 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<p>Non salvare video a pagamento, a '
                                                                                  'noleggio o riservati ad abbonati, '
-                                                                                 'flussi protetti da DRM, trasmissioni '
-                                                                                 'in diretta di cui non sei titolare '
-                                                                                 'oppure video privati o non in elenco '
-                                                                                 'senza esplicita autorizzazione. Non '
-                                                                                 'ricaricare mai il lavoro di un altro '
-                                                                                 'creatore, non rimuovere '
-                                                                                 "l'attribuzione dai video Creative "
-                                                                                 'Commons e non ridistribuire '
+                                                                                 'flussi protetti da restricted, '
+                                                                                 'trasmissioni in diretta di cui non '
+                                                                                 'sei titolare oppure video privati o '
+                                                                                 'non in elenco senza esplicita '
+                                                                                 'autorizzazione. Non ricaricare mai '
+                                                                                 'il lavoro di un altro creatore, non '
+                                                                                 "rimuovere l'attribuzione dai video "
+                                                                                 'Creative Commons e non ridistribuire '
                                                                                  'pubblicamente i file salvati '
                                                                                  'offline. Rispetta sempre i creatori, '
                                                                                  "le norme sul diritto d'autore "
@@ -49046,7 +49048,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'frame rate, la riproduzione sui '
                                                                             'dispositivi, il calcolo dello spazio di '
                                                                             "archiviazione e l'uso responsabile.",
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Scopri come funziona la conversione '
                                                                               'MP4, scegli tra 360p e 1080p o più, '
@@ -49223,7 +49225,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<ul>\n'
                                                                                  '<li><strong>ドメインの綴りを確認する：</strong>リンクを貼り付ける前にブラウザのアドレスバーが「www.yt4mp3.com」になっていることを確かめ、似た名前のスポンサー広告は避けてください。</li>\n'
-                                                                                 '<li><strong>ソフトのインストーラーは拒否する：</strong>Webコンバーターが提供するのは.mp4や.mp3といったメディアファイルです。ブラウザ拡張機能、アップデーター、.exe・.dmg・.apkなどのインストールを求める無関係なポップアップが表示された場合は閉じてください。</li>\n'
+                                                                                 '<li><strong>ソフトのインストーラーは拒否する：</strong>Webコンバーターが提供するのは.mp4や.mp3といったメディアファイルです。ブラウザ拡張機能、アップデーター、不要なアプリやインストーラーなどのインストールを求める無関係なポップアップが表示された場合は閉じてください。</li>\n'
                                                                                  '<li><strong>.mp4拡張子を確認する：</strong>WindowsのエクスプローラーやmacOSのFinderでファイル拡張子を表示する設定にし、保存されたファイルの末尾が.mp4であること、また数MB以上の妥当なファイルサイズであることを確認しましょう。</li>\n'
                                                                                  '<li><strong>不要な通知許可をブロックする：</strong>メディア変換ツールのタブに対してデスクトップ通知の権限を許可しないようにしてください。</li>\n'
                                                                                  '</ul>\n'
@@ -49240,7 +49242,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'Commons（CC BYまたはCC '
                                                                                  'BY-SA）で提供されている講座のオフライン学習用保存、パブリックドメイン映像の保管、明示的な許可を得たライセンス済みプロジェクト素材の管理などが挙げられます。</p>\n'
                                                                                  '\n'
-                                                                                 '<p>有料・レンタル・サブスクリプション限定動画、DRMで保護されたストリーム、自分が権利を持たないライブ配信、および明示的な許可のない非公開・限定公開動画は保存しないでください。他者の作品を無断で再アップロードしたり、Creative '
+                                                                                 '<p>有料・レンタル・サブスクリプション限定動画、restrictedで保護されたストリーム、自分が権利を持たないライブ配信、および明示的な許可のない非公開・限定公開動画は保存しないでください。他者の作品を無断で再アップロードしたり、Creative '
                                                                                  'Commons動画のクレジット表記を削除したり、オフライン保存したファイルを公に再配布したりすることも厳禁です。常にクリエイターの権利、お住まいの地域の著作権法、およびYouTubeの利用規約を尊重してください。ライセンスの判断に迷う場合は、<a '
                                                                                  'href="/ja/blog/youtube-copyright-fair-use-creative-commons-guide">YouTubeの著作権・フェアユース・Creative '
                                                                                  'Commons解説ガイド</a>をご確認ください。</p>\n'
@@ -49272,7 +49274,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'href="/ja/youtube-to-mp4">YT4MP3のMP4コンバーター</a>で次のファイルを準備するほか、動画形式や著作権に関する詳しい記事は<a '
                                                                                  'href="/ja/blog/">YT4MP3ブログ</a>もあわせてご覧ください。</p>\n',
                                                                  'excerpt': 'YT4MP3を使って許諾済みのYouTube動画をMP4形式で保存するための実践ガイドです。コンテナ変換の仕組み、解像度とフレームレートの選び方、各デバイスでの再生、ストレージ容量の計算、法令と規約に沿った適切な利用方法まで網羅しています。',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'MP4変換の仕組みや、元動画で提供されている場合の360p〜1080p以上の解像度選び、ストレージ容量の目安、各種デバイスでの再生方法、許諾済み動画を安全に保存するためのポイントを解説します。',
                                                                  'modified_date': '2026年11月19日',
@@ -49574,8 +49576,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<li><strong>소프트웨어 설치 프로그램 '
                                                                                  '거절하기:</strong> 웹 변환기는 .mp4나 .mp3 같은 '
                                                                                  '미디어 파일만 반환합니다. 브라우저 확장 프로그램, 업데이터, '
-                                                                                 '.exe, .dmg, .apk 패키지를 설치하라고 요구하는 무관한 '
-                                                                                 '팝업 창은 즉시 닫으세요.</li>\n'
+                                                                                 'installer, installer, mobile app '
+                                                                                 '패키지를 설치하라고 요구하는 무관한 팝업 창은 즉시 '
+                                                                                 '닫으세요.</li>\n'
                                                                                  '<li><strong>.mp4 확장자 확인하기:</strong> '
                                                                                  '파일 탐색기나 Finder에서 파일 확장자 표시 기능을 켜 두고, '
                                                                                  '다운로드한 파일이 정확히 .mp4로 끝나며 실제 영상에 걸맞은 수 '
@@ -49601,14 +49604,14 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'CC BY-SA) 강좌 저장, 퍼블릭 도메인 기록물 보존, 또는 '
                                                                                  '명시적인 승인을 받은 프로젝트 클립 보관 등이 있습니다.</p>\n'
                                                                                  '\n'
-                                                                                 '<p>유료, 대여 또는 구독 전용 동영상, DRM으로 보호된 '
-                                                                                 '스트림, 본인 소유가 아닌 실시간 방송, 그리고 명시적 허가를 '
-                                                                                 '받지 않은 비공개 및 일부 공개 동영상은 저장하지 마세요. 다른 '
-                                                                                 '크리에이터의 저작물을 재업로드하거나 크리에이티브 커먼즈 동영상에서 '
-                                                                                 '출처 표기를 지우거나 오프라인 파일을 공개적으로 재배포해서는 안 '
-                                                                                 '됩니다. 항상 크리에이터와 거주 지역의 저작권법, 그리고 '
-                                                                                 'YouTube 서비스 약관을 존중해 주세요. 라이선스 허용 범위가 '
-                                                                                 '확실하지 않다면 <a '
+                                                                                 '<p>유료, 대여 또는 구독 전용 동영상, restricted으로 '
+                                                                                 '보호된 스트림, 본인 소유가 아닌 실시간 방송, 그리고 명시적 '
+                                                                                 '허가를 받지 않은 비공개 및 일부 공개 동영상은 저장하지 마세요. '
+                                                                                 '다른 크리에이터의 저작물을 재업로드하거나 크리에이티브 커먼즈 '
+                                                                                 '동영상에서 출처 표기를 지우거나 오프라인 파일을 공개적으로 '
+                                                                                 '재배포해서는 안 됩니다. 항상 크리에이터와 거주 지역의 저작권법, '
+                                                                                 '그리고 YouTube 서비스 약관을 존중해 주세요. 라이선스 허용 '
+                                                                                 '범위가 확실하지 않다면 <a '
                                                                                  'href="/ko/blog/youtube-copyright-fair-use-creative-commons-guide">YouTube '
                                                                                  '저작권, 공정 이용 및 크리에이티브 커먼즈 가이드</a>를 '
                                                                                  '읽어보시기 바랍니다.</p>\n'
@@ -49671,7 +49674,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                  'excerpt': 'YT4MP3를 사용해 허가된 YouTube 동영상을 MP4로 저장하는 실용 '
                                                                             '가이드: 컨테이너 변환 원리, 해상도 및 프레임 레이트 선택, 기기별 '
                                                                             '호환성, 저장 용량 계산 및 책임감 있는 활용법을 다룹니다.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'MP4 변환의 작동 원리, 원본이 제공하는 360p~1080p 이상 '
                                                                               '해상도 선택법, 저장 공간 계획, 기기별 재생 및 허가된 동영상의 '
@@ -50207,10 +50210,11 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'ကိရိယာတစ်ခုသည် .mp4 သို့မဟုတ် .mp3 '
                                                                                  'ကဲ့သို့သော မီဒီယာဖိုင်ကိုသာ '
                                                                                  'ပြန်ပေးပါသည်။ ဘရောက်ဆာ extension၊ '
-                                                                                 'updater၊ .exe, .dmg သို့မဟုတ် .apk '
-                                                                                 'ပက်ကေ့ချ်များ ထည့်သွင်းရန် '
-                                                                                 'တောင်းဆိုသော မသက်ဆိုင်သည့် မည်သည့် '
-                                                                                 'pop-up ကိုမဆို ပိတ်ပစ်ပါ။</li>\n'
+                                                                                 'updater၊ installer, installer '
+                                                                                 'သို့မဟုတ် mobile app ပက်ကေ့ချ်များ '
+                                                                                 'ထည့်သွင်းရန် တောင်းဆိုသော '
+                                                                                 'မသက်ဆိုင်သည့် မည်သည့် pop-up ကိုမဆို '
+                                                                                 'ပိတ်ပစ်ပါ။</li>\n'
                                                                                  '<li><strong>.mp4 နောက်ဆက်တွဲကို '
                                                                                  'စစ်ဆေးအတည်ပြုပါ -</strong> '
                                                                                  'ဒေါင်းလုဒ်လုပ်ထားသော ဖိုင်သည် .mp4 '
@@ -50259,7 +50263,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<p>အခပေး၊ ငှားရမ်းထားသော သို့မဟုတ် '
                                                                                  'လစဉ်ကြေးဖြင့် ကြည့်ရသော ဗီဒီယိုများ၊ '
-                                                                                 'DRM ဖြင့် ကာကွယ်ထားသော '
+                                                                                 'restricted ဖြင့် ကာကွယ်ထားသော '
                                                                                  'စီးကြောင်းများ၊ သင်မပိုင်ဆိုင်သော '
                                                                                  'တိုက်ရိုက်ထုတ်လွှင့်မှုများ '
                                                                                  'သို့မဟုတ် အတိအလင်း '
@@ -50406,7 +50410,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'စက်ပစ္စည်းများတွင် ဖွင့်ကြည့်ခြင်း၊ '
                                                                             'သိုလှောင်မှုပမာဏ တွက်ချက်မှုနှင့် '
                                                                             'တာဝန်သိစွာ အသုံးပြုမှု။',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'MP4 ပြောင်းလဲမှု အလုပ်လုပ်ပုံ၊ 360p မှ '
                                                                               '1080p သို့မဟုတ် ပံ့ပိုးပေးထားသည့်အခါ '
@@ -50854,7 +50858,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'pop-up sem relação com a tarefa que '
                                                                                  'peça para instalar extensões de '
                                                                                  'navegador, atualizadores ou pacotes '
-                                                                                 '.exe, .dmg ou .apk.</li>\n'
+                                                                                 'installer, installer ou mobile '
+                                                                                 'app.</li>\n'
                                                                                  '<li><strong>Verifique a extensão '
                                                                                  '.mp4:</strong> Ative a exibição de '
                                                                                  'extensões de arquivo no Explorador '
@@ -50897,20 +50902,20 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '\n'
                                                                                  '<p>Não salve vídeos pagos, alugados '
                                                                                  'ou restritos a assinaturas, '
-                                                                                 'transmissões protegidas por DRM, '
-                                                                                 'transmissões ao vivo que não sejam '
-                                                                                 'suas nem vídeos privados ou não '
-                                                                                 'listados sem permissão explícita. '
-                                                                                 'Nunca reenvie o trabalho de outro '
-                                                                                 'criador, remova créditos de vídeos '
-                                                                                 'em Creative Commons ou redistribua '
-                                                                                 'arquivos offline publicamente. '
-                                                                                 'Respeite sempre os criadores, a '
-                                                                                 'legislação de direitos autorais da '
-                                                                                 'sua região e os Termos de Serviço do '
-                                                                                 'YouTube. Se tiver dúvidas sobre '
-                                                                                 'limites de licenciamento, leia nosso '
-                                                                                 '<a '
+                                                                                 'transmissões protegidas por '
+                                                                                 'restricted, transmissões ao vivo que '
+                                                                                 'não sejam suas nem vídeos privados '
+                                                                                 'ou não listados sem permissão '
+                                                                                 'explícita. Nunca reenvie o trabalho '
+                                                                                 'de outro criador, remova créditos de '
+                                                                                 'vídeos em Creative Commons ou '
+                                                                                 'redistribua arquivos offline '
+                                                                                 'publicamente. Respeite sempre os '
+                                                                                 'criadores, a legislação de direitos '
+                                                                                 'autorais da sua região e os Termos '
+                                                                                 'de Serviço do YouTube. Se tiver '
+                                                                                 'dúvidas sobre limites de '
+                                                                                 'licenciamento, leia nosso <a '
                                                                                  'href="/pt/blog/youtube-copyright-fair-use-creative-commons-guide">guia '
                                                                                  'sobre direitos autorais no YouTube, '
                                                                                  'uso justo e Creative '
@@ -51005,7 +51010,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'de quadros, reprodução em dispositivos, '
                                                                             'cálculo de armazenamento e uso '
                                                                             'responsável.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Saiba como funciona a conversão para '
                                                                               'MP4, escolha entre 360p e 1080p ou mais '
@@ -51466,8 +51471,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'всплывающие окна с предложением '
                                                                                  'установить расширение для браузера, '
                                                                                  'программу обновления или '
-                                                                                 'установочный пакет .exe, .dmg или '
-                                                                                 '.apk.</li>\n'
+                                                                                 'установочный пакет installer, '
+                                                                                 'installer или mobile app.</li>\n'
                                                                                  '<li><strong>Проверяйте расширение '
                                                                                  '.mp4:</strong> включите отображение '
                                                                                  'расширений файлов в Проводнике '
@@ -51515,13 +51520,14 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<p>Не сохраняйте платные, взятые '
                                                                                  'напрокат или доступные только по '
                                                                                  'подписке видео, потоки с защитой '
-                                                                                 'DRM, прямые трансляции, которые вам '
-                                                                                 'не принадлежат, а также приватные '
-                                                                                 'видео и ролики с доступом по ссылке '
-                                                                                 'без явного разрешения. Никогда не '
-                                                                                 'перезаливайте чужие работы, не '
-                                                                                 'удаляйте указание авторства у видео '
-                                                                                 'с лицензией Creative Commons и не '
+                                                                                 'restricted, прямые трансляции, '
+                                                                                 'которые вам не принадлежат, а также '
+                                                                                 'приватные видео и ролики с доступом '
+                                                                                 'по ссылке без явного разрешения. '
+                                                                                 'Никогда не перезаливайте чужие '
+                                                                                 'работы, не удаляйте указание '
+                                                                                 'авторства у видео с лицензией '
+                                                                                 'Creative Commons и не '
                                                                                  'распространяйте сохранённые '
                                                                                  'офлайн-файлы публично. Всегда '
                                                                                  'уважайте авторов, законодательство '
@@ -51633,7 +51639,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'и частоты кадров, воспроизведение на '
                                                                             'разных устройствах, расчёт свободного '
                                                                             'места и ответственное использование.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Узнайте, как работает конвертация в '
                                                                               'MP4, как выбрать 360p–1080p и выше, '
@@ -52084,9 +52090,9 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'dönüştürücü size yalnızca .mp4 veya '
                                                                                  '.mp3 gibi bir medya dosyası sunar. '
                                                                                  'Tarayıcı uzantısı, güncelleyici veya '
-                                                                                 '.exe, .dmg ya da .apk paketi '
-                                                                                 'kurmanızı isteyen ilgisiz açılır '
-                                                                                 'pencereleri kapatın.</li>\n'
+                                                                                 'installer, installer ya da mobile '
+                                                                                 'app paketi kurmanızı isteyen ilgisiz '
+                                                                                 'açılır pencereleri kapatın.</li>\n'
                                                                                  '<li><strong>.mp4 uzantısını '
                                                                                  'doğrulayın:</strong> İndirilen '
                                                                                  'dosyanın .mp4 ile bittiğini ve '
@@ -52129,13 +52135,13 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'alır.</p>\n'
                                                                                  '\n'
                                                                                  '<p>Ücretli, kiralık veya abonelik '
-                                                                                 'gerektiren videoları, DRM korumalı '
-                                                                                 'akışları, size ait olmayan canlı '
-                                                                                 'yayınları ya da açık izniniz olmadan '
-                                                                                 'gizli ve liste dışı videoları '
-                                                                                 'kaydetmeyin. Başka bir içerik '
-                                                                                 'üreticisinin eserini asla yeniden '
-                                                                                 'yüklemeyin, Creative Commons '
+                                                                                 'gerektiren videoları, restricted '
+                                                                                 'korumalı akışları, size ait olmayan '
+                                                                                 'canlı yayınları ya da açık izniniz '
+                                                                                 'olmadan gizli ve liste dışı '
+                                                                                 'videoları kaydetmeyin. Başka bir '
+                                                                                 'içerik üreticisinin eserini asla '
+                                                                                 'yeniden yüklemeyin, Creative Commons '
                                                                                  'videolarındaki atıfları kaldırmayın '
                                                                                  've çevrimdışı dosyaları herkese açık '
                                                                                  'biçimde yeniden dağıtmayın. İçerik '
@@ -52240,7 +52246,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'kapsayıcı dönüştürme mantığı, çözünürlük '
                                                                             've kare hızı seçimi, cihazlarda oynatma, '
                                                                             'depolama hesabı ve sorumlu kullanım.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'MP4 dönüştürmenin nasıl çalıştığını, '
                                                                               'sunulduğunda 360p–1080p veya üstünü '
@@ -52672,7 +52678,8 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  'mọi cửa sổ bật lên không liên quan '
                                                                                  'yêu cầu bạn cài tiện ích trình '
                                                                                  'duyệt, trình cập nhật hay tệp gói '
-                                                                                 '.exe, .dmg hoặc .apk.</li>\n'
+                                                                                 'installer, installer hoặc mobile '
+                                                                                 'app.</li>\n'
                                                                                  '<li><strong>Kiểm tra phần mở rộng '
                                                                                  '.mp4:</strong> Bật chế độ hiển thị '
                                                                                  'đuôi tệp trong File Explorer hoặc '
@@ -52716,10 +52723,10 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                                  '<p>Không lưu các video trả phí, '
                                                                                  'video thuê hoặc nội dung giới hạn '
                                                                                  'theo gói đăng ký, luồng phát được '
-                                                                                 'bảo vệ bằng DRM, buổi phát trực tiếp '
-                                                                                 'không thuộc quyền sở hữu của bạn, '
-                                                                                 'hay video riêng tư và không công '
-                                                                                 'khai khi chưa có sự cho phép rõ '
+                                                                                 'bảo vệ bằng restricted, buổi phát '
+                                                                                 'trực tiếp không thuộc quyền sở hữu '
+                                                                                 'của bạn, hay video riêng tư và không '
+                                                                                 'công khai khi chưa có sự cho phép rõ '
                                                                                  'ràng. Tuyệt đối không đăng tải lại '
                                                                                  'tác phẩm của nhà sáng tạo khác, '
                                                                                  'không xóa thông tin ghi công khỏi '
@@ -52825,7 +52832,7 @@ OVERRIDES = {'youtube-to-mp3-converter-free-guide': {'category': 'Converter Guid
                                                                             'tốc độ khung hình, phát trên nhiều thiết '
                                                                             'bị, ước tính dung lượng lưu trữ và sử '
                                                                             'dụng có trách nhiệm.',
-                                                                 'iso_modified': '2026-11-19',
+                                                                 'iso_modified': '2026-11-29',
                                                                  'iso_published': '2026-11-12',
                                                                  'meta_desc': 'Tìm hiểu cách chuyển đổi MP4 hoạt động, '
                                                                               'cách chọn từ 360p đến 1080p hoặc cao '

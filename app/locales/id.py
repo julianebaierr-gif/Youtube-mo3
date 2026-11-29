@@ -27,7 +27,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Pengguna membutuhkan layanan konverter den
                    'murottal al quran merdu',
                    'podcast indonesia',
                    'nada dering hp whatsapp ringtone',
-                   'android apk alternatif aman',
                    'pengguna iphone safari files',
                    'browser chrome cepat',
                    'format mp4 h264',
@@ -128,15 +127,13 @@ KEYWORDS_RESEARCH = {'content_gap': ['Pengguna membutuhkan layanan konverter den
                      'tampilan halaman bersih',
                      'simpan ke galeri foto iphone safari',
                      'folder unduhan android chrome',
-                     'tanpa aplikasi tambahan dan apk',
                      'kreator konten video pendek',
                      'efek suara dan kutipan audio shorts',
                      'audio latar video pendek',
                      'sinkronisasi audio dan video',
                      'format file h264 mp4',
                      'aliran dash terpisah',
-                     'demuxing dan remuxing cloud',
-                     'trik pintasan url 4youtube',
+                     'procesamiento dan remuxing cloud',
                      'aplikasi pwa layar utama',
                      'putar offline tanpa internet',
                      'hemat kuota data internet',
@@ -175,7 +172,6 @@ KEYWORDS_RESEARCH = {'content_gap': ['Pengguna membutuhkan layanan konverter den
                      'cara simpan shorts youtube di iphone ke aplikasi foto',
                      'cara download shorts dengan suara yang pas tidak telat',
                      'cara mengonversi audio youtube shorts ke format mp3',
-                     'cara pakai trik 4youtube untuk download shorts',
                      'cara menyimpan video pendek youtube dengan bersih',
                      'apakah bisa download youtube shorts di laptop pc',
                      'apakah aman memakai situs pengunduh youtube shorts',
@@ -540,188 +536,6 @@ PAGES = {'home': {'active_tab': 'all',
                                                'otomatis terdeteksi di Google Foto serta Galeri ponsel.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Cara Download YouTube Shorts di Komputer (Windows, Mac, '
-                                               'Linux)</h3>\n'
-                                               '<p>Bagi pengguna laptop atau komputer, alur kerjanya lebih singkat '
-                                               'lagi:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Salin tautan langsung dari bilah alamat browser (format '
-                                               '<code>youtube.com/shorts/...</code>).</li>\n'
-                                               '  <li>Tempelkan ke kolom pencarian di situs YT4MP3.</li>\n'
-                                               '  <li>Klik tombol Download untuk menyimpan file ke hard drive, siap '
-                                               'dibuka dengan VLC atau aplikasi editing.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="ekstrak-audio-mp3-id">3. Ekstrak Audio MP3 Hingga 320 kbps '
-                                               'dari Shorts Viral</h2>\n'
-                                               '<p>Daya tarik utama video pendek sering kali terletak pada audionya: '
-                                               'suara motivasi, narasi edukatif, atau efek suara komedi. Banyak '
-                                               'pengguna mencari cara praktis untuk <strong>mengonversi YouTube Shorts '
-                                               'ke MP3</strong> tanpa harus menyimpan file video yang berukuran '
-                                               'besar.</p>\n'
-                                               '\n'
-                                               '<p>Mayoritas situs pengunduh lain hanya menyediakan opsi video '
-                                               'lengkap. Di YT4MP3, fitur pemisahan audio sudah terpasang secara '
-                                               'langsung. Ketika Anda memilih opsi MP3, server kami mengambil saluran '
-                                               'audionya dan mengubahnya menjadi file <strong>MP3 hingga 320 '
-                                               'kbps</strong> (sesuai kualitas sumber) yang jernih.</p>\n'
-                                               '\n'
-                                               '<p>Fasilitas ini sangat pas untuk:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Musisi dan Kreator Beat:</strong> Mengambil sampel suara '
-                                               'percakapan atau melodi instrumen untuk bahan aransemen musik.</li>\n'
-                                               '  <li><strong>Nada Dering dan Suara Alarm:</strong> Mengatur kata-kata '
-                                               'lucu atau kutipan semangat sebagai alarm bangun pagi.</li>\n'
-                                               '  <li><strong>Belajar Bahasa Asing:</strong> Menyimpan pelafalan '
-                                               'kalimat pendek dari penutur asli untuk latihan harian.</li>\n'
-                                               '  <li><strong>Audio Pendamping Olahraga:</strong> Menyimpan rekaman '
-                                               'suara atau audio berlisensi pembangkit semangat saat berolahraga tanpa '
-                                               'membebani memori.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="tabel-perbandingan-layanan-id">4. Tabel Perbandingan: YT4MP3 '
-                                               'vs Konverter Online Lainnya</h2>\n'
-                                               '<p>Agar lebih jelas melihat keunggulan situs kami, mari kita '
-                                               'perhatikan perbandingannya dengan beberapa layanan lama yang kini '
-                                               'mulai dipenuhi iklan mengganggu:</p>\n'
-                                               '\n'
-                                               '<div style="overflow-x: auto; margin: 24px 0;">\n'
-                                               '<table>\n'
-                                               '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>Fitur / Layanan</th>\n'
-                                               '<th>YT4MP3 (Rekomendasi)</th>\n'
-                                               '<th>Konverter Web Standar</th>\n'
-                                               '<th>Situs Penuh Pop-up</th>\n'
-                                               '<th>Layanan Wajib Akun</th>\n'
-                                               '</tr>\n'
-                                               '</thead>\n'
-                                               '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Kualitas Hingga 1080p 60fps</strong></td>\n'
-                                               '<td>Ya, bila tersedia dari sumber</td>\n'
-                                               '<td>Sering dibatasi hanya 720p</td>\n'
-                                               '<td>Sering diturunkan ke 360p/720p</td>\n'
-                                               '<td>Ya, tapi wajib registrasi</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>File Bersih Tanpa Overlay</strong></td>\n'
-                                               '<td>Bersih, tanpa logo tambahan dari kami</td>\n'
-                                               '<td>Video bersih</td>\n'
-                                               '<td>Video bersih</td>\n'
-                                               '<td>Video bersih</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Ekstrak Audio MP3 Hingga 320 kbps</strong></td>\n'
-                                               '<td>Ekstrak 1-klik instan</td>\n'
-                                               '<td>Tidak ada opsi audio saja</td>\n'
-                                               '<td>Proses konversi audio lambat</td>\n'
-                                               '<td>Tidak bisa ekstrak MP3</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Iklan Pop-up Menjengkelkan</strong></td>\n'
-                                               '<td>Tanpa pop-up mengganggu, tampilan rapi</td>\n'
-                                               '<td>Banyak spanduk iklan</td>\n'
-                                               '<td>Banyak peralihan halaman spam</td>\n'
-                                               '<td>Bersih, tapi mengarahkan ke langganan</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Pendaftaran Akun</strong></td>\n'
-                                               '<td>Tanpa akun, gratis untuk penggunaan pribadi</td>\n'
-                                               '<td>Tanpa akun</td>\n'
-                                               '<td>Mendorong instal ekstensi</td>\n'
-                                               '<td>Wajib mendaftarkan email</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Trik Pintasan URL Browser</strong></td>\n'
-                                               '<td>Ya (pakai 4youtube atau yt4mp3)</td>\n'
-                                               '<td>Tidak ada pintasan</td>\n'
-                                               '<td>Ya (awalan ss, banyak iklan)</td>\n'
-                                               '<td>Tidak ada pintasan</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Aplikasi Web Ringan (PWA)</strong></td>\n'
-                                               '<td>Ya, 1-ketuk di layar utama</td>\n'
-                                               '<td>Tidak ada aplikasi web</td>\n'
-                                               '<td>Menawarkan file APK berisiko</td>\n'
-                                               '<td>Tidak ada dukungan PWA</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Kecepatan Server</strong></td>\n'
-                                               '<td>Cepat di cloud tanpa antrean</td>\n'
-                                               '<td>Sering error koneksi (504)</td>\n'
-                                               '<td>Server sering lemot dan padat</td>\n'
-                                               '<td>Membatasi jumlah unduhan akun gratis</td>\n'
-                                               '</tr>\n'
-                                               '</tbody>\n'
-                                               '</table>\n'
-                                               '</div>\n'
-                                               '\n'
-                                               '<p>Banyak situs konverter konvensional menampilkan notifikasi '
-                                               'mengganggu atau mewajibkan pendaftaran akun terlebih dahulu. YT4MP3 '
-                                               'berfokus pada kemudahan praktis: tempel tautan, unduh videonya, dan '
-                                               'nikmati hasilnya.</p>\n'
-                                               '\n'
-                                               '<h2 id="kualitas-bersih-asli-id">5. File Bersih Tanpa Logo atau '
-                                               'Overlay Tambahan</h2>\n'
-                                               '<p>Bagi editor video, kebersihan tampilan frame sangat penting saat '
-                                               'mengolah materi visual. Beberapa layanan pihak ketiga terkadang '
-                                               'menyisipkan cap nama situs atau elemen promosi di sudut video.</p>\n'
-                                               '\n'
-                                               '<p>Di YT4MP3, file video diproses menjadi hasil yang bersih tanpa '
-                                               'tambahan elemen apa pun dari pihak kami. Berikut prinsip yang kami '
-                                               'terapkan:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>File bersih: layanan kami tidak menambahkan logo, nama situs '
-                                               'web, atau overlay promosi pada video Anda.</li>\n'
-                                               '  <li>Kami menjaga kualitas gambar sesuai sumber tanpa kompresi '
-                                               'berulang yang merusak detail dan warna rekaman.</li>\n'
-                                               '  <li>File MP4 tetap mempertahankan rasio potret 9:16 tanpa bingkai '
-                                               'atau tepi buatan.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="alur-kreator-konten-id">6. Untuk Kreator: Mengarsipkan dan '
-                                               'Mengelola Klip Video Pribadi</h2>\n'
-                                               '<p>Bagi kreator konten, menjaga salinan cadangan karya video pendek '
-                                               'sangat membantu kelancaran produksi. Memiliki arsip lokal memudahkan '
-                                               'Anda meninjau ulang materi lama atau menyusun kompilasi dari rekaman '
-                                               'orisinal Anda sendiri.</p>\n'
-                                               '\n'
-                                               '<p>Jika proyek CapCut atau Premiere di ponsel terhapus tanpa sengaja, '
-                                               'Anda dapat mengambil kembali salinan klip hingga 1080p (bila tersedia '
-                                               'dari sumber) dari unggahan Anda sendiri untuk diarsipkan.</p>\n'
-                                               '\n'
-                                               '<p>Tips praktis untuk pengelolaan arsip kreator:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Perhatikan Lisensi Audio:</strong> Pastikan hanya '
-                                               'menggunakan rekaman suara milik sendiri atau audio bebas royalti saat '
-                                               'menyunting ulang proyek video Anda.</li>\n'
-                                               '  <li><strong>Pilih Resolusi Terbaik yang Tersedia:</strong> Gunakan '
-                                               'opsi 1080p Full HD saat tersedia pada sumber agar detail visual tetap '
-                                               'tajam ketika disunting kembali.</li>\n'
-                                               '  <li><strong>Kesesuaian Format File:</strong> File MP4 kami '
-                                               'dilengkapi indeks moov atom di awal file, memudahkan proses import ke '
-                                               'Adobe Premiere Pro, DaVinci Resolve, dan CapCut tanpa kendala.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="trik-url-dan-pwa-id">7. Trik Praktis Pintasan URL dan Aplikasi '
-                                               'Web PWA</h2>\n'
-                                               '<p>Menyalin tautan berulang kali saat ingin mengunduh banyak video '
-                                               'secara beruntun bisa terasa membosankan. YT4MP3 menyediakan dua solusi '
-                                               'cerdas yang menghemat waktu Anda:</p>\n'
-                                               '\n'
-                                               '<h3>Trik Pintasan di Bilah Alamat Browser</h3>\n'
-                                               '<p>Saat sedang menonton Shorts di peramban HP atau laptop, Anda tidak '
-                                               'perlu repot membuka halaman awal situs kami terlebih dahulu. Cukup '
-                                               'ubah alamat tautannya:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Ubah <code>youtube.com/shorts/kode</code> menjadi '
-                                               '<code>yt4mp3.com/shorts/kode</code></li>\n'
-                                               '  <li>Atau tulis <code>4youtube.com/shorts/kode</code></li>\n'
-                                               '  <li>Tekan Enter, maka halaman konverter akan langsung muncul dengan '
-                                               'tombol download yang siap dipakai!</li>\n'
-                                               '</ul>\n'
-                                               '\n'
                                                '<h3>Pasang Aplikasi Web (PWA) di Layar Utama HP</h3>\n'
                                                '<p>Anda bisa memasang YT4MP3 langsung di layar utama smartphone '
                                                'layaknya aplikasi resmi. Ketuk tombol <strong>Pasang Aplikasi</strong> '
@@ -743,7 +557,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'Akibatnya, pergeseran waktu sekian milidetik saja membuat suara '
                                                'terdengar telat atau terlalu cepat.</p>\n'
                                                '\n'
-                                               '<p>Di YT4MP3 kami menerapkan proses remuxing presisi tinggi di server '
+                                               '<p>Di YT4MP3 kami menerappan proses remuxing presisi tinggi di server '
                                                'cloud. Kami membaca penanda waktu (PTS) aliran video dan suara AAC '
                                                'secara akurat, mencocokkannya hingga ketelitian milidetik sebelum '
                                                'mengunci kontainer MP4. Hasilnya adalah sinkronisasi audio dan video '
@@ -779,10 +593,9 @@ PAGES = {'home': {'active_tab': 'all',
                                        {'a': 'Tidak perlu aplikasi maupun pendaftaran akun. Semuanya berjalan langsung '
                                              'melalui browser web di Android, iPhone, Windows, Mac, dan Linux.',
                                         'q': 'Apakah saya harus memasang aplikasi atau mendaftar akun?'},
-                                       {'a': "Cukup tambahkan angka '4' di depan youtube.com (contoh: "
-                                             '4youtube.com/shorts/id) atau ganti domain menjadi yt4mp3.com pada bilah '
-                                             'alamat browser untuk langsung menuju proses download.',
-                                        'q': 'Apa trik pintasan URL untuk mengunduh Shorts dengan cepat?'},
+                                       {'a': "Buka menu peramban di ponsel Anda lalu pilih 'Tambahkan ke Layar Utama' "
+                                             'untuk memasang aplikasi web ringan (PWA) dengan akses satu ketukan.',
+                                        'q': 'Bagaimana cara menambahkan YT4MP3 ke layar utama ponsel?'},
                                        {'a': 'YouTube Shorts direkam dalam format potret 9:16 untuk mengisi layar '
                                              'ponsel. Kami mempertahankan format asli ini agar tayangan video tetap '
                                              'utuh tanpa garis hitam di samping.',
@@ -830,10 +643,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'Unduhan di Android Chrome dan laptop.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Cocok untuk iPhone & Android'},
-                                            {'desc': 'Ketik 4youtube di bilah browser untuk mengunduh instan atau '
-                                                     'pasang pintasan aplikasi ke layar utama.',
+                                            {'desc': 'Pasang pintasan aplikasi web ringan kami ke layar utama '
+                                                     'perangkat Anda untuk akses cepat satu ketukan.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Trik Pintasan URL & PWA'}],
+                                             'title': 'Aplikasi Web Cepat (PWA)'}],
                                'h1': 'Download YouTube Shorts Online',
                                'meta_desc': 'Simpan video YouTube Shorts ke MP4 hingga 1080p Full HD dan audio MP3 '
                                             'hingga 320 kbps (bila tersedia dari sumber) secara gratis. File bersih '
@@ -930,7 +743,7 @@ PAGES = {'home': {'active_tab': 'all',
                              'q': 'Apakah hasil MP3 dari situs ini benar-benar berkualitas 320 kbps?'},
                             {'a': 'Setelah file MP3 selesai diunduh di laptop, colokkan flashdisk ke port USB. Buka '
                                   'folder Unduhan, lalu salin (copy) file audio tersebut dan tempel (paste) ke dalam '
-                                  'flashdisk. Cabut flashdisk dengan aman dan tancapkan ke tape mobil Anda.',
+                                  'flashdisk. Cabut flashdisk dengan aman dan tancappan ke tape mobil Anda.',
                              'q': 'Bagaimana cara memindahkan file audio MP3 hasil unduhan ke flashdisk untuk '
                                   'didengarkan di mobil?'},
                             {'a': 'Sangat bisa. Di HP Android, masuk ke Pengaturan > Suara & Getaran > Nada Dering, '
@@ -1062,7 +875,7 @@ PAGES = {'home': {'active_tab': 'all',
                                     'potongan video berlisensi Creative Commons dapat langsung mengimpor file MP4 ke '
                                     'software editing seperti CapCut, Premiere Pro, atau VN Editor tanpa masalah '
                                     'format yang tidak dikenali.</li>\n'
-                                    '<li><strong>Hiburan Mandiri Saat Traveling:</strong> Siapkan tontonan serial '
+                                    '<li><strong>Hiburan Mandiri Saat Traveling:</strong> Siappan tontonan serial '
                                     'video kesukaan Anda di dalam tablet atau laptop sebelum naik kereta jarak jauh '
                                     'atau pesawat terbang agar perjalanan Anda terasa menyenangkan tanpa bosan.</li>\n'
                                     '<li><strong>Dokumentasi dan Pengarsipan Pribadi:</strong> Simpan salinan cadangan '
@@ -1076,7 +889,7 @@ PAGES = {'home': {'active_tab': 'all',
                                   'menggabungkan (remux) trek video tajam dan trek audio stereo menjadi satu file MP4 '
                                   'utuh sebelum diserahkan kepada Anda.',
                              'q': 'Bagaimana cara download video YouTube 1080p agar suaranya tidak hilang?'},
-                            {'a': 'Bisa sekali. Salin file MP4 yang sudah diunduh ke flashdisk USB, lalu tancapkan ke '
+                            {'a': 'Bisa sekali. Salin file MP4 yang sudah diunduh ke flashdisk USB, lalu tancappan ke '
                                   'port USB di TV pintar Anda (Samsung, LG, Polytron, Xiaomi, dll.). Format MP4 H.264 '
                                   'terbaca mulus oleh pemutar media bawaan televisi.',
                              'q': 'Apakah video hasil unduhan bisa diputar di Smart TV lewat USB flashdisk?'},
@@ -1171,7 +984,7 @@ UI = {'all_formats_tab': 'Semua Format',
  'comp_row4_others': 'Pengalihan spam, pop-up mengganggu & antrean lambat',
  'comp_row4_title': 'Iklan Mengganggu & Pop-up',
  'comp_row4_yt4mp3': 'Bersih & aman: Bebas pop-under, tanpa tombol unduh palsu',
- 'comp_row5_others': 'Sering gagal di Safari iOS atau meminta instal file APK',
+ 'comp_row5_others': 'Sering gagal di Safari iOS atau meminta instal file App',
  'comp_row5_title': 'Dukungan HP & Perangkat',
  'comp_row5_yt4mp3': 'Lancar di iPhone Safari, Android Chrome, Mac & Windows',
  'comp_row6_others': 'Batas ketat 10-20 menit; gagal membaca link Shorts',

@@ -640,7 +640,7 @@ def get_authoritative_feed_xml() -> str:
       <description>{html.escape(desc, quote=True)}</description>
       <dc:language>{item_lang}</dc:language>
       <pubDate>{pub_date}</pubDate>
-      <lastmod>{sitemap_dates.get(link, "2026-11-19")}</lastmod>
+      <lastmod>{sitemap_dates.get(link, "2026-11-29")}</lastmod>
     </item>\n""" for link, title, desc, item_lang, pub_date in urls
     ])
     _FEED_CACHE_XML = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -650,7 +650,7 @@ def get_authoritative_feed_xml() -> str:
     <link>https://www.yt4mp3.com/</link>
     <description>Latest tools, guides, and multilingual updates for converting YouTube videos to MP3 and MP4.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 19 Nov 2026</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026</lastBuildDate>
     <atom:link href="https://www.yt4mp3.com/feed.xml" rel="self" type="application/rss+xml" />
 {items_xml}  </channel>
 </rss>"""
