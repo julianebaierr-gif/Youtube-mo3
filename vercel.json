@@ -203,7 +203,7 @@
   ],
   "routes": [
     {
-      "src": "/(.*)",
+      "src": "/(?!ads\\.txt$|robots\\.txt$)(.*)",
       "has": [
         {
           "type": "host",
