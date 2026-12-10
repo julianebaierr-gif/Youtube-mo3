@@ -434,7 +434,7 @@ async def ads_txt():
         with open(ads_file, "r", encoding="utf-8") as f:
             content = f.read()
         return Response(content=content, media_type="text/plain; charset=utf-8", headers=EDGE_HTML_HEADERS)
-    content = "google.com, pub-2350272227833258, DIRECT, f08c47fec0942fa0\n"
+    content = "google.com, pub-6111010505070187, DIRECT, f08c47fec0942fa0\n"
     return Response(content=content, media_type="text/plain; charset=utf-8", headers=EDGE_HTML_HEADERS)
 
 @app.api_route("/robots.txt", methods=["GET", "HEAD"])
