@@ -1042,7 +1042,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Rất nhanh</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1266,232 +1266,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">So sánh</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 và Các Công Cụ Chuyển Đổi Khác</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">So sánh tốc độ, tùy chọn định dạng và khả năng tương thích của YT4MP3 với các công cụ chuyển đổi thông thường.</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">Tính năng &amp; Khả năng</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (Khuyên dùng)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">Công cụ khác</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Đăng ký &amp; Tài khoản</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Miễn phí sử dụng, không cần đăng ký hay thẻ</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Bắt buộc đăng ký, thu phí hoặc gửi email rác</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Tốc độ &amp; Giới hạn tải</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Xử lý đám mây tức thì &amp; tải trực tiếp</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Hàng đợi chờ lâu, bóp băng thông &amp; đếm ngược</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Chất lượng Âm thanh &amp; Video</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>MP3 lên tới 320 kbps &amp; MP4 1080p/4K âm thanh đồng bộ</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Bị giới hạn ở 128 kbps nén hoặc video mờ 360p</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Quảng cáo &amp; Cửa sổ bật lên</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Sạch &amp; an toàn: Không pop-under, không nút tải giả mạo</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Chuyển hướng phiền phức, quảng cáo bật lên &amp; hàng đợi chậm</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Hỗ trợ Điện thoại &amp; Thiết bị</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Mượt mà trên iPhone Safari, Android Chrome, Mac &amp; Windows</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Thường lỗi trên iOS Safari hoặc bắt cài file App lạ</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">YouTube Shorts &amp; Video dài</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Hỗ trợ video Shorts, bài giảng &amp; podcast dài</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Giới hạn 10-20 phút; không nhận diện được link Shorts</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Đăng ký &amp; Tài khoản</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Miễn phí sử dụng, không cần đăng ký hay thẻ</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Công cụ khác:</strong> Bắt buộc đăng ký, thu phí hoặc gửi email rác</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Tốc độ &amp; Giới hạn tải</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Rất nhanh</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Xử lý đám mây tức thì &amp; tải trực tiếp</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Công cụ khác:</strong> Hàng đợi chờ lâu, bóp băng thông &amp; đếm ngược</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Chất lượng Âm thanh &amp; Video</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> MP3 lên tới 320 kbps &amp; MP4 1080p/4K âm thanh đồng bộ</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Công cụ khác:</strong> Bị giới hạn ở 128 kbps nén hoặc video mờ 360p</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Quảng cáo &amp; Cửa sổ bật lên</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Không có cửa sổ bật lên</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Sạch &amp; an toàn: Không pop-under, không nút tải giả mạo</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Công cụ khác:</strong> Chuyển hướng phiền phức, quảng cáo bật lên &amp; hàng đợi chậm</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Hỗ trợ Điện thoại &amp; Thiết bị</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS và Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Mượt mà trên iPhone Safari, Android Chrome, Mac &amp; Windows</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Công cụ khác:</strong> Thường lỗi trên iOS Safari hoặc bắt cài file App lạ</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">YouTube Shorts &amp; Video dài</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Hỗ trợ Shorts</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Hỗ trợ video Shorts, bài giảng &amp; podcast dài</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Công cụ khác:</strong> Giới hạn 10-20 phút; không nhận diện được link Shorts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1515,7 +1289,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Tiết kiệm pin &amp; Dung lượng mạng</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Tệp âm thanh tiết kiệm tới 90% pin và không tốn dung lượng phát video khi tắt màn hình.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">Nghe tệp âm thanh khi tắt màn hình tốn ít pin hơn xem video trực tuyến, và không dùng dữ liệu di động sau khi tệp đã được lưu.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1772,10 +1546,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">Giới Thiệu Về YT4MP3 &amp; Tiêu Chuẩn Kỹ Thuật</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 là tiện ích chuyển đổi định dạng đa phương tiện trên trình duyệt độc lập, hỗ trợ sinh viên, giáo viên và nhà sáng tạo lưu trữ nội dung thuộc phạm vi công cộng, Creative Commons và bản sao lưu cá nhân mà không cần cài đặt phần mềm.
+                        YT4MP3 là công cụ chuyển đổi độc lập chạy trên trình duyệt, do một nhóm nhỏ vận hành. Công cụ giúp lưu bản sao ngoại tuyến của những video bạn được phép lưu: video bạn tự tải lên, bài giảng, bản ghi Creative Commons và thuộc phạm vi công cộng.
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        Tất cả luồng âm thanh và video được xử lý theo yêu cầu bằng cấu hình chuẩn H.264, AAC và LAME MP3. Bộ đệm tạm thời được xóa tự động sau khi tải xong và chúng tôi tuân thủ nghiêm ngặt quy định bản quyền DMCA.
+                        Việc chuyển đổi do một dịch vụ xử lý bên thứ ba thực hiện: tệp MP3 có thẻ tên bài và nghệ sĩ, còn tệp MP4 giữ độ phân giải mà nguồn cung cấp. Chúng tôi không lưu bản sao của tệp đã chuyển đổi và xử lý thông báo bản quyền theo chính sách DMCA.
                     </p>
                 </div>
             </div>
@@ -2710,8 +2484,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "R\u1ea5t nhanh";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');

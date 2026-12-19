@@ -389,23 +389,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#tutoriel-appareils-fr" class="hover:text-rose-600 '
                                                'transition-colors">2. Tutoriel Pas à Pas sur iPhone, Android et '
                                                'Ordinateur</a></li>\n'
-                                               '  <li><a href="#extraction-son-mp3-fr" class="hover:text-rose-600 '
-                                               'transition-colors">3. Extraction Audio MP3 à 320 kbps depuis des '
-                                               'Shorts Viraux</a></li>\n'
-                                               '  <li><a href="#tableau-comparatif-fr" class="hover:text-rose-600 '
-                                               'transition-colors">4. Tableau Comparatif : YT4MP3 face aux autres '
-                                               'convertisseurs en ligne</a></li>\n'
-                                               '  <li><a href="#fichiers-propres-sans-filigrane-fr" '
-                                               'class="hover:text-rose-600 transition-colors">5. Fichiers Propres sans '
-                                               'Logo ni Superposition Ajoutée</a></li>\n'
-                                               '  <li><a href="#usage-createurs-fr" class="hover:text-rose-600 '
-                                               'transition-colors">6. Pour les Créateurs : Archiver et Réutiliser Vos '
-                                               'Propres Clips</a></li>\n'
-                                               '  <li><a href="#astuce-url-pwa-fr" class="hover:text-rose-600 '
-                                               'transition-colors">7. L\'Astuce d\'URL Navigateur et l\'Application '
-                                               'Web PWA</a></li>\n'
                                                '  <li><a href="#synchronisation-dash-fr" class="hover:text-rose-600 '
-                                               'transition-colors">8. Résolution des Problèmes de Décalage Audio et '
+                                               'transition-colors">3. Résolution des Problèmes de Décalage Audio et '
                                                'Flux DASH</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -534,7 +519,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'dédiée apparaîtra, ouvrant notre outil en plein écran sans ralentir '
                                                'votre téléphone ni collecter de données personnelles.</p>\n'
                                                '\n'
-                                               '<h2 id="synchronisation-dash-fr">8. Résolution des Problèmes de '
+                                               '<h2 id="synchronisation-dash-fr">3. Résolution des Problèmes de '
                                                'Décalage Audio et Flux DASH</h2>\n'
                                                "<p>Il arrive souvent qu'en téléchargeant une vidéo sur un outil mal "
                                                'conçu, les mouvements des lèvres ne correspondent plus aux paroles '
@@ -573,11 +558,6 @@ PAGES = {'home': {'active_tab': 'all',
                                              'exemple 1080p Full HD 1080x1920 ou 720p HD lorsque la source les '
                                              'propose).',
                                         'q': 'Quelle est la résolution vidéo des Shorts téléchargés ?'},
-                                       {'a': 'YouTube utilise une structure de lien spécifique pour les formats courts '
-                                             '(youtube.com/shorts/id) différente des vidéos classiques. Les anciens '
-                                             "outils ne savent pas l'analyser, alors que YT4MP3 la prend en charge "
-                                             'nativement.',
-                                        'q': 'Pourquoi certains convertisseurs échouent avec les liens Shorts ?'},
                                        {'a': 'Non. YT4MP3 est gratuit pour un usage personnel quotidien, éducatif et '
                                              'une consultation hors ligne.',
                                         'q': 'Y a-t-il une limite quotidienne sur le nombre de Shorts téléchargeables '

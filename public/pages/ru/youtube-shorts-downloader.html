@@ -1042,7 +1042,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Очень быстро</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1266,232 +1266,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Сравнение</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 против других конвертеров</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Сравните скорость, выбор форматов и совместимость YT4MP3 с обычными онлайн-конвертерами.</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">Функция и возможности</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (Рекомендуется)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">Другие конвертеры</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Регистрация и аккаунты</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Бесплатно, без регистрации и банковских карт</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Принудительная регистрация, платные тарифы и спам</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Скорость обработки</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Быстрая облачная обработка и прямое скачивание</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Долгие очереди ожидания, искусственные задержки и таймеры</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Качество звука и видео</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>MP3 до 320 кбит/с и MP4 1080p/4K с синхронизированным звуком</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Ограничение сжатыми 128 кбит/с или размытым 360p</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Всплывающая реклама и баннеры</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Чисто и безопасно: Без pop-under и фальшивых кнопок скачивания</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Навязчивые баннеры, всплывающие окна и долгое ожидание</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Поддержка смартфонов и ПК</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Удобно работает в iPhone Safari, Android Chrome, на Mac и Windows</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Сбоит в Safari на iOS или требует сомнительные сторонние программы</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">YouTube Shorts и длинные видео</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Поддержка Shorts, лекций и длинных подкастов</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Строгий лимит 10–20 минут; ошибки при вставке ссылок Shorts</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Регистрация и аккаунты</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Бесплатно, без регистрации и банковских карт</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Принудительная регистрация, платные тарифы и спам</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Скорость обработки</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Очень быстро</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Быстрая облачная обработка и прямое скачивание</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Долгие очереди ожидания, искусственные задержки и таймеры</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Качество звука и видео</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> MP3 до 320 кбит/с и MP4 1080p/4K с синхронизированным звуком</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Ограничение сжатыми 128 кбит/с или размытым 360p</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Всплывающая реклама и баннеры</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Без всплывающих окон</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Чисто и безопасно: Без pop-under и фальшивых кнопок скачивания</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Навязчивые баннеры, всплывающие окна и долгое ожидание</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Поддержка смартфонов и ПК</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS и Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Удобно работает в iPhone Safari, Android Chrome, на Mac и Windows</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Сбоит в Safari на iOS или требует сомнительные сторонние программы</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">YouTube Shorts и длинные видео</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Подходит для Shorts</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Поддержка Shorts, лекций и длинных подкастов</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Строгий лимит 10–20 минут; ошибки при вставке ссылок Shorts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1515,7 +1289,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Экономия батареи и трафика</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Аудиофайлы расходуют заметно меньше заряда батареи и не требуют интернет-трафика при офлайн-прослушивании.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">Прослушивание аудиофайла с выключенным экраном расходует меньше заряда, чем потоковое видео, и не тратит мобильный трафик после сохранения файла.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1546,11 +1320,10 @@
   <li><a href="#vertikalnoe-video-tehnologiya-ru" class="hover:text-rose-600 transition-colors">1. Технология Вертикального Видео 9:16 и Четкость Full HD</a></li>
   <li><a href="#instrukciya-ustroystva-ru" class="hover:text-rose-600 transition-colors">2. Пошаговая Инструкция для iPhone, Android и Компьютера</a></li>
   <li><a href="#izvlechenie-audiodorozhki-ru" class="hover:text-rose-600 transition-colors">3. Извлечение Звука MP3 320 кбит/с из Популярных Шортс</a></li>
-  <li><a href="#sravnenie-servisov-ru" class="hover:text-rose-600 transition-colors">4. Сравнение возможностей YT4MP3 и типовых онлайн-загрузчиков</a></li>
-  <li><a href="#chistye-video-bez-znakov-ru" class="hover:text-rose-600 transition-colors">5. Чистый исходный файл без добавленных логотипов и наложений</a></li>
-  <li><a href="#dlya-avtorov-kontenta-ru" class="hover:text-rose-600 transition-colors">6. Для авторов: резервное копирование собственных роликов</a></li>
-  <li><a href="#url-tryuk-i-pwa-ru" class="hover:text-rose-600 transition-colors">7. Быстрый переход в адресной строке и PWA приложение</a></li>
-  <li><a href="#dash-potoki-sinhronizaciya-ru" class="hover:text-rose-600 transition-colors">8. Решение Проблем Рассинхрона Звука и DASH Потоков</a></li>
+  <li><a href="#chistye-video-bez-znakov-ru" class="hover:text-rose-600 transition-colors">4. Чистый исходный файл без добавленных логотипов и наложений</a></li>
+  <li><a href="#dlya-avtorov-kontenta-ru" class="hover:text-rose-600 transition-colors">5. Для авторов: резервное копирование собственных роликов</a></li>
+  <li><a href="#url-tryuk-i-pwa-ru" class="hover:text-rose-600 transition-colors">6. Быстрый переход в адресной строке и PWA приложение</a></li>
+  <li><a href="#dash-potoki-sinhronizaciya-ru" class="hover:text-rose-600 transition-colors">7. Решение Проблем Рассинхрона Звука и DASH Потоков</a></li>
 </ul>
 </div>
 
@@ -1649,77 +1422,7 @@
   <li><strong>Аудио для тренировок:</strong> Создание подборок подкастов и мотивирующих выступлений для пробежек без лишнего расхода памяти телефона.</li>
 </ul>
 
-<h2 id="sravnenie-servisov-ru">4. Сравнение возможностей YT4MP3 и типовых онлайн-загрузчиков</h2>
-<p>Чтобы наглядно оценить преимущества нашего загрузчика, полезно взглянуть на то, как работают другие известные порталы, многие из которых со временем стали перегруженными и неудобными:</p>
-
-<div style="overflow-x: auto; margin: 24px 0;">
-<table>
-<thead>
-<tr>
-<th>Возможность / Функция</th>
-<th>YT4MP3 (Рекомендуется)</th>
-<th>Обычные веб-сервисы</th>
-<th>Сайты с редиректами</th>
-<th>Сервисы с регистрацией</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Разрешение 1080p 60fps</strong></td>
-<td>До 1080p 60fps (при наличии в источнике)</td>
-<td>Часто ограничено 720p</td>
-<td>Часто сжимает до 360p/720p</td>
-<td>Да, но требует регистрации</td>
-</tr>
-<tr>
-<td><strong>Чистый Исходный Файл</strong></td>
-<td>Без добавленных нами логотипов</td>
-<td>Чистое видео</td>
-<td>Чистое видео</td>
-<td>Чистое видео</td>
-</tr>
-<tr>
-<td><strong>Аудио MP3 320 кбит/с</strong></td>
-<td>Скачивание в 1 клик</td>
-<td>Нет отдельного аудио</td>
-<td>Очень медленная конвертация</td>
-<td>Нет извлечения MP3</td>
-</tr>
-<tr>
-<td><strong>Всплывающие Окна и Спам</strong></td>
-<td>Ноль поп-апов, чистый сайт</td>
-<td>Много баннеров</td>
-<td>Агрессивные спам-переходы</td>
-<td>Чисто, но предлагает платные опции</td>
-</tr>
-<tr>
-<td><strong>Регистрация Аккаунта</strong></td>
-<td>Не требуется, бесплатно</td>
-<td>Не требуется</td>
-<td>Предлагает сомнительные расширения</td>
-<td>Обязывает указывать почту</td>
-</tr>
-<tr>
-<td><strong>Легкое PWA Приложение</strong></td>
-<td>Да, иконка на главный экран</td>
-<td>Нет веб-приложения</td>
-<td>Часто предлагают сторонние App</td>
-<td>Нет поддержки PWA</td>
-</tr>
-<tr>
-<td><strong>Скорость Серверов</strong></td>
-<td>Быстрая обработка в облаке</td>
-<td>Бывают ошибки связи (504)</td>
-<td>Нередко урезает скорость</td>
-<td>Ограничивает бесплатные попытки</td>
-</tr>
-</tbody>
-</table>
-</div>
-
-<p>Многие сторонние загрузчики вынуждают закрывать ложные предупреждения, блокировать запросы на уведомления или требуют обязательную регистрацию. Сервис YT4MP3 работает без лишних препятствий: вставьте адрес, выберите формат и сохраните файл.</p>
-
-<h2 id="chistye-video-bez-znakov-ru">5. Чистый исходный файл без добавленных логотипов и наложений</h2>
+<h2 id="chistye-video-bez-znakov-ru">4. Чистый исходный файл без добавленных логотипов и наложений</h2>
 <p>Пользователи часто интересуются, сохраняется ли видео в исходном виде без посторонних графических элементов. Некоторые сторонние конвертеры при обработке добавляют собственные баннеры, адрес сайта или рекламные подписи поверх изображения.</p>
 
 <p>В YT4MP3 мы сохраняем аккуратность и прозрачность обработки файлов:</p>
@@ -1729,7 +1432,7 @@
   <li>Файл MP4 сохраняет оригинальные пропорции 9:16 без добавления лишних рамок.</li>
 </ul>
 
-<h2 id="dlya-avtorov-kontenta-ru">6. Для авторов: резервное копирование собственных роликов</h2>
+<h2 id="dlya-avtorov-kontenta-ru">5. Для авторов: резервное копирование собственных роликов</h2>
 <p>Если вы создаете видеоролики и образовательные материалы, полезно хранить резервные копии собственных опубликованных роликов локально на случай утраты исходных проектов.</p>
 
 <p>Многие авторы используют наш сервис для личного архивирования своих роликов. Если вы случайно удалили исходный файл из монтажной программы на смартфоне, вы сможете сохранить копию со своего канала в исходном разрешении (до 1080p при наличии в источнике).</p>
@@ -1741,13 +1444,13 @@
   <li><strong>Оптимизация Контейнера:</strong> Файлы MP4 снабжены заголовками moov atom, что обеспечивает их быстрый импорт в Adobe Premiere Pro, DaVinci Resolve и CapCut.</li>
 </ul>
 
-<h2 id="url-tryuk-i-pwa-ru">7. Быстрый переход в адресной строке и PWA приложение</h2>
+<h2 id="url-tryuk-i-pwa-ru">6. Быстрый переход в адресной строке и PWA приложение</h2>
 <p>Копирование и вставка ссылок может утомлять, если требуется сохранить подряд десяток роликов. Сервис YT4MP3 предлагает два удобных способа сэкономить время:</p>
 
 <h3>Установка Веб-Приложения (PWA) на Экран Телефона</h3>
 <p>Вы можете закрепить YT4MP3 прямо на главном экране смартфона. Нажмите кнопку <strong>Установить Приложение</strong> в шапке сайта или выберите &ldquo;На экран Домой&rdquo; в меню браузера. Появится удобный ярлык, открывающий конвертер во весь экран без лишних панелей браузера и без расхода драгоценной памяти.</p>
 
-<h2 id="dash-potoki-sinhronizaciya-ru">8. Решение Проблем Рассинхрона Звука и DASH Потоков</h2>
+<h2 id="dash-potoki-sinhronizaciya-ru">7. Решение Проблем Рассинхрона Звука и DASH Потоков</h2>
 <p>Многим знакома ситуация, когда скачанное на случайном сайте видео отстает по звуку от движений губ персонажей. Этот дефект объясняется особенностями передачи видео на YouTube.</p>
 
 <p>В высоком разрешении YouTube передает изображение и звук отдельными независимыми потоками по протоколу DASH. Некачественные конвертеры склеивают их неаккуратно. Малейший сдвиг пакетов данных приводит к заметной рассинхронизации.</p>
@@ -1813,16 +1516,6 @@
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
                         Сервис сохраняет исходное разрешение, которое предлагает источник: для многих роликов Shorts это 1080p Full HD (1080x1920) при 30 или 60 кадрах в секунду, а также 720p HD.
-                    </div>
-                </div>
-                
-                <div class="human-card overflow-hidden">
-                    <button class="faq-question w-full p-4 sm:p-5 text-left font-bold text-slate-900 text-sm flex items-center justify-between gap-4">
-                        <span>Почему другие сайты не открывают ссылки Shorts?</span>
-                        <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
-                    </button>
-                    <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        YouTube использует для коротких видео отдельный формат адреса (youtube.com/shorts/id) вместо стандартных ссылок watch. Устаревшие сервисы не умеют их читать, но YT4MP3 обрабатывает их автоматически.
                     </div>
                 </div>
                 
@@ -1996,10 +1689,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">О сервисе YT4MP3 и наших технических стандартах</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 — это независимый браузерный инструмент конвертации мультимедиа, созданный для преподавателей, студентов и авторов контента для резервного копирования материалов общественного достояния и Creative Commons без установки программ.
+                        YT4MP3 — независимый конвертер, работающий в браузере, который поддерживает небольшая команда. Он нужен, чтобы сохранить офлайн-копию видео, которые вам разрешено сохранять: ваших собственных загрузок, лекций, записей Creative Commons и общественного достояния.
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        Все аудио- и видеопотоки обрабатываются по запросу с использованием стандартных профилей H.264, AAC и LAME MP3. Временные буферы автоматически очищаются после завершения передачи, и мы строго соблюдаем нормы авторского права (DMCA).
+                        Конвертацию выполняет сторонний сервис обработки: файлы MP3 содержат теги с названием и исполнителем, а MP4 сохраняют разрешение, доступное в источнике. Мы не храним копии конвертированных файлов и рассматриваем уведомления об авторских правах согласно нашей политике DMCA.
                     </p>
                 </div>
             </div>
@@ -2934,8 +2627,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "\u041e\u0447\u0435\u043d\u044c \u0431\u044b\u0441\u0442\u0440\u043e";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');
@@ -3648,15 +3341,6 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "\u0421\u0435\u0440\u0432\u0438\u0441 \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u0435\u0442 \u0438\u0441\u0445\u043e\u0434\u043d\u043e\u0435 \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u043f\u0440\u0435\u0434\u043b\u0430\u0433\u0430\u0435\u0442 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a: \u0434\u043b\u044f \u043c\u043d\u043e\u0433\u0438\u0445 \u0440\u043e\u043b\u0438\u043a\u043e\u0432 Shorts \u044d\u0442\u043e 1080p Full HD (1080x1920) \u043f\u0440\u0438 30 \u0438\u043b\u0438 60 \u043a\u0430\u0434\u0440\u0430\u0445 \u0432 \u0441\u0435\u043a\u0443\u043d\u0434\u0443, \u0430 \u0442\u0430\u043a\u0436\u0435 720p HD."
-              }
-            },
-            
-            {
-              "@type": "Question",
-              "name": "\u041f\u043e\u0447\u0435\u043c\u0443 \u0434\u0440\u0443\u0433\u0438\u0435 \u0441\u0430\u0439\u0442\u044b \u043d\u0435 \u043e\u0442\u043a\u0440\u044b\u0432\u0430\u044e\u0442 \u0441\u0441\u044b\u043b\u043a\u0438 Shorts?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "YouTube \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u0435\u0442 \u0434\u043b\u044f \u043a\u043e\u0440\u043e\u0442\u043a\u0438\u0445 \u0432\u0438\u0434\u0435\u043e \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u044b\u0439 \u0444\u043e\u0440\u043c\u0430\u0442 \u0430\u0434\u0440\u0435\u0441\u0430 (youtube.com/shorts/id) \u0432\u043c\u0435\u0441\u0442\u043e \u0441\u0442\u0430\u043d\u0434\u0430\u0440\u0442\u043d\u044b\u0445 \u0441\u0441\u044b\u043b\u043e\u043a watch. \u0423\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0438\u0435 \u0441\u0435\u0440\u0432\u0438\u0441\u044b \u043d\u0435 \u0443\u043c\u0435\u044e\u0442 \u0438\u0445 \u0447\u0438\u0442\u0430\u0442\u044c, \u043d\u043e YT4MP3 \u043e\u0431\u0440\u0430\u0431\u0430\u0442\u044b\u0432\u0430\u0435\u0442 \u0438\u0445 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438."
               }
             },
             

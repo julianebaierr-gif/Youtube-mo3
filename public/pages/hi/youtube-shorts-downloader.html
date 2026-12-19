@@ -1042,7 +1042,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ बहुत तेज़</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1266,232 +1266,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">तुलना</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 बनाम अन्य कन्वर्टर्स</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">सामान्य ऑनलाइन कनवर्टर की तुलना में YT4MP3 की गति, फ़ॉर्मेट विकल्प और ब्राउज़र सपोर्ट देखें।</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">सुविधा और क्षमता</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (सुझाया गया)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">अन्य कन्वर्टर्स</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">साइन-अप और अकाउंट</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>मुफ़्त उपयोग, कोई साइन-अप या क्रेडिट कार्ड की जरूरत नहीं</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>जबरन रजिस्ट्रेशन, भुगतान या स्पैम ईमेल</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">स्पीड और डाउनलोड सीमा</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>तेज़ रियल-टाइम क्लाउड प्रोसेसिंग और सीधा डाउनलोड</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>लंबी वेटिंग कतारें, सीमित स्पीड और उल्टी गिनती वाले टाइमर</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">ऑडियो और वीडियो क्वालिटी</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>320 kbps तक MP3 और सिंक किए गए ऑडियो के साथ 1080p/4K MP4</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>कमजोर 128 kbps ऑडियो या धुंधले 360p वीडियो तक सीमित</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">परेशान करने वाले विज्ञापन और पॉप-अप</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>सुरक्षित और साफ: कोई पॉप-अप नहीं, कोई नकली डाउनलोड बटन नहीं</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>अनचाहे पॉप-अप्स, धीमी गति और विज्ञापन रीडायरेक्ट्स</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">मोबाइल और डिवाइस सपोर्ट</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>iPhone Safari, Android Chrome, Mac और Windows पर तुरंत काम करता है</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>अक्सर iOS Safari पर फेल होता है या संदिग्ध App ऐप मांगने लगता है</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">YouTube Shorts और लंबे वीडियो</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Shorts, DJ मिक्स और 2 घंटे से अधिक के पॉडकास्ट का पूरा सपोर्ट</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>सख्त 10-20 मिनट की सीमा; Shorts लिंक नहीं चलते</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">साइन-अप और अकाउंट</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> मुफ़्त उपयोग, कोई साइन-अप या क्रेडिट कार्ड की जरूरत नहीं</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>अन्य कन्वर्टर्स:</strong> जबरन रजिस्ट्रेशन, भुगतान या स्पैम ईमेल</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">स्पीड और डाउनलोड सीमा</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">बहुत तेज़</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> तेज़ रियल-टाइम क्लाउड प्रोसेसिंग और सीधा डाउनलोड</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>अन्य कन्वर्टर्स:</strong> लंबी वेटिंग कतारें, सीमित स्पीड और उल्टी गिनती वाले टाइमर</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">ऑडियो और वीडियो क्वालिटी</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> 320 kbps तक MP3 और सिंक किए गए ऑडियो के साथ 1080p/4K MP4</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>अन्य कन्वर्टर्स:</strong> कमजोर 128 kbps ऑडियो या धुंधले 360p वीडियो तक सीमित</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">परेशान करने वाले विज्ञापन और पॉप-अप</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">कोई पॉप-अप नहीं</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> सुरक्षित और साफ: कोई पॉप-अप नहीं, कोई नकली डाउनलोड बटन नहीं</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>अन्य कन्वर्टर्स:</strong> अनचाहे पॉप-अप्स, धीमी गति और विज्ञापन रीडायरेक्ट्स</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">मोबाइल और डिवाइस सपोर्ट</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS और Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> iPhone Safari, Android Chrome, Mac और Windows पर तुरंत काम करता है</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>अन्य कन्वर्टर्स:</strong> अक्सर iOS Safari पर फेल होता है या संदिग्ध App ऐप मांगने लगता है</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">YouTube Shorts और लंबे वीडियो</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts के लिए तैयार</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Shorts, DJ मिक्स और 2 घंटे से अधिक के पॉडकास्ट का पूरा सपोर्ट</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>अन्य कन्वर्टर्स:</strong> सख्त 10-20 मिनट की सीमा; Shorts लिंक नहीं चलते</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1515,7 +1289,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">बैटरी और मोबाइल डेटा की बचत</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">स्क्रीन बंद रखकर ऑडियो सुनने से वीडियो स्ट्रीमिंग की तुलना में 90% तक बैटरी और डेटा बचता है।</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">स्क्रीन बंद करके ऑडियो फ़ाइल सुनने में वीडियो स्ट्रीमिंग से कम बैटरी लगती है, और फ़ाइल सेव होने के बाद मोबाइल डेटा नहीं लगता।</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1545,12 +1319,7 @@
 <ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">
   <li><a href="#vertical-video-structure-hi" class="hover:text-rose-600 transition-colors">1. वर्टिकल 9:16 वीडियो संरचना और फुल एचडी एन्कोडिंग</a></li>
   <li><a href="#device-wise-steps-hi" class="hover:text-rose-600 transition-colors">2. आईफोन, एंड्रॉयड और कंप्यूटर के लिए आसान स्टेप्स</a></li>
-  <li><a href="#audio-extraction-hi" class="hover:text-rose-600 transition-colors">3. वायरल शॉर्ट्स से 320kbps MP3 ऑडियो निकालने की सुविधा</a></li>
-  <li><a href="#comparison-table-hi" class="hover:text-rose-600 transition-colors">4. तुलनात्मक तालिका: YT4MP3 बनाम अन्य ऑनलाइन कन्वर्टर</a></li>
-  <li><a href="#clean-original-quality-hi" class="hover:text-rose-600 transition-colors">5. साफ़ फ़ाइल, हमारी सेवा कोई लोगो या ओवरले नहीं जोड़ती ओरिजिनल वीडियो की गारंटी</a></li>
-  <li><a href="#creator-workflow-hi" class="hover:text-rose-600 transition-colors">6. क्रिएटर्स के लिए: अपने वीडियो का अन्य प्लेटफ़ॉर्म पर पुनः उपयोग</a></li>
-  <li><a href="#browser-url-shortcut-hi" class="hover:text-rose-600 transition-colors">7. ब्राउज़र यूआरएल शॉर्टकट और PWA वेब ऐप</a></li>
-  <li><a href="#dash-streams-sync-hi" class="hover:text-rose-600 transition-colors">8. ऑडियो सिंक की समस्या और DASH स्ट्रीम्स का सटीक संयोजन</a></li>
+  <li><a href="#dash-streams-sync-hi" class="hover:text-rose-600 transition-colors">3. ऑडियो सिंक की समस्या और DASH स्ट्रीम्स का सटीक संयोजन</a></li>
 </ul>
 </div>
 
@@ -1631,7 +1400,7 @@
 <h3>होम स्क्रीन पर वन-टैप PWA ऐप जोड़ें</h3>
 <p>आप YT4MP3 को अपने स्मार्टफोन की होम स्क्रीन पर एक असली ऐप की तरह इंस्टॉल कर सकते हैं। साइट के ऊपर <strong>Install App</strong> पर टैप करें या ब्राउज़र मेनू से &ldquo;Add to Home screen&rdquo; चुनें। यह आपके फोन की मेमोरी खर्च किए बिना फुल स्क्रीन में तेजी से काम करने वाला शॉर्टकट तैयार कर देता है।</p>
 
-<h2 id="dash-streams-sync-hi">8. ऑडियो सिंक की समस्या और DASH स्ट्रीम्स का सटीक संयोजन</h2>
+<h2 id="dash-streams-sync-hi">3. ऑडियो सिंक की समस्या और DASH स्ट्रीम्स का सटीक संयोजन</h2>
 <p>क्या आपने कभी किसी साइट से वीडियो डाउनलोड किया है और पाया कि बोलने वाले के होंठ पहले हिल रहे हैं और आवाज बाद में आ रही है? यह समस्या यूट्यूब के वीडियो डिलीवरी सिस्टम के कारण होती है।</p>
 
 <p>यूट्यूब हाई रेजोल्यूशन वीडियो में पिक्चर और साउंड को DASH तकनीक से अलग-अलग ट्रैक में भेजता है। घटिया टूल्स इन दोनों को बिना मैच किए जल्दबाजी में जोड़ देते हैं, जिससे आवाज और तस्वीर में सेकंडों का फर्क आ जाता है।</p>
@@ -1697,16 +1466,6 @@
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
                         हम क्रिएटर द्वारा अपलोड किए गए रेजोल्यूशन का समर्थन करते हैं; जब मूल स्रोत इसे प्रदान करता है, तो ज्यादातर शॉर्ट्स के लिए 1080p Full HD (1080x1920) 60fps या 30fps और साथ ही 720p HD उपलब्ध होता है।
-                    </div>
-                </div>
-                
-                <div class="human-card overflow-hidden">
-                    <button class="faq-question w-full p-4 sm:p-5 text-left font-bold text-slate-900 text-sm flex items-center justify-between gap-4">
-                        <span>अन्य वेबसाइटें यूट्यूब शॉर्ट्स लिंक पर एरर क्यों देती हैं?</span>
-                        <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
-                    </button>
-                    <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        यूट्यूब शॉर्ट्स के लिए सामान्य वीडियो से अलग लिंक फॉर्मेट (youtube.com/shorts/id) का उपयोग करता है। पुराने टूल्स इसे पहचान नहीं पाते, जबकि YT4MP3 दोनों तरह के लिंक को आसानी से प्रोसेस करता है।
                     </div>
                 </div>
                 
@@ -1880,10 +1639,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">YT4MP3 के बारे में और हमारे तकनीकी मानक</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 एक स्वतंत्र ब्राउज़र-आधारित मीडिया फ़ॉर्मेट कनवर्टर है जिसे शिक्षकों, छात्रों और क्रिएटर्स के लिए पब्लिक डोमेन रिकॉर्डिंग, क्रिएटिव कॉमन्स सामग्री और व्यक्तिगत वीडियो बैकअप को बिना किसी सॉफ़्टवेयर इंस्टॉल किए सुरक्षित रखने के लिए विकसित किया गया है।
+                        YT4MP3 एक स्वतंत्र, ब्राउज़र में चलने वाला कन्वर्टर है, जिसे एक छोटी टीम चलाती है। यह उन वीडियो की ऑफ़लाइन कॉपी रखने के लिए बना है जिन्हें सेव करने की आपको अनुमति है: आपके अपने अपलोड, लेक्चर, क्रिएटिव कॉमन्स और पब्लिक डोमेन रिकॉर्डिंग।
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        सभी ऑडियो और वीडियो स्ट्रीम मानक H.264, AAC और LAME MP3 प्रोफ़ाइल का उपयोग करके ऑन-डिमांड प्रोसेस किए जाते हैं। डाउनलोड पूरा होने के बाद अस्थायी बफ़र अपने आप साफ़ हो जाते हैं और हम DMCA कॉपीराइट नियमों का सख्ती से पालन करते हैं।
+                        कन्वर्ज़न एक बाहरी प्रोसेसिंग सेवा तैयार करती है: MP3 फ़ाइलों में शीर्षक और कलाकार के टैग होते हैं, और MP4 फ़ाइलें स्रोत में उपलब्ध रेज़ोल्यूशन रखती हैं। हम कन्वर्ट की गई फ़ाइलों की कॉपी नहीं रखते और कॉपीराइट नोटिस का जवाब अपनी DMCA नीति के अनुसार देते हैं।
                     </p>
                 </div>
             </div>
@@ -2818,8 +2577,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "\u092c\u0939\u0941\u0924 \u0924\u0947\u091c\u093c";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');
@@ -3532,15 +3291,6 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "\u0939\u092e \u0915\u094d\u0930\u093f\u090f\u091f\u0930 \u0926\u094d\u0935\u093e\u0930\u093e \u0905\u092a\u0932\u094b\u0921 \u0915\u093f\u090f \u0917\u090f \u0930\u0947\u091c\u094b\u0932\u094d\u092f\u0942\u0936\u0928 \u0915\u093e \u0938\u092e\u0930\u094d\u0925\u0928 \u0915\u0930\u0924\u0947 \u0939\u0948\u0902; \u091c\u092c \u092e\u0942\u0932 \u0938\u094d\u0930\u094b\u0924 \u0907\u0938\u0947 \u092a\u094d\u0930\u0926\u093e\u0928 \u0915\u0930\u0924\u093e \u0939\u0948, \u0924\u094b \u091c\u094d\u092f\u093e\u0926\u093e\u0924\u0930 \u0936\u0949\u0930\u094d\u091f\u094d\u0938 \u0915\u0947 \u0932\u093f\u090f 1080p Full HD (1080x1920) 60fps \u092f\u093e 30fps \u0914\u0930 \u0938\u093e\u0925 \u0939\u0940 720p HD \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u094b\u0924\u093e \u0939\u0948\u0964"
-              }
-            },
-            
-            {
-              "@type": "Question",
-              "name": "\u0905\u0928\u094d\u092f \u0935\u0947\u092c\u0938\u093e\u0907\u091f\u0947\u0902 \u092f\u0942\u091f\u094d\u092f\u0942\u092c \u0936\u0949\u0930\u094d\u091f\u094d\u0938 \u0932\u093f\u0902\u0915 \u092a\u0930 \u090f\u0930\u0930 \u0915\u094d\u092f\u094b\u0902 \u0926\u0947\u0924\u0940 \u0939\u0948\u0902?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "\u092f\u0942\u091f\u094d\u092f\u0942\u092c \u0936\u0949\u0930\u094d\u091f\u094d\u0938 \u0915\u0947 \u0932\u093f\u090f \u0938\u093e\u092e\u093e\u0928\u094d\u092f \u0935\u0940\u0921\u093f\u092f\u094b \u0938\u0947 \u0905\u0932\u0917 \u0932\u093f\u0902\u0915 \u092b\u0949\u0930\u094d\u092e\u0947\u091f (youtube.com/shorts/id) \u0915\u093e \u0909\u092a\u092f\u094b\u0917 \u0915\u0930\u0924\u093e \u0939\u0948\u0964 \u092a\u0941\u0930\u093e\u0928\u0947 \u091f\u0942\u0932\u094d\u0938 \u0907\u0938\u0947 \u092a\u0939\u091a\u093e\u0928 \u0928\u0939\u0940\u0902 \u092a\u093e\u0924\u0947, \u091c\u092c\u0915\u093f YT4MP3 \u0926\u094b\u0928\u094b\u0902 \u0924\u0930\u0939 \u0915\u0947 \u0932\u093f\u0902\u0915 \u0915\u094b \u0906\u0938\u093e\u0928\u0940 \u0938\u0947 \u092a\u094d\u0930\u094b\u0938\u0947\u0938 \u0915\u0930\u0924\u093e \u0939\u0948\u0964"
               }
             },
             

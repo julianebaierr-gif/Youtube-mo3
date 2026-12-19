@@ -296,18 +296,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '9:16縦型動画の設計構造とフルHD高画質エンコード</a></li>\n'
                                                '  <li><a href="#kizubetsu-hozon-tejun-ja" class="hover:text-rose-600 '
                                                'transition-colors">2. iPhone・Android・PC別 簡単保存ステップ</a></li>\n'
-                                               '  <li><a href="#ongaku-mp3-chuushutsu-ja" class="hover:text-rose-600 '
-                                               'transition-colors">3. バズ音源・流行りのBGMを320kbps MP3で抽出</a></li>\n'
-                                               '  <li><a href="#hikaku-hyou-service-ja" class="hover:text-rose-600 '
-                                               'transition-colors">4. 徹底比較：YT4MP3と一般的なオンライン変換ツールの比較</a></li>\n'
-                                               '  <li><a href="#sukashinashi-gensun-ja" class="hover:text-rose-600 '
-                                               'transition-colors">5. 当サービスによるロゴやオーバーレイ追加のないクリーンな出力</a></li>\n'
-                                               '  <li><a href="#creator-repurpose-ja" class="hover:text-rose-600 '
-                                               'transition-colors">6. クリエイター向け：自作ショート動画のバックアップと再編集</a></li>\n'
-                                               '  <li><a href="#url-shortcut-pwa-ja" class="hover:text-rose-600 '
-                                               'transition-colors">7. アドレスバーのURLショートカットとPWAホーム画面アプリ</a></li>\n'
                                                '  <li><a href="#dash-otozure-kaishou-ja" class="hover:text-rose-600 '
-                                               'transition-colors">8. 音ズレを防ぐDASH個別ストリームの高精度同期技術</a></li>\n'
+                                               'transition-colors">3. 音ズレを防ぐDASH個別ストリームの高精度同期技術</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
                                                '\n'
@@ -394,7 +384,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                '<h3>1タップで起動するPWAホーム画面アプリ</h3>\n'
                                                '<p>YT4MP3はスマートフォンのホーム画面にネイティブアプリのように常駐させることができます。ページ上部の<strong>「アプリをインストール」</strong>ボタンを押すか、ブラウザメニューから「ホーム画面に追加」を選択するだけです。本体ストレージを消費することなく、フルスクリーンでサクサク動く専用アプリとしていつでも呼び出せます。</p>\n'
                                                '\n'
-                                               '<h2 id="dash-otozure-kaishou-ja">8. 音ズレを防ぐDASH個別ストリームの高精度同期技術</h2>\n'
+                                               '<h2 id="dash-otozure-kaishou-ja">3. 音ズレを防ぐDASH個別ストリームの高精度同期技術</h2>\n'
                                                '<p>過去に別のダウンロードサイトを使って、「動画内の人物の口の動きと声が数秒ずれている」という不快な経験をしたことはないでしょうか。これはYouTubeの最新配信システムに起因する問題です。</p>\n'
                                                '\n'
                                                '<p>YouTubeの高精細ストリーミングでは、映像データと音声データがDASH技術によって別々のパケットとして送信されています。技術力の低いツールはこれらを大雑把に結合するため、パケットの欠落や微細なタイムコードのズレによって致命的な音ズレが発生します。</p>\n'
@@ -413,8 +403,6 @@ PAGES = {'home': {'active_tab': 'all',
                                        {'a': '元動画が提供している画質に準じます。動画側が対応している場合は1080p フルHD（1080x1920・30/60fps）や720p '
                                              'HDでの出力が可能です。',
                                         'q': '対応しているショート動画の画質解像度はどれくらいですか？'},
-                                       {'a': 'YouTubeショートは通常動画と異なる特殊なURL構造（youtube.com/shorts/id）を使用しています。古い仕様のサイトはこれを解析できませんが、YT4MP3は自動判別します。',
-                                        'q': '他の保存サイトがショート動画のURLでエラーになるのはなぜですか？'},
                                        {'a': '個人の学習やオフライン視聴など、日常的な個人利用向けに無料でご提供しています。', 'q': '日常的に使う場合の回数制限はありますか？'},
                                        {'a': '一切不要です。ブラウザ上で完結するため、Android、iPhone、Mac、Windowsのどの端末でもソフトウェアを導入することなく即座に使えます。',
                                         'q': 'アプリのインストールや会員登録は必要ですか？'},

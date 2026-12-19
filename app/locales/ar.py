@@ -190,7 +190,7 @@ PAGES = {'home': {'active_tab': 'all',
                           'class="text-rose-600 font-bold hover:underline">محول يوتيوب إلى MP3 و MP4</a> حلاً سهلاً '
                           'وآمناً للاحتفاظ بالمحتوى وتشغيله دون الحاجة لشبكة الإنترنت.</p>\n'
                           '<p>تم تصميم منصة <strong>YT4MP3</strong> لتلبي تطلعات المستخدم العربي في الحصول على خدمة '
-                          'مباشرة وسريعة ونظيفة، بعيداً عن فخاخ الإعلانات المضللة التي تعج بها المواقع الأخرى.</p>\n'
+                          'مباشرة وسريعة ونظيفة.</p>\n'
                           '\n'
                           '<h2 id="jadwal-al-sigh">جدول مقارنة صيغ MP3 و MP4</h2>\n'
                           '<div style="overflow-x: auto; margin: 24px 0;">\n'
@@ -320,22 +320,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#khotowat-al-ajhiza-ar" class="hover:text-rose-600 '
                                                'transition-colors">2. دليل التحميل خطوة بخطوة للآيفون والأندرويد '
                                                'والكمبيوتر</a></li>\n'
-                                               '  <li><a href="#istikhraj-sawt-mp3-ar" class="hover:text-rose-600 '
-                                               'transition-colors">3. استخراج الصوت النقي MP3 320kbps من مقاطع شورتس '
-                                               'الشائعة</a></li>\n'
-                                               '  <li><a href="#jadwal-al-moqarana-ar" class="hover:text-rose-600 '
-                                               'transition-colors">4. جدول مقارنة تفصيلي: YT4MP3 مقابل المحولات الأخرى '
-                                               'عبر الإنترنت</a></li>\n'
-                                               '  <li><a href="#daman-kholo-alama-ar" class="hover:text-rose-600 '
-                                               'transition-colors">5. ملف نظيف بدون شعارات أو طبقات إضافية</a></li>\n'
-                                               '  <li><a href="#dalil-sonaa-al-mohtawa-ar" class="hover:text-rose-600 '
-                                               'transition-colors">6. لصناع المحتوى: أرشفة وإعادة تحرير مقاطعك '
-                                               'الشخصية</a></li>\n'
-                                               '  <li><a href="#khoda-al-rabit-pwa-ar" class="hover:text-rose-600 '
-                                               'transition-colors">7. ميزة العنوان المختصر في المتصفح وتطبيق PWA '
-                                               'السريع</a></li>\n'
                                                '  <li><a href="#dabt-mazamana-dash-ar" class="hover:text-rose-600 '
-                                               'transition-colors">8. حل مشاكل تأخر الصوت وتوحيد مسارات DASH '
+                                               'transition-colors">3. حل مشاكل تأخر الصوت وتوحيد مسارات DASH '
                                                'السحابية</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -456,7 +442,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'المتصفح. ستحصل على أيقونة مريحة تفتح الموقع في وضع ملء الشاشة دون '
                                                'استهلاك سعة التخزين ودون تتبع بياناتك الشخصية.</p>\n'
                                                '\n'
-                                               '<h2 id="dabt-mazamana-dash-ar">8. حل مشاكل تأخر الصوت وتوحيد مسارات '
+                                               '<h2 id="dabt-mazamana-dash-ar">3. حل مشاكل تأخر الصوت وتوحيد مسارات '
                                                'DASH السحابية</h2>\n'
                                                '<p>لعلكم واجهتم سابقاً تحميل فيديو من أحد المواقع الرديئة لتكتشفوا أن '
                                                'حركة شفاه المتحدث غير متطابقة مع الصوت المسموع. يرجع هذا الخلل إلى '
@@ -491,10 +477,6 @@ PAGES = {'home': {'active_tab': 'all',
                                              '1080p Full HD (1080x1920) بمعدل 60 أو 30 إطاراً في الثانية، بالإضافة إلى '
                                              'دقة 720p HD.',
                                         'q': 'ما هي دقة الفيديو المدعومة لمقاطع Shorts؟'},
-                                       {'a': 'يستخدم يوتيوب هيكل روابط خاصاً بالفيديوهات القصيرة '
-                                             '(youtube.com/shorts/id) يختلف عن الروابط العادية. الأدوات القديمة تعجز '
-                                             'عن قراءته، بينما يتعامل YT4MP3 مع كلا النوعين بسلاسة.',
-                                        'q': 'لماذا تفشل المواقع الأخرى مع روابط يوتيوب شورتس؟'},
                                        {'a': 'خدمة YT4MP3 مجانية للاستخدام الشخصي اليومي والتعليمي والمشاهدة دون اتصال '
                                              'بالإنترنت دون الحاجة إلى اشتراكات مدفوعة.',
                                         'q': 'هل يوجد حد يومي لعدد التنزيلات المسموح بها؟'},

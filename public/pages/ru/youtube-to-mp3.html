@@ -1036,7 +1036,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Очень быстро</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1260,232 +1260,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Сравнение</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 против других конвертеров</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Сравните скорость, выбор форматов и совместимость YT4MP3 с обычными онлайн-конвертерами.</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">Функция и возможности</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (Рекомендуется)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">Другие конвертеры</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Регистрация и аккаунты</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Бесплатно, без регистрации и банковских карт</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Принудительная регистрация, платные тарифы и спам</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Скорость обработки</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Быстрая облачная обработка и прямое скачивание</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Долгие очереди ожидания, искусственные задержки и таймеры</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Качество звука и видео</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>MP3 до 320 кбит/с и MP4 1080p/4K с синхронизированным звуком</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Ограничение сжатыми 128 кбит/с или размытым 360p</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Всплывающая реклама и баннеры</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Чисто и безопасно: Без pop-under и фальшивых кнопок скачивания</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Навязчивые баннеры, всплывающие окна и долгое ожидание</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Поддержка смартфонов и ПК</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Удобно работает в iPhone Safari, Android Chrome, на Mac и Windows</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Сбоит в Safari на iOS или требует сомнительные сторонние программы</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">YouTube Shorts и длинные видео</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Поддержка Shorts, лекций и длинных подкастов</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Строгий лимит 10–20 минут; ошибки при вставке ссылок Shorts</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Регистрация и аккаунты</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Бесплатно, без регистрации и банковских карт</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Принудительная регистрация, платные тарифы и спам</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Скорость обработки</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Очень быстро</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Быстрая облачная обработка и прямое скачивание</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Долгие очереди ожидания, искусственные задержки и таймеры</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Качество звука и видео</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> MP3 до 320 кбит/с и MP4 1080p/4K с синхронизированным звуком</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Ограничение сжатыми 128 кбит/с или размытым 360p</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Всплывающая реклама и баннеры</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Без всплывающих окон</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Чисто и безопасно: Без pop-under и фальшивых кнопок скачивания</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Навязчивые баннеры, всплывающие окна и долгое ожидание</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Поддержка смартфонов и ПК</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS и Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Удобно работает в iPhone Safari, Android Chrome, на Mac и Windows</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Сбоит в Safari на iOS или требует сомнительные сторонние программы</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">YouTube Shorts и длинные видео</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Подходит для Shorts</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Поддержка Shorts, лекций и длинных подкастов</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Другие конвертеры:</strong> Строгий лимит 10–20 минут; ошибки при вставке ссылок Shorts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1509,7 +1283,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Экономия батареи и трафика</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Аудиофайлы расходуют заметно меньше заряда батареи и не требуют интернет-трафика при офлайн-прослушивании.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">Прослушивание аудиофайла с выключенным экраном расходует меньше заряда, чем потоковое видео, и не тратит мобильный трафик после сохранения файла.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1756,10 +1530,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">О сервисе YT4MP3 и наших технических стандартах</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 — это независимый браузерный инструмент конвертации мультимедиа, созданный для преподавателей, студентов и авторов контента для резервного копирования материалов общественного достояния и Creative Commons без установки программ.
+                        YT4MP3 — независимый конвертер, работающий в браузере, который поддерживает небольшая команда. Он нужен, чтобы сохранить офлайн-копию видео, которые вам разрешено сохранять: ваших собственных загрузок, лекций, записей Creative Commons и общественного достояния.
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        Все аудио- и видеопотоки обрабатываются по запросу с использованием стандартных профилей H.264, AAC и LAME MP3. Временные буферы автоматически очищаются после завершения передачи, и мы строго соблюдаем нормы авторского права (DMCA).
+                        Конвертацию выполняет сторонний сервис обработки: файлы MP3 содержат теги с названием и исполнителем, а MP4 сохраняют разрешение, доступное в источнике. Мы не храним копии конвертированных файлов и рассматриваем уведомления об авторских правах согласно нашей политике DMCA.
                     </p>
                 </div>
             </div>
@@ -2694,8 +2468,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "\u041e\u0447\u0435\u043d\u044c \u0431\u044b\u0441\u0442\u0440\u043e";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');

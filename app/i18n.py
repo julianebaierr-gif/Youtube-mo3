@@ -1269,9 +1269,11 @@ def get_ui_strings(lang: str = "en") -> Dict[str, str]:
         base.update(SHORTCUT_AND_PWA_TRANSLATIONS[lang])
     if lang in EXTRA_UI_TRANSLATIONS:
         base.update(EXTRA_UI_TRANSLATIONS[lang])
-    from app.ui_patch_i18n import UI_PATCH
+    from app.ui_patch_i18n import UI_PATCH, EN_ONLY_PATCH
     base.update(UI_PATCH["en"])
     base.update(UI_PATCH.get(lang, {}))
+    if lang == "en":
+        base.update(EN_ONLY_PATCH)
     return base
 
 def get_page_content(lang: str, page_key: str) -> Dict[str, Any]:

@@ -785,7 +785,7 @@
 
             <!-- Subtitle -->
             <p class="text-sm sm:text-base text-gray-600 max-w-xl mx-auto font-normal leading-relaxed mb-6">
-                Convert YouTube videos and Shorts into clean 320kbps MP3 audio files with automated song tags and album artwork. Free online YouTube to MP3 converter for personal use.
+                Convert YouTube videos and Shorts into clean 320kbps MP3 audio files with title and artist tags. Free online YouTube to MP3 converter for personal use.
             </p>
 
             <!-- Mode Selector Switch -->
@@ -1036,7 +1036,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Turbo Speed</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1213,7 +1213,7 @@
                     </div>
                     <h3 class="font-bold text-slate-900 text-sm mb-1">Automatic Song Tags</h3>
                     <p class="text-xs text-gray-500 leading-relaxed">
-                        Track title, artist name, and thumbnail artwork are automatically embedded into ID3v2 frames.
+                        The video title and channel name are saved as ID3 title and artist tags.
                     </p>
                 </div>
                 
@@ -1260,239 +1260,13 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Comparison</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 vs. Other Converters</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Compare YT4MP3 speed, format options, and browser compatibility against standard online converters.</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">Feature &amp; Capability</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (Recommended)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">Other Converters</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Account &amp; Sign-up</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Free, No Sign-up / No Credit Card</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Forced registration, paywalls, or spam newsletters</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Speed &amp; Download Limits</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Instant real-time conversion &amp; direct download</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Long waiting queues and countdown timers</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Audio &amp; Video Quality</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Up to 320 kbps MP3 &amp; 1080p/4K MP4 with synced audio</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Capped at compressed 128 kbps or low 360p resolution</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Annoying Ads &amp; Redirects</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Clean &amp; safe: Zero pop-unders, no fake download buttons</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Spammy redirects, intrusive popups &amp; unwanted ads</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Device &amp; Mobile Support</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Seamless on iPhone Safari, Android Chrome, Mac &amp; Windows</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Often has limited mobile browser compatibility</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Shorts &amp; Long Podcasts</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Full support for Shorts, DJ sets &amp; 2hr+ audiobooks</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Strict 10-20 min limit; cannot parse Shorts URLs</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Account &amp; Sign-up</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Free, No Sign-up / No Credit Card</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Forced registration, paywalls, or spam newsletters</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Speed &amp; Download Limits</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Turbo Speed</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Instant real-time conversion &amp; direct download</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Long waiting queues and countdown timers</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Audio &amp; Video Quality</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Up to 320 kbps MP3 &amp; 1080p/4K MP4 with synced audio</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Capped at compressed 128 kbps or low 360p resolution</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Annoying Ads &amp; Redirects</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Zero Popups</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Clean &amp; safe: Zero pop-unders, no fake download buttons</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Spammy redirects, intrusive popups &amp; unwanted ads</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Device &amp; Mobile Support</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS &amp; Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Seamless on iPhone Safari, Android Chrome, Mac &amp; Windows</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Often has limited mobile browser compatibility</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Shorts &amp; Long Podcasts</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts Ready</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Full support for Shorts, DJ sets &amp; 2hr+ audiobooks</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Strict 10-20 min limit; cannot parse Shorts URLs</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
                 <div class="text-center max-w-xl mx-auto mb-10">
                     <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">Key Advantages</span>
                     <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">Why Convert YouTube Videos to MP3?</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Free your favorite audio from online restrictions and enjoy offline freedom.</p>
+                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Why an offline audio copy is useful for lectures, podcasts and your own recordings.</p>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1509,7 +1283,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Save Battery &amp; Mobile Data</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Audio uses up to 90% less battery and zero streaming bandwidth compared to video playback.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">Listening to an audio file with the screen off uses less battery than streaming video, and no mobile data once the file is saved.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1517,15 +1291,15 @@
                             <i class="fa-solid fa-headphones"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Background Audio Playback</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Keep listening with your phone screen locked or while using other apps without paying for subscriptions.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">A saved audio file keeps playing with the screen locked or while you use other apps.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
                         <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg mb-3">
                             <i class="fa-solid fa-wand-magic-sparkles"></i>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">Shorts, Podcasts &amp; Long Mixes</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Convert clean audio from viral Shorts clips, educational lectures, and multi-hour DJ sets.</p>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">Shorts, Podcasts &amp; Long Lectures</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">Save audio from Shorts, lectures and podcasts that run for hours, as long as you are allowed to keep a copy.</p>
                     </div>
                 </div>
             </div>
@@ -1541,7 +1315,7 @@
   <li><a href="#audio-codec-dynamics" class="hover:text-rose-600 transition-colors">1. Audio Codec Dynamics: Opus 160kbps vs Transcoded MP3 320kbps</a></li>
   <li><a href="#bitrate-frequency-matrix" class="hover:text-rose-600 transition-colors">2. Bitrate Spectrum and Acoustic Frequency Comparison Matrix</a></li>
   <li><a href="#step-by-step-mp3-guide" class="hover:text-rose-600 transition-colors">3. Step-by-Step Audio Conversion Guide for PC, Mac, iPhone, and Android</a></li>
-  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 transition-colors">4. Automated ID3 Metadata, Track Tagging, and Album Artwork Embedding</a></li>
+  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 transition-colors">4. Automatic ID3 Tags: Title and Artist</a></li>
   <li><a href="#hardware-player-transfer" class="hover:text-rose-600 transition-colors">5. Transferring Converted MP3s to Hardware Audio Players and Car Stereos</a></li>
   <li><a href="#offline-audio-management" class="hover:text-rose-600 transition-colors">6. Preserving Music, Podcasts, Lectures, and Soundscapes for Offline Use</a></li>
   <li><a href="#troubleshooting-audio-issues" class="hover:text-rose-600 transition-colors">7. Comprehensive Troubleshooting Guide for Common Conversion Obstacles</a></li>
@@ -1552,7 +1326,7 @@
 <h2 id="audio-codec-dynamics">Audio Codec Dynamics: Opus 160kbps vs Transcoded MP3 320kbps</h2>
 <p>To understand the mechanics of digital audio conversion, one must examine how contemporary video streaming platforms store and distribute sound. Major web streaming services do not maintain native MP3 files on their storage arrays. Instead, modern web players rely heavily on the Opus interactive audio codec delivered inside WebM containers at 48 kHz sample rates, or Advanced Audio Coding delivered inside MP4 containers. While Opus is an exceptionally efficient lossy codec capable of remarkable speech and acoustic fidelity at 128 kbps to 160 kbps, it suffers from severe hardware incompatibility. Older car dashboard multimedia units, classic hardware MP3 players, home theater receivers, and certain mobile operating systems cannot decode Opus files natively.</p>
 
-<p>This is where precision cloud transcoding becomes indispensable. If you simply save a raw Opus stream, many of your offline devices will report an unreadable file error. Our processing engine decodes the compressed Opus packets into uncompressed pulse-code modulation data and re-encodes the acoustic wave using industrial-grade LAME algorithms into standardized MPEG-1 Audio Layer III. Selecting our high-quality 320 kbps preset allocates abundant bit budget to every acoustic frame. This ensures that no additional high-frequency clipping, quantization noise, or transient smearing occurs during the format migration. The resulting MP3 file features a rock-solid, predictable bitstream that plays flawlessly across every audio playback system built over the last thirty years.</p>
+<p>This is where precision cloud transcoding becomes indispensable. If you simply save a raw Opus stream, many of your offline devices will report an unreadable file error. The converter decodes that stream and re-encodes it as a standard MPEG-1 Audio Layer III (MP3) file. Selecting our high-quality 320 kbps preset allocates abundant bit budget to every acoustic frame. This ensures that no additional high-frequency clipping, quantization noise, or transient smearing occurs during the format migration. The resulting MP3 file features a rock-solid, predictable bitstream that plays flawlessly across every audio playback system built over the last thirty years.</p>
 
 <h2 id="bitrate-frequency-matrix">Bitrate Spectrum and Acoustic Frequency Comparison Matrix</h2>
 <p>In lossy acoustic compression, the bitrate dictates how many kilobits of data are allocated to represent each second of sound. Lower bitrates implement aggressive low-pass psychoacoustic filters that discard acoustic information above 15 kHz or 16 kHz. While human hearing technically extends from 20 Hz to 20,000 Hz, speech audio can survive with limited bandwidth, whereas orchestral compositions, progressive rock, acoustic guitar fingerpicking, and electronic music require full-spectrum reproduction. The following matrix illustrates the technical specifications across our supported audio quality presets:</p>
@@ -1623,16 +1397,16 @@
   <li><strong>Copy the Source Link:</strong> Open the streaming video, music clip, or Shorts performance you wish to archive. Copy the unique link from your browser address bar or tap the Share button in the mobile app and choose Copy Link.</li>
   <li><strong>Paste into YT4MP3:</strong> Return to our web application and paste the copied URL into the central input box located at the top of this page. Our cloud analyzer automatically inspects the video ID, confirms availability, and queries available audio streams.</li>
   <li><strong>Select Audio Format and Bitrate:</strong> Under the Audio tab, choose your preferred bitrate preset (320kbps Studio, 256kbps High, or 128kbps Standard). If you decide you also want the visual stream, switch over to our <a href="https://www.yt4mp3.com/youtube-to-mp4">youtube to mp4 converter</a> tab to choose 1080p or 720p video.</li>
-  <li><strong>Initiate Conversion:</strong> Click the Convert button. Our cloud cluster retrieves the stream, runs high-speed FFmpeg transcoding, and packages your finished MP3 in approximately three to five seconds.</li>
+  <li><strong>Initiate Conversion:</strong> Click the Convert button. The server fetches the audio stream and prepares your MP3. Short tracks are usually ready in seconds; long recordings take longer.</li>
   <li><strong>Download to Device Storage:</strong> Tap the green Download Now button. Your browser immediately saves the standalone MP3 file into your local Downloads directory, ready for immediate offline playback.</li>
 </ol>
 
 <p>On Apple iPhone and iPad devices running iOS 13 and newer, Safari features an integrated native download manager. When you click download, a small arrow icon appears in the top navigation bar. Tapping the completed download lets you play the audio immediately inside the native iOS media player, transfer the file to iCloud Drive, or open it directly in audio editing apps like GarageBand.</p>
 
-<h2 id="automated-id3-metadata">Automated ID3 Metadata, Track Tagging, and Album Artwork Embedding</h2>
-<p>A frequent problem encountered with low-tier conversion sites is disorganized, unnamed audio files. Downloading twenty tracks titled "videoplayback.mp3" creates endless frustration when organizing your digital music library. Our advanced conversion engine automatically parses official stream metadata during transcoding. It generates standardized ID3v2.4 metadata tags, embedding the clean artist name, original track title, release duration, and high-resolution thumbnail cover art directly into the MP3 file container.</p>
+<h2 id="automated-id3-metadata">Automatic ID3 Tags: Title and Artist</h2>
+<p>A common annoyance with converted audio is a folder full of files called "videoplayback.mp3". Each MP3 from YT4MP3 is named after the video and carries ID3 tags with the video title and the channel name as the artist, so music apps can list it properly.</p>
 
-<p>When you import your downloaded tracks into popular media software such as Apple Music, Windows Media Player, VLC Media Player, or Winamp, the track displays proper album artwork and organized track credentials. For users managing extensive historical archives, tools like MusicBrainz Picard or Mp3tag can effortlessly read the embedded tags and automate folder sorting based on genre and artist directories.</p>
+<p>The MP3 does not include cover art. If you want artwork, use the <strong>Save Thumbnail (HD)</strong> button next to the video preview, then add the image with a free tag editor such as Mp3tag or MusicBrainz Picard. The same tools let you fix titles, add an album name or sort files into folders by artist.</p>
 
 <h2 id="hardware-player-transfer">Transferring Converted MP3s to Hardware Audio Players and Car Stereos</h2>
 <p>While smartphones dominate everyday life, dedicated portable MP3 players remain wildly popular among marathon runners, gym enthusiasts, cyclists, swimmers, and parents seeking screen-free, notification-free listening for children. Hardware devices like the SanDisk Clip Jam, Sony Walkman NW-E394, AGPTEK sports players, and retro Apple iPod Classics provide incredible multi-day battery longevity, extreme durability, and total independence from cellular networks.</p>
@@ -1645,13 +1419,13 @@
 <p>By establishing a systematic folder structure on your personal hard drive—organizing files into folders such as "Podcasts", "Study Lectures", "Acoustic Sets", and "Workout Mixes"—you build an indestructible personal archive that will remain accessible even if internet services experience outages. Supplementing your audio archive with full visual files via our <a href="https://www.yt4mp3.com/youtube-to-mp4">youtube to mp4 converter</a> ensures you have the complete media package ready whenever needed. For further reading on video conversion workflows, consult our <a href="https://www.yt4mp3.com/blog/youtube-to-mp4-converter-free-guide">YouTube MP4 1080p video guide</a> on our knowledge blog.</p>
 
 <h2 id="troubleshooting-audio-issues">Comprehensive Troubleshooting Guide for Common Conversion Obstacles</h2>
-<p>Although our platform achieves an industry-leading success rate, occasional conversion hiccups can occur due to third-party streaming constraints. Understanding how to navigate these rare situations ensures a frictionless experience:</p>
+<p>Most public videos convert without problems, but some links fail for reasons outside the converter. Understanding how to navigate these rare situations ensures a frictionless experience:</p>
 
 <ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">
   <li><strong>Live Streams in Progress:</strong> Ongoing live broadcasts cannot be converted into MP3 until the broadcaster concludes the stream and the platform finishes processing the complete archive. Once the live broadcast turns into a static video, our converter will process it immediately.</li>
   <li><strong>Private or Deleted Videos:</strong> If an author sets a video to private, requires channel membership, or removes the content from the web, external conversion engines cannot access the media streams.</li>
   <li><strong>Age-Restricted Content:</strong> Videos requiring mature age verification are protected by platform authentication gates. Our system prioritizes public, accessible streams to maintain a registration-free, privacy-preserving experience for all users.</li>
-  <li><strong>Transient Network Timeouts:</strong> If a conversion stalls during peak internet traffic hours, simply refresh the browser tab, paste the link again, and re-trigger conversion. Our system automatically routes around busy worker nodes.</li>
+  <li><strong>Transient Network Timeouts:</strong> If a conversion stalls during peak internet traffic hours, simply refresh the browser tab, paste the link again, and re-trigger conversion.</li>
 </ul>
 
 <h2 id="legal-fair-use-audio">Legal Boundaries, Fair Use Doctrine, and Creative Commons Archiving</h2>
@@ -1740,7 +1514,7 @@
                         <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        Yes, our system automatically parses creator information and embeds track titles and artist names into ID3v2 metadata frames.
+                        Yes. The video title is saved as the track title and the channel name as the artist.
                     </div>
                 </div>
                 
@@ -1750,7 +1524,7 @@
                         <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        Yes, YT4MP3 automatically embeds the original high-resolution thumbnail directly inside the MP3 container as front album artwork.
+                        No. The MP3 has title and artist tags but no embedded cover art. Use Save Thumbnail (HD) to download the video thumbnail and add it with a tag editor if you want artwork.
                     </div>
                 </div>
                 
@@ -1954,10 +1728,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">About YT4MP3 &amp; Our Technical Standards</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 is an independent browser-based media format utility developed and maintained by the YT4MP3 Engineering Team. Our mission is to provide educators, students, journalists, and creators with a reliable tool for archiving public-domain recordings, Creative Commons content, and personal video backups without requiring desktop software or browser extensions.
+                        YT4MP3 is an independent browser-based converter run by a small team. It is built for people who need an offline copy of videos they are allowed to save: their own uploads, lectures, Creative Commons and public-domain recordings.
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        All audio and video streams are processed on-demand using standard H.264, AAC, and LAME MP3 encoding profiles. Temporary conversion buffers are automatically purged after transfer, and we strictly respect copyright holders under the Digital Millennium Copyright Act (DMCA).
+                        Conversions are prepared by a third-party processing service: MP3 files carry title and artist tags, and MP4 files keep the resolution the source offers. We do not keep copies of converted files, and we respond to copyright notices under our DMCA policy.
                     </p>
                 </div>
             </div>
@@ -2892,8 +2666,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "Turbo Speed";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');
@@ -3578,7 +3352,7 @@
               "name": "Does this MP3 converter embed song titles and artist tags?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, our system automatically parses creator information and embeds track titles and artist names into ID3v2 metadata frames."
+                "text": "Yes. The video title is saved as the track title and the channel name as the artist."
               }
             },
             
@@ -3587,7 +3361,7 @@
               "name": "Will the downloaded MP3 show cover art on my phone?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, YT4MP3 automatically embeds the original high-resolution thumbnail directly inside the MP3 container as front album artwork."
+                "text": "No. The MP3 has title and artist tags but no embedded cover art. Use Save Thumbnail (HD) to download the video thumbnail and add it with a tag editor if you want artwork."
               }
             },
             

@@ -341,23 +341,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#istruzioni-dispositivi-it" class="hover:text-rose-600 '
                                                'transition-colors">2. Istruzioni Passo dopo Passo per iPhone, Android '
                                                'e PC</a></li>\n'
-                                               '  <li><a href="#estrazione-audio-mp3-it" class="hover:text-rose-600 '
-                                               'transition-colors">3. Estrazione Tracce Audio MP3 fino a 320 '
-                                               'kbps</a></li>\n'
-                                               '  <li><a href="#tabella-comparativa-it" class="hover:text-rose-600 '
-                                               'transition-colors">4. Confronto Dettagliato: YT4MP3 vs Altri Strumenti '
-                                               'Online</a></li>\n'
-                                               '  <li><a href="#file-puliti-originali-it" class="hover:text-rose-600 '
-                                               'transition-colors">5. File Puliti Senza Loghi né Sovrapposizioni del '
-                                               'Servizio</a></li>\n'
-                                               '  <li><a href="#guida-per-creatori-it" class="hover:text-rose-600 '
-                                               'transition-colors">6. Per i Creator: Archiviare e Gestire le Proprie '
-                                               'Clip</a></li>\n'
-                                               '  <li><a href="#scorciatoia-url-pwa-it" class="hover:text-rose-600 '
-                                               'transition-colors">7. La Scorciatoia Rapida dell\'URL e la Web App '
-                                               'PWA</a></li>\n'
                                                '  <li><a href="#sincronizzazione-dash-it" class="hover:text-rose-600 '
-                                               'transition-colors">8. Risoluzione dei Problemi di Audio Fuori Sincrono '
+                                               'transition-colors">3. Risoluzione dei Problemi di Audio Fuori Sincrono '
                                                'con Flussi DASH</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -490,7 +475,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'il convertitore a schermo pieno senza sottrarre memoria preziosa e '
                                                'senza profilare i tuoi dati personali.</p>\n'
                                                '\n'
-                                               '<h2 id="sincronizzazione-dash-it">8. Risoluzione dei Problemi di Audio '
+                                               '<h2 id="sincronizzazione-dash-it">3. Risoluzione dei Problemi di Audio '
                                                'Fuori Sincrono con Flussi DASH</h2>\n'
                                                '<p>A molti è capitato di prelevare un filmato da siti scadenti e '
                                                'rilevare che il labiale non combaciava con le voci ascoltate. Tale '
@@ -529,10 +514,6 @@ PAGES = {'home': {'active_tab': 'all',
                                              '1080p Full HD (1080x1920) a 60 o 30 fps quando offerte dalla sorgente, '
                                              'oltre al formato 720p HD.',
                                         'q': 'Quale risoluzione video viene supportata per gli Shorts?'},
-                                       {'a': 'YouTube utilizza una struttura URL differente per i video brevi '
-                                             '(youtube.com/shorts/id) rispetto ai video classici. Strumenti datati non '
-                                             'riescono a leggerla, mentre YT4MP3 la riconosce in automatico.',
-                                        'q': 'Perché altri siti web non riconoscono i link degli Shorts?'},
                                        {'a': "Il servizio è gratuito per l'uso personale quotidiano, pensato per "
                                              'backup personali e fruizione offline.',
                                         'q': "C'è un limite al numero di Shorts che posso scaricare al giorno?"},

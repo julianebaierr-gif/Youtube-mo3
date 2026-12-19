@@ -301,3 +301,97 @@ _KEYS_2 = ["conv_notice", "report_admin", "preview_video", "media_title", "strea
 for _lang, _vals in _UI_PATCH_2.items():
     assert len(_vals) == len(_KEYS_2), _lang
     UI_PATCH.setdefault(_lang, {}).update(dict(zip(_KEYS_2, _vals)))
+
+# Third batch (Dec 2026 content review): truthful About block and battery claim.
+# Conversion is done by a third-party processing service, so we no longer claim our own
+# "LAME/H.264 encoding" or an "engineering team", and no unmeasured "90% less battery".
+_UI_PATCH_3 = {
+    "en": (
+        "YT4MP3 is an independent browser-based converter run by a small team. It is built for people who need an offline copy of videos they are allowed to save: their own uploads, lectures, Creative Commons and public-domain recordings.",
+        "Conversions are prepared by a third-party processing service: MP3 files carry title and artist tags, and MP4 files keep the resolution the source offers. We do not keep copies of converted files, and we respond to copyright notices under our DMCA policy.",
+        "Listening to an audio file with the screen off uses less battery than streaming video, and no mobile data once the file is saved.",
+    ),
+    "es": (
+        "YT4MP3 es una herramienta de conversión independiente que funciona en el navegador y está gestionada por un equipo pequeño. Está pensada para guardar una copia sin conexión de videos que tienes permiso para guardar: tus propias subidas, clases y grabaciones Creative Commons o de dominio público.",
+        "Las conversiones las prepara un servicio de procesamiento externo: los archivos MP3 incluyen etiquetas de título y artista, y los MP4 conservan la resolución que ofrece la fuente. No guardamos copias de los archivos convertidos y atendemos los avisos de derechos de autor según nuestra política DMCA.",
+        "Escuchar un archivo de audio con la pantalla apagada gasta menos batería que ver video en streaming, y no usa datos móviles una vez guardado.",
+    ),
+    "id": (
+        "YT4MP3 adalah alat konversi independen berbasis browser yang dikelola oleh tim kecil. Alat ini dibuat untuk menyimpan salinan offline video yang boleh Anda simpan: unggahan sendiri, materi kuliah, serta rekaman Creative Commons dan domain publik.",
+        "Konversi disiapkan oleh layanan pemrosesan pihak ketiga: file MP3 berisi tag judul dan artis, dan file MP4 mempertahankan resolusi yang tersedia dari sumber. Kami tidak menyimpan salinan file hasil konversi dan menanggapi pemberitahuan hak cipta sesuai kebijakan DMCA kami.",
+        "Mendengarkan file audio dengan layar mati lebih hemat baterai daripada streaming video, dan tidak memakai kuota setelah file tersimpan.",
+    ),
+    "pt": (
+        "O YT4MP3 é uma ferramenta de conversão independente que funciona no navegador e é mantida por uma equipe pequena. Ela foi feita para guardar uma cópia offline de vídeos que você tem permissão para salvar: seus próprios envios, aulas e gravações Creative Commons ou de domínio público.",
+        "As conversões são preparadas por um serviço de processamento terceirizado: os arquivos MP3 trazem etiquetas de título e artista, e os MP4 mantêm a resolução oferecida pela fonte. Não guardamos cópias dos arquivos convertidos e respondemos a avisos de direitos autorais conforme nossa política DMCA.",
+        "Ouvir um arquivo de áudio com a tela desligada gasta menos bateria do que assistir a vídeo em streaming, e não usa dados móveis depois que o arquivo está salvo.",
+    ),
+    "fr": (
+        "YT4MP3 est un outil de conversion indépendant qui fonctionne dans le navigateur et qui est géré par une petite équipe. Il sert à garder une copie hors ligne de vidéos que vous avez le droit d'enregistrer : vos propres mises en ligne, des cours, des enregistrements Creative Commons ou du domaine public.",
+        "Les conversions sont préparées par un service de traitement tiers : les fichiers MP3 contiennent les balises titre et artiste, et les MP4 gardent la résolution proposée par la source. Nous ne conservons pas de copie des fichiers convertis et nous traitons les notifications de droits d'auteur selon notre politique DMCA.",
+        "Écouter un fichier audio écran éteint consomme moins de batterie que regarder une vidéo en streaming, et n'utilise plus de données mobiles une fois le fichier enregistré.",
+    ),
+    "de": (
+        "YT4MP3 ist ein unabhängiges Konvertierungstool im Browser, das von einem kleinen Team betrieben wird. Es dient dazu, eine Offline-Kopie von Videos zu speichern, die Sie speichern dürfen: Ihre eigenen Uploads, Vorlesungen sowie Creative-Commons- und gemeinfreie Aufnahmen.",
+        "Die Umwandlung übernimmt ein externer Verarbeitungsdienst: MP3-Dateien enthalten Titel- und Interpreten-Tags, MP4-Dateien behalten die Auflösung, die die Quelle bietet. Wir speichern keine Kopien der umgewandelten Dateien und bearbeiten Urheberrechtshinweise gemäß unserer DMCA-Richtlinie.",
+        "Eine Audiodatei bei ausgeschaltetem Bildschirm zu hören, verbraucht weniger Akku als Video-Streaming und kein mobiles Datenvolumen, sobald die Datei gespeichert ist.",
+    ),
+    "tr": (
+        "YT4MP3, küçük bir ekip tarafından yürütülen ve tarayıcıda çalışan bağımsız bir dönüştürme aracıdır. Kaydetme izniniz olan videoların çevrimdışı bir kopyasını almak için tasarlanmıştır: kendi yüklemeleriniz, dersler, Creative Commons ve kamu malı kayıtlar.",
+        "Dönüştürme işlemleri üçüncü taraf bir işleme hizmeti tarafından hazırlanır: MP3 dosyaları başlık ve sanatçı etiketlerini içerir, MP4 dosyaları ise kaynağın sunduğu çözünürlüğü korur. Dönüştürülen dosyaların kopyalarını saklamayız ve telif hakkı bildirimlerini DMCA politikamıza göre yanıtlarız.",
+        "Ekran kapalıyken ses dosyası dinlemek, video yayınına göre daha az pil harcar ve dosya kaydedildikten sonra mobil veri kullanmaz.",
+    ),
+    "it": (
+        "YT4MP3 è uno strumento di conversione indipendente che funziona nel browser ed è gestito da un piccolo team. Serve a conservare una copia offline dei video che hai il diritto di salvare: i tuoi caricamenti, lezioni e registrazioni Creative Commons o di pubblico dominio.",
+        "Le conversioni sono preparate da un servizio di elaborazione esterno: i file MP3 contengono i tag di titolo e artista, mentre gli MP4 mantengono la risoluzione offerta dalla sorgente. Non conserviamo copie dei file convertiti e rispondiamo alle segnalazioni sul copyright secondo la nostra politica DMCA.",
+        "Ascoltare un file audio a schermo spento consuma meno batteria dello streaming video e non usa dati mobili una volta salvato il file.",
+    ),
+    "ru": (
+        "YT4MP3 — независимый конвертер, работающий в браузере, который поддерживает небольшая команда. Он нужен, чтобы сохранить офлайн-копию видео, которые вам разрешено сохранять: ваших собственных загрузок, лекций, записей Creative Commons и общественного достояния.",
+        "Конвертацию выполняет сторонний сервис обработки: файлы MP3 содержат теги с названием и исполнителем, а MP4 сохраняют разрешение, доступное в источнике. Мы не храним копии конвертированных файлов и рассматриваем уведомления об авторских правах согласно нашей политике DMCA.",
+        "Прослушивание аудиофайла с выключенным экраном расходует меньше заряда, чем потоковое видео, и не тратит мобильный трафик после сохранения файла.",
+    ),
+    "vi": (
+        "YT4MP3 là công cụ chuyển đổi độc lập chạy trên trình duyệt, do một nhóm nhỏ vận hành. Công cụ giúp lưu bản sao ngoại tuyến của những video bạn được phép lưu: video bạn tự tải lên, bài giảng, bản ghi Creative Commons và thuộc phạm vi công cộng.",
+        "Việc chuyển đổi do một dịch vụ xử lý bên thứ ba thực hiện: tệp MP3 có thẻ tên bài và nghệ sĩ, còn tệp MP4 giữ độ phân giải mà nguồn cung cấp. Chúng tôi không lưu bản sao của tệp đã chuyển đổi và xử lý thông báo bản quyền theo chính sách DMCA.",
+        "Nghe tệp âm thanh khi tắt màn hình tốn ít pin hơn xem video trực tuyến, và không dùng dữ liệu di động sau khi tệp đã được lưu.",
+    ),
+    "ja": (
+        "YT4MP3は、少人数のチームが運営する、ブラウザで使える独立した変換ツールです。自分でアップロードした動画、講義、クリエイティブ・コモンズやパブリックドメインの録音など、保存が認められている動画をオフライン用に保存するためのものです。",
+        "変換処理は外部の処理サービスが行います。MP3ファイルにはタイトルとアーティストのタグが入り、MP4ファイルは元動画が提供する解像度を保ちます。変換したファイルのコピーは保存せず、著作権に関する通知にはDMCAポリシーに沿って対応します。",
+        "画面を消して音声ファイルを聞くと、動画のストリーミングよりバッテリー消費が少なく、保存後はモバイルデータも使いません。",
+    ),
+    "ko": (
+        "YT4MP3는 소규모 팀이 운영하는, 브라우저에서 작동하는 독립 변환 도구입니다. 직접 업로드한 영상, 강의, 크리에이티브 커먼즈 및 퍼블릭 도메인 녹음처럼 저장이 허용된 영상을 오프라인으로 보관하기 위해 만들어졌습니다.",
+        "변환은 외부 처리 서비스가 담당합니다. MP3 파일에는 제목과 아티스트 태그가 들어가고, MP4 파일은 원본이 제공하는 해상도를 유지합니다. 변환된 파일의 사본은 보관하지 않으며, 저작권 신고는 DMCA 정책에 따라 처리합니다.",
+        "화면을 끈 채 오디오 파일을 들으면 동영상 스트리밍보다 배터리를 덜 쓰고, 파일을 저장한 뒤에는 모바일 데이터도 쓰지 않습니다.",
+    ),
+    "ar": (
+        "YT4MP3 أداة تحويل مستقلة تعمل داخل المتصفح ويديرها فريق صغير. صُممت لحفظ نسخة دون اتصال من الفيديوهات التي يحق لك حفظها: مقاطعك التي رفعتها بنفسك، والمحاضرات، وتسجيلات المشاع الإبداعي والملكية العامة.",
+        "تتم عمليات التحويل عبر خدمة معالجة خارجية: تحتوي ملفات MP3 على وسوم العنوان والفنان، وتحتفظ ملفات MP4 بالدقة التي يوفرها المصدر. لا نحتفظ بنسخ من الملفات المحوّلة، ونتعامل مع إشعارات حقوق النشر وفق سياسة DMCA الخاصة بنا.",
+        "الاستماع إلى ملف صوتي والشاشة مطفأة يستهلك بطارية أقل من بث الفيديو، ولا يستهلك بيانات الجوال بعد حفظ الملف.",
+    ),
+    "hi": (
+        "YT4MP3 एक स्वतंत्र, ब्राउज़र में चलने वाला कन्वर्टर है, जिसे एक छोटी टीम चलाती है। यह उन वीडियो की ऑफ़लाइन कॉपी रखने के लिए बना है जिन्हें सेव करने की आपको अनुमति है: आपके अपने अपलोड, लेक्चर, क्रिएटिव कॉमन्स और पब्लिक डोमेन रिकॉर्डिंग।",
+        "कन्वर्ज़न एक बाहरी प्रोसेसिंग सेवा तैयार करती है: MP3 फ़ाइलों में शीर्षक और कलाकार के टैग होते हैं, और MP4 फ़ाइलें स्रोत में उपलब्ध रेज़ोल्यूशन रखती हैं। हम कन्वर्ट की गई फ़ाइलों की कॉपी नहीं रखते और कॉपीराइट नोटिस का जवाब अपनी DMCA नीति के अनुसार देते हैं।",
+        "स्क्रीन बंद करके ऑडियो फ़ाइल सुनने में वीडियो स्ट्रीमिंग से कम बैटरी लगती है, और फ़ाइल सेव होने के बाद मोबाइल डेटा नहीं लगता।",
+    ),
+    "my": (
+        "YT4MP3 သည် အဖွဲ့ငယ်တစ်ခုမှ လုပ်ဆောင်သော Browser အခြေပြု လွတ်လပ်သည့် ပြောင်းလဲရေး ကိရိယာ ဖြစ်သည်။ ကိုယ်တိုင်တင်ထားသော ဗီဒီယိုများ၊ သင်ခန်းစာများ၊ Creative Commons နှင့် Public Domain အသံဖိုင်များကဲ့သို့ သိမ်းဆည်းခွင့်ရှိသော ဗီဒီယိုများကို အော့ဖ်လိုင်း သိမ်းထားရန် ဖန်တီးထားသည်။",
+        "ဖိုင်ပြောင်းလဲမှုကို ပြင်ပ လုပ်ဆောင်ရေး ဝန်ဆောင်မှုတစ်ခုက ပြုလုပ်ပေးသည်။ MP3 ဖိုင်များတွင် ခေါင်းစဉ်နှင့် အနုပညာရှင် tag များ ပါဝင်ပြီး MP4 ဖိုင်များသည် မူရင်း resolution ကို ထိန်းထားသည်။ ပြောင်းထားသော ဖိုင်မိတ္တူများကို ကျွန်ုပ်တို့ မသိမ်းဆည်းဘဲ မူပိုင်ခွင့် အသိပေးချက်များကို DMCA မူဝါဒအတိုင်း ကိုင်တွယ်ပါသည်။",
+        "ဖန်သားပြင် ပိတ်ထားပြီး အသံဖိုင် နားထောင်ခြင်းသည် ဗီဒီယို streaming ထက် ဘက်ထရီ ပိုသက်သာပြီး ဖိုင်သိမ်းပြီးနောက် မိုဘိုင်းဒေတာ မကုန်ပါ။",
+    ),
+}
+for _lang, (_p1, _p2, _b2) in _UI_PATCH_3.items():
+    UI_PATCH.setdefault(_lang, {}).update({"about_section_p1": _p1, "about_section_p2": _p2, "benefit2_desc": _b2})
+
+# English "Why convert to MP3" cards: no "online restrictions", no "without paying for subscriptions", no DJ sets.
+# English-only: these keys already have good translations in the other languages, so they must not
+# go into UI_PATCH["en"] (that dict is the fallback for every language).
+EN_ONLY_PATCH = {
+    "benefits_subtitle": "Why an offline audio copy is useful for lectures, podcasts and your own recordings.",
+    "benefit3_desc": "A saved audio file keeps playing with the screen locked or while you use other apps.",
+    "benefit4_title": "Shorts, Podcasts & Long Lectures",
+    "benefit4_desc": "Save audio from Shorts, lectures and podcasts that run for hours, as long as you are allowed to keep a copy.",
+}
+UI_PATCH["de"]["benefit4_title"] = "Shorts, Podcasts & lange Aufnahmen"

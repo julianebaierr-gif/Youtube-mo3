@@ -1042,7 +1042,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Turbo Speed</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1266,239 +1266,13 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Comparison</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 vs. Other Converters</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Compare YT4MP3 speed, format options, and browser compatibility against standard online converters.</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">Feature &amp; Capability</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (Recommended)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">Other Converters</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Account &amp; Sign-up</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Free, No Sign-up / No Credit Card</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Forced registration, paywalls, or spam newsletters</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Speed &amp; Download Limits</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Instant real-time conversion &amp; direct download</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Long waiting queues and countdown timers</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Audio &amp; Video Quality</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Up to 320 kbps MP3 &amp; 1080p/4K MP4 with synced audio</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Capped at compressed 128 kbps or low 360p resolution</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Annoying Ads &amp; Redirects</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Clean &amp; safe: Zero pop-unders, no fake download buttons</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Spammy redirects, intrusive popups &amp; unwanted ads</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Device &amp; Mobile Support</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Seamless on iPhone Safari, Android Chrome, Mac &amp; Windows</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Often has limited mobile browser compatibility</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Shorts &amp; Long Podcasts</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Full support for Shorts, DJ sets &amp; 2hr+ audiobooks</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>Strict 10-20 min limit; cannot parse Shorts URLs</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Account &amp; Sign-up</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Free, No Sign-up / No Credit Card</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Forced registration, paywalls, or spam newsletters</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Speed &amp; Download Limits</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Turbo Speed</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Instant real-time conversion &amp; direct download</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Long waiting queues and countdown timers</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Audio &amp; Video Quality</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Up to 320 kbps MP3 &amp; 1080p/4K MP4 with synced audio</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Capped at compressed 128 kbps or low 360p resolution</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Annoying Ads &amp; Redirects</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Zero Popups</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Clean &amp; safe: Zero pop-unders, no fake download buttons</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Spammy redirects, intrusive popups &amp; unwanted ads</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Device &amp; Mobile Support</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS &amp; Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Seamless on iPhone Safari, Android Chrome, Mac &amp; Windows</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Often has limited mobile browser compatibility</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Shorts &amp; Long Podcasts</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts Ready</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Full support for Shorts, DJ sets &amp; 2hr+ audiobooks</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>Other Converters:</strong> Strict 10-20 min limit; cannot parse Shorts URLs</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
                 <div class="text-center max-w-xl mx-auto mb-10">
                     <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">Key Advantages</span>
                     <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">Why Convert YouTube Videos to MP3?</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Free your favorite audio from online restrictions and enjoy offline freedom.</p>
+                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Why an offline audio copy is useful for lectures, podcasts and your own recordings.</p>
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1515,7 +1289,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Save Battery &amp; Mobile Data</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Audio uses up to 90% less battery and zero streaming bandwidth compared to video playback.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">Listening to an audio file with the screen off uses less battery than streaming video, and no mobile data once the file is saved.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1523,15 +1297,15 @@
                             <i class="fa-solid fa-headphones"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">Background Audio Playback</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Keep listening with your phone screen locked or while using other apps without paying for subscriptions.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">A saved audio file keeps playing with the screen locked or while you use other apps.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
                         <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg mb-3">
                             <i class="fa-solid fa-wand-magic-sparkles"></i>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">Shorts, Podcasts &amp; Long Mixes</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">Convert clean audio from viral Shorts clips, educational lectures, and multi-hour DJ sets.</p>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">Shorts, Podcasts &amp; Long Lectures</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">Save audio from Shorts, lectures and podcasts that run for hours, as long as you are allowed to keep a copy.</p>
                     </div>
                 </div>
             </div>
@@ -1559,7 +1333,7 @@
 <h2 id="rise-of-short-form-video">The Rise of Short-Form Video and Cloud Shorts Conversion Architecture</h2>
 <p>Short-form vertical video has revolutionized digital entertainment and online storytelling. Every minute, millions of viewers swipe through bite-sized comedic skits, culinary recipes, quick workout routines, breaking tech news, and educational tips formatted for mobile screens. However, the transient nature of short-form feeds makes revisiting your favorite clips remarkably difficult: algorithmic feeds refresh constantly, and finding a clip you viewed three days ago often proves impossible. Utilizing our high-speed <a href="https://www.yt4mp3.com/youtube-shorts-downloader">youtube shorts downloader</a> enables creators, students, and mobile users to permanently save high-definition vertical videos directly into their device galleries without installing extra apps.</p>
 
-<p>Processing short-form vertical video requires specialized URL handling and container formatting. YouTube Shorts URLs feature distinctive routing patterns—such as <code>youtube.com/shorts/{id}</code> or mobile share redirects like <code>youtu.be/{id}</code>. Standard legacy video converters frequently fail to recognize Shorts URLs, throwing invalid link errors or attempting to download low-resolution desktop thumbnails. At <a href="https://www.yt4mp3.com/">YT4MP3</a>, our cloud parser immediately recognizes all short-form URL variants, reads the 11-character video identifier, and connects to high-speed media clusters to deliver crisp 1080p vertical MP4 video or crystal-clear 320kbps MP3 audio. If you also need to download long-form documentaries or traditional 16:9 widescreen videos, our companion <a href="https://www.yt4mp3.com/youtube-to-mp4">youtube to mp4 converter</a> and <a href="https://www.yt4mp3.com/youtube-to-mp3">youtube to mp3 converter</a> provide full-scale multimedia versatility.</p>
+<p>Processing short-form vertical video requires specialized URL handling and container formatting. YouTube Shorts URLs feature distinctive routing patterns—such as <code>youtube.com/shorts/{id}</code> or mobile share redirects like <code>youtu.be/{id}</code>. Standard legacy video converters frequently fail to recognize Shorts URLs, throwing invalid link errors or attempting to download low-resolution desktop thumbnails. At <a href="https://www.yt4mp3.com/">YT4MP3</a>, our cloud parser immediately recognizes all short-form URL variants, reads the 11-character video identifier, and prepares 1080p vertical MP4 video or 320kbps MP3 audio. If you also need to download long-form documentaries or traditional 16:9 widescreen videos, our companion <a href="https://www.yt4mp3.com/youtube-to-mp4">youtube to mp4 converter</a> and <a href="https://www.yt4mp3.com/youtube-to-mp3">youtube to mp3 converter</a> provide full-scale multimedia versatility.</p>
 
 <h2 id="vertical-video-standards">Vertical Video Standards: 9:16 Aspect Ratio and 1080x1920 HD Resolution</h2>
 <p>Traditional cinema and web video have long relied on the horizontal 16:9 widescreen aspect ratio (such as 1920x1080). In contrast, short-form video is designed from the ground up for modern handheld smartphones, employing an inverted 9:16 portrait aspect ratio with native pixel dimensions of 1080 pixels wide by 1920 pixels tall. When an amateur video downloading tool handles a vertical video, it often adds unsightly black sidebars (pillarboxing) or stretches the video into a distorted horizontal box.</p>
@@ -1623,14 +1397,14 @@
 <p>Whether you need to save a full 1080p vertical video or extract the underlying audio soundtrack to an MP3 file, <a href="https://www.yt4mp3.com/youtube-shorts-downloader">YT4MP3</a> handles both formats seamlessly with zero software setup.</p>
 
 <h2 id="step-by-step-shorts-guide">Step-by-Step Guide to Saving Your YouTube Shorts for Offline Viewing</h2>
-<p>Downloading your favorite short-form videos to your personal device takes less than ten seconds using our streamlined interface:</p>
+<p>Downloading your favorite short-form videos to your personal device takes only a few steps:</p>
 
 <ol class="space-y-3 my-4 pl-6 list-decimal text-gray-700">
   <li><strong>Find the Shorts Video:</strong> Open the YouTube mobile app or desktop website and navigate to the Shorts feed. When you find a clip you want to keep, tap the Share icon on the right side of the screen.</li>
   <li><strong>Copy the Video Link:</strong> In the share sheet, tap "Copy Link". The unique URL is saved directly to your device clipboard.</li>
   <li><strong>Paste into YT4MP3:</strong> Open your web browser (Safari, Chrome, Firefox, or Edge) and visit <a href="https://www.yt4mp3.com/youtube-shorts-downloader">YT4MP3 Shorts Downloader</a>. Paste the copied link into the input field at the top of the page.</li>
   <li><strong>Choose MP4 Video or MP3 Audio:</strong> Select 1080p MP4 if you want the full vertical video, or select 320kbps MP3 if you only want the audio track or sound effect.</li>
-  <li><strong>Download to Storage:</strong> Click Convert. Within seconds, your file is processed. Tap Download Now to save the finished media directly into your camera roll or downloads folder.</li>
+  <li><strong>Download to Storage:</strong> Click Convert and wait while the file is prepared. Tap Download Now to save the finished media directly into your camera roll or downloads folder.</li>
 </ol>
 
 <p>Files are saved as the source provides them: our service does not add logos, branding, or visual overlays to your video.</p>
@@ -1781,16 +1555,6 @@
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
                         We support the full source resolution uploaded by the creator, including 1080p Full HD (1080x1920) at smooth 60 frames per second, as well as lightweight 720p HD.
-                    </div>
-                </div>
-                
-                <div class="human-card overflow-hidden">
-                    <button class="faq-question w-full p-4 sm:p-5 text-left font-bold text-slate-900 text-sm flex items-center justify-between gap-4">
-                        <span>Why do some other converters fail on YouTube Shorts URLs?</span>
-                        <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
-                    </button>
-                    <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        YouTube uses a distinct URL format for shorts (youtube.com/shorts/...) rather than traditional watch links. Many older tools fail to parse this link structure. YT4MP3 handles both link formats effortlessly.
                     </div>
                 </div>
                 
@@ -1964,10 +1728,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">About YT4MP3 &amp; Our Technical Standards</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 is an independent browser-based media format utility developed and maintained by the YT4MP3 Engineering Team. Our mission is to provide educators, students, journalists, and creators with a reliable tool for archiving public-domain recordings, Creative Commons content, and personal video backups without requiring desktop software or browser extensions.
+                        YT4MP3 is an independent browser-based converter run by a small team. It is built for people who need an offline copy of videos they are allowed to save: their own uploads, lectures, Creative Commons and public-domain recordings.
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        All audio and video streams are processed on-demand using standard H.264, AAC, and LAME MP3 encoding profiles. Temporary conversion buffers are automatically purged after transfer, and we strictly respect copyright holders under the Digital Millennium Copyright Act (DMCA).
+                        Conversions are prepared by a third-party processing service: MP3 files carry title and artist tags, and MP4 files keep the resolution the source offers. We do not keep copies of converted files, and we respond to copyright notices under our DMCA policy.
                     </p>
                 </div>
             </div>
@@ -2902,8 +2666,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "Turbo Speed";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');
@@ -3616,15 +3380,6 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "We support the full source resolution uploaded by the creator, including 1080p Full HD (1080x1920) at smooth 60 frames per second, as well as lightweight 720p HD."
-              }
-            },
-            
-            {
-              "@type": "Question",
-              "name": "Why do some other converters fail on YouTube Shorts URLs?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "YouTube uses a distinct URL format for shorts (youtube.com/shorts/...) rather than traditional watch links. Many older tools fail to parse this link structure. YT4MP3 handles both link formats effortlessly."
               }
             },
             

@@ -402,23 +402,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#panduan-tiap-perangkat-id" class="hover:text-rose-600 '
                                                'transition-colors">2. Panduan Langkah Demi Langkah untuk iPhone, '
                                                'Android, dan PC</a></li>\n'
-                                               '  <li><a href="#ekstrak-audio-mp3-id" class="hover:text-rose-600 '
-                                               'transition-colors">3. Ekstrak Audio MP3 Hingga 320 kbps dari Shorts '
-                                               'Viral</a></li>\n'
-                                               '  <li><a href="#tabel-perbandingan-layanan-id" '
-                                               'class="hover:text-rose-600 transition-colors">4. Tabel Perbandingan: '
-                                               'YT4MP3 vs Konverter Online Lainnya</a></li>\n'
-                                               '  <li><a href="#kualitas-bersih-asli-id" class="hover:text-rose-600 '
-                                               'transition-colors">5. File Bersih Tanpa Logo atau Overlay '
-                                               'Tambahan</a></li>\n'
-                                               '  <li><a href="#alur-kreator-konten-id" class="hover:text-rose-600 '
-                                               'transition-colors">6. Untuk Kreator: Mengarsipkan dan Mengelola Klip '
-                                               'Video Pribadi</a></li>\n'
-                                               '  <li><a href="#trik-url-dan-pwa-id" class="hover:text-rose-600 '
-                                               'transition-colors">7. Trik Praktis Pintasan URL dan Aplikasi Web '
-                                               'PWA</a></li>\n'
                                                '  <li><a href="#sinkronisasi-aliran-dash-id" '
-                                               'class="hover:text-rose-600 transition-colors">8. Solusi Masalah Suara '
+                                               'class="hover:text-rose-600 transition-colors">3. Solusi Masalah Suara '
                                                'Telat dan Penyatuan Aliran DASH</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -544,7 +529,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'mode layar penuh tanpa memakan ruang penyimpanan dan tanpa merekam '
                                                'data privasi Anda.</p>\n'
                                                '\n'
-                                               '<h2 id="sinkronisasi-aliran-dash-id">8. Solusi Masalah Suara Telat dan '
+                                               '<h2 id="sinkronisasi-aliran-dash-id">3. Solusi Masalah Suara Telat dan '
                                                'Penyatuan Aliran DASH</h2>\n'
                                                '<p>Pernahkah Anda mengunduh video dari situs lain dan mendapati bahwa '
                                                'gerak bibir orang di video tidak pas dengan suaranya? Masalah yang '
@@ -583,10 +568,6 @@ PAGES = {'home': {'active_tab': 'all',
                                              'Full HD (1080x1920) pada 60fps atau 30fps bila tersedia, serta opsi '
                                              'hemat 720p HD.',
                                         'q': 'Berapa resolusi video Shorts yang didukung?'},
-                                       {'a': 'YouTube menggunakan format URL khusus untuk video pendek '
-                                             '(youtube.com/shorts/id) yang berbeda dari link video biasa. Situs lama '
-                                             'tidak mampu membacanya, tetapi YT4MP3 dapat memprosesnya dengan mulus.',
-                                        'q': 'Mengapa situs lain sering gagal memproses link Shorts?'},
                                        {'a': 'Ya. YT4MP3 gratis untuk penggunaan pribadi sehari-hari guna keperluan '
                                              'arsip pribadi, bahan belajar, maupun pemutaran offline.',
                                         'q': 'Apakah layanan ini gratis untuk digunakan setiap hari?'},

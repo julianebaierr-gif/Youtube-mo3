@@ -1042,7 +1042,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ 高速</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1266,232 +1266,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">比較</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3と他の変換ツールの違い</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">YT4MP3の変換速度、対応フォーマット、ブラウザ互換性を一般的な変換サイトと比較してください。</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">機能と性能</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3（おすすめ）</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">他の変換サイト</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">登録・アカウント</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>個人利用無料・会員登録不要・クレカ登録なし</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>強制的な会員登録、有料課金、迷惑メール</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">速度とダウンロード制限</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>クラウド処理によるスムーズな変換と保存</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>長い待ち行列、速度制限、カウントダウンタイマー</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">音質と画質</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>最大320kbpsの高音質MP3＆音声同期済み1080p/4K MP4</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>圧縮された128kbpsや不鮮明な360pに制限</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">不快な広告とポップアップ</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>清潔で安全：ポップアップなし・偽のダウンロードボタンなし</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>詐欺的なリダイレクト、危険なポップアップ広告</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">スマホ・マルチデバイス対応</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>iPhone Safari、Android Chrome、Mac、Windowsの主要環境に対応</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>iOS Safariで失敗する、または不審な外部アプリの導入を要求</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">YouTube Shorts＆長時間動画</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>Shortsや長時間の講義、ポッドキャストにも対応</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>10〜20分の厳しい長さ制限、Shortsリンク非対応</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">登録・アカウント</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> 個人利用無料・会員登録不要・クレカ登録なし</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>他の変換サイト:</strong> 強制的な会員登録、有料課金、迷惑メール</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">速度とダウンロード制限</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">高速</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> クラウド処理によるスムーズな変換と保存</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>他の変換サイト:</strong> 長い待ち行列、速度制限、カウントダウンタイマー</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">音質と画質</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> 最大320kbpsの高音質MP3＆音声同期済み1080p/4K MP4</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>他の変換サイト:</strong> 圧縮された128kbpsや不鮮明な360pに制限</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">不快な広告とポップアップ</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">ポップアップなし</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> 清潔で安全：ポップアップなし・偽のダウンロードボタンなし</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>他の変換サイト:</strong> 詐欺的なリダイレクト、危険なポップアップ広告</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">スマホ・マルチデバイス対応</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS・Android対応</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> iPhone Safari、Android Chrome、Mac、Windowsの主要環境に対応</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>他の変換サイト:</strong> iOS Safariで失敗する、または不審な外部アプリの導入を要求</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">YouTube Shorts＆長時間動画</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">ショート動画対応</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> Shortsや長時間の講義、ポッドキャストにも対応</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>他の変換サイト:</strong> 10〜20分の厳しい長さ制限、Shortsリンク非対応</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1515,7 +1289,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">バッテリーと通信量を大幅節約</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">画面オフで再生できるため、動画ストリーミングに比べてバッテリー消費を抑えられます。</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">画面を消して音声ファイルを聞くと、動画のストリーミングよりバッテリー消費が少なく、保存後はモバイルデータも使いません。</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1545,12 +1319,7 @@
 <ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">
   <li><a href="#tategata-video-kougashitsu-ja" class="hover:text-rose-600 transition-colors">1. 9:16縦型動画の設計構造とフルHD高画質エンコード</a></li>
   <li><a href="#kizubetsu-hozon-tejun-ja" class="hover:text-rose-600 transition-colors">2. iPhone・Android・PC別 簡単保存ステップ</a></li>
-  <li><a href="#ongaku-mp3-chuushutsu-ja" class="hover:text-rose-600 transition-colors">3. バズ音源・流行りのBGMを320kbps MP3で抽出</a></li>
-  <li><a href="#hikaku-hyou-service-ja" class="hover:text-rose-600 transition-colors">4. 徹底比較：YT4MP3と一般的なオンライン変換ツールの比較</a></li>
-  <li><a href="#sukashinashi-gensun-ja" class="hover:text-rose-600 transition-colors">5. 当サービスによるロゴやオーバーレイ追加のないクリーンな出力</a></li>
-  <li><a href="#creator-repurpose-ja" class="hover:text-rose-600 transition-colors">6. クリエイター向け：自作ショート動画のバックアップと再編集</a></li>
-  <li><a href="#url-shortcut-pwa-ja" class="hover:text-rose-600 transition-colors">7. アドレスバーのURLショートカットとPWAホーム画面アプリ</a></li>
-  <li><a href="#dash-otozure-kaishou-ja" class="hover:text-rose-600 transition-colors">8. 音ズレを防ぐDASH個別ストリームの高精度同期技術</a></li>
+  <li><a href="#dash-otozure-kaishou-ja" class="hover:text-rose-600 transition-colors">3. 音ズレを防ぐDASH個別ストリームの高精度同期技術</a></li>
 </ul>
 </div>
 
@@ -1630,7 +1399,7 @@
 <h3>1タップで起動するPWAホーム画面アプリ</h3>
 <p>YT4MP3はスマートフォンのホーム画面にネイティブアプリのように常駐させることができます。ページ上部の<strong>「アプリをインストール」</strong>ボタンを押すか、ブラウザメニューから「ホーム画面に追加」を選択するだけです。本体ストレージを消費することなく、フルスクリーンでサクサク動く専用アプリとしていつでも呼び出せます。</p>
 
-<h2 id="dash-otozure-kaishou-ja">8. 音ズレを防ぐDASH個別ストリームの高精度同期技術</h2>
+<h2 id="dash-otozure-kaishou-ja">3. 音ズレを防ぐDASH個別ストリームの高精度同期技術</h2>
 <p>過去に別のダウンロードサイトを使って、「動画内の人物の口の動きと声が数秒ずれている」という不快な経験をしたことはないでしょうか。これはYouTubeの最新配信システムに起因する問題です。</p>
 
 <p>YouTubeの高精細ストリーミングでは、映像データと音声データがDASH技術によって別々のパケットとして送信されています。技術力の低いツールはこれらを大雑把に結合するため、パケットの欠落や微細なタイムコードのズレによって致命的な音ズレが発生します。</p>
@@ -1696,16 +1465,6 @@
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
                         元動画が提供している画質に準じます。動画側が対応している場合は1080p フルHD（1080x1920・30/60fps）や720p HDでの出力が可能です。
-                    </div>
-                </div>
-                
-                <div class="human-card overflow-hidden">
-                    <button class="faq-question w-full p-4 sm:p-5 text-left font-bold text-slate-900 text-sm flex items-center justify-between gap-4">
-                        <span>他の保存サイトがショート動画のURLでエラーになるのはなぜですか？</span>
-                        <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
-                    </button>
-                    <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        YouTubeショートは通常動画と異なる特殊なURL構造（youtube.com/shorts/id）を使用しています。古い仕様のサイトはこれを解析できませんが、YT4MP3は自動判別します。
                     </div>
                 </div>
                 
@@ -1879,10 +1638,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">YT4MP3について＆技術基準</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3は、教育関係者、学生、クリエイターがパブリックドメインの録音やCreative Commonsライセンス作品、自身の動画バックアップをソフト不要で保存できるよう開発されたブラウザベースのメディア変換ユーティリティです。
+                        YT4MP3は、少人数のチームが運営する、ブラウザで使える独立した変換ツールです。自分でアップロードした動画、講義、クリエイティブ・コモンズやパブリックドメインの録音など、保存が認められている動画をオフライン用に保存するためのものです。
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        すべての音声・映像ストリームは標準のH.264、AAC、LAME MP3プロファイルでオンデマンド処理されます。一時バッファは転送後に自動消去され、DMCAおよび著作権法を厳格に遵守しています。
+                        変換処理は外部の処理サービスが行います。MP3ファイルにはタイトルとアーティストのタグが入り、MP4ファイルは元動画が提供する解像度を保ちます。変換したファイルのコピーは保存せず、著作権に関する通知にはDMCAポリシーに沿って対応します。
                     </p>
                 </div>
             </div>
@@ -2817,8 +2576,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "\u9ad8\u901f";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');
@@ -3531,15 +3290,6 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "\u5143\u52d5\u753b\u304c\u63d0\u4f9b\u3057\u3066\u3044\u308b\u753b\u8cea\u306b\u6e96\u3058\u307e\u3059\u3002\u52d5\u753b\u5074\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u308b\u5834\u5408\u306f1080p \u30d5\u30ebHD\uff081080x1920\u30fb30/60fps\uff09\u3084720p HD\u3067\u306e\u51fa\u529b\u304c\u53ef\u80fd\u3067\u3059\u3002"
-              }
-            },
-            
-            {
-              "@type": "Question",
-              "name": "\u4ed6\u306e\u4fdd\u5b58\u30b5\u30a4\u30c8\u304c\u30b7\u30e7\u30fc\u30c8\u52d5\u753b\u306eURL\u3067\u30a8\u30e9\u30fc\u306b\u306a\u308b\u306e\u306f\u306a\u305c\u3067\u3059\u304b\uff1f",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "YouTube\u30b7\u30e7\u30fc\u30c8\u306f\u901a\u5e38\u52d5\u753b\u3068\u7570\u306a\u308b\u7279\u6b8a\u306aURL\u69cb\u9020\uff08youtube.com/shorts/id\uff09\u3092\u4f7f\u7528\u3057\u3066\u3044\u307e\u3059\u3002\u53e4\u3044\u4ed5\u69d8\u306e\u30b5\u30a4\u30c8\u306f\u3053\u308c\u3092\u89e3\u6790\u3067\u304d\u307e\u305b\u3093\u304c\u3001YT4MP3\u306f\u81ea\u52d5\u5224\u5225\u3057\u307e\u3059\u3002"
               }
             },
             

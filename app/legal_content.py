@@ -386,3 +386,16 @@ except ImportError:
 from app.privacy_policy import PRIVACY_POLICY_HTML, PRIVACY_META_DESC
 LEGAL_PAGES["privacy-policy"]["article_html"] = PRIVACY_POLICY_HTML
 LEGAL_PAGES["privacy-policy"]["meta_desc"] = PRIVACY_META_DESC
+
+# Contact page (Dec 2026 content review): conversion runs on a third-party service, so no "LAME"
+# or "engineering team" claim. The 320 kbps wording is kept on the owner's instruction.
+_OLD_CONTACT_P2 = ("<p>All audio and video streams processed through YT4MP3 use industry-standard H.264/AVC video "
+                   "containers, AAC stereo audio, and LAME MP3 encoding profiles (up to 320 kbps). Temporary server "
+                   "conversion buffers are processed on demand and automatically purged after file delivery. Our "
+                   "technical documentation and format guides are written and reviewed by our audio/video engineering "
+                   "team to ensure accuracy across iOS, Android, Windows, and macOS platforms.</p>")
+_NEW_CONTACT_P2 = ("<p>Conversions are prepared by a third-party processing service and delivered as MP4 (H.264 video "
+                   "with AAC audio) or MP3 (up to 320 kbps). We do not keep copies of converted files. Our format "
+                   "guides are written and checked by the YT4MP3 team on iOS, Android, Windows and macOS.</p>")
+assert _OLD_CONTACT_P2 in LEGAL_PAGES["contact-us"]["article_html"]
+LEGAL_PAGES["contact-us"]["article_html"] = LEGAL_PAGES["contact-us"]["article_html"].replace(_OLD_CONTACT_P2, _NEW_CONTACT_P2)

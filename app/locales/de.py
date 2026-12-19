@@ -377,23 +377,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#anleitung-geraete-de" class="hover:text-rose-600 '
                                                'transition-colors">2. Schritt-für-Schritt-Anleitung für iPhone, '
                                                'Android und PC</a></li>\n'
-                                               '  <li><a href="#audio-extraktion-mp3-de" class="hover:text-rose-600 '
-                                               'transition-colors">3. 320kbps MP3 Audio aus viralen Shorts '
-                                               'extrahieren</a></li>\n'
-                                               '  <li><a href="#vergleichstabelle-anbieter-de" '
-                                               'class="hover:text-rose-600 transition-colors">4. Detaillierter '
-                                               'Vergleich: YT4MP3 im Vergleich zu anderen Web-Konvertern</a></li>\n'
-                                               '  <li><a href="#wasserzeichenfreie-speicherung-de" '
-                                               'class="hover:text-rose-600 transition-colors">5. Saubere Videodateien '
-                                               'ohne eigene Logos oder Overlays</a></li>\n'
-                                               '  <li><a href="#videocreator-workflow-de" class="hover:text-rose-600 '
-                                               'transition-colors">6. Für Videoproduzenten: Eigene Clips archivieren '
-                                               'und wiederverwenden</a></li>\n'
-                                               '  <li><a href="#url-kurzbefehl-und-pwa-de" class="hover:text-rose-600 '
-                                               'transition-colors">7. Der praktische Browser-URL-Kurzbefehl und die '
-                                               'PWA-App</a></li>\n'
                                                '  <li><a href="#dash-streams-synchronisation-de" '
-                                               'class="hover:text-rose-600 transition-colors">8. Lösung für '
+                                               'class="hover:text-rose-600 transition-colors">3. Lösung für '
                                                'asynchronen Ton und getrennte DASH-Datenströme</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -520,7 +505,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'öffnet &ndash; ohne Speicherplatz zu belegen oder Daten '
                                                'auszulesen.</p>\n'
                                                '\n'
-                                               '<h2 id="dash-streams-synchronisation-de">8. Lösung für asynchronen Ton '
+                                               '<h2 id="dash-streams-synchronisation-de">3. Lösung für asynchronen Ton '
                                                'und getrennte DASH-Datenströme</h2>\n'
                                                '<p>Sicherlich haben Sie schon einmal ein Video heruntergeladen, bei '
                                                'dem die Mundbewegungen nicht zum gesprochenen Ton passten. Dieser '
@@ -560,11 +545,6 @@ PAGES = {'home': {'active_tab': 'all',
                                              'Je nach Quelle kann dies bis zu 1080p Full HD (1080x1920 Pixel) bei 30 '
                                              'oder 60 Bildern pro Sekunde sowie 720p HD sein.',
                                         'q': 'Welche Videoauflösungen werden für Shorts unterstützt?'},
-                                       {'a': 'YouTube verwendet für Kurzvideos ein eigenes Adressformat '
-                                             '(youtube.com/shorts/id) anstelle der klassischen Watch-Links. Ältere '
-                                             'Webseiten können diese Links nicht verarbeiten; YT4MP3 erkennt beide '
-                                             'Formate problemlos.',
-                                        'q': 'Warum schlagen viele andere Konverter bei Shorts-Links fehl?'},
                                        {'a': 'Nein. YT4MP3 ist kostenlos für die alltägliche private Nutzung, etwa für '
                                              'persönliche Backups, Lernzwecke und Offline-Wiedergabe.',
                                         'q': 'Gibt es ein tägliches Limit für Downloads?'},

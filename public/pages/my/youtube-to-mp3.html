@@ -1036,7 +1036,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ အလွန်မြန်</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1260,232 +1260,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">နှိုင်းယှဉ်ချက်</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">YT4MP3 နှင့် အခြားသော ဗီဒီယိုဒေါင်းစက်များ နှိုင်းယှဉ်ချက်</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">YT4MP3 ၏ မြန်နှုန်း၊ ဖိုင်အမျိုးအစား ရွေးချယ်မှုနှင့် Browser ကိုက်ညီမှုတို့ကို သာမန်ဝက်ဘ်ဆိုက်များနှင့် နှိုင်းယှဉ်ကြည့်ပါ။</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">စွမ်းဆောင်ရည်နှင့် ဝန်ဆောင်မှု</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (အထူးအကြံပြုထားသည်)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">အခြား ဒေါင်းလုဒ်ဆိုဒ်များ</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">အကောင့်ဖွင့်ခြင်းနှင့် မှတ်ပုံတင်ခြင်း</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>နေ့စဉ် ကိုယ်ပိုင်အသုံးပြုရန် အခမဲ့၊ အကောင့်ဖွင့်စရာမလို / ကတ်အချက်အလက် မလို</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>မဖြစ်မနေ အကောင့်ဖွင့်ခိုင်းခြင်း၊ ငွေတောင်းခံခြင်း သို့မဟုတ် Spam ပို့ခြင်း</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">ပြောင်းလဲမှုအမြန်နှုန်းနှင့် အသုံးပြုမှု</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>ကလောက်ဒ်ဆာဗာဖြင့် ချက်ချင်းပြောင်းလဲ၍ တိုက်ရိုက်မြန်ဆန်စွာ ဒေါင်းလုဒ်ဆွဲနိုင်ခြင်း</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>တန်းစီစောင့်ဆိုင်းရခြင်း၊ အမြန်နှုန်းလျှော့ချခံရခြင်းနှင့် စက္ကန့်ရေတွက်ခိုင်းခြင်း</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">အသံနှင့် ဗီဒီယို အရည်အသွေး</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>320 kbps အထိ MP3 နှင့် အသံရုပ်ထွက်ကိုက်ညီသော 1080p/4K MP4</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>အသံကြောင်သော 128 kbps သို့မဟုတ် ဝါးနေသော 360p ဗီဒီယိုသာ ရရှိခြင်း</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">ကြော်ငြာများနှင့် Pop-up ဝင်းဒိုးများ</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>သန့်ရှင်းသော မျက်နှာပြင်: Pop-under နှင့် ခလုတ်အတုများ မပါဝင်ပါ</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>စိတ်အနှောင့်အယှက်ဖြစ်စေသော Pop-up များနှင့် နှေးကွေးသော ဆာဗာများ</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">ဖုန်းနှင့် စက်ပစ္စည်း အထောက်အပံ့</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>iPhone Safari၊ Android Chrome၊ Mac နှင့် Windows တို့တွင် ချောမွေ့စွာ သုံးနိုင်ခြင်း</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>iOS Safari တွင် အမှားပြတတ်ပြီး မသင်္ကာဖွယ် App ဖိုင်များ ဒေါင်းခိုင်းခြင်း</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">Shorts နှင့် အချိန်ကြာမြင့်သော ဖိုင်များ</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>YouTube Shorts၊ ပညာပေးဟောပြောပွဲများနှင့် အချိန်ကြာ တရားတော်များကို ပံ့ပိုးပေးခြင်း</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>၁၀-၂၀ မိနစ်သာ ကန့်သတ်ထားပြီး Shorts လင့်ခ်များကို မဖတ်နိုင်ခြင်း</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">အကောင့်ဖွင့်ခြင်းနှင့် မှတ်ပုံတင်ခြင်း</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> နေ့စဉ် ကိုယ်ပိုင်အသုံးပြုရန် အခမဲ့၊ အကောင့်ဖွင့်စရာမလို / ကတ်အချက်အလက် မလို</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>အခြား ဒေါင်းလုဒ်ဆိုဒ်များ:</strong> မဖြစ်မနေ အကောင့်ဖွင့်ခိုင်းခြင်း၊ ငွေတောင်းခံခြင်း သို့မဟုတ် Spam ပို့ခြင်း</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">ပြောင်းလဲမှုအမြန်နှုန်းနှင့် အသုံးပြုမှု</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">အလွန်မြန်</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> ကလောက်ဒ်ဆာဗာဖြင့် ချက်ချင်းပြောင်းလဲ၍ တိုက်ရိုက်မြန်ဆန်စွာ ဒေါင်းလုဒ်ဆွဲနိုင်ခြင်း</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>အခြား ဒေါင်းလုဒ်ဆိုဒ်များ:</strong> တန်းစီစောင့်ဆိုင်းရခြင်း၊ အမြန်နှုန်းလျှော့ချခံရခြင်းနှင့် စက္ကန့်ရေတွက်ခိုင်းခြင်း</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">အသံနှင့် ဗီဒီယို အရည်အသွေး</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> 320 kbps အထိ MP3 နှင့် အသံရုပ်ထွက်ကိုက်ညီသော 1080p/4K MP4</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>အခြား ဒေါင်းလုဒ်ဆိုဒ်များ:</strong> အသံကြောင်သော 128 kbps သို့မဟုတ် ဝါးနေသော 360p ဗီဒီယိုသာ ရရှိခြင်း</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">ကြော်ငြာများနှင့် Pop-up ဝင်းဒိုးများ</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Pop-up မရှိ</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> သန့်ရှင်းသော မျက်နှာပြင်: Pop-under နှင့် ခလုတ်အတုများ မပါဝင်ပါ</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>အခြား ဒေါင်းလုဒ်ဆိုဒ်များ:</strong> စိတ်အနှောင့်အယှက်ဖြစ်စေသော Pop-up များနှင့် နှေးကွေးသော ဆာဗာများ</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">ဖုန်းနှင့် စက်ပစ္စည်း အထောက်အပံ့</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS နှင့် Android</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> iPhone Safari၊ Android Chrome၊ Mac နှင့် Windows တို့တွင် ချောမွေ့စွာ သုံးနိုင်ခြင်း</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>အခြား ဒေါင်းလုဒ်ဆိုဒ်များ:</strong> iOS Safari တွင် အမှားပြတတ်ပြီး မသင်္ကာဖွယ် App ဖိုင်များ ဒေါင်းခိုင်းခြင်း</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">Shorts နှင့် အချိန်ကြာမြင့်သော ဖိုင်များ</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts အတွက် အဆင်သင့်</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> YouTube Shorts၊ ပညာပေးဟောပြောပွဲများနှင့် အချိန်ကြာ တရားတော်များကို ပံ့ပိုးပေးခြင်း</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>အခြား ဒေါင်းလုဒ်ဆိုဒ်များ:</strong> ၁၀-၂၀ မိနစ်သာ ကန့်သတ်ထားပြီး Shorts လင့်ခ်များကို မဖတ်နိုင်ခြင်း</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1509,7 +1283,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">ဖုန်းဘက်ထရီနှင့် မိုဘိုင်းဒေတာကို အထူးချွေတာနိုင်ခြင်း</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">ဗီဒီယိုဖွင့်ကြည့်ခြင်းထက် အသံဖိုင်နားဆင်ခြင်းက ဖုန်းဘက်ထရီ ၉၀% ချွေတာပေးနိုင်ပြီး အင်တာနက်ကုန်ကျမှုကို လုံးဝရပ်တန့်စေသည်။</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">ဖန်သားပြင် ပိတ်ထားပြီး အသံဖိုင် နားထောင်ခြင်းသည် ဗီဒီယို streaming ထက် ဘက်ထရီ ပိုသက်သာပြီး ဖိုင်သိမ်းပြီးနောက် မိုဘိုင်းဒေတာ မကုန်ပါ။</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1818,10 +1592,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">YT4MP3 အကြောင်း နှင့် နည်းပညာစံနှုန်းများ</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        YT4MP3 သည် ပညာရေးဝန်ထမ်းများ၊ ကျောင်းသားများနှင့် ဖန်တီးသူများအတွက် အများပြည်သူဆိုင်ရာ မှတ်တမ်းများ၊ Creative Commons လိုင်စင်ရ အကြောင်းအရာများနှင့် ကိုယ်ပိုင်ဗီဒီယိုများကို ဆော့ဖ်ဝဲသွင်းရန်မလိုဘဲ သိမ်းဆည်းနိုင်ရန် တည်ဆောက်ထားသော Browser အခြေပြု ကိရိယာဖြစ်သည်။
+                        YT4MP3 သည် အဖွဲ့ငယ်တစ်ခုမှ လုပ်ဆောင်သော Browser အခြေပြု လွတ်လပ်သည့် ပြောင်းလဲရေး ကိရိယာ ဖြစ်သည်။ ကိုယ်တိုင်တင်ထားသော ဗီဒီယိုများ၊ သင်ခန်းစာများ၊ Creative Commons နှင့် Public Domain အသံဖိုင်များကဲ့သို့ သိမ်းဆည်းခွင့်ရှိသော ဗီဒီယိုများကို အော့ဖ်လိုင်း သိမ်းထားရန် ဖန်တီးထားသည်။
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        အသံနှင့် ဗီဒီယိုဖိုင်အားလုံးကို H.264၊ AAC နှင့် LAME MP3 စံနှုန်းများဖြင့် လိုအပ်သလို ပြောင်းလဲပေးပြီး ယာယီဖိုင်များကို ဒေါင်းလုဒ်ပြီးဆုံးသည်နှင့် အလိုအလျောက် ဖျက်ပစ်ကာ DMCA မူပိုင်ခွင့်စည်းမျဉ်းများကို အတိအကျ လိုက်နာပါသည်။
+                        ဖိုင်ပြောင်းလဲမှုကို ပြင်ပ လုပ်ဆောင်ရေး ဝန်ဆောင်မှုတစ်ခုက ပြုလုပ်ပေးသည်။ MP3 ဖိုင်များတွင် ခေါင်းစဉ်နှင့် အနုပညာရှင် tag များ ပါဝင်ပြီး MP4 ဖိုင်များသည် မူရင်း resolution ကို ထိန်းထားသည်။ ပြောင်းထားသော ဖိုင်မိတ္တူများကို ကျွန်ုပ်တို့ မသိမ်းဆည်းဘဲ မူပိုင်ခွင့် အသိပေးချက်များကို DMCA မူဝါဒအတိုင်း ကိုင်တွယ်ပါသည်။
                     </p>
                 </div>
             </div>
@@ -2756,8 +2530,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "\u1021\u101c\u103d\u1014\u103a\u1019\u103c\u1014\u103a";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');

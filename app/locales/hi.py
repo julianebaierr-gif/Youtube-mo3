@@ -342,22 +342,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#device-wise-steps-hi" class="hover:text-rose-600 '
                                                'transition-colors">2. आईफोन, एंड्रॉयड और कंप्यूटर के लिए आसान '
                                                'स्टेप्स</a></li>\n'
-                                               '  <li><a href="#audio-extraction-hi" class="hover:text-rose-600 '
-                                               'transition-colors">3. वायरल शॉर्ट्स से 320kbps MP3 ऑडियो निकालने की '
-                                               'सुविधा</a></li>\n'
-                                               '  <li><a href="#comparison-table-hi" class="hover:text-rose-600 '
-                                               'transition-colors">4. तुलनात्मक तालिका: YT4MP3 बनाम अन्य ऑनलाइन '
-                                               'कन्वर्टर</a></li>\n'
-                                               '  <li><a href="#clean-original-quality-hi" class="hover:text-rose-600 '
-                                               'transition-colors">5. साफ़ फ़ाइल, हमारी सेवा कोई लोगो या ओवरले नहीं '
-                                               'जोड़ती ओरिजिनल वीडियो की गारंटी</a></li>\n'
-                                               '  <li><a href="#creator-workflow-hi" class="hover:text-rose-600 '
-                                               'transition-colors">6. क्रिएटर्स के लिए: अपने वीडियो का अन्य '
-                                               'प्लेटफ़ॉर्म पर पुनः उपयोग</a></li>\n'
-                                               '  <li><a href="#browser-url-shortcut-hi" class="hover:text-rose-600 '
-                                               'transition-colors">7. ब्राउज़र यूआरएल शॉर्टकट और PWA वेब ऐप</a></li>\n'
                                                '  <li><a href="#dash-streams-sync-hi" class="hover:text-rose-600 '
-                                               'transition-colors">8. ऑडियो सिंक की समस्या और DASH स्ट्रीम्स का सटीक '
+                                               'transition-colors">3. ऑडियो सिंक की समस्या और DASH स्ट्रीम्स का सटीक '
                                                'संयोजन</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -481,7 +467,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                'आपके फोन की मेमोरी खर्च किए बिना फुल स्क्रीन में तेजी से काम करने वाला '
                                                'शॉर्टकट तैयार कर देता है।</p>\n'
                                                '\n'
-                                               '<h2 id="dash-streams-sync-hi">8. ऑडियो सिंक की समस्या और DASH '
+                                               '<h2 id="dash-streams-sync-hi">3. ऑडियो सिंक की समस्या और DASH '
                                                'स्ट्रीम्स का सटीक संयोजन</h2>\n'
                                                '<p>क्या आपने कभी किसी साइट से वीडियो डाउनलोड किया है और पाया कि बोलने '
                                                'वाले के होंठ पहले हिल रहे हैं और आवाज बाद में आ रही है? यह समस्या '
@@ -519,10 +505,6 @@ PAGES = {'home': {'active_tab': 'all',
                                              'स्रोत इसे प्रदान करता है, तो ज्यादातर शॉर्ट्स के लिए 1080p Full HD '
                                              '(1080x1920) 60fps या 30fps और साथ ही 720p HD उपलब्ध होता है।',
                                         'q': 'शॉर्ट्स वीडियो के लिए कौन सा रेजोल्यूशन मिलता है?'},
-                                       {'a': 'यूट्यूब शॉर्ट्स के लिए सामान्य वीडियो से अलग लिंक फॉर्मेट '
-                                             '(youtube.com/shorts/id) का उपयोग करता है। पुराने टूल्स इसे पहचान नहीं '
-                                             'पाते, जबकि YT4MP3 दोनों तरह के लिंक को आसानी से प्रोसेस करता है।',
-                                        'q': 'अन्य वेबसाइटें यूट्यूब शॉर्ट्स लिंक पर एरर क्यों देती हैं?'},
                                        {'a': 'YT4MP3 दैनिक व्यक्तिगत उपयोग, पढ़ाई और अपनी अनुमति प्राप्त सामग्री के '
                                              'ऑफ़लाइन बैकअप के लिए मुफ़्त है।',
                                         'q': 'क्या रोजाना डाउनलोड करने की कोई सीमा तय है?'},

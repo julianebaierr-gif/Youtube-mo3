@@ -1042,7 +1042,7 @@
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
                     <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ سريع جداً</span>
-                    <span id="modal-eta-text">~1s</span>
+                    <span id="modal-eta-text">0s</span>
                 </div>
 
                 <!-- Status Message -->
@@ -1266,232 +1266,6 @@
             </div>
         </section>
 
-        <!-- AUDIOTRANSCRIBER-INSPIRED: COMPARISON MATRIX (YT4MP3 VS OTHER CONVERTERS) -->
-        <section class="py-14 bg-white border-t border-gray-200" id="comparison">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6">
-                <div class="text-center max-w-xl mx-auto mb-10">
-                    <span class="text-xs font-bold uppercase px-2.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">مقارنة شاملة</span>
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">موقع YT4MP3 مقابل المحولات الأخرى</h2>
-                    <p class="text-gray-500 text-xs sm:text-sm mt-1">قارن سرعة YT4MP3 وخيارات الصيغ وتوافق المتصفحات مع أدوات التحويل التقليدية.</p>
-                </div>
-
-                <!-- Desktop / Tablet Comparison Table -->
-                <div class="hidden md:block overflow-hidden rounded-2xl border border-gray-200 shadow-sm bg-white">
-                    <table class="w-full text-left text-sm border-collapse">
-                        <thead>
-                            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-black uppercase text-gray-700">
-                                <th class="p-4 w-1/3">الميزة والإمكانيات</th>
-                                <th class="p-4 w-1/3 bg-emerald-50/70 text-emerald-900 border-x border-emerald-200/70">
-                                    <div class="flex items-center gap-1.5">
-                                        <i class="fa-solid fa-circle-check text-emerald-600"></i>
-                                        <span>YT4MP3 (موصى به)</span>
-                                    </div>
-                                </th>
-                                <th class="p-4 w-1/3 text-gray-500">المحولات الأخرى</th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">التسجيل والحسابات</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>مجاني للاستخدام الشخصي، بدون تسجيل وبدون بطاقة بنكية</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>تسجيل إجباري، اشتراكات مدفوعة أو رسائل مزعجة</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">السرعة وقيود التنزيل</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>معالجة سحابية سريعة وتنزيل مباشر</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>قوائم انتظار طويلة، سرعات مقيدة ومؤقتات انتظار</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">جودة الصوت والفيديو</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>صوت MP3 حتى 320 كيلوبت وفيديو 1080p/4K متزامن</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>مقيد بجودة صوت ضعيفة 128 كيلوبت أو فيديو 360p باهت</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">الإعلانات والنوافذ المنبثقة</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>نظيف وآمن: بدون نوافذ منبثقة، بدون أزرار تحميل وهمية</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>إعادة توجيه مزعجة، نوافذ منبثقة وانتظار طويل</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">دعم الهواتف والأجهزة</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>يعمل بكفاءة على آيفون سفاري، أندرويد كروم، ماك وويندوز</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>يتعطل على سفاري آيفون أو يتطلب تثبيت تطبيقات App مشبوهة</span>
-                                    </div>
-                                </td>
-                            </tr>
-                            <tr class="hover:bg-gray-50/50 transition-colors">
-                                <td class="p-4 font-bold text-slate-900">فيديوهات Shorts والمقاطع الطويلة</td>
-                                <td class="p-4 bg-emerald-50/30 text-emerald-900 font-semibold border-x border-emerald-200/40">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-check text-emerald-600 mt-0.5 flex-shrink-0"></i>
-                                        <span>دعم كامل لفيديوهات Shorts وبودكاست أطول من ساعتين</span>
-                                    </div>
-                                </td>
-                                <td class="p-4 text-gray-500">
-                                    <div class="flex items-start gap-2">
-                                        <i class="fa-solid fa-xmark text-rose-500 mt-0.5 flex-shrink-0"></i>
-                                        <span>حد أقصى 10-20 دقيقة، وفشل قراءة روابط Shorts</span>
-                                    </div>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <!-- Mobile Responsive Comparison Cards -->
-                <div class="grid grid-cols-1 gap-3 md:hidden">
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">التسجيل والحسابات</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Free</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> مجاني للاستخدام الشخصي، بدون تسجيل وبدون بطاقة بنكية</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>المحولات الأخرى:</strong> تسجيل إجباري، اشتراكات مدفوعة أو رسائل مزعجة</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">السرعة وقيود التنزيل</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">سريع جداً</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> معالجة سحابية سريعة وتنزيل مباشر</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>المحولات الأخرى:</strong> قوائم انتظار طويلة، سرعات مقيدة ومؤقتات انتظار</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">جودة الصوت والفيديو</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">320kbps / 4K</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> صوت MP3 حتى 320 كيلوبت وفيديو 1080p/4K متزامن</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>المحولات الأخرى:</strong> مقيد بجودة صوت ضعيفة 128 كيلوبت أو فيديو 360p باهت</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">الإعلانات والنوافذ المنبثقة</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">بدون نوافذ منبثقة</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> نظيف وآمن: بدون نوافذ منبثقة، بدون أزرار تحميل وهمية</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>المحولات الأخرى:</strong> إعادة توجيه مزعجة، نوافذ منبثقة وانتظار طويل</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">دعم الهواتف والأجهزة</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS وأندرويد</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> يعمل بكفاءة على آيفون سفاري، أندرويد كروم، ماك وويندوز</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>المحولات الأخرى:</strong> يتعطل على سفاري آيفون أو يتطلب تثبيت تطبيقات App مشبوهة</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="human-card p-4">
-                        <div class="flex items-center justify-between pb-2 border-b border-gray-100">
-                            <span class="font-bold text-xs text-slate-900">فيديوهات Shorts والمقاطع الطويلة</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">يدعم شورتس</span>
-                        </div>
-                        <div class="pt-2 text-xs space-y-1.5">
-                            <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
-                                <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
-                                <span><strong>YT4MP3:</strong> دعم كامل لفيديوهات Shorts وبودكاست أطول من ساعتين</span>
-                            </div>
-                            <div class="flex items-start gap-1.5 text-gray-500">
-                                <i class="fa-solid fa-xmark text-rose-500 mt-0.5"></i>
-                                <span><strong>المحولات الأخرى:</strong> حد أقصى 10-20 دقيقة، وفشل قراءة روابط Shorts</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- AUDIOTRANSCRIBER-INSPIRED: CORE ADVANTAGES / WHY CONVERT TO MP3 -->
         <section class="py-14 bg-gray-50 border-t border-gray-200" id="benefits">
             <div class="max-w-4xl mx-auto px-4 sm:px-6">
@@ -1515,7 +1289,7 @@
                             <i class="fa-solid fa-battery-three-quarters"></i>
                         </div>
                         <h3 class="font-bold text-slate-900 text-sm mb-1.5">توفير البطارية وبيانات الهاتف</h3>
-                        <p class="text-xs text-gray-600 leading-relaxed">تستهلك الملفات الصوتية طاقة بطارية أقل بنسبة تصل إلى 90% وبدون استهلاك بيانات الفيديو عند إطفاء الشاشة.</p>
+                        <p class="text-xs text-gray-600 leading-relaxed">الاستماع إلى ملف صوتي والشاشة مطفأة يستهلك بطارية أقل من بث الفيديو، ولا يستهلك بيانات الجوال بعد حفظ الملف.</p>
                     </div>
 
                     <div class="human-card p-5 bg-white">
@@ -1545,12 +1319,7 @@
 <ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">
   <li><a href="#handasa-video-amoudi-ar" class="hover:text-rose-600 transition-colors">1. هندسة الفيديو الرأسي 9:16 ودقة الوضوح العالي Full HD</a></li>
   <li><a href="#khotowat-al-ajhiza-ar" class="hover:text-rose-600 transition-colors">2. دليل التحميل خطوة بخطوة للآيفون والأندرويد والكمبيوتر</a></li>
-  <li><a href="#istikhraj-sawt-mp3-ar" class="hover:text-rose-600 transition-colors">3. استخراج الصوت النقي MP3 320kbps من مقاطع شورتس الشائعة</a></li>
-  <li><a href="#jadwal-al-moqarana-ar" class="hover:text-rose-600 transition-colors">4. جدول مقارنة تفصيلي: YT4MP3 مقابل المحولات الأخرى عبر الإنترنت</a></li>
-  <li><a href="#daman-kholo-alama-ar" class="hover:text-rose-600 transition-colors">5. ملف نظيف بدون شعارات أو طبقات إضافية</a></li>
-  <li><a href="#dalil-sonaa-al-mohtawa-ar" class="hover:text-rose-600 transition-colors">6. لصناع المحتوى: أرشفة وإعادة تحرير مقاطعك الشخصية</a></li>
-  <li><a href="#khoda-al-rabit-pwa-ar" class="hover:text-rose-600 transition-colors">7. ميزة العنوان المختصر في المتصفح وتطبيق PWA السريع</a></li>
-  <li><a href="#dabt-mazamana-dash-ar" class="hover:text-rose-600 transition-colors">8. حل مشاكل تأخر الصوت وتوحيد مسارات DASH السحابية</a></li>
+  <li><a href="#dabt-mazamana-dash-ar" class="hover:text-rose-600 transition-colors">3. حل مشاكل تأخر الصوت وتوحيد مسارات DASH السحابية</a></li>
 </ul>
 </div>
 
@@ -1631,7 +1400,7 @@
 <h3>إضافة تطبيق الويب (PWA) للشاشة الرئيسية</h3>
 <p>يمكنك تثبيت موقع YT4MP3 على الشاشة الرئيسية لهاتفك المحمول كأي تطبيق اعتيادي. اضغط على زر <strong>تثبيت التطبيق</strong> في أعلى الصفحة أو اختر &ldquo;إضافة إلى الشاشة الرئيسية&rdquo; من قائمة المتصفح. ستحصل على أيقونة مريحة تفتح الموقع في وضع ملء الشاشة دون استهلاك سعة التخزين ودون تتبع بياناتك الشخصية.</p>
 
-<h2 id="dabt-mazamana-dash-ar">8. حل مشاكل تأخر الصوت وتوحيد مسارات DASH السحابية</h2>
+<h2 id="dabt-mazamana-dash-ar">3. حل مشاكل تأخر الصوت وتوحيد مسارات DASH السحابية</h2>
 <p>لعلكم واجهتم سابقاً تحميل فيديو من أحد المواقع الرديئة لتكتشفوا أن حركة شفاه المتحدث غير متطابقة مع الصوت المسموع. يرجع هذا الخلل إلى أسلوب يوتيوب في بث المواد عالية الجودة.</p>
 
 <p>يقوم يوتيوب ببث الصورة والصوت في مسارين منفصلين عبر بروتوكول DASH. وتقوم الأدوات الضعيفة بدمجهما دون دقة، مما يؤدي إلى فارق زمني واضح بين الصوت والصورة.</p>
@@ -1697,16 +1466,6 @@
                     </button>
                     <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
                         ندعم أعلى دقة يوفرها منشئ المحتوى الأصلي، والتي تكون في معظم المقاطع 1080p Full HD (1080x1920) بمعدل 60 أو 30 إطاراً في الثانية، بالإضافة إلى دقة 720p HD.
-                    </div>
-                </div>
-                
-                <div class="human-card overflow-hidden">
-                    <button class="faq-question w-full p-4 sm:p-5 text-left font-bold text-slate-900 text-sm flex items-center justify-between gap-4">
-                        <span>لماذا تفشل المواقع الأخرى مع روابط يوتيوب شورتس؟</span>
-                        <i class="fa-solid fa-chevron-down faq-chevron text-gray-400 text-xs transition-transform"></i>
-                    </button>
-                    <div class="faq-answer hidden px-4 sm:px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
-                        يستخدم يوتيوب هيكل روابط خاصاً بالفيديوهات القصيرة (youtube.com/shorts/id) يختلف عن الروابط العادية. الأدوات القديمة تعجز عن قراءته، بينما يتعامل YT4MP3 مع كلا النوعين بسلاسة.
                     </div>
                 </div>
                 
@@ -1880,10 +1639,10 @@
                     </div>
                     <h2 class="text-base sm:text-lg font-black text-slate-900 mb-2">حول YT4MP3 ومعاييرنا التقنية</h2>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-2">
-                        منصة YT4MP3 هي أداة ويب مستقلة لتحويل صيغ الوسائط تم تطويرها لمساعدة المعلمين والطلاب وصناع المحتوى على أرشفة التسجيلات العامة ومحتوى المشاع الإبداعي (Creative Commons) والنسخ الاحتياطية الشخصية دون الحاجة لتثبيت برامج.
+                        YT4MP3 أداة تحويل مستقلة تعمل داخل المتصفح ويديرها فريق صغير. صُممت لحفظ نسخة دون اتصال من الفيديوهات التي يحق لك حفظها: مقاطعك التي رفعتها بنفسك، والمحاضرات، وتسجيلات المشاع الإبداعي والملكية العامة.
                     </p>
                     <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        تتم معالجة جميع مسارات الصوت والفيديو عند الطلب باستخدام معايير H.264 و AAC و LAME MP3 القياسية، ويتم مسح الملفات المؤقتة تلقائياً بعد انتهاء التحميل مع الالتزام التام بقوانين حقوق النشر (DMCA).
+                        تتم عمليات التحويل عبر خدمة معالجة خارجية: تحتوي ملفات MP3 على وسوم العنوان والفنان، وتحتفظ ملفات MP4 بالدقة التي يوفرها المصدر. لا نحتفظ بنسخ من الملفات المحوّلة، ونتعامل مع إشعارات حقوق النشر وفق سياسة DMCA الخاصة بنا.
                     </p>
                 </div>
             </div>
@@ -2818,8 +2577,8 @@
                 modalTitle.textContent = safeLabel;
                 modalSubtitle.textContent = currentMediaData.title || "Preparing Media File";
                 modalProgressBar.className = "progress-shimmer-bar";
-                modalSpeedText.textContent = '⚡ Turbo Speed';
-                modalEtaText.textContent = '1s';
+                modalSpeedText.textContent = '⚡ ' + "\u0633\u0631\u064a\u0639 \u062c\u062f\u0627\u064b";
+                modalEtaText.textContent = '0s';
                 modalStatusMsg.textContent = 'Connecting high-speed stream...';
                 modalStatusMsg.className = "text-xs font-semibold text-gray-700 mb-4 bg-gray-50 py-2.5 px-3 rounded-lg border border-gray-200";
                 modalActionContainer.classList.add('hidden');
@@ -3532,15 +3291,6 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "\u0646\u062f\u0639\u0645 \u0623\u0639\u0644\u0649 \u062f\u0642\u0629 \u064a\u0648\u0641\u0631\u0647\u0627 \u0645\u0646\u0634\u0626 \u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0623\u0635\u0644\u064a\u060c \u0648\u0627\u0644\u062a\u064a \u062a\u0643\u0648\u0646 \u0641\u064a \u0645\u0639\u0638\u0645 \u0627\u0644\u0645\u0642\u0627\u0637\u0639 1080p Full HD (1080x1920) \u0628\u0645\u0639\u062f\u0644 60 \u0623\u0648 30 \u0625\u0637\u0627\u0631\u0627\u064b \u0641\u064a \u0627\u0644\u062b\u0627\u0646\u064a\u0629\u060c \u0628\u0627\u0644\u0625\u0636\u0627\u0641\u0629 \u0625\u0644\u0649 \u062f\u0642\u0629 720p HD."
-              }
-            },
-            
-            {
-              "@type": "Question",
-              "name": "\u0644\u0645\u0627\u0630\u0627 \u062a\u0641\u0634\u0644 \u0627\u0644\u0645\u0648\u0627\u0642\u0639 \u0627\u0644\u0623\u062e\u0631\u0649 \u0645\u0639 \u0631\u0648\u0627\u0628\u0637 \u064a\u0648\u062a\u064a\u0648\u0628 \u0634\u0648\u0631\u062a\u0633\u061f",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "\u064a\u0633\u062a\u062e\u062f\u0645 \u064a\u0648\u062a\u064a\u0648\u0628 \u0647\u064a\u0643\u0644 \u0631\u0648\u0627\u0628\u0637 \u062e\u0627\u0635\u0627\u064b \u0628\u0627\u0644\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a \u0627\u0644\u0642\u0635\u064a\u0631\u0629 (youtube.com/shorts/id) \u064a\u062e\u062a\u0644\u0641 \u0639\u0646 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0639\u0627\u062f\u064a\u0629. \u0627\u0644\u0623\u062f\u0648\u0627\u062a \u0627\u0644\u0642\u062f\u064a\u0645\u0629 \u062a\u0639\u062c\u0632 \u0639\u0646 \u0642\u0631\u0627\u0621\u062a\u0647\u060c \u0628\u064a\u0646\u0645\u0627 \u064a\u062a\u0639\u0627\u0645\u0644 YT4MP3 \u0645\u0639 \u0643\u0644\u0627 \u0627\u0644\u0646\u0648\u0639\u064a\u0646 \u0628\u0633\u0644\u0627\u0633\u0629."
               }
             },
             

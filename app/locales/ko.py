@@ -317,20 +317,8 @@ PAGES = {'home': {'active_tab': 'all',
                                                '  <li><a href="#gigi-byeol-saeboo-dankye-ko" '
                                                'class="hover:text-rose-600 transition-colors">2. 아이폰·안드로이드·PC별 상세 저장 '
                                                '단계</a></li>\n'
-                                               '  <li><a href="#eumwon-chuchul-mp3-ko" class="hover:text-rose-600 '
-                                               'transition-colors">3. 쇼츠 오디오 MP3 추출 기능</a></li>\n'
-                                               '  <li><a href="#bigyo-pyo-daepyo-service-ko" '
-                                               'class="hover:text-rose-600 transition-colors">4. 서비스별 상세 비교: YT4MP3와 '
-                                               '일반 온라인 변환 도구 비교</a></li>\n'
-                                               '  <li><a href="#clean-original-video-ko" class="hover:text-rose-600 '
-                                               'transition-colors">5. 로고나 오버레이를 추가하지 않는 깔끔한 파일 출력</a></li>\n'
-                                               '  <li><a href="#creator-jae-hwalyong-workflow-ko" '
-                                               'class="hover:text-rose-600 transition-colors">6. 영상 제작자 팁: 개인 프로젝트 백업 '
-                                               '및 편집 워크플로우</a></li>\n'
-                                               '  <li><a href="#juso-chang-shortcut-pwa-ko" class="hover:text-rose-600 '
-                                               'transition-colors">7. 브라우저 주소창 바로가기과 원터치 PWA 웹앱 추가</a></li>\n'
                                                '  <li><a href="#dash-sync-milim-haegyeol-ko" '
-                                               'class="hover:text-rose-600 transition-colors">8. 음성 싱크 밀림을 방지하는 DASH '
+                                               'class="hover:text-rose-600 transition-colors">3. 음성 싱크 밀림을 방지하는 DASH '
                                                '스트림 정밀 병합</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
@@ -429,7 +417,7 @@ PAGES = {'home': {'active_tab': 'all',
                                                "누르거나 브라우저 메뉴에서 '홈 화면에 추가'를 누르세요. 저장 공간을 전혀 쓰지 않으면서 전체 화면으로 시원하게 구동되는 "
                                                '웹앱이 완성됩니다.</p>\n'
                                                '\n'
-                                               '<h2 id="dash-sync-milim-haegyeol-ko">8. 음성 싱크 밀림을 방지하는 DASH 스트림 정밀 '
+                                               '<h2 id="dash-sync-milim-haegyeol-ko">3. 음성 싱크 밀림을 방지하는 DASH 스트림 정밀 '
                                                '병합</h2>\n'
                                                '<p>저품질 사이트에서 영상을 받았을 때 인물의 입모양과 목소리가 따로 노는 현상을 겪어 보셨을 것입니다. 이는 '
                                                'YouTube의 스트리밍 구조 때문에 발생합니다.</p>\n'
@@ -455,9 +443,6 @@ PAGES = {'home': {'active_tab': 'all',
                                        {'a': '원본 영상이 지원하는 최대 해상도를 지원합니다. 대부분의 쇼츠 영상인 1080p 풀HD(1080x1920) 60fps/30fps '
                                              '및 용량을 아낄 수 있는 720p HD를 지원합니다.',
                                         'q': '지원하는 쇼츠 영상의 해상도는 어느 정도인가요?'},
-                                       {'a': 'YouTube는 짧은 동영상에 일반 링크와 다른 고유한 주소 체계(youtube.com/shorts/id)를 사용합니다. 오래된 '
-                                             '사이트는 이를 인식하지 못하지만, YT4MP3는 두 형식을 모두 자동 처리합니다.',
-                                        'q': '다른 사이트들은 왜 쇼츠 링크를 넣으면 에러가 나나요?'},
                                        {'a': 'YT4MP3는 개인 소장, 학습, 오프라인 시청 등 일상적인 개인 용도로 무료로 이용하실 수 있습니다.',
                                         'q': '이용 요금이나 회원가입 정책은 어떻게 되나요?'},
                                        {'a': '전혀 필요 없습니다. 안드로이드, 아이폰, 맥, 윈도우 PC 등 어떤 기기에서든 웹 브라우저를 통해 즉시 이용하실 수 있습니다.',
