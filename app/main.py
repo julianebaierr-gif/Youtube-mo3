@@ -70,15 +70,10 @@ async def add_security_headers(request: Request, call_next):
     response.headers["X-Content-Type-Options"] = "nosniff"
     response.headers["X-Frame-Options"] = "SAMEORIGIN"
     response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
-    response.headers["Content-Security-Policy"] = (
-        "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data: blob:; "
-        "script-src 'self' 'unsafe-inline' 'unsafe-eval' https: data: blob:; "
-        "img-src 'self' data: blob: https: http:; "
-        "media-src 'self' blob: https: http:; "
-        "connect-src 'self' https: wss:; "
-        "frame-src 'self' https: data: blob:; "
-        "worker-src 'self' blob: https:;"
-    )
+    # Same policy as vercel.json (static pages). AdSense-compatible: scripts/frames from any https host,
+    # but no plugins, no <base> hijack, no foreign form posts, no framing by other sites, https only.
+    response.headers["Content-Security-Policy"] = "default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' https: wss:; frame-src 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+    response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
     if not request.url.path.startswith("/api/"):
         if "vary" in response.headers:
             del response.headers["vary"]

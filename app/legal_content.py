@@ -381,3 +381,8 @@ try:
     LEGAL_PAGES.update(LEGAL_EXTRA)
 except ImportError:
     pass
+
+# Privacy policy rewritten 19 Dec 2026 (truthful cookie/analytics/AdSense disclosures).
+from app.privacy_policy import PRIVACY_POLICY_HTML, PRIVACY_META_DESC
+LEGAL_PAGES["privacy-policy"]["article_html"] = PRIVACY_POLICY_HTML
+LEGAL_PAGES["privacy-policy"]["meta_desc"] = PRIVACY_META_DESC
