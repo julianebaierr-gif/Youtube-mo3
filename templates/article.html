@@ -1,19 +1,32 @@
 <!DOCTYPE html>
 <html lang="{{ lang | default('en') }}" dir="{{ lang_dir | default('ltr') }}" class="scroll-smooth">
 <head>
-    <!-- Google AdSense Verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187"
-     crossorigin="anonymous"></script>
     <meta name="google-adsense-account" content="ca-pub-6111010505070187">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ"></script>
+    <!-- Google tag + AdSense: loaded after first interaction (or 3.5s after load) so they do not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-GSKBZTD4XJ');
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187', true);
+        }
+        ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 3500); });
+      })();
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -431,7 +444,7 @@
               "@type": "ListItem",
               "position": 2,
               "name": {{ blog_ui.breadcrumb_blog | default('Blog') | tojson }},
-              "item": "{% if lang and lang != 'en' %}https://www.yt4mp3.com/{{ lang }}/blog/{% else %}https://www.yt4mp3.com/blog{% endif %}"
+              "item": "https://www.yt4mp3.com/blog"
             },
             {
               "@type": "ListItem",
@@ -495,7 +508,7 @@
                 <a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="px-3.5 py-1.5 rounded-lg text-gray-600 hover:text-slate-900 transition-colors">
                     <i class="fa-solid fa-bolt text-amber-500 mr-1 text-xs"></i> Shorts
                 </a>
-                <a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{% else %}/blog{% endif %}" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm font-bold">
+                <a href="/blog" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm font-bold">
                     <i class="fa-solid fa-newspaper text-emerald-500 mr-1 text-xs"></i> {{ blog_ui.breadcrumb_blog | default('Blog') }}
                 </a>
             </nav>
@@ -548,7 +561,7 @@
                     {{ blog_ui.breadcrumb_home | default('Home') }}
                 </a>
                 <span class="text-gray-300">/</span>
-                <a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{% else %}/blog{% endif %}" class="hover:text-slate-900 transition-colors">
+                <a href="/blog" class="hover:text-slate-900 transition-colors">
                     {{ blog_ui.breadcrumb_blog | default('Blog') }}
                 </a>
                 <span class="text-gray-300">/</span>
@@ -630,7 +643,7 @@
                             </svg>
                             <span>{{ blog_ui.callout_mp3_btn | default('Launch YouTube to MP3 Converter') }}</span>
                         </a>
-                        <a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{% else %}/blog{% endif %}" class="article-cta-btn-sub">
+                        <a href="/blog" class="article-cta-btn-sub">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
                                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
@@ -708,7 +721,7 @@
                 <div>
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Resources & Legal</h3>
                     <ul class="space-y-2 text-xs mb-3">
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{% else %}/blog{% endif %}" class="hover:text-white transition-colors font-bold text-rose-400">Knowledge Blog</a></li>
+                        <li><a href="/blog" class="hover:text-white transition-colors font-bold text-rose-400">Knowledge Blog</a></li>
                         <li><a href="/privacy-policy" class="hover:text-white underline">Privacy Policy</a></li>
                         <li><a href="/terms-of-service" class="hover:text-white underline">Terms of Service</a></li>
                         <li><a href="/about-us" class="hover:text-white underline">About Us</a></li>

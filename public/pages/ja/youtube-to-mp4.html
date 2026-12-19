@@ -1,19 +1,32 @@
 <!DOCTYPE html>
 <html lang="ja" dir="ltr" class="scroll-smooth">
 <head>
-    <!-- Google AdSense Verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187"
-     crossorigin="anonymous"></script>
     <meta name="google-adsense-account" content="ca-pub-6111010505070187">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ"></script>
+    <!-- Google tag + AdSense: loaded after first interaction (or 3.5s after load) so they do not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-GSKBZTD4XJ');
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187', true);
+        }
+        ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 3500); });
+      })();
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -563,7 +576,7 @@
                 <a href="/ja/youtube-shorts-downloader" class="px-4 py-1.5 rounded-lg transition-colors text-gray-600 hover:text-slate-900">
                     <i class="fa-solid fa-bolt text-amber-500 mr-1.5 text-xs"></i> YouTubeショート
                 </a>
-                <a href="/ja/blog/" class="px-4 py-1.5 rounded-lg transition-colors text-gray-600 hover:text-slate-900">
+                <a href="/blog" class="px-4 py-1.5 rounded-lg transition-colors text-gray-600 hover:text-slate-900">
                     <i class="fa-solid fa-newspaper text-emerald-500 mr-1.5 text-xs"></i> Blog
                 </a>
             </nav>
@@ -810,7 +823,7 @@
                             <i class="fa-brands fa-youtube text-blue-600"></i>
                             
                         </div>
-                        <label for="media-url-input" class="sr-only">YouTube video link</label>
+                        <label for="media-url-input" class="sr-only">YouTube動画のリンク</label>
                         <input 
                             type="text" 
                             id="media-url-input" 
@@ -848,14 +861,6 @@
                 <span>動画リンクをコピー ➔ 貼り付けて形式を選択 ➔ 直接ダウンロード</span>
             </div>
 
-            <!-- In-Depth Editorial Guide Jump Link -->
-            <div class="mt-4 flex items-center justify-center">
-                <a href="#editorial-guide" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition-all shadow-xs group">
-                    <i class="fa-solid fa-book-open text-rose-600 group-hover:scale-110 transition-transform"></i>
-                    <span>Read In-Depth Technical Guide &amp; Codec Matrix (1,500+ Words)</span>
-                    <i class="fa-solid fa-arrow-down text-rose-500 group-hover:translate-y-0.5 transition-transform"></i>
-                </a>
-            </div>
 
             <!-- Prominent Legal Disclaimer -->
             <div class="mt-4 pt-3 border-t border-gray-100 max-w-2xl mx-auto">
@@ -896,15 +901,15 @@
                 <div class="w-10 h-10 rounded-full bg-red-100 text-red-600 flex items-center justify-center mx-auto mb-2 text-lg">
                     <i class="fa-solid fa-triangle-exclamation"></i>
                 </div>
-                <p class="font-bold text-slate-900 text-base mb-1">Conversion Notice</p>
+                <p class="font-bold text-slate-900 text-base mb-1">変換に関するお知らせ</p>
                 <p id="error-message" class="text-sm text-red-700 mb-4"></p>
                 <div class="flex items-center justify-center gap-2.5 flex-wrap">
                     <button onclick="document.getElementById('media-url-input').focus();" class="px-4 py-2 rounded-lg text-xs font-bold text-slate-800 bg-white border border-gray-300 hover:bg-gray-50 transition-all shadow-sm cursor-pointer">
-                        Try Another Video Link
+                        別の動画リンクを試す
                     </button>
                     <button id="card-report-btn" class="px-4 py-2 rounded-lg text-xs font-bold text-rose-700 bg-rose-100 hover:bg-rose-200 transition-all shadow-sm cursor-pointer border border-rose-300 flex items-center gap-1.5">
                         <i class="fa-solid fa-flag"></i>
-                        <span id="card-report-text">Report to Admin</span>
+                        <span id="card-report-text">管理者に報告</span>
                     </button>
                 </div>
             </div>
@@ -921,7 +926,7 @@
                                 <i class="fa-solid fa-play text-sm ml-0.5"></i>
                             </span>
                             <span class="px-2 py-0.5 rounded-full bg-black/75 text-white text-[10px] font-bold tracking-wide">
-                                Preview Video
+                                動画のプレビュー
                             </span>
                         </div>
                         <div id="res-video-iframe-wrap" class="hidden absolute inset-0 w-full h-full bg-black z-10"></div>
@@ -935,7 +940,7 @@
 
                     <div class="flex-1 min-w-0">
                         <p id="res-title" class="font-extrabold text-slate-900 text-base sm:text-lg line-clamp-2 leading-snug mb-2">
-                            Media Title
+                            タイトル
                         </p>
                         <div class="flex flex-wrap items-center gap-3 text-xs text-gray-500 mb-3">
                             <span class="flex items-center gap-1 font-semibold text-gray-700">
@@ -946,15 +951,15 @@
                         </div>
                         <div class="flex flex-wrap items-center gap-2">
                             <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
-                                <i class="fa-solid fa-check text-xs"></i> Streams Ready
+                                <i class="fa-solid fa-check text-xs"></i> 形式の準備完了
                             </span>
                             <button id="save-thumbnail-btn" type="button" class="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-800 border border-slate-300 transition-all cursor-pointer shadow-sm" title="Download HD Cover Thumbnail">
                                 <i class="fa-solid fa-image text-rose-600 text-xs"></i>
-                                <span id="save-thumbnail-text">Save Thumbnail (HD)</span>
+                                <span id="save-thumbnail-text">サムネイルを保存（HD）</span>
                             </button>
                             <button id="copy-title-btn" type="button" class="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-800 border border-slate-300 transition-all cursor-pointer shadow-sm" title="Copy Video Title">
                                 <i class="fa-regular fa-copy text-blue-600 text-xs"></i>
-                                <span id="copy-title-text">Copy Title</span>
+                                <span id="copy-title-text">タイトルをコピー</span>
                             </button>
                         </div>
                     </div>
@@ -965,7 +970,7 @@
                     
                     <div class="p-3 bg-blue-50 rounded-xl mb-5 border border-blue-100 text-center">
                         <span class="text-blue-700 font-bold text-sm">
-                            <i class="fa-solid fa-video mr-1 text-xs"></i> Choose MP4 Video Resolution
+                            <i class="fa-solid fa-video mr-1 text-xs"></i> MP4の解像度を選択
                         </span>
                     </div>
                     
@@ -984,10 +989,10 @@
                 <!-- Footer Reset -->
                 <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-400 flex-wrap gap-2">
                     <span class="flex items-center gap-1">
-                        <i class="fa-solid fa-shield-check text-emerald-500"></i> Direct browser download. No popups.
+                        <i class="fa-solid fa-shield-check text-emerald-500"></i> ブラウザで直接ダウンロード。ポップアップなし。
                     </span>
                     <button onclick="const w=document.getElementById('res-video-iframe-wrap'); if(w){w.innerHTML='';w.classList.add('hidden');} document.getElementById('media-url-input').value=''; document.getElementById('result-card').classList.add('hidden'); document.getElementById('media-url-input').focus();" class="text-rose-600 font-bold hover:underline">
-                        Convert another link
+                        別のリンクを変換する
                     </button>
                 </div>
             </div>
@@ -1011,7 +1016,7 @@
                 </div>
 
                 <p id="modal-title" class="font-extrabold text-slate-900 text-base mb-1">Converting</p>
-                <p id="modal-subtitle" class="text-xs text-gray-500 mb-4 truncate max-w-[90%] mx-auto">Preparing media stream...</p>
+                <p id="modal-subtitle" class="text-xs text-gray-500 mb-4 truncate max-w-[90%] mx-auto">メディアを準備しています...</p>
 
                 <!-- Engaging Live Conversion Stage Pills -->
                 <div id="modal-stage-pills" class="flex items-center justify-center gap-1.5 mb-3 text-[11px] font-bold">
@@ -1030,60 +1035,60 @@
                 <!-- Progress Meta -->
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
-                    <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Turbo Speed</span>
+                    <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ 高速</span>
                     <span id="modal-eta-text">~1s</span>
                 </div>
 
                 <!-- Status Message -->
                 <p id="modal-status-msg" class="text-xs font-semibold text-gray-700 mb-5 bg-gray-50 py-2 px-3 rounded-lg border border-gray-200">
-                    Preparing file stream...
+                    ファイルを準備しています...
                 </p>
 
                 <!-- Action Button -->
                 <div id="modal-action-container" class="hidden space-y-2.5">
                     <a id="modal-download-link" href="#" rel="noopener noreferrer" class="btn-ready-pulse w-full py-3.5 px-6 rounded-xl font-extrabold text-white text-base bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-md shadow-emerald-600/20 cursor-pointer no-underline">
                         <i class="fa-solid fa-circle-down text-lg"></i>
-                        <span id="modal-btn-label">Download File</span>
+                        <span id="modal-btn-label">ファイルをダウンロード</span>
                     </a>
 
                     <!-- Mini Audio Player (Shown for MP3/Audio conversions, 0-byte preload until user clicks play) -->
                     <div id="modal-audio-preview-wrap" class="hidden p-2.5 bg-rose-50/70 rounded-xl border border-rose-200/80 text-left">
                         <div class="flex items-center justify-between text-[11px] font-bold text-rose-800 mb-1.5 px-1">
-                            <span><i class="fa-solid fa-headphones mr-1 text-rose-600"></i> Preview Audio Quality</span>
-                            <span class="text-[10px] text-rose-600 font-semibold">Instant Play</span>
+                            <span><i class="fa-solid fa-headphones mr-1 text-rose-600"></i> 音質を試聴する</span>
+                            <span class="text-[10px] text-rose-600 font-semibold">すぐに再生</span>
                         </div>
                         <audio id="modal-audio-player" controls preload="none" class="w-full h-8 rounded-lg"></audio>
                     </div>
 
                     <button id="modal-qr-toggle-btn" type="button" class="w-full py-2.5 px-4 rounded-xl font-bold text-slate-700 text-xs bg-slate-100 hover:bg-slate-200 border border-slate-200 transition-all flex items-center justify-center gap-2 cursor-pointer">
                         <i class="fa-solid fa-qrcode text-rose-600 text-sm"></i>
-                        <span id="modal-qr-toggle-text">Scan QR on Phone (Mobile Transfer)</span>
+                        <span id="modal-qr-toggle-text">スマホでQRコードを読み取る</span>
                     </button>
 
                     <div id="modal-qr-box" class="hidden p-3 bg-slate-50 rounded-xl border border-slate-200 text-center">
                         <img id="modal-qr-img" src="" alt="QR Code for Mobile Download" class="w-36 h-36 mx-auto rounded-lg border border-gray-200 bg-white p-1.5 shadow-sm">
-                        <p class="text-[11px] text-slate-600 font-semibold mt-2 leading-snug">Point your phone camera at this QR code to save directly on mobile</p>
+                        <p class="text-[11px] text-slate-600 font-semibold mt-2 leading-snug">スマホのカメラでこのQRコードを読み取ると、スマホに直接保存できます</p>
                     </div>
 
                     <div id="modal-inapp-notice" class="hidden p-2.5 bg-amber-50 rounded-xl border border-amber-200 text-left text-[11px] text-amber-900 flex items-start gap-2">
                         <i class="fa-solid fa-circle-info text-amber-600 mt-0.5 text-xs flex-shrink-0"></i>
                         <p class="leading-tight">
-                            <strong>Mobile Tip:</strong> If using WhatsApp or Instagram browser, tap <strong>•••</strong> and choose <strong>"Open in Browser"</strong> to save directly.
+                            <strong>スマホのヒント：</strong> WhatsAppやInstagramのブラウザを使っている場合は、<strong>•••</strong>をタップして<strong>「ブラウザで開く」</strong>を選ぶと保存できます。
                         </p>
                     </div>
 
-                    <p class="text-[11px] text-gray-500 font-medium">Download starts automatically. Tap button if not started.</p>
+                    <p class="text-[11px] text-gray-500 font-medium">ダウンロードは自動で始まります。始まらない場合はボタンをタップしてください。</p>
                 </div>
 
                 <!-- Error Actions (Shown on Conversion Issue) -->
                 <div id="modal-error-actions" class="hidden space-y-2 mt-2">
                     <button id="modal-retry-btn" type="button" class="w-full py-3 px-4 rounded-xl font-extrabold text-white text-xs bg-rose-600 hover:bg-rose-700 active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md shadow-rose-600/20">
                         <i class="fa-solid fa-rotate-right"></i>
-                        <span>Retry Conversion (Alternate Mirror)</span>
+                        <span>変換をやり直す（予備サーバー）</span>
                     </button>
                     <button id="modal-report-btn" type="button" class="w-full py-2.5 px-4 rounded-xl font-bold text-slate-700 text-xs bg-gray-100 hover:bg-gray-200 active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer border border-gray-300">
                         <i class="fa-solid fa-flag text-rose-500"></i>
-                        <span id="modal-report-text">Report Broken Video to Admin</span>
+                        <span id="modal-report-text">再生できない動画を報告する</span>
                     </button>
                 </div>
             </div>
@@ -1396,7 +1401,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">速度とダウンロード制限</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Turbo Speed</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">高速</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1430,7 +1435,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">不快な広告とポップアップ</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Zero Popups</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">ポップアップなし</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1447,7 +1452,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">スマホ・マルチデバイス対応</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS & Android</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS・Android対応</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1464,7 +1469,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">YouTube Shorts＆長時間動画</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts Ready</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">ショート動画対応</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1832,7 +1837,7 @@
                         YT4MP3は、個人のバックアップ、オフライン学習、公正な利用（フェアユース）を目的とした独立したメディア変換ツールです。ユーザーはYouTubeの利用規約および関連する著作権法令を遵守する責任を負います。
                     </p>
                     <div class="text-xs text-slate-300 flex flex-wrap gap-2 mb-2">
-                        <a href="/ja/blog/" class="hover:text-white underline font-semibold text-rose-400">Blog</a>
+                        <a href="/blog" class="hover:text-white underline font-semibold text-rose-400">Blog</a>
                         <span>•</span>
                         <a href="/privacy-policy" class="hover:text-white underline">プライバシー</a>
                         <span>•</span>
@@ -1842,11 +1847,11 @@
                         <span>•</span>
                         <a href="/about-us" class="hover:text-white underline">About</a>
                         <span>•</span>
-                        <a href="/editorial-policy" class="hover:text-white underline">Editorial Policy</a>
+                        <a href="/editorial-policy" class="hover:text-white underline">編集方針</a>
                         <span>•</span>
-                        <a href="/dmca-policy" class="hover:text-white underline">Copyright &amp; DMCA</a>
+                        <a href="/dmca-policy" class="hover:text-white underline">著作権・DMCA</a>
                     </div>
-                    <p class="text-[11px] text-slate-400">DMCA Notice: <a href="mailto:contact.yt4mp3@gmail.com" class="text-slate-300 hover:underline">contact.yt4mp3@gmail.com</a></p>
+                    <p class="text-[11px] text-slate-400">DMCA通知： <a href="mailto:contact.yt4mp3@gmail.com" class="text-slate-300 hover:underline">contact.yt4mp3@gmail.com</a></p>
                 </div>
             </div>
 
@@ -2468,7 +2473,7 @@
                 const saveThumbBtn = document.getElementById('save-thumbnail-btn');
                 const saveThumbText = document.getElementById('save-thumbnail-text');
                 if (saveThumbBtn && saveThumbText) {
-                    saveThumbText.textContent = 'Save Thumbnail (HD)';
+                    saveThumbText.textContent = "\u30b5\u30e0\u30cd\u30a4\u30eb\u3092\u4fdd\u5b58\uff08HD\uff09";
                     saveThumbBtn.onclick = (e) => {
                         e.stopPropagation();
                         saveThumbText.textContent = 'Saving HD...';
@@ -2480,7 +2485,7 @@
                         a.click();
                         setTimeout(() => { try { a.remove(); } catch(err){} }, 400);
                         setTimeout(() => { saveThumbText.textContent = '✓ Saved HD!'; }, 600);
-                        setTimeout(() => { saveThumbText.textContent = 'Save Thumbnail (HD)'; }, 3000);
+                        setTimeout(() => { saveThumbText.textContent = "\u30b5\u30e0\u30cd\u30a4\u30eb\u3092\u4fdd\u5b58\uff08HD\uff09"; }, 3000);
                     };
                 }
 
@@ -2488,7 +2493,7 @@
                 const copyTitleBtn = document.getElementById('copy-title-btn');
                 const copyTitleText = document.getElementById('copy-title-text');
                 if (copyTitleBtn && copyTitleText) {
-                    copyTitleText.textContent = 'Copy Title';
+                    copyTitleText.textContent = "\u30bf\u30a4\u30c8\u30eb\u3092\u30b3\u30d4\u30fc";
                     copyTitleBtn.onclick = async (e) => {
                         e.stopPropagation();
                         try {
@@ -2502,7 +2507,7 @@
                             try { document.execCommand('copy'); copyTitleText.textContent = '✓ Copied!'; } catch(e2){}
                             ta.remove();
                         }
-                        setTimeout(() => { copyTitleText.textContent = 'Copy Title'; }, 2200);
+                        setTimeout(() => { copyTitleText.textContent = "\u30bf\u30a4\u30c8\u30eb\u3092\u30b3\u30d4\u30fc"; }, 2200);
                     };
                 }
 
@@ -3274,16 +3279,13 @@
           "@type": "Organization",
           "@id": "https://www.yt4mp3.com/#organization",
           "name": "YT4MP3",
-          "legalName": "YT4MP3 Media Technologies",
           "alternateName": [
             "YT4MP3 Converter",
             "yt4mp3.com"
           ],
           "url": "https://www.yt4mp3.com/",
           "description": "Free high-speed online YouTube to MP3 and MP4 media converter tool for personal offline research and fair use.",
-          "foundingDate": "2024-01-01",
           "email": "contact.yt4mp3@gmail.com",
-          "telephone": "+1-800-555-0199",
           "image": "https://www.yt4mp3.com/static/icon-512.png",
           "logo": {
             "@type": "ImageObject",
@@ -3294,18 +3296,9 @@
             "height": 512,
             "caption": "YT4MP3"
           },
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "548 Market St",
-            "addressLocality": "San Francisco",
-            "addressRegion": "CA",
-            "postalCode": "94104",
-            "addressCountry": "US"
-          },
           "contactPoint": [
             {
               "@type": "ContactPoint",
-              "telephone": "+1-800-555-0199",
               "contactType": "customer service",
               "email": "contact.yt4mp3@gmail.com",
               "url": "https://www.yt4mp3.com/contact-us",
@@ -3314,10 +3307,6 @@
                 "en", "es", "id", "pt", "fr", "de", "tr", "it", "ru", "vi", "ja", "ko", "ar", "hi", "my"
               ]
             }
-          ],
-          "sameAs": [
-            "https://www.yt4mp3.com/",
-            "https://github.com/julianebaierr-gif/media-converter-pro"
           ]
         },
         {
@@ -3361,25 +3350,6 @@
           "description": "YouTube\u306e\u516c\u958b\u52d5\u753b\u3092MP4\u30d5\u30a1\u30a4\u30eb\uff08\u5143\u52d5\u753b\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u308b\u5834\u5408\u306f1080p\u30844K\uff09\u3078\u7121\u6599\u5909\u63db\u3002\u5f53\u30b5\u30fc\u30d3\u30b9\u5074\u3067\u30ed\u30b4\u3084\u30aa\u30fc\u30d0\u30fc\u30ec\u30a4\u3092\u8ffd\u52a0\u3057\u306a\u3044\u30af\u30ea\u30fc\u30f3\u306a\u51fa\u529b\u3067\u3001\u52d5\u753b\u7de8\u96c6\u3084\u30aa\u30d5\u30e9\u30a4\u30f3\u8996\u8074\u306b\u4fbf\u5229\u3067\u3059\u3002"
         },
         {
-          "@type": "Article",
-          "@id": "https://www.yt4mp3.com/ja/youtube-to-mp4#article",
-          "headline": "YouTube MP4\u5909\u63db (1080p \u0026 4K\u5bfe\u5fdc) \u7121\u6599 | YT4MP3",
-          "description": "YouTube\u306e\u516c\u958b\u52d5\u753b\u3092MP4\u30d5\u30a1\u30a4\u30eb\uff08\u5143\u52d5\u753b\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u308b\u5834\u5408\u306f1080p\u30844K\uff09\u3078\u7121\u6599\u5909\u63db\u3002\u5f53\u30b5\u30fc\u30d3\u30b9\u5074\u3067\u30ed\u30b4\u3084\u30aa\u30fc\u30d0\u30fc\u30ec\u30a4\u3092\u8ffd\u52a0\u3057\u306a\u3044\u30af\u30ea\u30fc\u30f3\u306a\u51fa\u529b\u3067\u3001\u52d5\u753b\u7de8\u96c6\u3084\u30aa\u30d5\u30e9\u30a4\u30f3\u8996\u8074\u306b\u4fbf\u5229\u3067\u3059\u3002",
-          "mainEntityOfPage": {
-            "@id": "https://www.yt4mp3.com/ja/youtube-to-mp4"
-          },
-          "image": "https://www.yt4mp3.com/static/icon-512.png",
-          "author": {
-            "@id": "https://www.yt4mp3.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://www.yt4mp3.com/#organization"
-          },
-          "datePublished": "2026-09-17T00:00:00+00:00",
-          "dateModified": "2026-11-04T00:00:00+00:00",
-          "inLanguage": "ja"
-        },
-        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             {
@@ -3393,31 +3363,6 @@
               "position": 2,
               "name": "高解像度ビデオ",
               "item": "https://www.yt4mp3.com/ja/youtube-to-mp4"
-            }
-          ]
-        },
-        {
-          "@type": "HowTo",
-          "name": "How to Convert and Download YouTube Videos to MP3 or MP4",
-          "description": "Three simple steps to convert online YouTube videos to high quality MP3 audio or 1080p MP4 video files.",
-          "step": [
-            {
-              "@type": "HowToStep",
-              "position": 1,
-              "name": "Copy YouTube URL",
-              "text": "Copy the video, Shorts, or Music URL directly from your browser address bar or YouTube app share menu."
-            },
-            {
-              "@type": "HowToStep",
-              "position": 2,
-              "name": "Paste and Select Quality",
-              "text": "Paste the link into the converter search field and select your desired MP3 bitrate (up to 320kbps) or MP4 resolution (up to 4K)."
-            },
-            {
-              "@type": "HowToStep",
-              "position": 3,
-              "name": "Download Directly",
-              "text": "Click Convert and download your converted media file directly to your PC, Mac, iPhone, or Android device."
             }
           ]
         },

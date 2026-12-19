@@ -584,7 +584,7 @@ def get_authoritative_feed_xml() -> str:
             
     # 2. Blog Hub Pages
     from app.blog_data import BLOG_I18N_PAGES
-    for lang in SUPPORTED_LANGUAGES:
+    for lang in ["en"]:  # English-only blog
         blog_meta = BLOG_I18N_PAGES.get(lang, BLOG_I18N_PAGES["en"])
         if lang == "en":
             link = "https://www.yt4mp3.com/blog"
@@ -599,7 +599,7 @@ def get_authoritative_feed_xml() -> str:
     from app.articles_data import BLOG_ARTICLES
     for art in BLOG_ARTICLES:
         slug = art.get("slug")
-        for lang in SUPPORTED_LANGUAGES:
+        for lang in ["en"]:  # English-only blog
             if lang == "en":
                 link = f"https://www.yt4mp3.com/blog/{slug}"
                 title = art.get("title", "YouTube Audio Extraction and Free MP3 Guide")
@@ -2089,32 +2089,17 @@ async def localized_youtube_shorts_page(request: Request, lang: str):
 @app.get("/{lang}/blog", response_class=HTMLResponse)
 @app.get("/{lang}/blog/", response_class=HTMLResponse)
 async def localized_blog_hub_page(request: Request, lang: str):
-    lower_lang = lang.lower()
-    if lower_lang == "en":
-        return RedirectResponse(url="/blog", status_code=301)
-    if lower_lang in SUPPORTED_LANGUAGES and lang != lower_lang:
-        return RedirectResponse(url=f"/{lower_lang}/blog/", status_code=301)
-    if lang not in SUPPORTED_LANGUAGES:
+    # Translated blog removed (Dec 2026): send visitors to the English blog.
+    if lang.lower() not in SUPPORTED_LANGUAGES:
         raise HTTPException(status_code=404, detail="Page not found")
-    if not request.url.path.endswith("/"):
-        return RedirectResponse(url=f"/{lang}/blog/", status_code=301)
-    return render_blog_hub(request, lang)
+    return RedirectResponse(url="/blog", status_code=301)
 
 @app.get("/{lang}/blog/{slug}", response_class=HTMLResponse)
 @app.get("/{lang}/blog/{slug}/", response_class=HTMLResponse)
 async def localized_blog_article_page(request: Request, lang: str, slug: str):
-    lower_lang = lang.lower()
-    if lower_lang == "en":
-        return RedirectResponse(url=f"/blog/{slug}", status_code=301)
-    if lower_lang in SUPPORTED_LANGUAGES and lang != lower_lang:
-        return RedirectResponse(url=f"/{lower_lang}/blog/{slug}", status_code=301)
-    if lang not in SUPPORTED_LANGUAGES:
+    # Translated blog removed (Dec 2026): send visitors to the English article.
+    if lang.lower() not in SUPPORTED_LANGUAGES:
         raise HTTPException(status_code=404, detail="Page not found")
-    if request.url.path.endswith("/"):
-        return RedirectResponse(url=f"/{lang}/blog/{slug}", status_code=301)
-    article = get_article_by_slug(slug, lang)
-    if not article:
-        raise HTTPException(status_code=404, detail="Article not found")
-    return render_blog_article(request, slug, lang)
+    return RedirectResponse(url=f"/blog/{slug.strip('/').lower()}", status_code=301)
 
 

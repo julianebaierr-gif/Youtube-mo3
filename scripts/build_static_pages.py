@@ -81,11 +81,8 @@ def build_static():
             f"/{lang}/youtube-to-mp3": os.path.join(pages_dir, lang, "youtube-to-mp3.html"),
             f"/{lang}/youtube-to-mp4": os.path.join(pages_dir, lang, "youtube-to-mp4.html"),
             f"/{lang}/youtube-shorts-downloader": os.path.join(pages_dir, lang, "youtube-shorts-downloader.html"),
-            f"/{lang}/blog/": os.path.join(pages_dir, lang, "blog.html"),
         }
-        for art in BLOG_ARTICLES:
-            slug = art.get("slug")
-            lang_routes[f"/{lang}/blog/{slug}"] = os.path.join(pages_dir, lang, "blog", f"{slug}.html")
+        # Blog is English-only since Dec 2026 (localized copies 301 to /blog).
 
         for route, out_path in lang_routes.items():
             resp = client.get(route)

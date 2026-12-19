@@ -1,19 +1,32 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <!-- Google AdSense Verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187"
-     crossorigin="anonymous"></script>
     <meta name="google-adsense-account" content="ca-pub-6111010505070187">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ"></script>
+    <!-- Google tag + AdSense: loaded after first interaction (or 3.5s after load) so they do not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-GSKBZTD4XJ');
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187', true);
+        }
+        ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 3500); });
+      })();
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -272,9 +285,9 @@
             <!-- Content Card -->
             <div class="human-card p-6 sm:p-10">
                 <div class="seo-article">
-                    <p>YT4MP3 is an independent, browser-based media conversion utility and educational resource operated by YT4MP3 Media Technologies. Launched in 2026 by an independent team, the site is built for people who need a straightforward way to convert public video links they are entitled to use into standard audio or video files without installing extra desktop software or creating an account.</p>
+                    <p>YT4MP3 is an independent, browser-based media conversion utility and educational resource operated by the YT4MP3 team. Launched in 2026 by an independent team, the site is built for people who need a straightforward way to convert public video links they are entitled to use into standard audio or video files without installing extra desktop software or creating an account.</p>
 <h2 id="who-runs-yt4mp3">Who Runs YT4MP3</h2>
-<p>YT4MP3 is operated and maintained by YT4MP3 Media Technologies, an independent team focused on lightweight web utilities and clear technical documentation. We built the site to be direct, transparent and easy to navigate on both desktop and mobile browsers.</p>
+<p>YT4MP3 is operated and maintained by an independent team focused on lightweight web utilities and clear technical documentation. We built the site to be direct, transparent and easy to navigate on both desktop and mobile browsers.</p>
 <p>We do not publish inflated claims, and we do not operate as a media publisher or streaming portal. Our role is limited to maintaining the conversion utility and writing practical, accurate reference guides on our <a href="/blog">blog</a> so visitors understand file formats, quality trade-offs and copyright rules before converting a link.</p>
 <h2 id="our-mission">Our Mission</h2>
 <p>Our mission is simple: provide a clean, accessible browser tool for lawful personal and authorized conversions, supported by plain-English documentation that helps users make informed decisions. Whether a visitor is saving a lecture they uploaded, extracting audio from a Creative Commons recording for a classroom project, or checking how bitrate affects file size, the site aims to give honest answers without technical jargon or misleading prompts.</p>
@@ -420,16 +433,13 @@
           "@type": "Organization",
           "@id": "https://www.yt4mp3.com/#organization",
           "name": "YT4MP3",
-          "legalName": "YT4MP3 Media Technologies",
           "alternateName": [
             "YT4MP3 Converter",
             "yt4mp3.com"
           ],
           "url": "https://www.yt4mp3.com/",
           "description": "Free high-speed online YouTube to MP3 and MP4 media converter tool for personal offline research and fair use.",
-          "foundingDate": "2024-01-01",
           "email": "contact.yt4mp3@gmail.com",
-          "telephone": "+1-800-555-0199",
           "image": "https://www.yt4mp3.com/static/icon-512.png",
           "logo": {
             "@type": "ImageObject",
@@ -440,18 +450,9 @@
             "height": 512,
             "caption": "YT4MP3"
           },
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "548 Market St",
-            "addressLocality": "San Francisco",
-            "addressRegion": "CA",
-            "postalCode": "94104",
-            "addressCountry": "US"
-          },
           "contactPoint": [
             {
               "@type": "ContactPoint",
-              "telephone": "+1-800-555-0199",
               "contactType": "customer service",
               "email": "contact.yt4mp3@gmail.com",
               "url": "https://www.yt4mp3.com/contact-us",
@@ -460,10 +461,6 @@
                 "en", "es", "id", "pt", "fr", "de", "tr", "it", "ru", "vi", "ja", "ko", "ar", "hi", "my"
               ]
             }
-          ],
-          "sameAs": [
-            "https://www.yt4mp3.com/",
-            "https://github.com/julianebaierr-gif/media-converter-pro"
           ]
         },
         {
@@ -492,25 +489,6 @@
           "publisher": {
             "@id": "https://www.yt4mp3.com/#organization"
           }
-        },
-        {
-          "@type": "Article",
-          "@id": "https://www.yt4mp3.com/about-us#article",
-          "headline": "About YT4MP3: Who We Are \u0026 How the Utility Works | YT4MP3",
-          "description": "Learn who runs YT4MP3, how our browser-based media utility works, what content is not supported, and our commitment to accuracy, privacy and responsible use.",
-          "mainEntityOfPage": {
-            "@id": "https://www.yt4mp3.com/about-us"
-          },
-          "image": "https://www.yt4mp3.com/static/icon-512.png",
-          "author": {
-            "@id": "https://www.yt4mp3.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://www.yt4mp3.com/#organization"
-          },
-          "datePublished": "2026-09-17T00:00:00+00:00",
-          "dateModified": "2026-11-04T00:00:00+00:00",
-          "inLanguage": "en"
         },
         {
           "@type": "BreadcrumbList",

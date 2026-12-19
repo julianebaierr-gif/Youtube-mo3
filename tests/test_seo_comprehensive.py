@@ -33,8 +33,9 @@ def test_sitemap_contains_exact_108_urls_and_no_duplicates():
     ns = {"ns": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     urls = root.findall("ns:url", ns)
     
-    # Requirement: 231 URLs (60 core converter + 6 legal/trust pages + 15 multilingual blog hubs + 150 multilingual articles)
-    assert len(urls) == 231, f"Expected exactly 231 URLs in sitemap, found {len(urls)}"
+    # 77 URLs: 60 converter pages (15 languages) + 6 legal/trust pages + English blog hub + 10 English articles.
+    # Translated blog copies were removed in Dec 2026 (Google never indexed them).
+    assert len(urls) == 77, f"Expected exactly 77 URLs in sitemap, found {len(urls)}"
     
     loc_list = [u.find("ns:loc", ns).text.strip() for u in urls]
     
@@ -116,8 +117,8 @@ def test_rss_feed_contains_60_items_with_stable_guids_and_3_month_dates():
     channel = root.find("channel")
     items = channel.findall("item")
 
-    # 225 items (60 tools + 15 blog hubs + 150 blog articles across all 15 languages)
-    assert len(items) == 225, f"Expected 225 RSS feed items, found {len(items)}"
+    # 71 items (60 tools + English blog hub + 10 English articles)
+    assert len(items) == 71, f"Expected 71 RSS feed items, found {len(items)}"
 
     guids = set()
     links = set()
@@ -145,8 +146,8 @@ def test_rss_feed_contains_60_items_with_stable_guids_and_3_month_dates():
         guids.add(guid)
         links.add(link)
 
-    assert len(guids) == 225, "Duplicate GUIDs found in feed"
-    assert len(links) == 225, "Duplicate links found in feed"
+    assert len(guids) == 71, "Duplicate GUIDs found in feed"
+    assert len(links) == 71, "Duplicate links found in feed"
     
     # Must contain dates spanning the last 3 months (Aug, Sep, Oct, Nov 2026)
     expected_months = {"Aug 2026", "Sep 2026", "Oct 2026", "Nov 2026"}
@@ -250,6 +251,10 @@ def test_sitemap_xhtml_hreflang_links():
         loc = u.find("ns:loc", ns).text.strip()
         if any(legal in loc for legal in ["contact-us", "terms-of-service", "privacy-policy", "about-us", "dmca-policy", "editorial-policy"]):
             continue
+        if "/blog" in loc:
+            # English-only blog: no alternates
+            assert not u.findall("xhtml:link", ns), loc
+            continue
         localized_count += 1
         xhtml_links = u.findall("xhtml:link", ns)
         assert len(xhtml_links) == 16, f"Expected 16 xhtml:link hreflang tags in {loc}, found {len(xhtml_links)}"
@@ -257,7 +262,7 @@ def test_sitemap_xhtml_hreflang_links():
         assert "x-default" in langs
         assert "en" in langs
         assert "es" in langs
-    assert localized_count == 225
+    assert localized_count == 60
 
 
 def test_shortcut_routes_noindex_and_no_spam():
@@ -296,7 +301,7 @@ def test_all_108_sitemap_urls_accessible_and_indexable():
     ns = {"ns": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     urls = [u.find("ns:loc", ns).text.strip() for u in root.findall("ns:url", ns)]
 
-    assert len(urls) == 231
+    assert len(urls) == 77
 
     for url in urls:
         path = url.replace("https://www.yt4mp3.com", "")
@@ -365,7 +370,7 @@ def test_non_www_to_www_301_redirect():
 
 
 # -------------------------------------------------------------
-# 8. Multilingual Blog Hub Tests
+# 8. Blog Tests (English-only since Dec 2026)
 # -------------------------------------------------------------
 def test_blog_hub_english():
     res = client.get("/blog")
@@ -377,41 +382,28 @@ def test_blog_hub_english():
     assert 'lang="en"' in html
     assert "A Practical Guide to Converting YouTube Audio to MP3" in html
     assert "youtube-to-mp3-converter-free-guide" in html
-    # Check all 16 reciprocal hreflangs
-    assert 'hreflang="x-default"' in html
-    assert 'hreflang="en"' in html
-    assert 'hreflang="ar" href="https://www.yt4mp3.com/ar/blog/"' in html
-    assert html.count("hreflang=") == 16
+    # Single-language page: no hreflang set, no links to removed translations
+    assert html.count("hreflang=") == 0
+    assert "/ar/blog" not in html
 
 
-def test_blog_hub_arabic_rtl():
-    res = client.get("/ar/blog/")
-    assert res.status_code == 200
-    html = res.text
-    assert "مدونة YT4MP3" in html
-    assert 'rel="canonical" href="https://www.yt4mp3.com/ar/blog/"' in html
-    assert 'dir="rtl"' in html
-    assert 'lang="ar"' in html
-    assert html.count("hreflang=") == 16
-
-
-def test_blog_redirects():
+def test_localized_blog_redirects_to_english():
     test_client = TestClient(app, follow_redirects=False)
-    
-    # English trailing slash redirect
+
     r1 = test_client.get("/blog/")
     assert r1.status_code == 301
     assert r1.headers.get("location") == "/blog"
-    
-    # Localized non-trailing slash redirect
-    r2 = test_client.get("/ar/blog")
-    assert r2.status_code == 301
-    assert r2.headers.get("location") == "/ar/blog/"
-    
-    # Uppercase or invalid language
-    r3 = test_client.get("/AR/blog/")
-    assert r3.status_code == 301
-    assert r3.headers.get("location") == "/ar/blog/"
+
+    for path in ("/ar/blog", "/ar/blog/", "/AR/blog/"):
+        r = test_client.get(path)
+        assert r.status_code == 301, path
+        assert r.headers.get("location") == "/blog", path
+
+    r = test_client.get("/es/blog/youtube-to-mp3-converter-free-guide")
+    assert r.status_code == 301
+    assert r.headers.get("location") == "/blog/youtube-to-mp3-converter-free-guide"
+
+    assert test_client.get("/xx/blog/").status_code == 404
 
 
 def test_blog_article_english():
@@ -427,22 +419,7 @@ def test_blog_article_english():
     assert 'href="/youtube-to-mp4"' in html
     assert 'href="/youtube-shorts-downloader"' in html
     assert 'href="/"' in html
-    assert html.count("hreflang=") == 16
-
-
-def test_blog_article_arabic_rtl():
-    res = client.get("/ar/blog/youtube-to-mp3-converter-free-guide")
-    assert res.status_code == 200
-    html = res.text
-    assert 'dir="rtl"' in html
-    assert 'lang="ar"' in html
-    assert 'rel="canonical" href="https://www.yt4mp3.com/ar/blog/youtube-to-mp3-converter-free-guide"' in html
-    # Check Arabic internal links to all 4 main pages
-    assert 'href="/ar/youtube-to-mp3"' in html
-    assert 'href="/ar/youtube-to-mp4"' in html
-    assert 'href="/ar/youtube-shorts-downloader"' in html
-    assert 'href="/ar/"' in html
-    assert html.count("hreflang=") == 16
+    assert html.count("hreflang=") == 0
 
 
 

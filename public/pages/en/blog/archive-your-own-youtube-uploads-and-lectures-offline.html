@@ -1,19 +1,32 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr" class="scroll-smooth">
 <head>
-    <!-- Google AdSense Verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187"
-     crossorigin="anonymous"></script>
     <meta name="google-adsense-account" content="ca-pub-6111010505070187">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ"></script>
+    <!-- Google tag + AdSense: loaded after first interaction (or 3.5s after load) so they do not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-GSKBZTD4XJ');
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187', true);
+        }
+        ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 3500); });
+      })();
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,40 +36,6 @@
     <meta name="description" content="A workflow for creators, teachers and students to back up their own uploads and licensed lectures with clear folders, ID3 tags, logs and 3-2-1 backups.">
     <link rel="canonical" href="https://www.yt4mp3.com/blog/archive-your-own-youtube-uploads-and-lectures-offline">
     <link rel="alternate" type="application/rss+xml" title="YT4MP3 Latest Tools &amp; Updates" href="https://www.yt4mp3.com/feed.xml">
-    
-    
-    <link rel="alternate" hreflang="x-default" href="https://www.yt4mp3.com/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="en" href="https://www.yt4mp3.com/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="es" href="https://www.yt4mp3.com/es/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="id" href="https://www.yt4mp3.com/id/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="pt" href="https://www.yt4mp3.com/pt/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="fr" href="https://www.yt4mp3.com/fr/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="de" href="https://www.yt4mp3.com/de/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="tr" href="https://www.yt4mp3.com/tr/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="it" href="https://www.yt4mp3.com/it/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="ru" href="https://www.yt4mp3.com/ru/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="vi" href="https://www.yt4mp3.com/vi/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="ja" href="https://www.yt4mp3.com/ja/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="ko" href="https://www.yt4mp3.com/ko/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="ar" href="https://www.yt4mp3.com/ar/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="hi" href="https://www.yt4mp3.com/hi/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
-    <link rel="alternate" hreflang="my" href="https://www.yt4mp3.com/my/blog/archive-your-own-youtube-uploads-and-lectures-offline">
-    
     
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="google-site-verification" content="b3Ifvt8yqgwM3AgU5QRivpMCfczwvxG_o21SA6S40Bk" />
@@ -551,146 +530,6 @@
                             </span>
                             
                             <i class="fa-solid fa-check text-rose-600 text-xs"></i>
-                            
-                        </a>
-                        
-                        <a href="/es/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇪🇸</span>
-                                <span>Español</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">es</span>
-                            
-                        </a>
-                        
-                        <a href="/id/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇮🇩</span>
-                                <span>Bahasa Indonesia</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">id</span>
-                            
-                        </a>
-                        
-                        <a href="/pt/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇧🇷</span>
-                                <span>Português</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">pt</span>
-                            
-                        </a>
-                        
-                        <a href="/fr/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇫🇷</span>
-                                <span>Français</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">fr</span>
-                            
-                        </a>
-                        
-                        <a href="/de/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇩🇪</span>
-                                <span>Deutsch</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">de</span>
-                            
-                        </a>
-                        
-                        <a href="/tr/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇹🇷</span>
-                                <span>Türkçe</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">tr</span>
-                            
-                        </a>
-                        
-                        <a href="/it/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇮🇹</span>
-                                <span>Italiano</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">it</span>
-                            
-                        </a>
-                        
-                        <a href="/ru/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇷🇺</span>
-                                <span>Русский</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">ru</span>
-                            
-                        </a>
-                        
-                        <a href="/vi/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇻🇳</span>
-                                <span>Tiếng Việt</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">vi</span>
-                            
-                        </a>
-                        
-                        <a href="/ja/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇯🇵</span>
-                                <span>日本語</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">ja</span>
-                            
-                        </a>
-                        
-                        <a href="/ko/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇰🇷</span>
-                                <span>한국어</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">ko</span>
-                            
-                        </a>
-                        
-                        <a href="/ar/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇸🇦</span>
-                                <span>العربية</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">ar</span>
-                            
-                        </a>
-                        
-                        <a href="/hi/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇮🇳</span>
-                                <span>हिन्दी</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">hi</span>
-                            
-                        </a>
-                        
-                        <a href="/my/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="flex items-center justify-between px-3.5 py-2 text-xs sm:text-sm text-gray-700 hover:bg-gray-100 hover:text-slate-900 font-medium transition-colors">
-                            <span class="flex items-center gap-2">
-                                <span class="text-base leading-none">🇲🇲</span>
-                                <span>မြန်မာစာ</span>
-                            </span>
-                            
-                            <span class="text-[11px] text-gray-400 uppercase font-mono">my</span>
                             
                         </a>
                         

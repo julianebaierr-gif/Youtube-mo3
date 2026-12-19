@@ -1,19 +1,32 @@
 <!DOCTYPE html>
 <html lang="{{ lang | default('en') }}" dir="{{ lang_dir | default('ltr') }}" class="scroll-smooth">
 <head>
-    <!-- Google AdSense Verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187"
-     crossorigin="anonymous"></script>
     <meta name="google-adsense-account" content="ca-pub-6111010505070187">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ"></script>
+    <!-- Google tag + AdSense: loaded after first interaction (or 3.5s after load) so they do not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-GSKBZTD4XJ');
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187', true);
+        }
+        ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 3500); });
+      })();
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -206,7 +219,7 @@
                 <a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="px-3.5 py-1.5 rounded-lg text-gray-600 hover:text-slate-900 transition-colors">
                     <i class="fa-solid fa-bolt text-amber-500 mr-1 text-xs"></i> Shorts
                 </a>
-                <a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{% else %}/blog{% endif %}" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm font-bold">
+                <a href="/blog" class="px-3.5 py-1.5 rounded-lg bg-white text-slate-900 shadow-sm font-bold">
                     <i class="fa-solid fa-newspaper text-emerald-500 mr-1 text-xs"></i> {{ blog.breadcrumb_blog }}
                 </a>
             </nav>
@@ -311,7 +324,7 @@
                                 <span>{{ art.reading_time | default('4 min read') }}</span>
                             </div>
                             <h2 class="text-lg font-bold text-slate-900 mb-2 hover:text-rose-600 transition-colors">
-                                <a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{{ art.slug }}{% else %}/blog/{{ art.slug }}{% endif %}">
+                                <a href="/blog/{{ art.slug }}">
                                     {{ art.title }}
                                 </a>
                             </h2>
@@ -321,7 +334,7 @@
                         </div>
                         <div class="pt-3 border-t border-gray-100 flex items-center justify-between">
                             <span class="text-xs text-gray-400">{{ art.published_date }}</span>
-                            <a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{{ art.slug }}{% else %}/blog/{{ art.slug }}{% endif %}" class="text-xs font-bold text-rose-600 hover:text-rose-700 flex items-center gap-1">
+                            <a href="/blog/{{ art.slug }}" class="text-xs font-bold text-rose-600 hover:text-rose-700 flex items-center gap-1">
                                 <span>{{ blog.read_more }}</span>
                                 <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </a>
@@ -460,7 +473,7 @@
                 <div>
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Resources & Legal</h3>
                     <ul class="space-y-2 text-xs mb-3">
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}/blog/{% else %}/blog{% endif %}" class="hover:text-white transition-colors font-bold text-rose-400">Knowledge Blog</a></li>
+                        <li><a href="/blog" class="hover:text-white transition-colors font-bold text-rose-400">Knowledge Blog</a></li>
                         <li><a href="/privacy-policy" class="hover:text-white underline">Privacy Policy</a></li>
                         <li><a href="/terms-of-service" class="hover:text-white underline">Terms of Service</a></li>
                         <li><a href="/about-us" class="hover:text-white underline">About Us</a></li>

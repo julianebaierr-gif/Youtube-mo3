@@ -359,17 +359,9 @@ def get_blog_hreflang_links(slug: Optional[str] = None, base_url: str = "https:/
     - en pointing to /blog (or /blog/{slug})
     - each localized version pointing to /{code}/blog/ (or /{code}/blog/{slug})
     """
-    links = []
-    en_url = f"{base_url}/blog/{slug}" if slug else f"{base_url}/blog"
-    links.append({"lang": "x-default", "url": en_url})
-    links.append({"lang": "en", "url": en_url})
-
-    for code in SUPPORTED_LANGUAGES:
-        if code == "en":
-            continue
-        loc_url = f"{base_url}/{code}/blog/{slug}" if slug else f"{base_url}/{code}/blog/"
-        links.append({"lang": code, "url": loc_url})
-    return links
+    # The blog is English-only (Dec 2026): translated copies were removed because
+    # Google never indexed them. A single-language page needs no hreflang set.
+    return []
 
 def get_blog_switcher_links(slug: Optional[str] = None, current_lang: str = "en") -> List[Dict[str, Any]]:
     """
@@ -377,6 +369,8 @@ def get_blog_switcher_links(slug: Optional[str] = None, current_lang: str = "en"
     """
     switcher = []
     for code, meta in SUPPORTED_LANGUAGES.items():
+        if code != "en":
+            continue  # English-only blog
         if code == "en":
             url = f"/blog/{slug}" if slug else "/blog"
         else:

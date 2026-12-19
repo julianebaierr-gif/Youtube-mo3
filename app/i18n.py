@@ -1269,6 +1269,9 @@ def get_ui_strings(lang: str = "en") -> Dict[str, str]:
         base.update(SHORTCUT_AND_PWA_TRANSLATIONS[lang])
     if lang in EXTRA_UI_TRANSLATIONS:
         base.update(EXTRA_UI_TRANSLATIONS[lang])
+    from app.ui_patch_i18n import UI_PATCH
+    base.update(UI_PATCH["en"])
+    base.update(UI_PATCH.get(lang, {}))
     return base
 
 def get_page_content(lang: str, page_key: str) -> Dict[str, Any]:
@@ -1276,14 +1279,17 @@ def get_page_content(lang: str, page_key: str) -> Dict[str, Any]:
     Returns localized page dictionary.
     Falls back to authoritative English content in app.seo_content.SEO_PAGES.
     """
+    from app.seo_overrides import apply_meta_desc_overrides
+
     if lang == "en":
-        return SEO_PAGES.get(page_key, SEO_PAGES.get("home", {}))
-    
-    lang_pages = I18N_PAGES.get(lang)
-    if lang_pages and page_key in lang_pages:
-        return lang_pages[page_key]
-    
-    return SEO_PAGES.get(page_key, SEO_PAGES.get("home", {}))
+        page = SEO_PAGES.get(page_key, SEO_PAGES.get("home", {}))
+    else:
+        lang_pages = I18N_PAGES.get(lang)
+        if lang_pages and page_key in lang_pages:
+            page = lang_pages[page_key]
+        else:
+            page = SEO_PAGES.get(page_key, SEO_PAGES.get("home", {}))
+    return apply_meta_desc_overrides(lang, page_key, page)
 
 def get_hreflang_links(page_key: str, base_url: str = "https://www.yt4mp3.com") -> List[Dict[str, str]]:
     """

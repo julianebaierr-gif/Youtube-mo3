@@ -1,19 +1,32 @@
 <!DOCTYPE html>
 <html lang="ko" dir="ltr" class="scroll-smooth">
 <head>
-    <!-- Google AdSense Verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187"
-     crossorigin="anonymous"></script>
     <meta name="google-adsense-account" content="ca-pub-6111010505070187">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ"></script>
+    <!-- Google tag + AdSense: loaded after first interaction (or 3.5s after load) so they do not block rendering -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-GSKBZTD4XJ');
+      (function () {
+        var done = false;
+        function add(src, cross) {
+          var s = document.createElement('script');
+          s.async = true; s.src = src;
+          if (cross) s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        function load() {
+          if (done) return; done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-GSKBZTD4XJ');
+          add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6111010505070187', true);
+        }
+        ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'].forEach(function (e) {
+          window.addEventListener(e, load, { once: true, passive: true });
+        });
+        window.addEventListener('load', function () { setTimeout(load, 3500); });
+      })();
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -563,7 +576,7 @@
                 <a href="/ko/youtube-shorts-downloader" class="px-4 py-1.5 rounded-lg transition-colors bg-white text-slate-900 shadow-sm">
                     <i class="fa-solid fa-bolt text-amber-500 mr-1.5 text-xs"></i> YouTube 쇼츠
                 </a>
-                <a href="/ko/blog/" class="px-4 py-1.5 rounded-lg transition-colors text-gray-600 hover:text-slate-900">
+                <a href="/blog" class="px-4 py-1.5 rounded-lg transition-colors text-gray-600 hover:text-slate-900">
                     <i class="fa-solid fa-newspaper text-emerald-500 mr-1.5 text-xs"></i> Blog
                 </a>
             </nav>
@@ -810,7 +823,7 @@
                             <i class="fa-brands fa-youtube text-rose-600"></i>
                             
                         </div>
-                        <label for="media-url-input" class="sr-only">YouTube video link</label>
+                        <label for="media-url-input" class="sr-only">YouTube 동영상 링크</label>
                         <input 
                             type="text" 
                             id="media-url-input" 
@@ -848,14 +861,6 @@
                 <span>동영상 링크 복사 ➔ 붙여넣기 및 포맷 선택 ➔ 파일 즉시 다운로드</span>
             </div>
 
-            <!-- In-Depth Editorial Guide Jump Link -->
-            <div class="mt-4 flex items-center justify-center">
-                <a href="#editorial-guide" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition-all shadow-xs group">
-                    <i class="fa-solid fa-book-open text-rose-600 group-hover:scale-110 transition-transform"></i>
-                    <span>Read In-Depth Technical Guide &amp; Codec Matrix (1,500+ Words)</span>
-                    <i class="fa-solid fa-arrow-down text-rose-500 group-hover:translate-y-0.5 transition-transform"></i>
-                </a>
-            </div>
 
             <!-- Prominent Legal Disclaimer -->
             <div class="mt-4 pt-3 border-t border-gray-100 max-w-2xl mx-auto">
@@ -896,15 +901,15 @@
                 <div class="w-10 h-10 rounded-full bg-red-100 text-red-600 flex items-center justify-center mx-auto mb-2 text-lg">
                     <i class="fa-solid fa-triangle-exclamation"></i>
                 </div>
-                <p class="font-bold text-slate-900 text-base mb-1">Conversion Notice</p>
+                <p class="font-bold text-slate-900 text-base mb-1">변환 안내</p>
                 <p id="error-message" class="text-sm text-red-700 mb-4"></p>
                 <div class="flex items-center justify-center gap-2.5 flex-wrap">
                     <button onclick="document.getElementById('media-url-input').focus();" class="px-4 py-2 rounded-lg text-xs font-bold text-slate-800 bg-white border border-gray-300 hover:bg-gray-50 transition-all shadow-sm cursor-pointer">
-                        Try Another Video Link
+                        다른 동영상 링크 시도
                     </button>
                     <button id="card-report-btn" class="px-4 py-2 rounded-lg text-xs font-bold text-rose-700 bg-rose-100 hover:bg-rose-200 transition-all shadow-sm cursor-pointer border border-rose-300 flex items-center gap-1.5">
                         <i class="fa-solid fa-flag"></i>
-                        <span id="card-report-text">Report to Admin</span>
+                        <span id="card-report-text">관리자에게 신고</span>
                     </button>
                 </div>
             </div>
@@ -921,7 +926,7 @@
                                 <i class="fa-solid fa-play text-sm ml-0.5"></i>
                             </span>
                             <span class="px-2 py-0.5 rounded-full bg-black/75 text-white text-[10px] font-bold tracking-wide">
-                                Preview Video
+                                동영상 미리보기
                             </span>
                         </div>
                         <div id="res-video-iframe-wrap" class="hidden absolute inset-0 w-full h-full bg-black z-10"></div>
@@ -935,7 +940,7 @@
 
                     <div class="flex-1 min-w-0">
                         <p id="res-title" class="font-extrabold text-slate-900 text-base sm:text-lg line-clamp-2 leading-snug mb-2">
-                            Media Title
+                            제목
                         </p>
                         <div class="flex flex-wrap items-center gap-3 text-xs text-gray-500 mb-3">
                             <span class="flex items-center gap-1 font-semibold text-gray-700">
@@ -946,15 +951,15 @@
                         </div>
                         <div class="flex flex-wrap items-center gap-2">
                             <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">
-                                <i class="fa-solid fa-check text-xs"></i> Streams Ready
+                                <i class="fa-solid fa-check text-xs"></i> 형식 준비 완료
                             </span>
                             <button id="save-thumbnail-btn" type="button" class="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-800 border border-slate-300 transition-all cursor-pointer shadow-sm" title="Download HD Cover Thumbnail">
                                 <i class="fa-solid fa-image text-rose-600 text-xs"></i>
-                                <span id="save-thumbnail-text">Save Thumbnail (HD)</span>
+                                <span id="save-thumbnail-text">썸네일 저장 (HD)</span>
                             </button>
                             <button id="copy-title-btn" type="button" class="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-800 border border-slate-300 transition-all cursor-pointer shadow-sm" title="Copy Video Title">
                                 <i class="fa-regular fa-copy text-blue-600 text-xs"></i>
-                                <span id="copy-title-text">Copy Title</span>
+                                <span id="copy-title-text">제목 복사</span>
                             </button>
                         </div>
                     </div>
@@ -990,10 +995,10 @@
                 <!-- Footer Reset -->
                 <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-400 flex-wrap gap-2">
                     <span class="flex items-center gap-1">
-                        <i class="fa-solid fa-shield-check text-emerald-500"></i> Direct browser download. No popups.
+                        <i class="fa-solid fa-shield-check text-emerald-500"></i> 브라우저에서 바로 다운로드. 팝업 없음.
                     </span>
                     <button onclick="const w=document.getElementById('res-video-iframe-wrap'); if(w){w.innerHTML='';w.classList.add('hidden');} document.getElementById('media-url-input').value=''; document.getElementById('result-card').classList.add('hidden'); document.getElementById('media-url-input').focus();" class="text-rose-600 font-bold hover:underline">
-                        Convert another link
+                        다른 링크 변환하기
                     </button>
                 </div>
             </div>
@@ -1017,7 +1022,7 @@
                 </div>
 
                 <p id="modal-title" class="font-extrabold text-slate-900 text-base mb-1">Converting</p>
-                <p id="modal-subtitle" class="text-xs text-gray-500 mb-4 truncate max-w-[90%] mx-auto">Preparing media stream...</p>
+                <p id="modal-subtitle" class="text-xs text-gray-500 mb-4 truncate max-w-[90%] mx-auto">미디어 준비 중...</p>
 
                 <!-- Engaging Live Conversion Stage Pills -->
                 <div id="modal-stage-pills" class="flex items-center justify-center gap-1.5 mb-3 text-[11px] font-bold">
@@ -1036,60 +1041,60 @@
                 <!-- Progress Meta -->
                 <div class="flex items-center justify-between text-xs text-gray-500 font-mono mb-4 px-1">
                     <span id="modal-pct-text" class="font-extrabold text-slate-800">25%</span>
-                    <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ Turbo Speed</span>
+                    <span id="modal-speed-text" class="text-emerald-600 font-semibold">⚡ 빠른 속도</span>
                     <span id="modal-eta-text">~1s</span>
                 </div>
 
                 <!-- Status Message -->
                 <p id="modal-status-msg" class="text-xs font-semibold text-gray-700 mb-5 bg-gray-50 py-2 px-3 rounded-lg border border-gray-200">
-                    Preparing file stream...
+                    파일 준비 중...
                 </p>
 
                 <!-- Action Button -->
                 <div id="modal-action-container" class="hidden space-y-2.5">
                     <a id="modal-download-link" href="#" rel="noopener noreferrer" class="btn-ready-pulse w-full py-3.5 px-6 rounded-xl font-extrabold text-white text-base bg-emerald-600 hover:bg-emerald-700 active:scale-[0.98] transition-all flex items-center justify-center gap-2.5 shadow-md shadow-emerald-600/20 cursor-pointer no-underline">
                         <i class="fa-solid fa-circle-down text-lg"></i>
-                        <span id="modal-btn-label">Download File</span>
+                        <span id="modal-btn-label">파일 다운로드</span>
                     </a>
 
                     <!-- Mini Audio Player (Shown for MP3/Audio conversions, 0-byte preload until user clicks play) -->
                     <div id="modal-audio-preview-wrap" class="hidden p-2.5 bg-rose-50/70 rounded-xl border border-rose-200/80 text-left">
                         <div class="flex items-center justify-between text-[11px] font-bold text-rose-800 mb-1.5 px-1">
-                            <span><i class="fa-solid fa-headphones mr-1 text-rose-600"></i> Preview Audio Quality</span>
-                            <span class="text-[10px] text-rose-600 font-semibold">Instant Play</span>
+                            <span><i class="fa-solid fa-headphones mr-1 text-rose-600"></i> 음질 미리 듣기</span>
+                            <span class="text-[10px] text-rose-600 font-semibold">바로 재생</span>
                         </div>
                         <audio id="modal-audio-player" controls preload="none" class="w-full h-8 rounded-lg"></audio>
                     </div>
 
                     <button id="modal-qr-toggle-btn" type="button" class="w-full py-2.5 px-4 rounded-xl font-bold text-slate-700 text-xs bg-slate-100 hover:bg-slate-200 border border-slate-200 transition-all flex items-center justify-center gap-2 cursor-pointer">
                         <i class="fa-solid fa-qrcode text-rose-600 text-sm"></i>
-                        <span id="modal-qr-toggle-text">Scan QR on Phone (Mobile Transfer)</span>
+                        <span id="modal-qr-toggle-text">휴대폰으로 QR 코드 스캔</span>
                     </button>
 
                     <div id="modal-qr-box" class="hidden p-3 bg-slate-50 rounded-xl border border-slate-200 text-center">
                         <img id="modal-qr-img" src="" alt="QR Code for Mobile Download" class="w-36 h-36 mx-auto rounded-lg border border-gray-200 bg-white p-1.5 shadow-sm">
-                        <p class="text-[11px] text-slate-600 font-semibold mt-2 leading-snug">Point your phone camera at this QR code to save directly on mobile</p>
+                        <p class="text-[11px] text-slate-600 font-semibold mt-2 leading-snug">휴대폰 카메라로 이 QR 코드를 비추면 휴대폰에 바로 저장할 수 있습니다</p>
                     </div>
 
                     <div id="modal-inapp-notice" class="hidden p-2.5 bg-amber-50 rounded-xl border border-amber-200 text-left text-[11px] text-amber-900 flex items-start gap-2">
                         <i class="fa-solid fa-circle-info text-amber-600 mt-0.5 text-xs flex-shrink-0"></i>
                         <p class="leading-tight">
-                            <strong>Mobile Tip:</strong> If using WhatsApp or Instagram browser, tap <strong>•••</strong> and choose <strong>"Open in Browser"</strong> to save directly.
+                            <strong>모바일 팁:</strong> WhatsApp이나 Instagram 브라우저를 사용 중이라면 <strong>•••</strong>를 누르고 <strong>"브라우저에서 열기"</strong>를 선택해 저장하세요.
                         </p>
                     </div>
 
-                    <p class="text-[11px] text-gray-500 font-medium">Download starts automatically. Tap button if not started.</p>
+                    <p class="text-[11px] text-gray-500 font-medium">다운로드가 자동으로 시작됩니다. 시작되지 않으면 버튼을 누르세요.</p>
                 </div>
 
                 <!-- Error Actions (Shown on Conversion Issue) -->
                 <div id="modal-error-actions" class="hidden space-y-2 mt-2">
                     <button id="modal-retry-btn" type="button" class="w-full py-3 px-4 rounded-xl font-extrabold text-white text-xs bg-rose-600 hover:bg-rose-700 active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer shadow-md shadow-rose-600/20">
                         <i class="fa-solid fa-rotate-right"></i>
-                        <span>Retry Conversion (Alternate Mirror)</span>
+                        <span>변환 다시 시도 (대체 서버)</span>
                     </button>
                     <button id="modal-report-btn" type="button" class="w-full py-2.5 px-4 rounded-xl font-bold text-slate-700 text-xs bg-gray-100 hover:bg-gray-200 active:scale-[0.98] transition-all flex items-center justify-center gap-2 cursor-pointer border border-gray-300">
                         <i class="fa-solid fa-flag text-rose-500"></i>
-                        <span id="modal-report-text">Report Broken Video to Admin</span>
+                        <span id="modal-report-text">문제가 있는 동영상 신고</span>
                     </button>
                 </div>
             </div>
@@ -1402,7 +1407,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">변환 속도 및 다운로드 제한</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Turbo Speed</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">빠른 속도</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1436,7 +1441,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">불쾌한 광고 및 팝업</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Zero Popups</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">팝업 없음</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1453,7 +1458,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">모바일 및 다양한 기기 지원</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS & Android</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">iOS 및 Android</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1470,7 +1475,7 @@
                     <div class="human-card p-4">
                         <div class="flex items-center justify-between pb-2 border-b border-gray-100">
                             <span class="font-bold text-xs text-slate-900">YouTube 쇼츠 및 장시간 영상</span>
-                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts Ready</span>
+                            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-700">Shorts 지원</span>
                         </div>
                         <div class="pt-2 text-xs space-y-1.5">
                             <div class="flex items-start gap-1.5 text-emerald-800 font-semibold">
@@ -1951,7 +1956,7 @@
                         YT4MP3는 개인 백업, 오프라인 학습 및 공정 이용을 위해 설계된 독립 미디어 변환 도구입니다. 사용자는 유튜브 서비스 약관 및 관련 저작권 법률을 준수해야 할 책임이 있습니다.
                     </p>
                     <div class="text-xs text-slate-300 flex flex-wrap gap-2 mb-2">
-                        <a href="/ko/blog/" class="hover:text-white underline font-semibold text-rose-400">Blog</a>
+                        <a href="/blog" class="hover:text-white underline font-semibold text-rose-400">Blog</a>
                         <span>•</span>
                         <a href="/privacy-policy" class="hover:text-white underline">개인정보처리방침</a>
                         <span>•</span>
@@ -1961,11 +1966,11 @@
                         <span>•</span>
                         <a href="/about-us" class="hover:text-white underline">About</a>
                         <span>•</span>
-                        <a href="/editorial-policy" class="hover:text-white underline">Editorial Policy</a>
+                        <a href="/editorial-policy" class="hover:text-white underline">편집 정책</a>
                         <span>•</span>
-                        <a href="/dmca-policy" class="hover:text-white underline">Copyright &amp; DMCA</a>
+                        <a href="/dmca-policy" class="hover:text-white underline">저작권 및 DMCA</a>
                     </div>
-                    <p class="text-[11px] text-slate-400">DMCA Notice: <a href="mailto:contact.yt4mp3@gmail.com" class="text-slate-300 hover:underline">contact.yt4mp3@gmail.com</a></p>
+                    <p class="text-[11px] text-slate-400">DMCA 신고: <a href="mailto:contact.yt4mp3@gmail.com" class="text-slate-300 hover:underline">contact.yt4mp3@gmail.com</a></p>
                 </div>
             </div>
 
@@ -2587,7 +2592,7 @@
                 const saveThumbBtn = document.getElementById('save-thumbnail-btn');
                 const saveThumbText = document.getElementById('save-thumbnail-text');
                 if (saveThumbBtn && saveThumbText) {
-                    saveThumbText.textContent = 'Save Thumbnail (HD)';
+                    saveThumbText.textContent = "\uc378\ub124\uc77c \uc800\uc7a5 (HD)";
                     saveThumbBtn.onclick = (e) => {
                         e.stopPropagation();
                         saveThumbText.textContent = 'Saving HD...';
@@ -2599,7 +2604,7 @@
                         a.click();
                         setTimeout(() => { try { a.remove(); } catch(err){} }, 400);
                         setTimeout(() => { saveThumbText.textContent = '✓ Saved HD!'; }, 600);
-                        setTimeout(() => { saveThumbText.textContent = 'Save Thumbnail (HD)'; }, 3000);
+                        setTimeout(() => { saveThumbText.textContent = "\uc378\ub124\uc77c \uc800\uc7a5 (HD)"; }, 3000);
                     };
                 }
 
@@ -2607,7 +2612,7 @@
                 const copyTitleBtn = document.getElementById('copy-title-btn');
                 const copyTitleText = document.getElementById('copy-title-text');
                 if (copyTitleBtn && copyTitleText) {
-                    copyTitleText.textContent = 'Copy Title';
+                    copyTitleText.textContent = "\uc81c\ubaa9 \ubcf5\uc0ac";
                     copyTitleBtn.onclick = async (e) => {
                         e.stopPropagation();
                         try {
@@ -2621,7 +2626,7 @@
                             try { document.execCommand('copy'); copyTitleText.textContent = '✓ Copied!'; } catch(e2){}
                             ta.remove();
                         }
-                        setTimeout(() => { copyTitleText.textContent = 'Copy Title'; }, 2200);
+                        setTimeout(() => { copyTitleText.textContent = "\uc81c\ubaa9 \ubcf5\uc0ac"; }, 2200);
                     };
                 }
 
@@ -3393,16 +3398,13 @@
           "@type": "Organization",
           "@id": "https://www.yt4mp3.com/#organization",
           "name": "YT4MP3",
-          "legalName": "YT4MP3 Media Technologies",
           "alternateName": [
             "YT4MP3 Converter",
             "yt4mp3.com"
           ],
           "url": "https://www.yt4mp3.com/",
           "description": "Free high-speed online YouTube to MP3 and MP4 media converter tool for personal offline research and fair use.",
-          "foundingDate": "2024-01-01",
           "email": "contact.yt4mp3@gmail.com",
-          "telephone": "+1-800-555-0199",
           "image": "https://www.yt4mp3.com/static/icon-512.png",
           "logo": {
             "@type": "ImageObject",
@@ -3413,18 +3415,9 @@
             "height": 512,
             "caption": "YT4MP3"
           },
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "548 Market St",
-            "addressLocality": "San Francisco",
-            "addressRegion": "CA",
-            "postalCode": "94104",
-            "addressCountry": "US"
-          },
           "contactPoint": [
             {
               "@type": "ContactPoint",
-              "telephone": "+1-800-555-0199",
               "contactType": "customer service",
               "email": "contact.yt4mp3@gmail.com",
               "url": "https://www.yt4mp3.com/contact-us",
@@ -3433,10 +3426,6 @@
                 "en", "es", "id", "pt", "fr", "de", "tr", "it", "ru", "vi", "ja", "ko", "ar", "hi", "my"
               ]
             }
-          ],
-          "sameAs": [
-            "https://www.yt4mp3.com/",
-            "https://github.com/julianebaierr-gif/media-converter-pro"
           ]
         },
         {
@@ -3480,25 +3469,6 @@
           "description": "\uc6d0\ubcf8\uc774 \uc81c\uacf5\ud558\ub294 \uacbd\uc6b0 \uc720\ud29c\ube0c \uc1fc\uce20 \uc601\uc0c1\uc744 1080p \ud480HD MP4 \ub610\ub294 320kbps MP3 \uc624\ub514\uc624\ub85c \ubcc0\ud658\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub2f9\uc0ac \uc11c\ube44\uc2a4\ub294 \uc790\uccb4 \ub85c\uace0\ub098 \uc624\ubc84\ub808\uc774\ub97c \ucd94\uac00\ud558\uc9c0 \uc54a\uc73c\uba70, \uc544\uc774\ud3f0, \uac24\ub7ed\uc2dc, PC \ube0c\ub77c\uc6b0\uc800\uc5d0\uc11c \uc77c\uc0c1\uc801\uc778 \uac1c\uc778 \uc6a9\ub3c4\ub85c \ubb34\ub8cc \uc774\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4."
         },
         {
-          "@type": "Article",
-          "@id": "https://www.yt4mp3.com/ko/youtube-shorts-downloader#article",
-          "headline": "\uc720\ud29c\ube0c \uc1fc\uce20 \ubcc0\ud658 (1080p MP4 \ubc0f MP3 \uc9c0\uc6d0) | YT4MP3",
-          "description": "\uc6d0\ubcf8\uc774 \uc81c\uacf5\ud558\ub294 \uacbd\uc6b0 \uc720\ud29c\ube0c \uc1fc\uce20 \uc601\uc0c1\uc744 1080p \ud480HD MP4 \ub610\ub294 320kbps MP3 \uc624\ub514\uc624\ub85c \ubcc0\ud658\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \ub2f9\uc0ac \uc11c\ube44\uc2a4\ub294 \uc790\uccb4 \ub85c\uace0\ub098 \uc624\ubc84\ub808\uc774\ub97c \ucd94\uac00\ud558\uc9c0 \uc54a\uc73c\uba70, \uc544\uc774\ud3f0, \uac24\ub7ed\uc2dc, PC \ube0c\ub77c\uc6b0\uc800\uc5d0\uc11c \uc77c\uc0c1\uc801\uc778 \uac1c\uc778 \uc6a9\ub3c4\ub85c \ubb34\ub8cc \uc774\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
-          "mainEntityOfPage": {
-            "@id": "https://www.yt4mp3.com/ko/youtube-shorts-downloader"
-          },
-          "image": "https://www.yt4mp3.com/static/icon-512.png",
-          "author": {
-            "@id": "https://www.yt4mp3.com/#organization"
-          },
-          "publisher": {
-            "@id": "https://www.yt4mp3.com/#organization"
-          },
-          "datePublished": "2026-09-17T00:00:00+00:00",
-          "dateModified": "2026-11-04T00:00:00+00:00",
-          "inLanguage": "ko"
-        },
-        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             {
@@ -3512,31 +3482,6 @@
               "position": 2,
               "name": "YouTube Shorts 다운로더",
               "item": "https://www.yt4mp3.com/ko/youtube-shorts-downloader"
-            }
-          ]
-        },
-        {
-          "@type": "HowTo",
-          "name": "How to Convert and Download YouTube Videos to MP3 or MP4",
-          "description": "Three simple steps to convert online YouTube videos to high quality MP3 audio or 1080p MP4 video files.",
-          "step": [
-            {
-              "@type": "HowToStep",
-              "position": 1,
-              "name": "Copy YouTube URL",
-              "text": "Copy the video, Shorts, or Music URL directly from your browser address bar or YouTube app share menu."
-            },
-            {
-              "@type": "HowToStep",
-              "position": 2,
-              "name": "Paste and Select Quality",
-              "text": "Paste the link into the converter search field and select your desired MP3 bitrate (up to 320kbps) or MP4 resolution (up to 4K)."
-            },
-            {
-              "@type": "HowToStep",
-              "position": 3,
-              "name": "Download Directly",
-              "text": "Click Convert and download your converted media file directly to your PC, Mac, iPhone, or Android device."
             }
           ]
         },
