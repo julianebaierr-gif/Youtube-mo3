@@ -77,11 +77,27 @@ META_DESC_OVERRIDES = {
 }
 
 
+# Titles over 60 characters get cut in search results.
+TITLE_OVERRIDES = {
+    "it": {
+        "youtube-to-mp3": "Convertitore YouTube in MP3 (320 kbps) Gratis | YT4MP3",
+        "youtube-to-mp4": "Convertitore YouTube in MP4 (1080p e 4K) Gratis | YT4MP3",
+    },
+    "vi": {
+        "youtube-to-mp4": "Chuyển YouTube sang MP4 (1080p & 4K) Miễn Phí | YT4MP3",
+    },
+}
+
+
 def apply_meta_desc_overrides(lang: str, page_key: str, page: dict) -> dict:
-    """Return the page dict with a shorter meta description when one is defined."""
+    """Return the page dict with a shorter title/meta description when one is defined."""
     desc = META_DESC_OVERRIDES.get(lang, {}).get(page_key)
-    if not desc:
+    title = TITLE_OVERRIDES.get(lang, {}).get(page_key)
+    if not desc and not title:
         return page
     patched = dict(page)
-    patched["meta_desc"] = desc
+    if desc:
+        patched["meta_desc"] = desc
+    if title:
+        patched["title"] = title
     return patched

@@ -920,7 +920,7 @@
                 <!-- Media Overview Header -->
                 <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5 pb-4 sm:pb-6 border-b border-gray-100">
                     <div id="res-preview-box" class="relative w-full sm:w-56 aspect-video rounded-xl overflow-hidden bg-gray-900 border border-gray-200 flex-shrink-0 group cursor-pointer" title="Click to preview video">
-                        <img id="res-thumbnail" src="" alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                        <img id="res-thumbnail" src="" alt="Thumbnail" width="480" height="270" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                         <div id="res-play-overlay" class="absolute inset-0 bg-black/30 group-hover:bg-black/45 transition-colors flex flex-col items-center justify-center gap-1">
                             <span class="w-11 h-11 rounded-full bg-rose-600/95 group-hover:bg-rose-600 group-hover:scale-110 transition-all text-white flex items-center justify-center shadow-lg border-2 border-white/80">
                                 <i class="fa-solid fa-play text-sm ml-0.5"></i>
@@ -1072,7 +1072,7 @@
                     </button>
 
                     <div id="modal-qr-box" class="hidden p-3 bg-slate-50 rounded-xl border border-slate-200 text-center">
-                        <img id="modal-qr-img" src="" alt="QR Code for Mobile Download" class="w-36 h-36 mx-auto rounded-lg border border-gray-200 bg-white p-1.5 shadow-sm">
+                        <img id="modal-qr-img" src="" alt="QR Code for Mobile Download" width="144" height="144" class="w-36 h-36 mx-auto rounded-lg border border-gray-200 bg-white p-1.5 shadow-sm">
                         <p class="text-[11px] text-slate-600 font-semibold mt-2 leading-snug">Point your phone camera at this QR code to save directly on mobile</p>
                     </div>
 
@@ -1103,7 +1103,7 @@
         <!-- Mobile Floating PWA Install Prompt Banner -->
         <div id="pwa-mobile-banner" class="hidden fixed bottom-4 left-4 right-4 z-40 bg-slate-950 text-white p-3.5 rounded-2xl shadow-2xl border border-slate-800 flex items-center justify-between gap-3 max-w-md mx-auto">
             <div class="flex items-center gap-3 min-w-0">
-                <img src="/static/icon-192.png" alt="YT4MP3 App Icon" class="w-10 h-10 rounded-xl flex-shrink-0 shadow border border-slate-700">
+                <img src="/static/icon-192.png" alt="YT4MP3 App Icon" width="40" height="40" class="w-10 h-10 rounded-xl flex-shrink-0 shadow border border-slate-700">
                 <div class="min-w-0">
                     <p class="font-extrabold text-xs sm:text-sm leading-tight text-white truncate">Install YT4MP3 App</p>
                     <p class="text-[11px] text-slate-300 truncate">1-Tap YouTube Downloader on Home Screen</p>
@@ -1128,7 +1128,7 @@
                 <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-2xl mx-auto mb-3 border border-rose-100">
                     <i class="fa-solid fa-mobile-screen-button"></i>
                 </div>
-                <h3 class="font-extrabold text-slate-900 text-lg mb-1">Install YT4MP3 on iPhone</h3>
+                <p class="font-extrabold text-slate-900 text-lg mb-1">Install YT4MP3 on iPhone</p>
                 <p class="text-xs text-gray-500 mb-4">Add to Home Screen for lightning fast 1-tap downloads:</p>
                 <div class="text-left text-xs space-y-3 bg-gray-50 p-4 rounded-xl border border-gray-200 text-slate-800">
                     <div class="flex items-start gap-2.5">
