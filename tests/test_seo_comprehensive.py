@@ -363,7 +363,8 @@ def test_non_www_to_www_301_redirect():
         vcfg = json.load(f)
     routes = vcfg.get("routes", [])
     assert len(routes) > 0
-    top_route = routes[0]
+    # The first route only adds security headers ("continue": true); the apex redirect follows it.
+    top_route = next(r for r in routes if not r.get("continue"))
     assert top_route.get("status") == 301
     assert top_route.get("has", [{}])[0].get("value") == "yt4mp3.com"
     assert top_route.get("headers", {}).get("Location") == "https://www.yt4mp3.com/$1"
