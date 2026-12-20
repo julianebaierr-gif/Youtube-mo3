@@ -129,10 +129,13 @@ def render_converter_page(request: Request, page_key: str, lang: str = "en"):
         switcher = get_language_switcher_links(page_key, lang)
         current_meta = SUPPORTED_LANGUAGES[lang]
         tmpl = templates.env.get_template("index.html")
+        from app.link_map import guides_for_tool
         html_str = tmpl.render(
             request=request,
             seo=seo_data,
             t=ui_strings,
+            page_key=page_key,
+            related_guides=guides_for_tool(page_key, lang),
             lang=lang,
             lang_dir=current_meta.get("dir", "ltr"),
             hreflangs=hreflangs,
@@ -233,9 +236,12 @@ def render_blog_article(request: Request, slug: str, lang: str = "en"):
         canonical_url = f"https://www.yt4mp3.com/blog/{slug}" if lang == "en" else f"https://www.yt4mp3.com/{lang}/blog/{slug}"
         
         tmpl = templates.env.get_template("article.html")
+        from app.link_map import related_for_guide, GUIDE_TOOL
         html_str = tmpl.render(
             request=request,
             article=article,
+            related_guides=related_for_guide(slug),
+            cta_tool=GUIDE_TOOL.get(slug, ""),
             blog_ui=blog_ui,
             t=ui_strings,
             lang=lang,

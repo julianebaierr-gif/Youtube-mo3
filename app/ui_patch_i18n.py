@@ -395,3 +395,14 @@ EN_ONLY_PATCH = {
     "benefit4_desc": "Save audio from Shorts, lectures and podcasts that run for hours, as long as you are allowed to keep a copy.",
 }
 UI_PATCH["de"]["benefit4_title"] = "Shorts, Podcasts & lange Aufnahmen"
+
+# Footer link labels (internal linking cleanup, Dec 2026): one link per page, translated.
+_FOOTER_LINKS = {
+    "en": ("About", "Contact"), "es": ("Acerca de", "Contacto"), "id": ("Tentang", "Kontak"),
+    "pt": ("Sobre", "Contato"), "fr": ("À propos", "Contact"), "de": ("Über uns", "Kontakt"),
+    "tr": ("Hakkımızda", "İletişim"), "it": ("Chi siamo", "Contatti"), "ru": ("О сервисе", "Контакты"),
+    "vi": ("Giới thiệu", "Liên hệ"), "ja": ("サイトについて", "お問い合わせ"), "ko": ("소개", "문의"),
+    "ar": ("من نحن", "اتصل بنا"), "hi": ("हमारे बारे में", "संपर्क"), "my": ("အကြောင်း", "ဆက်သွယ်ရန်"),
+}
+for _lang, (_about, _contact) in _FOOTER_LINKS.items():
+    UI_PATCH.setdefault(_lang, {}).update({"about_link": _about, "contact_link": _contact})

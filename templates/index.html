@@ -1147,7 +1147,8 @@
                     <p class="text-gray-500 text-xs sm:text-sm mt-1">{{ t.more_tools_subtitle | default('High-speed media extraction tools for audio, video, and Shorts.') }}</p>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    {% if page_key != 'youtube-to-mp3' %}
                     <!-- Tool 1: YouTube to MP3 -->
                     <a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="human-card p-5 flex flex-col justify-between hover:border-rose-400 hover:shadow-md transition-all group">
                         <div>
@@ -1159,7 +1160,9 @@
                         </div>
                         <span class="mt-4 text-xs font-bold text-rose-600 flex items-center gap-1 group-hover:translate-x-1 transition-transform">{{ t.tool_mp3_cta | default('Convert MP3') }} <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                     </a>
+                    {% endif %}
 
+                    {% if page_key != 'youtube-to-mp4' %}
                     <!-- Tool 2: YouTube to MP4 -->
                     <a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="human-card p-5 flex flex-col justify-between hover:border-blue-400 hover:shadow-md transition-all group">
                         <div>
@@ -1171,7 +1174,9 @@
                         </div>
                         <span class="mt-4 text-xs font-bold text-blue-600 flex items-center gap-1 group-hover:translate-x-1 transition-transform">{{ t.tool_mp4_cta | default('Download MP4') }} <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                     </a>
+                    {% endif %}
 
+                    {% if page_key != 'youtube-shorts-downloader' %}
                     <!-- Tool 3: YouTube Shorts Downloader -->
                     <a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="human-card p-5 flex flex-col justify-between hover:border-emerald-400 hover:shadow-md transition-all group">
                         <div>
@@ -1183,7 +1188,9 @@
                         </div>
                         <span class="mt-4 text-xs font-bold text-emerald-700 flex items-center gap-1 group-hover:translate-x-1 transition-transform">{{ t.tool_shorts_cta | default('Get Shorts') }} <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                     </a>
+                    {% endif %}
 
+                    {% if page_key != 'home' %}
                     <!-- Tool 4: Universal Converter Home -->
                     <a href="{% if lang and lang != 'en' %}/{{ lang }}/{% else %}/{% endif %}" class="human-card p-5 flex flex-col justify-between hover:border-purple-400 hover:shadow-md transition-all group">
                         <div>
@@ -1195,7 +1202,23 @@
                         </div>
                         <span class="mt-4 text-xs font-bold text-purple-600 flex items-center gap-1 group-hover:translate-x-1 transition-transform">{{ t.tool_home_cta | default('Open Tool') }} <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
                     </a>
+                    {% endif %}
                 </div>
+
+                {% if related_guides %}
+                <!-- RELATED GUIDES (internal linking map: app/link_map.py) -->
+                <div class="mt-10" id="related-guides">
+                    <h2 class="text-base sm:text-lg font-black text-slate-900 mb-3">Related guides</h2>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        {% for g in related_guides %}
+                        <li class="human-card p-4 bg-white">
+                            <a href="{{ g.url }}" class="font-bold text-sm text-slate-900 hover:text-rose-700 underline-offset-2 hover:underline">{{ g.title }}</a>
+                            <p class="text-xs text-gray-600 leading-relaxed mt-1">{{ g.excerpt | truncate(150) }}</p>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
 
                 <!-- ABOUT YT4MP3 & TECHNICAL STANDARDS (E-E-A-T TRUST SIGNAL) -->
                 <div class="mt-10 p-6 rounded-2xl bg-white border border-gray-200 shadow-sm" id="about-yt4mp3">
@@ -1260,8 +1283,6 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">{{ t.footer_audio_heading | default('YouTube Audio') }}</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">{{ t.nav_mp3 | default('YouTube to MP3 Converter') }}</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">{{ t.footer_music_mp3 | default('YouTube Music to MP3') }}</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">{{ t.footer_shorts_mp3 | default('YouTube Shorts to MP3') }}</a></li>
                     </ul>
                 </div>
 
@@ -1269,8 +1290,6 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">{{ t.footer_video_heading | default('YouTube Video') }}</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">{{ t.nav_mp4 | default('YouTube to MP4 Converter') }}</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">{{ t.footer_1080p_dl | default('YouTube 1080p Downloader') }}</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">{{ t.footer_4k_uhd | default('YouTube 4K UHD Video') }}</a></li>
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="hover:text-white transition-colors">{{ t.nav_shorts | default('YouTube Shorts Downloader') }}</a></li>
                     </ul>
                 </div>
@@ -1287,9 +1306,9 @@
                         <span>•</span>
                         <a href="/terms-of-service" class="hover:text-white underline">{{ t.footer_terms_link | default('Terms') }}</a>
                         <span>•</span>
-                        <a href="/contact-us" class="hover:text-white underline">{{ t.footer_contact_link | default('About / DMCA / Contact') }}</a>
+                        <a href="/contact-us" class="hover:text-white underline">{{ t.contact_link }}</a>
                         <span>•</span>
-                        <a href="/about-us" class="hover:text-white underline">About</a>
+                        <a href="/about-us" class="hover:text-white underline">{{ t.about_link }}</a>
                         <span>•</span>
                         <a href="/editorial-policy" class="hover:text-white underline">{{ t.editorial_policy }}</a>
                         <span>•</span>

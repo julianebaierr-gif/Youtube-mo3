@@ -201,9 +201,8 @@ PAGES = {'home': {'active_tab': 'all',
                           '<p>YouTube è la principale piattaforma di contenuti educativi, musicali e di '
                           'intrattenimento al mondo. Tuttavia, quando siamo in viaggio in aereo o in treno, oppure ci '
                           "troviamo in luoghi privi di copertura mobile, l'impossibilità di accedere alla rete rende "
-                          'lo streaming inaccessibile. Un affidabile <a href="https://www.yt4mp3.com/it/" '
-                          'class="text-rose-600 font-bold hover:underline">convertitore YouTube in MP3 e MP4</a> '
-                          'permette di salvare i tuoi video preferiti per la riproduzione offline.</p>\n'
+                          'lo streaming inaccessibile. Un affidabile convertitore YouTube in MP3 e MP4 permette di '
+                          'salvare i tuoi video preferiti per la riproduzione offline.</p>\n'
                           '<p><strong>YT4MP3</strong> è stato sviluppato per offrire un servizio immediato e pulito. A '
                           "differenza dei vecchi portali pieni di pubblicità ingannevoli, offre un'esperienza lineare, "
                           "chiara e pensata per l'uso quotidiano.</p>\n"
@@ -605,9 +604,8 @@ PAGES = {'home': {'active_tab': 'all',
                                     '<h2 id="perche-320kbps">Perché scegliere il bitrate fino a 320 kbps?</h2>\n'
                                     "<p>Nel panorama dei formati digitali, l'MP3 resta il re incontrastato della "
                                     'praticità. Per chi desidera un ascolto nitido, la qualità del flusso è '
-                                    'fondamentale: il nostro <a href="https://www.yt4mp3.com/it/youtube-to-mp3" '
-                                    'class="text-rose-600 font-bold hover:underline">convertitore YouTube in MP3</a> '
-                                    'supporta il campionamento fino a 320 kbps quando disponibile nella sorgente.</p>\n'
+                                    'fondamentale: il nostro convertitore YouTube in MP3 supporta il campionamento '
+                                    'fino a 320 kbps quando disponibile nella sorgente.</p>\n'
                                     "<p>Un bitrate elevato consente di preservare l'intero spettro sonoro fino a 20 "
                                     "kHz, evitando la sensazione di suono 'inscatolato' tipica delle conversioni a "
                                     'bassa risoluzione.</p>\n'
@@ -741,10 +739,8 @@ PAGES = {'home': {'active_tab': 'all',
                                     '<h2 id="vantaggi-mp4-h264">Vantaggi dello standard MP4 con H.264</h2>\n'
                                     "<p>Nel campo dell'intrattenimento digitale e dell'istruzione, il formato MP4 "
                                     "unito al codec H.264 rappresenta la combinazione perfetta tra qualità d'immagine "
-                                    'e leggerezza di archiviazione. Con il nostro <a '
-                                    'href="https://www.yt4mp3.com/it/youtube-to-mp4" class="text-rose-600 font-bold '
-                                    'hover:underline">convertitore YouTube in MP4</a> puoi salvare i tuoi video '
-                                    'pubblici in un formato pratico per la visione offline.</p>\n'
+                                    'e leggerezza di archiviazione. Con il nostro convertitore YouTube in MP4 puoi '
+                                    'salvare i tuoi video pubblici in un formato pratico per la visione offline.</p>\n'
                                     '\n'
                                     '<h2 id="tabella-risoluzioni">Tabella di confronto delle risoluzioni video</h2>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'

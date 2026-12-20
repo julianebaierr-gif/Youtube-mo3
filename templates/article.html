@@ -173,6 +173,18 @@
             overflow: hidden;
             margin: 1.75rem 0;
         }
+        .seo-article p, .seo-article li, .seo-article blockquote {
+            overflow-wrap: break-word;
+        }
+        @media (max-width: 640px) {
+            .seo-article table {
+                display: block;
+                min-width: 0;
+                max-width: 100%;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+        }
         .seo-article th {
             background-color: #0f172a;
             color: #ffffff;
@@ -600,7 +612,13 @@
                 </article>
             </div>
 
-            <!-- Share & Converter Callout Card -->
+            <!-- Converter call-out: links to the tool page of this guide's cluster (app/link_map.py) -->
+            {% set cta = {
+                'youtube-to-mp3': ('/youtube-to-mp3', 'Convert a YouTube video to MP3', 'Paste a link to a video you are allowed to save and download the audio as an MP3 file (up to 320kbps).', 'Open the YouTube to MP3 converter'),
+                'youtube-to-mp4': ('/youtube-to-mp4', 'Save a YouTube video as MP4', 'Paste a link to a video you are allowed to save and download it as MP4 in the best resolution the source offers.', 'Open the YouTube to MP4 converter'),
+                'youtube-shorts-downloader': ('/youtube-shorts-downloader', 'Save a YouTube Short', 'Paste a Shorts link you are allowed to save and download it as a vertical MP4 or as MP3 audio.', 'Open the YouTube Shorts downloader'),
+                '': ('/', 'Convert a video you are allowed to save', 'Your own uploads, lectures and Creative Commons recordings can be saved as MP3 or MP4.', 'Open the YT4MP3 converter')
+            }[cta_tool] %}
             <div class="article-cta-banner">
                 <div class="article-cta-inner">
                     <div class="article-cta-badge">
@@ -608,52 +626,40 @@
                             <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
                         </svg>
                     </div>
-                    {% if 'mp4' in article.slug %}
-                    <h2 class="article-cta-heading">
-                        Ready to Convert YouTube Videos to 1080p MP4?
-                    </h2>
-                    <p class="article-cta-text">
-                        Experience ultra high-speed 1080p Full HD video conversion and 320kbps audio downloads with zero ads on YT4MP3.
-                    </p>
+                    <h2 class="article-cta-heading">{{ cta[1] }}</h2>
+                    <p class="article-cta-text">{{ cta[2] }}</p>
                     <div class="article-cta-buttons">
-                        <a href="{% if lang and lang != 'en' %}/{{ lang }}/youtube-to-mp4{% else %}/youtube-to-mp4{% endif %}" class="article-cta-btn-main">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/>
-                            </svg>
-                            <span>Launch YouTube to MP4 Converter</span>
-                        </a>
-                        <a href="{% if lang and lang != 'en' %}/{{ lang }}/youtube-to-mp3{% else %}/youtube-to-mp3{% endif %}" class="article-cta-btn-sub">
+                        <a href="{{ cta[0] }}" class="article-cta-btn-main">
                             <svg viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
                             </svg>
-                            <span>Convert to MP3 (320kbps)</span>
-                        </a>
-                    </div>
-                    {% else %}
-                    <h2 class="article-cta-heading">
-                        {{ blog_ui.callout_title | default('Ready to Convert YouTube Videos to 320kbps MP3?') }}
-                    </h2>
-                    <p class="article-cta-text">
-                        {{ blog_ui.callout_desc | default('Experience high-speed cloud media conversion with zero registration, zero ads, and studio audio fidelity on YT4MP3.') }}
-                    </p>
-                    <div class="article-cta-buttons">
-                        <a href="{% if lang and lang != 'en' %}/{{ lang }}/youtube-to-mp3{% else %}/youtube-to-mp3{% endif %}" class="article-cta-btn-main">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
-                            </svg>
-                            <span>{{ blog_ui.callout_mp3_btn | default('Launch YouTube to MP3 Converter') }}</span>
+                            <span>{{ cta[3] }}</span>
                         </a>
                         <a href="/blog" class="article-cta-btn-sub">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
                                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
                             </svg>
-                            <span>{{ blog_ui.view_all_guides | default('Explore All Guides') }}</span>
+                            <span>All YT4MP3 guides</span>
                         </a>
                     </div>
-                    {% endif %}
                 </div>
             </div>
+
+            {% if related_guides %}
+            <!-- Related guides (internal linking map: app/link_map.py) -->
+            <section class="mt-10" id="related-guides">
+                <h2 class="text-lg font-black text-slate-900 mb-3">Related guides</h2>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    {% for g in related_guides %}
+                    <li class="p-4 rounded-xl border border-gray-200 bg-white">
+                        <a href="{{ g.url }}" class="font-bold text-sm text-slate-900 hover:text-rose-700 hover:underline">{{ g.title }}</a>
+                        <p class="text-xs text-gray-600 leading-relaxed mt-1">{{ g.excerpt | truncate(120) }}</p>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+            {% endif %}
 
         </div>
     </main>
@@ -703,8 +709,6 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">YouTube Audio</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">YouTube to MP3 Converter</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">YouTube Music to MP3</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">YouTube Shorts to MP3</a></li>
                     </ul>
                 </div>
 
@@ -712,9 +716,7 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">YouTube Video</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">YouTube to MP4 Converter</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">YouTube 1080p Downloader</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">YouTube 4K UHD Video</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="hover:text-white transition-colors">YouTube Shorts MP4</a></li>
+                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="hover:text-white transition-colors">YouTube Shorts Downloader</a></li>
                     </ul>
                 </div>
 

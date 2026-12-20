@@ -169,6 +169,18 @@
             overflow: hidden;
             margin: 1.75rem 0;
         }
+        .seo-article p, .seo-article li, .seo-article blockquote {
+            overflow-wrap: break-word;
+        }
+        @media (max-width: 640px) {
+            .seo-article table {
+                display: block;
+                min-width: 0;
+                max-width: 100%;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+        }
         .seo-article th {
             background-color: #0f172a;
             color: #ffffff;
@@ -740,7 +752,8 @@
                 </article>
             </div>
 
-            <!-- Share & Converter Callout Card -->
+            <!-- Converter call-out: links to the tool page of this guide's cluster (app/link_map.py) -->
+            
             <div class="article-cta-banner">
                 <div class="article-cta-inner">
                     <div class="article-cta-badge">
@@ -748,31 +761,50 @@
                             <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
                         </svg>
                     </div>
-                    
-                    <h2 class="article-cta-heading">
-                        Ready to Convert YouTube Videos to 320kbps MP3?
-                    </h2>
-                    <p class="article-cta-text">
-                        Experience high-speed cloud media conversion with zero registration, zero ads, and studio audio fidelity on YT4MP3.
-                    </p>
+                    <h2 class="article-cta-heading">Convert a YouTube video to MP3</h2>
+                    <p class="article-cta-text">Paste a link to a video you are allowed to save and download the audio as an MP3 file (up to 320kbps).</p>
                     <div class="article-cta-buttons">
                         <a href="/youtube-to-mp3" class="article-cta-btn-main">
-                            <svg viewBox="0 0 24 24">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
                             </svg>
-                            <span>Launch YouTube to MP3 Converter</span>
+                            <span>Open the YouTube to MP3 converter</span>
                         </a>
                         <a href="/blog" class="article-cta-btn-sub">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
                                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
                             </svg>
-                            <span>Explore All Guides</span>
+                            <span>All YT4MP3 guides</span>
                         </a>
                     </div>
-                    
                 </div>
             </div>
+
+            
+            <!-- Related guides (internal linking map: app/link_map.py) -->
+            <section class="mt-10" id="related-guides">
+                <h2 class="text-lg font-black text-slate-900 mb-3">Related guides</h2>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    
+                    <li class="p-4 rounded-xl border border-gray-200 bg-white">
+                        <a href="/blog/youtube-copyright-fair-use-creative-commons-guide" class="font-bold text-sm text-slate-900 hover:text-rose-700 hover:underline">YouTube Copyright, Fair Use and Creative Commons Explained</a>
+                        <p class="text-xs text-gray-600 leading-relaxed mt-1">A plain-English guide to copyright basics, YouTube&#39;s Terms of Service, Creative Commons licences, public domain and...</p>
+                    </li>
+                    
+                    <li class="p-4 rounded-xl border border-gray-200 bg-white">
+                        <a href="/blog/youtube-to-mp3-converter-free-guide" class="font-bold text-sm text-slate-900 hover:text-rose-700 hover:underline">A Practical Guide to Converting YouTube Audio to MP3</a>
+                        <p class="text-xs text-gray-600 leading-relaxed mt-1">A step-by-step guide to converting permitted YouTube audio to MP3 in your browser: desktop and phone workflows,...</p>
+                    </li>
+                    
+                    <li class="p-4 rounded-xl border border-gray-200 bg-white">
+                        <a href="/blog/archive-your-own-youtube-uploads-and-lectures-offline" class="font-bold text-sm text-slate-900 hover:text-rose-700 hover:underline">Back Up Your YouTube Uploads and Build an Offline Study Library</a>
+                        <p class="text-xs text-gray-600 leading-relaxed mt-1">Learn how to back up your own YouTube uploads and permitted open-course lectures into a reliable offline library...</p>
+                    </li>
+                    
+                </ul>
+            </section>
+            
 
         </div>
     </main>
@@ -822,8 +854,6 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">YouTube Audio</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="/youtube-to-mp3" class="hover:text-white transition-colors">YouTube to MP3 Converter</a></li>
-                        <li><a href="/youtube-to-mp3" class="hover:text-white transition-colors">YouTube Music to MP3</a></li>
-                        <li><a href="/youtube-to-mp3" class="hover:text-white transition-colors">YouTube Shorts to MP3</a></li>
                     </ul>
                 </div>
 
@@ -831,9 +861,7 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">YouTube Video</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="/youtube-to-mp4" class="hover:text-white transition-colors">YouTube to MP4 Converter</a></li>
-                        <li><a href="/youtube-to-mp4" class="hover:text-white transition-colors">YouTube 1080p Downloader</a></li>
-                        <li><a href="/youtube-to-mp4" class="hover:text-white transition-colors">YouTube 4K UHD Video</a></li>
-                        <li><a href="/youtube-shorts-downloader" class="hover:text-white transition-colors">YouTube Shorts MP4</a></li>
+                        <li><a href="/youtube-shorts-downloader" class="hover:text-white transition-colors">YouTube Shorts Downloader</a></li>
                     </ul>
                 </div>
 

@@ -335,7 +335,7 @@
                         <div class="pt-3 border-t border-gray-100 flex items-center justify-between">
                             <span class="text-xs text-gray-400">{{ art.published_date }}</span>
                             <a href="/blog/{{ art.slug }}" class="text-xs font-bold text-rose-600 hover:text-rose-700 flex items-center gap-1">
-                                <span>{{ blog.read_more }}</span>
+                                <span>{{ blog.read_more }}<span class="sr-only">: {{ art.title }}</span></span>
                                 <i class="fa-solid fa-arrow-right text-[10px]"></i>
                             </a>
                         </div>
@@ -455,8 +455,6 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">YouTube Audio</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">YouTube to MP3 Converter</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">YouTube Music to MP3</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp3" class="hover:text-white transition-colors">YouTube Shorts to MP3</a></li>
                     </ul>
                 </div>
 
@@ -464,9 +462,7 @@
                     <h3 class="font-bold text-white text-xs uppercase tracking-wider mb-3">YouTube Video</h3>
                     <ul class="space-y-2 text-xs">
                         <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">YouTube to MP4 Converter</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">YouTube 1080p Downloader</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-to-mp4" class="hover:text-white transition-colors">YouTube 4K UHD Video</a></li>
-                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="hover:text-white transition-colors">YouTube Shorts MP4</a></li>
+                        <li><a href="{% if lang and lang != 'en' %}/{{ lang }}{% endif %}/youtube-shorts-downloader" class="hover:text-white transition-colors">YouTube Shorts Downloader</a></li>
                     </ul>
                 </div>
 
