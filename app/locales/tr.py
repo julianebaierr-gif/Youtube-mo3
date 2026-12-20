@@ -166,148 +166,166 @@ KEYWORDS_RESEARCH = {'content_gap': ['Gerçek 320 kbps ses ayrıştırma ile ara
 PAGES = {'home': {'active_tab': 'all',
           'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                           '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i class="fa-solid '
-                          'fa-list-ul mr-2 text-rose-600"></i>İçindekiler Rehberi</p>\n'
+                          'fa-list-ul mr-2 text-rose-600"></i>İçindekiler</p>\n'
                           '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                          '  <li><a href="#neden-yt4mp3" class="hover:text-rose-600 transition-colors">1. Çevrimiçi '
-                          'Medya Dönüştürücü Neden Gereklidir?</a></li>\n'
-                          '  <li><a href="#format-karsilastirma" class="hover:text-rose-600 transition-colors">2. MP3 '
-                          've MP4 Format Seçim Tablosu</a></li>\n'
-                          '  <li><a href="#adim-adim-indirme" class="hover:text-rose-600 transition-colors">3. '
-                          'Programsız İndirme Aşamaları</a></li>\n'
-                          '  <li><a href="#cihaz-uyumlulugu" class="hover:text-rose-600 transition-colors">4. Akıllı '
-                          'Telefon ve Bilgisayar Uyumluluğu</a></li>\n'
+                          '  <li><a href="#media-format-comparison" class="hover:text-rose-600 transition-colors">1. '
+                          'MP3 mü MP4 mü: hangi biçimi seçmeli</a></li>\n'
+                          '  <li><a href="#cross-platform-conversion-process" class="hover:text-rose-600 '
+                          'transition-colors">2. Bilgisayarda, Android\'de ve iPhone\'da adım adım</a></li>\n'
+                          '  <li><a href="#bitrate-and-resolution-specs" class="hover:text-rose-600 '
+                          'transition-colors">3. Ses bit hızları ve video çözünürlükleri</a></li>\n'
+                          '  <li><a href="#troubleshooting-common-issues" class="hover:text-rose-600 '
+                          'transition-colors">4. Sık karşılaşılan sorunlar ve çözümleri</a></li>\n'
+                          '  <li><a href="#safe-browsing-fair-use" class="hover:text-rose-600 transition-colors">5. '
+                          'Gizlilik, reklamlar ve sorumlu kullanım</a></li>\n'
                           '</ul>\n'
                           '</div>\n'
                           '\n'
-                          '<h2 id="neden-yt4mp3">Çevrimiçi Medya Dönüştürücü Neden Gereklidir?</h2>\n'
-                          '<p>Günümüzde YouTube; müzikten eğitime, haber analizlerinden belgesellere kadar geniş bir '
-                          'bilgi havuzu sunmaktadır. Ancak seyahat ederken, metro veya uçak gibi internet erişiminin '
-                          'olmadığı yerlerde ya da mobil veri kotanızı tüketmek istemediğiniz anlarda içeriklere '
-                          'çevrimdışı ulaşabilmek büyük kolaylık sağlar. Güvenilir bir YouTube MP3 ve MP4 dönüştürücü '
-                          'sayesinde kişisel ve eğitim amaçlı içerikleri çevrimdışı erişim için cihazınıza '
-                          'kaydedebilirsiniz.</p>\n'
-                          '<p><strong>YT4MP3</strong>, kullanıcı deneyimini ön planda tutan modern bulut '
-                          'teknolojisiyle inşa edilmiştir. Kullanıcıları rahatsız edici reklam pencereleriyle boğan '
-                          'geleneksel sitelerin aksine, platformumuz doğrudan, şeffaf ve güvenli dosya teslimi '
-                          'gerçekleştirir.</p>\n'
-                          '\n'
-                          '<h2 id="format-karsilastirma">MP3 ve MP4 Format Seçim Tablosu</h2>\n'
+                          '<h2 id="media-format-comparison">MP3 mü MP4 mü: hangi biçimi seçmeli</h2>\n'
+                          '<p>Yalnızca sese ihtiyacınız varsa, örneğin bir ders, podcast ya da arabada dinlenecek bir '
+                          'şarkı için MP3 seçin. Görüntü de gerekiyorsa MP4 seçin. MP3 neredeyse her ses cihazında '
+                          'çalar; H.264 videolu MP4 ise neredeyse her telefonda, bilgisayarda ve televizyonda '
+                          'oynatılır.</p>\n'
                           '<div style="overflow-x: auto; margin: 24px 0;">\n'
                           '<table>\n'
                           '<thead>\n'
-                          '<tr>\n'
-                          '<th>Format</th>\n'
-                          '<th>Kalite / Çözünürlük</th>\n'
-                          '<th>Ortalama Boyut (4 Dk)</th>\n'
-                          '<th>Kullanım Amacı</th>\n'
-                          '<th>Uyumluluk</th>\n'
-                          '</tr>\n'
+                          '<tr><th>Biçim ve kalite</th><th>İçerik</th><th>5 dakikalık klibin boyutu</th><th>Uygun '
+                          'olduğu kullanım</th></tr>\n'
                           '</thead>\n'
                           '<tbody>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 Ses (Yüksek)</strong></td>\n'
-                          '<td>320 kbps (Kaynak sunduğunda)</td>\n'
-                          '<td>9.2 MB</td>\n'
-                          '<td>Ses kayıtları, kaliteli kulaklık, araç ses sistemi</td>\n'
-                          '<td>Evrensel (Tüm cihazlar)</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 Ses (Standart)</strong></td>\n'
-                          '<td>128 kbps (Hafif)</td>\n'
-                          '<td>3.8 MB</td>\n'
-                          '<td>Podcast, ders kaydı, düşük hafıza</td>\n'
-                          '<td>Evrensel (Yüksek yer tasarrufu)</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (Full HD)</strong></td>\n'
-                          '<td>1080p (Kaynak sunduğunda)</td>\n'
-                          '<td>80 - 150 MB</td>\n'
-                          '<td>Laptop ekranı, Smart TV, net sunumlar</td>\n'
-                          '<td>Bilgisayar, modern tabletler</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (HD)</strong></td>\n'
-                          '<td>720p (1280x720)</td>\n'
-                          '<td>40 - 75 MB</td>\n'
-                          '<td>Akıllı telefonlar, hızlı paylaşım</td>\n'
-                          '<td>Tüm akıllı telefonlar</td>\n'
-                          '</tr>\n'
+                          '<tr><td><strong>MP3, 320 kbps</strong></td><td>Yalnızca ses</td><td>≈ 12 MB</td><td>Müzik, '
+                          'iyi kulaklık</td></tr>\n'
+                          '<tr><td><strong>MP3, 256 kbps</strong></td><td>Yalnızca ses</td><td>≈ 9.6 '
+                          'MB</td><td>Kulaklıkta ve arabada müzik</td></tr>\n'
+                          '<tr><td><strong>MP3, 128 kbps</strong></td><td>Yalnızca ses</td><td>≈ 4.8 '
+                          'MB</td><td>Podcast, ders, sesli kitap</td></tr>\n'
+                          '<tr><td><strong>MP4, 720p</strong></td><td>H.264 video + AAC ses</td><td>≈ 40–100 '
+                          'MB</td><td>Telefon, az depolama</td></tr>\n'
+                          '<tr><td><strong>MP4, 1080p</strong></td><td>H.264 video + AAC ses</td><td>≈ 75–225 '
+                          'MB</td><td>Dizüstü, televizyon, kurgu</td></tr>\n'
+                          '<tr><td><strong>MP4, 4K</strong></td><td>Video + AAC ses</td><td>≈ 450–900 MB</td><td>Büyük '
+                          '4K ekranlar</td></tr>\n'
                           '</tbody>\n'
                           '</table>\n'
                           '</div>\n'
+                          '<p>MP3 boyutu basit bir hesaptır (bit hızı x süre). Video boyutu ise hareket miktarına '
+                          'bağlıdır: test ettiğimiz 60 fps 1080p bir dosya dakikada yaklaşık 27 MB kullandı.</p>\n'
                           '\n'
-                          '<h2 id="adim-adim-indirme">Programsız İndirme Aşamaları</h2>\n'
-                          '<p>Herhangi bir yazılım veya şüpheli tarayıcı eklentisi yüklemeden dönüştürme işlemini 3 '
-                          'basit hamlede tamamlayabilirsiniz:</p>\n'
-                          '<ul>\n'
-                          '<li><strong>Bağlantıyı Kopyalayın:</strong> YouTube uygulamasından ya da tarayıcınızdan '
-                          'istediğiniz videonun paylaşım linkini alın.</li>\n'
-                          '<li><strong>Arama Kutusuna Ekleyin:</strong> Linki sayfamızın üstündeki kutucuğa yapıştırın '
-                          've arzu ettiğiniz kaliteyi belirleyin.</li>\n'
-                          '<li><strong>Tek Tıkla Kaydedin:</strong> Dönüştür tuşuna bastıktan sonra hazırlanan dosyayı '
-                          'cihazınıza indirin.</li>\n'
+                          '<h2 id="cross-platform-conversion-process">Bilgisayarda, Android\'de ve iPhone\'da adım '
+                          'adım</h2>\n'
+                          '<p>Hiçbir şey kurmanız gerekmez. Adımlar cihaza göre biraz değişir:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Bilgisayar:</strong> video bağlantısını adres çubuğundan kopyalayın, bu '
+                          "sayfanın üstündeki kutuya yapıştırın, MP3 veya MP4 ile kaliteyi seçip Dönüştür'e basın. "
+                          'Dosya İndirilenler klasörüne gelir.</li>\n'
+                          "  <li><strong>Android:</strong> YouTube uygulamasında Paylaş'a, ardından Bağlantıyı "
+                          "kopyala'ya dokunun. Bu siteyi Chrome veya Samsung Internet'te açın, bağlantıyı yapıştırıp "
+                          "Dönüştür'e basın. Dosya İndirilenler'e kaydedilir.</li>\n"
+                          '  <li><strong>iPhone ve iPad:</strong> bağlantıyı YouTube uygulamasında kopyalayın, burada '
+                          "Safari'de yapıştırın, biçimi seçip indirmeyi onaylayın. Safari dosyayı Dosyalar "
+                          "uygulamasında İndirilenler'e kaydeder.</li>\n"
+                          '</ul>\n'
+                          '<p>Dönüştürme bizim sunucumuzda yapılır, telefonunuz yalnızca hazır dosyayı indirir. Yine '
+                          'de büyük videolar yavaş bağlantıda zaman alır.</p>\n'
+                          '\n'
+                          '<h2 id="bitrate-and-resolution-specs">Ses bit hızları ve video çözünürlükleri</h2>\n'
+                          "<p>MP3'te bit hızı, her saniyelik ses için ne kadar veri kullanıldığını belirler. "
+                          'Dönüştürücü üç seçenek sunar:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>320 kbps:</strong> en yüksek MP3 bit hızı. Depolama sorun değilse müzik için '
+                          'iyi bir seçim.</li>\n'
+                          "  <li><strong>256 kbps:</strong> 320 kbps'den yaklaşık yüzde 20 daha küçük; çoğu kişi "
+                          'sıradan kulaklıkla farkı duymaz.</li>\n'
+                          "  <li><strong>128 kbps:</strong> 320 kbps'nin yarısından az yer kaplar ve ders, podcast "
+                          'gibi konuşmalar için yeterlidir.</li>\n'
+                          '</ul>\n'
+                          '<p>Daha yüksek MP3 bit hızı, YouTube videosunda olmayan ayrıntıyı ekleyemez; bu yüzden '
+                          'konuşma için düşük bit hızı size bir şey kaybettirmez. Videoda menü yalnızca her videonun '
+                          'gerçekten sahip olduğu çözünürlükleri gösterir:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>720p (1280 x 720):</strong> telefonda net, dosyalar küçük.</li>\n'
+                          '  <li><strong>1080p (1920 x 1080):</strong> dizüstü, televizyon ve kurgu için olağan seçim; '
+                          'videoya göre 30 veya 60 fps.</li>\n'
+                          "  <li><strong>4K (3840 x 2160):</strong> 1080p'nin dört katı piksel. Yalnızca büyük bir 4K "
+                          'ekranda değer ve dosyalar çok daha büyüktür.</li>\n'
                           '</ul>\n'
                           '\n'
-                          '<h2 id="cihaz-uyumlulugu">Akıllı Telefon ve Bilgisayar Uyumluluğu</h2>\n'
-                          '<p>Platformumuz modern web standartlarına tam uyumludur. Android cihazlarda Chrome, iPhone '
-                          've iPad cihazlarda Safari, masaüstünde ise Edge, Firefox ve Brave tarayıcıları üzerinden '
-                          'kolayca medya dönüştürebilirsiniz.</p>',
+                          '<h2 id="troubleshooting-common-issues">Sık karşılaşılan sorunlar ve çözümleri</h2>\n'
+                          '<p>Herkese açık videoların çoğu sorunsuz dönüştürülür. Bir video dönüşmezse neden '
+                          'genellikle şunlardan biridir:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Video herkese açık değil:</strong> gizli, yalnızca üyelere açık, yaş '
+                          'kısıtlamalı ve ücretli videolar giriş gerektirir; bu yüzden dönüştürücü bunlara erişemez. '
+                          'Canlı yayınlar ancak bittikten sonra çalışır.</li>\n'
+                          '  <li><strong>Bağlantıda fazladan kısımlar var:</strong> uygulamadan kopyalanan bağlantılar '
+                          'bir oynatma listesi veya zaman bilgisi içerebilir. Bağlantıyı '
+                          'https://www.youtube.com/watch?v=VIDEO_ID şeklinde kısaltıp tekrar deneyin.</li>\n'
+                          '  <li><strong>Büyük bir indirme yarıda kesiliyor:</strong> 4K dosyalar birkaç yüz megabayt '
+                          "olabilir. Sayfayı açık tutun, sabit bir bağlantı kullanın ve kesilirse İndir'e yeniden "
+                          'basın.</li>\n'
+                          "  <li><strong>İndir'e basınca hiçbir şey olmuyor:</strong> boş alanınız olduğunu ve "
+                          'tarayıcının bu site için indirmelere izin verdiğini kontrol edip tekrar deneyin.</li>\n'
+                          '</ul>\n'
+                          '<p>Bir video hâlâ dönüşmüyorsa, hatayla birlikte görünen bozuk bağlantı bildirme düğmesi '
+                          'bağlantıyı incelememiz için bize gönderir.</p>\n'
+                          '\n'
+                          '<h2 id="safe-browsing-fair-use">Gizlilik, reklamlar ve sorumlu kullanım</h2>\n'
+                          '<p>Dönüştürdüğünüz dosyaların kopyalarını saklamayız ve hesap sistemi yoktur; bu yüzden '
+                          'size bağlı bir indirme geçmişi de yoktur. Çoğu site gibi YT4MP3 de analiz ve reklam '
+                          'çerezleri kullanır ve normal sunucu kayıtları tutar; <a href="/privacy-policy">gizlilik '
+                          'politikası</a> nelerin toplandığını açıklar.</p>\n'
+                          '<p>Site reklam gösterdiği için ücretsizdir. Arka planda açılan pencereler, sahte indirme '
+                          'düğmeleri veya tarayıcı eklentileri kullanmayız. Ses için <a '
+                          'href="https://www.yt4mp3.com/tr/youtube-to-mp3">YouTube MP3 dönüştürücü</a>, video için <a '
+                          'href="https://www.yt4mp3.com/tr/youtube-to-mp4">YouTube MP4 dönüştürücü</a> ve dikey '
+                          'klipler için <a href="https://www.yt4mp3.com/tr/youtube-shorts-downloader">YouTube Shorts '
+                          'indirici</a> aracını yalnızca saklama izniniz olan içeriklerle kullanın.</p>\n',
           'badge': 'Hızlı & Güvenli Medya İndirici',
           'canonical_url': 'https://www.yt4mp3.com/tr/',
-          'faq': [{'a': "İşlem 3 kolay adımdan oluşur: 1) YouTube'da indirmek istediğiniz videonun linkini kopyalayın. "
-                        '2) YT4MP3 üzerindeki arama kutusuna linki yapıştırın. 3) Kaynağın sunduğu kalite '
-                        'seçeneklerinden (320 kbps MP3 veya 1080p MP4 gibi) birini seçip İndir butonuna tıklayarak '
-                        'dosyayı cihazınıza kaydedin.',
-                   'q': 'YouTube videosunu MP3 veya MP4 olarak nasıl indirebilirim?'},
-                  {'a': 'Hayır. YT4MP3 tamamen web tarayıcısı üzerinden çevrimiçi çalışır. Cihazınızı yavaşlatan veya '
-                        'güvenlik riski oluşturan harici program ve App dosyaları yüklemenize gerek yoktur.',
-                   'q': 'Bilgisayarıma veya telefonuma program yüklemem gerekiyor mu?'},
-                  {'a': "iPhone'unuzda Safari tarayıcısını açıp sitemize girin. Linki yapıştırıp İndir dediğinizde "
-                        'Safari sağ üstte mavi indirme simgesi gösterir. Dosya otomatik olarak telefonunuzdaki yerel '
-                        "'Dosyalar' (Files) uygulamasının İndirilenler klasörüne kaydedilir.",
-                   'q': 'iPhone ve iPad cihazlarda ses veya video dosyası nasıl kaydedilir?'},
-                  {'a': 'Android telefonlarda indirilen MP3 ve MP4 dosyaları doğrudan Dahili Depolama içerisindeki '
-                        "'Download' (İndirilenler) klasörüne gider. Dosyalarım uygulamasından veya müzik çalarınızdan "
-                        'kolayca erişebilirsiniz.',
-                   'q': 'İndirilen dosyalar Android telefonda nereye kaydedilir?'},
-                  {'a': '128 kbps dosya boyutunu küçük tutar ve hafızada az yer kaplar; konuşma ve podcast içerikleri '
-                        'için idealdir. 320 kbps ise MP3 formatının sunduğu en yüksek akustik netliği sağlar; '
-                        'enstrüman seslerini ve basları pürüzsüz iletir.',
-                   'q': '128 kbps ile 320 kbps ses kalitesi arasındaki fark nedir?'},
-                  {'a': 'Evet. İndirdiğiniz MP3 dosyaları standart formattadır. Bilgisayarınızdan bir USB belleğe '
-                        'kopyalayıp aracınızın teybine taktığınızda dosyalar uyumlu şekilde çalacaktır.',
-                   'q': 'İndirdiğim MP3 dosyalarını araba teybine USB ile aktarabilir miyim?'},
-                  {'a': 'Evet. Shorts videosunun bağlantısını kopyalayıp arama kutumuza yapıştırarak hem dikey MP4 '
-                        'video hem de MP3 ses olarak indirebilirsiniz.',
-                   'q': 'YouTube Shorts videolarını indirebilir miyim?'},
-                  {'a': 'Evet. Ses dosyası telefonunuzun hafızasında yerel bir MP3 olarak bulunduğu için ekranınızı '
-                        'kilitleseniz dahi medya oynatıcınızda arka planda çalmaya devam eder ve şarj tasarrufu '
-                        'sağlar.',
-                   'q': 'Ekran kapalıyken indirilen ses dosyalarını dinleyebilir miyim?'}],
-          'features': [{'desc': 'Bulut sunucularımız sayesinde ses ve video dönüştürme işlemleri kısa sürede '
-                                'tamamlanır.',
+          'faq': [{'a': 'Evet. Ücretli paket veya kayıt yok. Site gösterdiği reklamlarla ayakta kalır.',
+                   'q': 'YT4MP3 ücretsiz mi?'},
+                  {'a': 'Hayır. YT4MP3 telefon, tablet ve bilgisayarlarda tarayıcıda çalışır.',
+                   'q': 'Bir şey kurmam gerekiyor mu?'},
+                  {'a': '320, 256 veya 128 kbps. Müzik için 320 veya 256 kbps, yerden tasarruf etmek isterseniz '
+                        'konuşma için 128 kbps kullanın.',
+                   'q': 'Hangi MP3 kalitelerini seçebilirim?'},
+                  {'a': 'Videonun yüklendiği çözünürlükler; genellikle 360p ile 1080p arası, kaynakta varsa 1440p ve '
+                        '4K. MP4 sesi de içerir.',
+                   'q': 'Hangi video çözünürlükleri var?'},
+                  {'a': "YT4MP3'ü Safari'de açın, bağlantıyı yapıştırın, biçimi seçip İndir'e dokunun. Dosya Dosyalar "
+                        "> İndirilenler'dedir; videoyu Fotoğraflar'a eklemek için Paylaş ve Videoyu Kaydet'i kullanın.",
+                   'q': "iPhone'da nasıl indiririm?"},
+                  {'a': 'İndirilenler klasörüne. Müzik ve galeri uygulamaları dosyaları orada bulur.',
+                   'q': "Android'de dosyalar nereye kaydedilir?"},
+                  {'a': 'Hayır. Sitede normal reklamlar var, ama arka plan pencereleri, yönlendirmeler, sahte düğmeler '
+                        'veya yükleyiciler yok.',
+                   'q': 'Açılır pencere veya sahte indirme düğmesi var mı?'},
+                  {'a': 'Hayır. YouTube Hizmet Şartları yalnızca YouTube bunu sunduğunda veya hak sahibi izin '
+                        "verdiğinde indirmeye izin verir. YT4MP3'ü kendi yüklemeleriniz, kamu malı veya Creative "
+                        'Commons içerikler ya da saklama izniniz olan içerikler için kullanın.',
+                   'q': 'Herhangi bir YouTube videosunu indirebilir miyim?'}],
+          'features': [{'desc': 'Dönüştürme sunucumuzda yapılır; telefonunuz veya bilgisayarınız yalnızca hazır '
+                                'dosyayı indirir.',
                         'icon': 'fa-solid fa-bolt',
-                        'title': 'Hızlı Bulut Dönüştürme'},
-                       {'desc': 'Kişisel ses kayıtlarınızı ve podcastleri yüksek bit hızında kaydederek kulaklığınızda '
-                                've aracınızda net ses deneyimi elde edin.',
+                        'title': 'Sunucumuzda dönüştürme'},
+                       {'desc': "Dersleri, podcast'leri ve müziği başlık ve sanatçı etiketleriyle 320, 256 veya 128 "
+                                'kbps MP3 olarak kaydedin.',
                         'icon': 'fa-solid fa-music',
-                        'title': '320 kbps Saf Ses Kalitesi'},
-                       {'desc': 'Kaynak video sunduğunda 720p, 1080p 60fps ve 4K Ultra HD akışlarını çoğu cihazla '
-                                'uyumlu standart MP4 formatında kaydedin.',
+                        'title': '320 kbps MP3 ses'},
+                       {'desc': "720p, 1080p veya video 4K yüklendiyse 4K MP4'ü sesiyle birlikte indirin.",
                         'icon': 'fa-solid fa-film',
-                        'title': '1080p Full HD ve 4K Desteği'},
-                       {'desc': 'Android telefonlar, iPhone Safari, tabletler, Windows ve Mac bilgisayarlarla uyumlu '
+                        'title': '1080p ve 4K MP4 video'},
+                       {'desc': 'Tarayıcıda çalışır. Uygulama, eklenti veya hesap yok.',
+                        'icon': 'fa-solid fa-shield-halved',
+                        'title': 'Program gerekmez'},
+                       {'desc': "Android, iPhone, Windows, macOS ve Linux'ta Chrome, Safari, Firefox ve Edge ile "
                                 'çalışır.',
                         'icon': 'fa-solid fa-mobile-screen',
-                        'title': 'Mobil ve Masaüstü Uyumluluğu'},
-                       {'desc': 'Kandırmaca yok. Sahte indirme butonları, rahatsız edici bildirimler veya zorunlu '
-                                'kayıt formları ile uğraşmazsınız.',
-                        'icon': 'fa-solid fa-shield-halved',
-                        'title': 'Açılır Pencere Olmadan'},
-                       {'desc': 'Ders kayıtları, podcastler ve kişisel ses arşivleriniz için günlük kişisel kullanımda '
-                                'ücretsiz dönüştürme yapın.',
-                        'icon': 'fa-solid fa-infinity',
-                        'title': 'Günlük Kişisel Kullanım İçin Ücretsiz'}],
+                        'title': 'Telefon ve bilgisayar'},
+                       {'desc': 'Çoğu videoda bağlantı birkaç saniyede hazır olur. Uzun ve 4K videoların indirilmesi '
+                                'daha uzun sürer.',
+                        'icon': 'fa-solid fa-gauge-high',
+                        'title': 'Bağlantı saniyeler içinde hazır'}],
           'h1': 'YouTube MP3 ve MP4 Dönüştürücü Online',
           'meta_desc': 'YouTube videolarını kaynak sunduğunda MP3 (320kbps) ve MP4 (1080p/4K) formatında ücretsiz '
                        'indirin. Programsız, hızlı, temiz arayüzlü, Android ve iPhone uyumlu çevrimiçi dönüştürücü.',
@@ -320,339 +338,198 @@ PAGES = {'home': {'active_tab': 'all',
                                                'rounded-2xl">\n'
                                                '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 '
                                                'mb-3"><i class="fa-solid fa-list-ul mr-2 '
-                                               'text-rose-600"></i>İçindekiler Rehberi</p>\n'
+                                               'text-amber-600"></i>İçindekiler</p>\n'
                                                '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                               '  <li><a href="#dikey-video-mimarisi-tr" class="hover:text-rose-600 '
-                                               'transition-colors">1. Dikey 9:16 Video Formatı ve Yüksek Çözünürlüklü '
-                                               'Kodlama</a></li>\n'
-                                               '  <li><a href="#cihazlarda-indirme-adimlar-tr" '
-                                               'class="hover:text-rose-600 transition-colors">2. iPhone, Android ve '
-                                               'Bilgisayarda Adım Adım İndirme</a></li>\n'
-                                               '  <li><a href="#ses-ayiklama-mp3-tr" class="hover:text-rose-600 '
-                                               'transition-colors">3. Viral Shorts Videolarından 320kbps MP3 Ses '
-                                               'Çıkarma</a></li>\n'
-                                               '  <li><a href="#filigransiz-temiz-video-tr" class="hover:text-rose-600 '
-                                               'transition-colors">4. Temiz Dosya: Logo veya Katman Eklenmeden '
-                                               'Teslim</a></li>\n'
-                                               '  <li><a href="#icerik-ureticileri-icin-tr" class="hover:text-rose-600 '
-                                               'transition-colors">5. İçerik Üreticileri: Kendi Videolarını Farklı '
-                                               'Platformlar İçin Yedekleme</a></li>\n'
-                                               '  <li><a href="#tarayici-kisayolu-pwa-tr" class="hover:text-rose-600 '
-                                               'transition-colors">6. Pratik URL Kısayolu ve 1 Dokunuşla PWA Web '
-                                               'Uygulaması</a></li>\n'
-                                               '  <li><a href="#dash-akislari-senkronizasyon-tr" '
-                                               'class="hover:text-rose-600 transition-colors">7. Ses Kayması Sorunları '
-                                               've DASH Akışlarının Birleştirilmesi</a></li>\n'
+                                               '  <li><a href="#rise-of-short-form-video" class="hover:text-amber-600 '
+                                               'transition-colors">1. YouTube Shorts indirici ne yapar</a></li>\n'
+                                               '  <li><a href="#vertical-video-standards" class="hover:text-amber-600 '
+                                               'transition-colors">2. Dikey video: 9:16 ve 1080 x 1920</a></li>\n'
+                                               '  <li><a href="#shorts-vs-widescreen-matrix" '
+                                               'class="hover:text-amber-600 transition-colors">3. Shorts ile normal '
+                                               'videoların karşılaştırması</a></li>\n'
+                                               '  <li><a href="#step-by-step-shorts-guide" class="hover:text-amber-600 '
+                                               'transition-colors">4. Adım adım: bir Short kaydetme</a></li>\n'
+                                               '  <li><a href="#converting-viral-audio-hooks" '
+                                               'class="hover:text-amber-600 transition-colors">5. Bir Short\'un '
+                                               'yalnızca sesini kaydetme</a></li>\n'
+                                               '  <li><a href="#cross-platform-shorts-saving" '
+                                               'class="hover:text-amber-600 transition-colors">6. Dosya iPhone, '
+                                               'Android ve bilgisayarda nereye gider</a></li>\n'
+                                               '  <li><a href="#diagnosing-shorts-issues" class="hover:text-amber-600 '
+                                               'transition-colors">7. Sık karşılaşılan sorunlar ve çözümleri</a></li>\n'
+                                               '  <li><a href="#intellectual-property-shorts" '
+                                               'class="hover:text-amber-600 transition-colors">8. Telif hakkı: neyi '
+                                               'kaydedebilirsiniz</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
                                                '\n'
-                                               '<h2 id="dikey-video-mimarisi-tr">1. Dikey 9:16 Video Formatı ve Yüksek '
-                                               'Çözünürlüklü Kodlama</h2>\n'
-                                               '<p>Kısa video akımı, akıllı telefonlarda video tüketim '
-                                               'alışkanlıklarını kökten değiştirdi. Geleneksel 16:9 geniş ekran '
-                                               'videoların aksine YouTube Shorts, doğrudan 9:16 dikey en-boy oranında '
-                                               've çoğunlukla 1080x1920 piksel çözünürlükte hazırlanır. Bu oran, mobil '
-                                               'cihazların ekranını kenarlarda siyah boşluk bırakmadan tamamen kaplar. '
-                                               'Yemek tarifleri, spor egzersizleri veya eğlenceli anları internetsiz '
-                                               'izlemek üzere videoları kaydederken, bu orijinal çözünürlüğün '
-                                               'bozulmadan korunması büyük önem taşır.</p>\n'
+                                               '<h2 id="rise-of-short-form-video">YouTube Shorts indirici ne '
+                                               'yapar</h2>\n'
+                                               '<p>Shorts izlemesi kolay, yeniden bulması zordur. Bu indirici bir '
+                                               "Short'u dikey MP4 video ya da MP3 ses olarak, tarayıcıda ve "
+                                               'uygulamasız kaydeder.</p>\n'
+                                               '<p>Shorts bağlantıları youtube.com/shorts/VIDEO_ID veya '
+                                               'youtu.be/VIDEO_ID biçimindedir; ikisi de burada çalışır. Uzun videolar '
+                                               'için <a href="https://www.yt4mp3.com/tr/youtube-to-mp4">YouTube MP4 '
+                                               'dönüştürücü</a> veya <a '
+                                               'href="https://www.yt4mp3.com/tr/youtube-to-mp3">YouTube MP3 '
+                                               'dönüştürücü</a> aracını kullanın.</p>\n'
                                                '\n'
-                                               '<p>Pek çok standart indirme sitesi dikey videoları işlerken yetersiz '
-                                               'kalır. Görüntüyü yana doğru esnetir veya kaliteyi 360p gibi bulanık '
-                                               'seviyelere düşürür. YouTube, yüksek çözünürlüklü videoları video ve '
-                                               'ses kanallarını birbirinden ayırarak DASH protokolüyle sunar. '
-                                               'Güvenilir bir video dönüştürücü aracının bu iki kanalı aynı anda alıp '
-                                               'H.264 formatındaki MP4 dosyasına pürüzsüzce birleştirmesi '
-                                               'gerekir.</p>\n'
+                                               '<h2 id="vertical-video-standards">Dikey video: 9:16 ve 1080 x '
+                                               '1920</h2>\n'
+                                               '<p>Normal videolar yataydır (16:9). Shorts dikeydir (9:16), genellikle '
+                                               '1080 piksel genişliğinde ve 1920 piksel yüksekliğindedir. MP4 bu dikey '
+                                               'biçimi korur; telefon ekranını siyah şerit olmadan doldurur ve 60 fps '
+                                               'bir Short 60 fps kalır.</p>\n'
                                                '\n'
-                                               '<p>YT4MP3 bulut altyapısı dikey videoları otomatik olarak tanır. İster '
-                                               'saniyede 60 kare hızında akıcı bir oyun kesiti ister kısa bir mizah '
-                                               'klibi olsun, sistemimiz verileri anlık işleyerek çoğu cihazda '
-                                               'oynatılabilen standart bir MP4 dosyası sunar.</p>\n'
-                                               '\n'
+                                               '<h2 id="shorts-vs-widescreen-matrix">Shorts ile normal videoların '
+                                               'karşılaştırması</h2>\n'
+                                               '<p>Temel farklar ve kaydettiğiniz dosya için anlamları:</p>\n'
                                                '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                                '<table>\n'
                                                '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>Kalite Seviyesi</th>\n'
-                                               '<th>Çözünürlük ve Format</th>\n'
-                                               '<th>Kare Hızı</th>\n'
-                                               '<th>Ortalama Boyut (60 sn)</th>\n'
-                                               '<th>Kullanım Alanı</th>\n'
-                                               '</tr>\n'
+                                               '<tr><th>Özellik</th><th>YouTube Shorts</th><th>Normal video</th></tr>\n'
                                                '</thead>\n'
                                                '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>1080p Full HD (Önerilen)</strong></td>\n'
-                                               '<td>1080 x 1920 (9:16, kaynak sunduğunda)</td>\n'
-                                               '<td>30 / 60 FPS</td>\n'
-                                               '<td>15 MB &ndash; 35 MB</td>\n'
-                                               '<td>Arşiv, video kurgusu, tam ekran net izleme</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>720p HD Standart</strong></td>\n'
-                                               '<td>720 x 1280 (9:16)</td>\n'
-                                               '<td>30 FPS</td>\n'
-                                               '<td>8 MB &ndash; 16 MB</td>\n'
-                                               '<td>Mesajlaşma uygulamalarında paylaşım, hafıza tasarrufu</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>320kbps MP3 Ses</strong></td>\n'
-                                               '<td>Yalnızca Stereo Ses</td>\n'
-                                               '<td>44.1 / 48 kHz</td>\n'
-                                               '<td>2.5 MB &ndash; 4.5 MB</td>\n'
-                                               '<td>Konuşmalar, ses efektleri, viral replikler</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>128kbps MP3 Kompakt</strong></td>\n'
-                                               '<td>Konuşma Odaklı</td>\n'
-                                               '<td>44.1 kHz</td>\n'
-                                               '<td>1.0 MB &ndash; 1.8 MB</td>\n'
-                                               '<td>Diyaloglar, sesli notlar, en düşük dosya boyutu</td>\n'
-                                               '</tr>\n'
+                                               '<tr><td><strong>Biçim</strong></td><td>9:16</td><td>16:9</td></tr>\n'
+                                               '<tr><td><strong>Full HD boyutu</strong></td><td>1080 x '
+                                               '1920</td><td>1920 x 1080</td></tr>\n'
+                                               '<tr><td><strong>Süre</strong></td><td>En fazla 3 '
+                                               'dakika</td><td>Dakikalardan saatlere</td></tr>\n'
+                                               '<tr><td><strong>Tipik MP4 boyutu</strong></td><td>≈ 5–35 '
+                                               'MB</td><td>Yüzlerce MB veya daha fazlası</td></tr>\n'
+                                               '<tr><td><strong>Kare hızı</strong></td><td>30 / 60 fps</td><td>24 / 25 '
+                                               '/ 30 / 60 fps</td></tr>\n'
+                                               '<tr><td><strong>Ses indirme</strong></td><td>MP3 320 / 256 / 128 '
+                                               'kbps</td><td>MP3 320 / 256 / 128 kbps</td></tr>\n'
                                                '</tbody>\n'
                                                '</table>\n'
                                                '</div>\n'
+                                               '<p>Bir dakikalık 1080p bir Short genellikle MP4 olarak 15-30 MB, 320 '
+                                               'kbps MP3 olarak yaklaşık 2,4 MB tutar.</p>\n'
                                                '\n'
-                                               '<h2 id="cihazlarda-indirme-adimlar-tr">2. iPhone, Android ve '
-                                               'Bilgisayarda Adım Adım İndirme</h2>\n'
-                                               '<p>Kısa videoları cihazınıza kaydetmek karmaşık programlar veya '
-                                               'şüpheli paketler gerektirmemelidir. İşte her platformda saniyeler '
-                                               'içinde indirme yapmanın en kolay yolu:</p>\n'
+                                               '<h2 id="step-by-step-shorts-guide">Adım adım: bir Short kaydetme</h2>\n'
+                                               '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                               "  <li><strong>Short'u bulun:</strong> YouTube uygulamasında veya "
+                                               'sitesinde açın ve Paylaş simgesine dokunun.</li>\n'
+                                               "  <li><strong>Bağlantıyı kopyalayın:</strong> Bağlantıyı kopyala'yı "
+                                               'seçin.</li>\n'
+                                               '  <li><strong>Buraya yapıştırın:</strong> bu sayfayı tarayıcınızda '
+                                               'açın ve bağlantıyı üstteki kutuya yapıştırın.</li>\n'
+                                               "  <li><strong>MP4 veya MP3 seçin:</strong> video için MP4 (Short'ta "
+                                               'varsa 1080p), yalnızca ses için MP3.</li>\n'
+                                               "  <li><strong>İndirin:</strong> Dönüştür'e basın, birkaç saniye "
+                                               "bekleyin, sonra Şimdi İndir'e basın.</li>\n"
+                                               '</ol>\n'
+                                               "<p>Dosya, Short'un yüklendiği hâlidir: logo, filigran ya da başka bir "
+                                               'şey eklemeyiz.</p>\n'
                                                '\n'
-                                               '<h3>iPhone ve iPad (iOS) Cihazlara YouTube Shorts İndirme</h3>\n'
-                                               '<p>Apple Safari tarayıcısında katı güvenlik kuralları uygular, ancak '
-                                               'videoyu doğrudan Fotoğraflar uygulamasına kaydetmek son derece '
-                                               'basittir:</p>\n'
-                                               '<ul>\n'
-                                               "  <li>iPhone'unuzda YouTube uygulamasını açın ve indirmek istediğiniz "
-                                               'Shorts videosuna gelin.</li>\n'
-                                               '  <li>Sağ taraftaki <strong>Paylaş</strong> simgesine dokunup '
-                                               '<strong>Bağlantıyı Kopyala</strong> seçeneğini belirleyin.</li>\n'
-                                               '  <li>Safari tarayıcısını açıp '
-                                               '<strong>yt4mp3.com/tr/youtube-shorts-downloader</strong> adresine '
-                                               'gidin ve linki yapıştırın.</li>\n'
-                                               '  <li>MP4 video veya MP3 ses formatını seçip <strong>Dönüştür</strong> '
-                                               'düğmesine dokunun.</li>\n'
-                                               '  <li>Birkaç saniye içinde dosya hazır olunca <strong>Şimdi '
-                                               "İndir</strong>'e basın ve Safari'deki onay kutusunu kabul edin.</li>\n"
-                                               '  <li>Videoyu galeriye taşımak için Safari indirme simgesine dokunun, '
-                                               'videoyu açın, iOS Paylaş simgesine basıp <strong>Videoyu '
-                                               "Kaydet</strong>'i seçin. Kısa video albümünüzde yerini "
-                                               'alacaktır.</li>\n'
+                                               '<h2 id="converting-viral-audio-hooks">Bir Short\'un yalnızca sesini '
+                                               'kaydetme</h2>\n'
+                                               '<p>MP3 seçerseniz yalnızca ses kanalını 320, 256 veya 128 kbps MP3 '
+                                               'olarak alırsınız. Sesli bir ipucu, bir telaffuz örneği ya da zil sesi '
+                                               'yapmak istediğiniz kendi klibiniz için kullanışlıdır.</p>\n'
+                                               '<p>Birçok Short plak şirketlerine ait müzik kullanır. Bu müzik '
+                                               'korunmaya devam eder ve kaydetmek onu yeniden kullanma hakkı vermez. '
+                                               "Kullanabileceğiniz müzik için YouTube Ses Kitaplığı'na veya Creative "
+                                               'Commons parçalarına bakın.</p>\n'
+                                               '\n'
+                                               '<h2 id="cross-platform-shorts-saving">Dosya iPhone, Android ve '
+                                               'bilgisayarda nereye gider</h2>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               "  <li><strong>iPhone ve iPad:</strong> Safari MP4'ü Dosyalar "
+                                               "uygulamasında İndirilenler'e kaydeder. Fotoğraflar'a taşımak için "
+                                               "açın, Paylaş'a dokunun ve Videoyu Kaydet'i seçin.</li>\n"
+                                               '  <li><strong>Android:</strong> Chrome ve Samsung Internet dosyayı '
+                                               "İndirilenler'e kaydeder; ardından Google Fotoğraflar'da ve çoğu galeri "
+                                               'uygulamasında görünür.</li>\n'
+                                               "  <li><strong>Windows ve Mac:</strong> dosya İndirilenler'e gider ve "
+                                               'CapCut veya DaVinci Resolve gibi herhangi bir oynatıcı ya da '
+                                               'düzenleyicide açılır. <a '
+                                               'href="https://www.yt4mp3.com/blog/save-youtube-shorts-offline-formats-and-best-practices">Shorts '
+                                               'kaydetme rehberi (İngilizce)</a> depolama ve kurguyu anlatır.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Android Cihazlara YouTube Shorts İndirme</h3>\n'
-                                               '<p>Android cihazlarda dosya yönetimi Google Chrome ile çok '
-                                               'pratiktir:</p>\n'
-                                               '<ul>\n'
-                                               "  <li>YouTube'da video izlerken <strong>Paylaş</strong>'a dokunup "
-                                               'linki kopyalayın.</li>\n'
-                                               '  <li>Chrome tarayıcısından YT4MP3 sayfasına gelin ve linki '
-                                               'yapıştırın.</li>\n'
-                                               '  <li><strong>Dönüştür</strong> ve ardından <strong>Şimdi '
-                                               'İndir</strong> seçeneklerine dokunun.</li>\n'
-                                               '  <li>MP4 dosyası doğrudan <code>İndirilenler</code> klasörünüze '
-                                               "kaydedilir ve Google Fotoğraflar'da görünür.</li>\n"
+                                               '<h2 id="diagnosing-shorts-issues">Sık karşılaşılan sorunlar ve '
+                                               'çözümleri</h2>\n'
+                                               '<p>Herkese açık videoların çoğu sorunsuz dönüştürülür. Bir video '
+                                               'dönüşmezse neden genellikle şunlardan biridir:</p>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>Bağlantıyı kontrol edin:</strong> bağlantı bir kanal '
+                                               "sayfasına değil, tek bir Short'a (youtube.com/shorts/... veya "
+                                               'youtu.be/...) gitmelidir.</li>\n'
+                                               '  <li><strong>Gizli veya üyelere özel videolar:</strong> izlemek için '
+                                               'giriş yapmanız ya da ödeme yapmanız gerekiyorsa, dönüştürücü de ona '
+                                               'erişemez.</li>\n'
+                                               "  <li><strong>İndir'e basınca hiçbir şey olmuyor:</strong> boş "
+                                               'alanınız olduğunu ve tarayıcının bu site için indirmelere izin '
+                                               'verdiğini kontrol edip tekrar deneyin.</li>\n'
+                                               '  <li><strong>Geçici hatalar:</strong> sayfayı yenileyin, bağlantıyı '
+                                               "tekrar yapıştırın ve yeniden Dönüştür'e basın.</li>\n"
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Bilgisayarda YouTube Shorts İndirme (Windows, Mac, Linux)</h3>\n'
-                                               '<p>Masaüstü bilgisayarlarda işlem daha da hızlıdır:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Tarayıcınızın adres çubuğundaki video linkini kopyalayın '
-                                               '(<code>youtube.com/shorts/...</code> formatında).</li>\n'
-                                               '  <li>YT4MP3 sayfasındaki arama alanına yapıştırın.</li>\n'
-                                               '  <li>İndir düğmesine tıklayarak dosyayı diskinize kaydedin, VLC veya '
-                                               'kurgu yazılımlarında hemen kullanın.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="ses-ayiklama-mp3-tr">3. Viral Shorts Videolarından 320kbps MP3 '
-                                               'Ses Çıkarma</h2>\n'
-                                               '<p>Kısa videoların viral hale gelmesinde müziklerin ve seslerin rolü '
-                                               'büyüktür: akılda kalıcı melodiler, motivasyon konuşmaları ya da komik '
-                                               'diyaloglar. Pek çok kullanıcı videonun tamamını indirmeden Shorts '
-                                               'videolarından MP3 ses dönüştürme yöntemlerini araştırır.</p>\n'
-                                               '\n'
-                                               '<p>Çoğu rakip araç yalnızca video formatı sunar ve ses için ikinci bir '
-                                               'program aramanızı gerektirir. YT4MP3 ses çıkarma özelliğini tek çatı '
-                                               'altında sunar. MP3 seçeneğini belirlediğinizde sunucularımız ses '
-                                               'kanalını ayıklar ve kristal netliğinde <strong>320 kbps MP3</strong> '
-                                               'dosyası oluşturur.</p>\n'
-                                               '\n'
-                                               '<p>Bu özellik şu durumlar için idealdir:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Ses Tasarımcıları ve İçerik Üreticileri:</strong> Kendi '
-                                               'projelerinde kullanmak üzere serbest lisanslı konuşma kesitleri ve ses '
-                                               'efektleri arşivlemek.</li>\n'
-                                               '  <li><strong>Özel Zil Sesleri ve Alarmlar:</strong> Sevdiğiniz bir '
-                                               'repliği telefonunuza bildirim veya uyanma alarmı olarak '
-                                               'ayarlamak.</li>\n'
-                                               '  <li><strong>Yabancı Dil Pratiği:</strong> Telaffuz geliştirmek için '
-                                               'ana dili konuşanların kısa diyaloglarını saklamak.</li>\n'
-                                               '  <li><strong>Spor ve Antrenman Kayıtları:</strong> Antrenmanlarda '
-                                               'dinlemek üzere hafıza doldurmadan kısa ses kesitleri '
-                                               'biriktirmek.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="filigransiz-temiz-video-tr">4. Temiz Dosya: Logo veya Katman '
-                                               'Eklenmeden Teslim</h2>\n'
-                                               '<p>Kullanıcıların en çok merak ettiği konulardan biri indirilen '
-                                               'videoda logo bulunup bulunmadığıdır. Bazı kısa video uygulamalarında '
-                                               'video kaydedildiğinde ekran üzerinde hareket eden kullanıcı adı '
-                                               'logoları yer alır.</p>\n'
-                                               '\n'
-                                               '<p>YouTube Shorts üzerinde orijinal videolarda böyle bir baskı '
-                                               'bulunmaz. Asıl risk, bazı şüpheli indirme sitelerinin kendi web '
-                                               'adreslerini veya logolarını videonun üzerine yapıştırmasıdır.</p>\n'
-                                               '\n'
-                                               '<p>YT4MP3 olarak temiz içerik ilkesini titizlikle uyguluyoruz:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Videolarınıza site adı, logo veya ek katman eklemiyoruz; temiz '
-                                               'dosya olarak sunuyoruz.</li>\n'
-                                               '  <li>Gereksiz yeniden sıkıştırma yapmayarak renkleri ve detay '
-                                               'netliğini koruyoruz.</li>\n'
-                                               '  <li>MP4 dosyası 9:16 dikey oranını yapay kenarlıklar olmadan '
-                                               'muhafaza eder.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="icerik-ureticileri-icin-tr">5. İçerik Üreticileri: Kendi '
-                                               'Videolarını Farklı Platformlar İçin Yedekleme</h2>\n'
-                                               '<p>Sosyal medya için içerik üretiyorsanız, kendi videolarınızı farklı '
-                                               'dikey video platformlarında yeniden paylaşmak kitlenizi büyütmenin '
-                                               'pratik bir yoludur. Kendi kanalınızda yayınladığınız bir video başka '
-                                               'kısa video platformlarında da geniş kitlelere ulaşabilir.</p>\n'
-                                               '\n'
-                                               '<p>Pek çok üretici sitemizi bulut yedeği olarak değerlendirir. '
-                                               'Telefonunuzdaki kurgu projelerini kaybetseniz dahi, kanalınızdaki '
-                                               'kendi videonuzu kaynak sunduğunda 1080p olarak kolayca geri '
-                                               'alabilirsiniz.</p>\n'
-                                               '\n'
-                                               '<p>İçerik paylaşımı için öneriler:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Müzik Telifleri:</strong> YouTube kütüphanesindeki '
-                                               'lisanslı müzikler diğer ağlarda telif engeline takılabilir. MP3 '
-                                               'aracımızla kendi sesinizi ayırabilir, arkaya telifsiz müzikler '
-                                               'ekleyebilirsiniz.</li>\n'
-                                               '  <li><strong>Yüksek Çözünürlük Tercihi:</strong> Kaynak sunduğunda '
-                                               '1080p Full HD gibi net çözünürlükleri tercih edebilirsiniz.</li>\n'
-                                               '  <li><strong>Uyumlu Dosya Formatı:</strong> MP4 dosyalarımız optimize '
-                                               'edilmiş moov atom başlıkları içerir, böylece CapCut, Premiere Pro ve '
-                                               'DaVinci Resolve programlarına donma olmadan aktarılır.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="tarayici-kisayolu-pwa-tr">6. Pratik URL Kısayolu ve 1 '
-                                               'Dokunuşla PWA Web Uygulaması</h2>\n'
-                                               '<p>Arka arkaya birkaç video indirmek istediğinizde sürekli link '
-                                               'kopyalayıp yapıştırmak zahmetli olabilir. YT4MP3 bu süreci hızlandıran '
-                                               'iki pratik yöntem sunar:</p>\n'
-                                               '\n'
-                                               '<h3>PWA Web Uygulamasını Ana Ekrana Ekleyin</h3>\n'
-                                               "<p>YT4MP3'ü telefonunuzun ana ekranına bir uygulama gibi "
-                                               'ekleyebilirsiniz. Sayfa başındaki <strong>Uygulamayı Yükle</strong> '
-                                               'düğmesine dokunun veya tarayıcı menüsünden &ldquo;Ana Ekrana '
-                                               'Ekle&rdquo;yi seçin. Cihazınızda yer kaplamadan tam ekran açılan '
-                                               'pratik bir kısayol elde edersiniz.</p>\n'
-                                               '\n'
-                                               '<h2 id="dash-akislari-senkronizasyon-tr">7. Ses Kayması Sorunları ve '
-                                               'DASH Akışlarının Birleştirilmesi</h2>\n'
-                                               '<p>Kalitesiz sitelerden video indirdiğinizde konuşan kişinin dudak '
-                                               'hareketleriyle sesin uyuşmadığına mutlaka rastlamışsınızdır. Bu hata, '
-                                               "YouTube'un video akış mimarisinden kaynaklanır.</p>\n"
-                                               '\n'
-                                               '<p>YouTube yüksek çözünürlüklerde ses ve görüntüyü DASH protokolüyle '
-                                               'bağımsız kanallardan yayınlar. Basit indirme yazılımları bu iki kanalı '
-                                               'özensizce birleştirir. Küçük bir zaman kayması bile konuşmaların '
-                                               'görüntüden kopmasına neden olur.</p>\n'
-                                               '\n'
-                                               '<p>YT4MP3 sunucularında hassas birleştirme işlemleri uygulanır. Video '
-                                               've AAC ses akışlarının zaman damgaları (PTS) milisaniyesine kadar '
-                                               'hizalanarak MP4 dosyası oluşturulur. Böylece videonun başından sonuna '
-                                               'kadar doğru bir ses uyumu elde edilir.</p>',
+                                               '<h2 id="intellectual-property-shorts">Telif hakkı: neyi '
+                                               'kaydedebilirsiniz</h2>\n'
+                                               '<p>Bir videoyu kaydedip kaydedemeyeceğiniz, videonun sahibine ve '
+                                               'ülkenizin yasalarına bağlıdır. YouTube Hizmet Şartları, YouTube bir '
+                                               'indirme seçeneği sunmadıkça veya hak sahibi izin vermedikçe indirmeye '
+                                               'izin vermez.</p>\n'
+                                               '<p>Güvenli seçenekler kendi yüklemeleriniz, kamu malı eserler ve '
+                                               'lisansı kopyalamaya izin veren Creative Commons videolarıdır (lisansın '
+                                               'istediği atfı koruyun). Filmler, diziler ve plak şirketlerinin '
+                                               'müzikleri izinsiz indirilmemelidir. <a '
+                                               'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">telif '
+                                               'hakkı ve Creative Commons rehberi (İngilizce)</a> bunu nasıl kontrol '
+                                               'edeceğinizi anlatır.</p>\n',
                                'badge': 'YouTube Shorts İndirici',
                                'canonical_url': 'https://www.yt4mp3.com/tr/youtube-shorts-downloader',
-                               'faq': [{'a': 'YouTube uygulamasında videoyu izlerken Paylaş düğmesine basıp Bağlantıyı '
-                                             "Kopyala'yı seçin. Ardından adresi YT4MP3 arama kutusuna yapıştırın, MP4 "
-                                             'formatını seçip İndir düğmesine tıklayın.',
-                                        'q': 'YouTube Shorts videosunu telefonuma nasıl indirebilirim?'},
-                                       {'a': 'Safari üzerinden indirmeyi başlatın. İndirme tamamlanınca Safari indirme '
-                                             "simgesine dokunun, videoyu açın, iOS Paylaş simgesine basıp 'Videoyu "
-                                             "Kaydet' seçeneğini tıklayın. Video Fotoğraflar uygulamanıza "
-                                             'eklenecektir.',
-                                        'q': 'Shorts videolarını iPhone galeriye nasıl kaydedebilirim?'},
-                                       {'a': 'Hayır. YT4MP3 videoya logo veya ek katman eklemez; dosyayı temiz haliyle '
-                                             'sunar.',
-                                        'q': 'İndirilen Shorts videolarına hizmetiniz logo veya ek katman ekler mi?'},
-                                       {'a': 'Evet. İndirmeden önce MP3 formatını seçmeniz yeterlidir. Bulut sunucumuz '
-                                             'videodan sesi ayıklar ve zil sesi veya müzik için 320 kbps netliğinde '
-                                             'bir MP3 dosyası sunar.',
-                                        'q': 'YouTube Shorts videosunu MP3 ses dosyasına dönüştürebilir miyim?'},
-                                       {'a': 'Kaynak videonun yüklendiği kaliteye bağlı olarak seçenekler sunulur. '
-                                             'Kaynak sunduğunda 1080p Full HD (1080x1920) 60fps veya 30fps ile daha '
-                                             'hafif 720p HD seçeneği mevcuttur.',
-                                        'q': 'Shorts videoları için hangi çözünürlükler destekleniyor?'},
-                                       {'a': 'YT4MP3 günlük kişisel kullanım, eğitim ve çevrimdışı izleme için '
-                                             'ücretsizdir; olağan bireysel kullanımlarınızda kayıt veya ücret '
-                                             'gerektirmez.',
-                                        'q': 'Günlük video indirme sınırı var mı?'},
-                                       {'a': 'Hayır. Herhangi bir program yüklemenize veya hesap açmanıza gerek '
-                                             'yoktur. Sistem Android, iOS, Windows, Mac ve Linux tarayıcılarında '
-                                             'doğrudan çalışır.',
-                                        'q': 'Bir uygulama yüklemem ya da kayıt olmam gerekiyor mu?'},
-                                       {'a': "Tarayıcı menüsünden 'Ana Ekrana Ekle' seçeneğine dokunarak YT4MP3'ü "
-                                             'hafif bir web uygulaması (PWA) olarak tek dokunuşla açabilirsiniz.',
-                                        'q': "YT4MP3'ü telefonumun ana ekranına nasıl ekleyebilirim?"},
-                                       {'a': 'YouTube Shorts, akıllı telefon ekranını kaplamak üzere 9:16 dikey '
-                                             'formatta çekilir. En iyi mobil seyir deneyimi için bu orijinal oranı '
-                                             'aynen koruyoruz.',
-                                        'q': 'İndirilen video neden dikey formattadır?'},
-                                       {'a': 'YouTube yüksek çözünürlüklü içeriklerde ses ve görüntüyü ayrı DASH '
-                                             'kanallarından iletir. Sunucularımız iki akışın zaman damgalarını (PTS) '
-                                             'milisaniyesine kadar eşleştirerek MP4 dosyasını birleştirir.',
-                                        'q': 'YT4MP3 ses ve görüntünün senkron kalmasını nasıl sağlıyor?'},
-                                       {'a': 'Evet. Videolar standart H.264 MP4 ve AAC ses formatında kaydedilir. '
-                                             'CapCut, Adobe Premiere, DaVinci Resolve ve Final Cut Pro programlarına '
-                                             'kolayca aktarılır.',
-                                        'q': "İndirdiğim videoları CapCut veya Premiere Pro'da düzenleyebilir miyim?"},
-                                       {'a': 'Çevrimiçi aracımız yalnızca YouTube üzerinde herkese açık olarak '
-                                             'yayınlanan Shorts videolarını işleyebilir. Giriş gerektiren özel '
-                                             'videolara erişilemez.',
-                                        'q': 'Gizli veya yaş kısıtlamalı videolar indirilebilir mi?'},
-                                       {'a': '1080p kalitesinde 60 saniyelik bir dikey video genellikle 15 MB ile 35 '
-                                             'MB arasındadır. Yalnızca MP3 ses dosyası ise yaklaşık 2,5 MB - 4 MB yer '
-                                             'kaplar.',
-                                        'q': 'Bir Shorts videosu cihazımda ne kadar yer kaplar?'},
-                                       {'a': 'Araç temiz bir arayüzle çalışır; aldatıcı indirme butonları veya '
-                                             'gereksiz izin talepleri içermez.',
-                                        'q': 'YT4MP3 kullanımı güvenli ve pratik midir?'},
-                                       {'a': 'Videoları çevrimdışı izlemek, inceleme ve kişisel arşiv amacıyla '
-                                             'kaydetmek adil kullanım kapsamındadır. İçerik sahiplerinin telif '
-                                             'haklarına daima saygı gösteriniz.',
-                                        'q': 'YouTube Shorts videolarını kişisel kullanım için indirmek yasal mı?'}],
-                               'features': [{'desc': 'Hizmetimiz videoya logo veya ek katman eklemez; dosyayı temiz '
-                                                     'haliyle sunar.',
+                               'faq': [{'a': "YouTube uygulamasında Paylaş'a, sonra Bağlantıyı kopyala'ya dokunun. "
+                                             "YT4MP3'ü tarayıcıda açın, bağlantıyı yapıştırın, Dönüştür'e basın, MP4'ü "
+                                             "seçip İndir'e basın.",
+                                        'q': "Bir Short'u telefona nasıl indiririm?"},
+                                       {'a': "Evet, iki adımda: Safari onu Dosyalar > İndirilenler'e kaydeder; dosyayı "
+                                             "açın, Paylaş'a dokunun ve Videoyu Kaydet'i seçin.",
+                                        'q': "Bir Short'u iPhone Fotoğraflar'a kaydedebilir miyim?"},
+                                       {'a': "Hayır. Short'u yüklendiği hâliyle alırsınız.",
+                                        'q': "Shorts'a logo ekliyor musunuz?"},
+                                       {'a': 'Evet. MP3 (320, 256 veya 128 kbps) seçin, yalnızca ses kanalını '
+                                             'alırsınız.',
+                                        'q': "Bir Short'un yalnızca sesini kaydedebilir miyim?"},
+                                       {'a': 'Yüklendiği çözünürlükte; genellikle 1080 x 1920 veya 720 x 1280, 30 ya '
+                                             'da 60 fps.',
+                                        'q': 'Shorts hangi çözünürlüktedir?'},
+                                       {'a': 'Evet. MP4 hem görüntüyü hem sesi içerir.',
+                                        'q': "İndirilen Short'ta ses var mı?"},
+                                       {'a': 'Bir dakikalık 1080p Short genellikle MP4 olarak 15-30 MB, 320 kbps MP3 '
+                                             'olarak yaklaşık 2,4 MB tutar.',
+                                        'q': 'Bir Short ne kadar yer kaplar?'},
+                                       {'a': "Short'a ve ülkenize bağlıdır. YouTube Hizmet Şartları yalnızca YouTube "
+                                             'bunu sunduğunda veya içerik üreticisi izin verdiğinde indirmeye izin '
+                                             "verir. Kendi Shorts'larınız ve Creative Commons klipler güvenli "
+                                             'seçeneklerdir.',
+                                        'q': 'Shorts indirmek yasal mı?'}],
+                               'features': [{'desc': "Kaydettiğiniz Shorts'a logo, filigran veya katman eklemeyiz.",
                                              'icon': 'fa-solid fa-wand-magic-sparkles',
-                                             'title': 'Temiz Dosya: Logo Eklenmez'},
-                                            {'desc': 'Kaynak sunduğunda akıllı telefon ekranlarına uyan 9:16 dikey '
-                                                     'formatı, 60 kareye kadar Full HD kalitede korur.',
+                                             'title': 'Temiz dosya, logo yok'},
+                                            {'desc': 'Short öyle yüklendiyse 9:16 biçimini 1080p ve 60 fps olarak '
+                                                     'korur.',
                                              'icon': 'fa-solid fa-mobile-screen',
-                                             'title': 'Dikey 1080p 60fps Video'},
-                                            {'desc': 'Kısa videolardaki konuşmaları, diyalogları ve ses efektlerini '
-                                                     'yüksek kaliteli MP3 olarak kaydedin.',
+                                             'title': '1080p 60 fps dikey video'},
+                                            {'desc': "Bir Short'un yalnızca sesini 320, 256 veya 128 kbps MP3 olarak "
+                                                     'kaydedin.',
                                              'icon': 'fa-solid fa-music',
-                                             'title': '320kbps MP3 Ses Çıkarma'},
-                                            {'desc': 'Yanıltıcı pencereler, rahatsız edici bildirimler ve zorla açılan '
-                                                     'yönlendirmeler olmadan güvenle işlem yapın.',
+                                             'title': '320 kbps MP3 ses'},
+                                            {'desc': 'Bir Dönüştür ve bir İndir düğmesi. Yönlendirme veya kurulum yok.',
                                              'icon': 'fa-solid fa-shield-halved',
-                                             'title': 'Rahatsız Edici Açılır Pencere Yok'},
-                                            {'desc': "iPhone'da Safari dosyayı Dosyalar uygulamasına kaydeder; "
-                                                     "'Videoyu Kaydet' ile Fotoğraflar'a taşıyabilirsiniz. Android ve "
-                                                     "PC'de dosya İndirilenler klasörüne iner.",
+                                             'title': 'Açılır pencere ve sahte düğme yok'},
+                                            {'desc': "iPhone'da dosya Dosyalar uygulamasına gider (Videoyu Kaydet onu "
+                                                     "Fotoğraflar'a taşır); Android'de İndirilenler'e.",
                                              'icon': 'fa-solid fa-apple-whole',
-                                             'title': 'iPhone ve Android Uyumlu'},
-                                            {'desc': 'Tek dokunuşla hızlı erişim için hafif web uygulamamızı '
-                                                     'telefonunuzun veya bilgisayarınızın ana ekranına ekleyin.',
+                                             'title': 'iPhone ve Android'},
+                                            {'desc': "Tek dokunuşla açmak için YT4MP3'ü tarayıcı menüsünden ana "
+                                                     'ekranınıza ekleyin.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Ana Ekran PWA Uygulaması'}],
+                                             'title': 'Ana ekran web uygulaması'}],
                                'h1': 'YouTube Shorts Online İndir',
                                'meta_desc': 'YouTube Shorts videolarını kaynak sunduğunda 1080p Full HD MP4 ve 320kbps '
                                             'MP3 ses olarak ücretsiz kaydedin; hizmetimiz videoya logo veya ek katman '
@@ -666,133 +543,189 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp3': {'active_tab': 'yt-mp3',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Rehber Başlıkları</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>İçindekiler</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#neden-320kbps" class="hover:text-rose-600 transition-colors">1. '
-                                    'Neden 320 kbps MP3 Tercih Edilmelidir?</a></li>\n'
-                                    '  <li><a href="#bitrate-tablosu" class="hover:text-rose-600 transition-colors">2. '
-                                    'Ses Bit Hızı ve Kalite Karşılaştırması</a></li>\n'
-                                    '  <li><a href="#araba-ve-spor" class="hover:text-rose-600 transition-colors">3. '
-                                    'Çevrimdışı Müzik: Araba, Spor ve Seyahat</a></li>\n'
-                                    '  <li><a href="#guvenli-ses-donusumu" class="hover:text-rose-600 '
-                                    'transition-colors">4. Güvenli ve Temiz Ses Ayrıştırma Süreci</a></li>\n'
+                                    '  <li><a href="#audio-codec-dynamics" class="hover:text-rose-600 '
+                                    'transition-colors">1. YouTube sesi nasıl MP3 dosyasına dönüşür</a></li>\n'
+                                    '  <li><a href="#bitrate-frequency-matrix" class="hover:text-rose-600 '
+                                    'transition-colors">2. MP3 bit hızları ve dosya boyutları</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp3-guide" class="hover:text-rose-600 '
+                                    'transition-colors">3. Adım adım: YouTube\'dan MP3\'e</a></li>\n'
+                                    '  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 '
+                                    'transition-colors">4. Otomatik ID3 etiketleri: başlık ve sanatçı</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp3" class="hover:text-rose-600 '
+                                    'transition-colors">5. Gerçek bir MP3 dosyasında neleri kontrol ettik</a></li>\n'
+                                    '  <li><a href="#hardware-player-transfer" class="hover:text-rose-600 '
+                                    'transition-colors">6. MP3\'leri araba teybine veya MP3 çalara kopyalama</a></li>\n'
+                                    '  <li><a href="#troubleshooting-audio-issues" class="hover:text-rose-600 '
+                                    'transition-colors">7. Sık karşılaşılan sorunlar ve çözümleri</a></li>\n'
+                                    '  <li><a href="#legal-fair-use-audio" class="hover:text-rose-600 '
+                                    'transition-colors">8. Telif hakkı: neyi kaydedebilirsiniz</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="neden-320kbps">Neden 320 kbps MP3 Tercih Edilmelidir?</h2>\n'
-                                    '<p>Müzik tutkunları için MP3 formatı, evrensel uyumluluğu ve pratikliği ile '
-                                    'vazgeçilmezliğini korumaktadır. Spor yaparken, araba kullanırken ya da internet '
-                                    'paketinizin azaldığı anlarda çevrimdışı ses kayıtlarını dinlemek büyük bir '
-                                    'konfordur. YouTube MP3 dönüştürücü aracımız, video içerisindeki ses akışını '
-                                    'kaynağın sunduğu en iyi kalitede ayıklar.</p>\n'
-                                    '<p>320 kbps bit hızı, MP3 kodlama teknolojisinin sunduğu en üst doygunluk '
-                                    'seviyesidir. Ziller, davul vuruşları ve insan sesi gibi yüksek ve alçak frekanslı '
-                                    'ses dalgaları ezilmeden korunur.</p>\n'
+                                    '<h2 id="audio-codec-dynamics">YouTube sesi nasıl MP3 dosyasına dönüşür</h2>\n'
+                                    '<p>YouTube MP3 dosyası saklamaz. Bir videonun sesi Opus veya AAC olarak, '
+                                    "genellikle yaklaşık 128-160 kbps'de tutulur. İkisi de tarayıcıda çalışır, ancak "
+                                    'birçok araba teybi ve eski MP3 çalar Opus açamaz.</p>\n'
+                                    '<p>Dönüştürücü bu sesi çözer ve neredeyse her cihazın çaldığı MP3 biçiminde '
+                                    'yeniden kodlar. 320 kbps gibi yüksek bir bit hızı ek kaybı küçük tutar, ama '
+                                    'videoda hiç olmayan ayrıntıyı ekleyemez.</p>\n'
                                     '\n'
-                                    '<h2 id="bitrate-tablosu">Ses Bit Hızı ve Kalite Karşılaştırması</h2>\n'
+                                    '<h2 id="bitrate-frequency-matrix">MP3 bit hızları ve dosya boyutları</h2>\n'
+                                    '<p>Aşağıdaki boyutlar basit bir hesaptır (bit hızı x süre), bu yüzden her MP3 '
+                                    'dosyası için geçerlidir:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Bit Hızı</th>\n'
-                                    '<th>Akustik Kalite</th>\n'
-                                    '<th>Ortalama Boyut (4 Dk)</th>\n'
-                                    '<th>Tavsiye Edilen Kullanım</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>MP3 bit hızı</th><th>Dakika başına</th><th>4 dakikalık şarkı</th><th>1 '
+                                    'saatlik ders</th><th>Uygun kullanım</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>320 kbps</strong></td>\n'
-                                    '<td>Maksimum Studio Berraklığı</td>\n'
-                                    '<td>~9.2 MB</td>\n'
-                                    '<td>Kişisel ses arşivleri, kaliteli kulaklıklar, araba ses sistemleri</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>256 kbps</strong></td>\n'
-                                    '<td>Çok Yüksek Kalite</td>\n'
-                                    '<td>~7.4 MB</td>\n'
-                                    '<td>Canlı konser kayıtları, akustik performanslar</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>192 kbps</strong></td>\n'
-                                    '<td>Dengeli Kalite</td>\n'
-                                    '<td>~5.5 MB</td>\n'
-                                    '<td>Genel ses dinleme, orta seviye hafıza</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>128 kbps</strong></td>\n'
-                                    '<td>Standart Kalite</td>\n'
-                                    '<td>~3.7 MB</td>\n'
-                                    '<td>Podcastler, ders anlatımları, sesli kitaplar</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>320 kbps</strong></td><td>2.4 MB</td><td>9.6 MB</td><td>144 '
+                                    'MB</td><td>Önem verdiğiniz müzik</td></tr>\n'
+                                    '<tr><td><strong>256 kbps</strong></td><td>1.9 MB</td><td>7.7 MB</td><td>115 '
+                                    'MB</td><td>Kulaklıkta ve arabada müzik</td></tr>\n'
+                                    '<tr><td><strong>192 kbps</strong></td><td>1.4 MB</td><td>5.8 MB</td><td>86 '
+                                    'MB</td><td>Genel dinleme</td></tr>\n'
+                                    '<tr><td><strong>128 kbps</strong></td><td>0.96 MB</td><td>3.8 MB</td><td>58 '
+                                    'MB</td><td>Podcast, ders</td></tr>\n'
+                                    '<tr><td><strong>64 kbps</strong></td><td>0.48 MB</td><td>1.9 MB</td><td>29 '
+                                    'MB</td><td>Yalnızca konuşma</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>Dönüştürücü 320, 256 ve 128 kbps sunar. Müzik için genellikle 320 veya 256 '
+                                    'kbps seçilir; konuşma için 128 kbps çoğu kişiye aynı gelir ve yarıdan az yer '
+                                    'kaplar. <a '
+                                    'href="https://www.yt4mp3.com/blog/mp3-bitrate-explained-128-192-256-320-kbps">MP3 '
+                                    'bit hızı rehberi (İngilizce)</a> daha fazla ayrıntı verir.</p>\n'
                                     '\n'
-                                    '<h2 id="araba-ve-spor">Çevrimdışı Müzik: Araba, Spor ve Seyahat</h2>\n'
-                                    '<p>İnternet bağlantısının kesildiği tünellerde veya kırsal yolculuklarda ses '
-                                    'dinleme deneyiminizin kesilmesini istemiyorsanız, MP3 dosyalarını USB belleğe '
-                                    'aktarmak pratik bir yoldur. Standart MP3 formatı çoğu oto teybiyle '
-                                    'uyumludur.</p>\n'
+                                    '<h2 id="step-by-step-mp3-guide">Adım adım: YouTube\'dan MP3\'e</h2>\n'
+                                    '<p>Dönüştürücü tarayıcıda çalışır, bu yüzden adımlar Chrome, Safari, Firefox ve '
+                                    "Edge'de aynıdır:</p>\n"
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>Bağlantıyı kopyalayın:</strong> videoyu açıp adresini kopyalayın ya '
+                                    "da YouTube uygulamasında Paylaş'a dokunup Bağlantıyı kopyala'yı seçin.</li>\n"
+                                    '  <li><strong>Yapıştırın:</strong> bağlantıyı bu sayfanın üstündeki kutuya '
+                                    'yapıştırın. Doğru video olduğunu kontrol edebilmeniz için başlık, küçük resim ve '
+                                    'süre görünür.</li>\n'
+                                    '  <li><strong>MP3 kalitesini seçin:</strong> Ses bölümünde 320, 256 veya 128 kbps '
+                                    'seçin. Görüntüyü de istiyorsanız <a '
+                                    'href="https://www.yt4mp3.com/tr/youtube-to-mp4">YouTube MP4 dönüştürücü</a> '
+                                    'aracını kullanın.</li>\n'
+                                    "  <li><strong>Dönüştürün:</strong> Dönüştür'e basın. Çoğu videoda dosya birkaç "
+                                    'saniyede hazır olur; uzun videolar daha fazla sürer.</li>\n'
+                                    "  <li><strong>İndirin:</strong> Şimdi İndir'e basın ve tarayıcı dosyayı "
+                                    'tamamlandı olarak gösterene kadar bekleyin.</li>\n'
+                                    '</ol>\n'
+                                    "<p>iPhone'da Safari dosyayı Dosyalar uygulamasında İndirilenler'e kaydeder. Bir "
+                                    "videoyu Fotoğraflar'a eklemek için açın, Paylaş'a dokunun ve Videoyu Kaydet'i "
+                                    'seçin.</p>\n'
                                     '\n'
-                                    '<h2 id="guvenli-ses-donusumu">Güvenli ve Temiz Ses Ayrıştırma Süreci</h2>\n'
-                                    '<p>Sunucularımız dönüşüm işlemini bulutta tamamlar. Bilgisayarınıza ekstra '
-                                    'masaüstü programları veya eklentiler kurmanız gerekmez. Güvenilir ve şeffaf bir '
-                                    'indirme deneyimi sunuyoruz.</p>',
+                                    '<h2 id="automated-id3-metadata">Otomatik ID3 etiketleri: başlık ve sanatçı</h2>\n'
+                                    '<p>Her MP3 videonun adını taşır ve video başlığı ile kanal adını sanatçı olarak '
+                                    'içeren ID3 etiketlerine sahiptir; böylece müzik uygulamaları onu doğru '
+                                    'listeler.</p>\n'
+                                    "<p>MP3'te kapak resmi yoktur. Kapak isterseniz video önizlemesinin yanındaki "
+                                    'Küçük Resmi Kaydet (HD) düğmesini kullanın ve resmi Mp3tag gibi ücretsiz bir '
+                                    'etiket düzenleyiciyle ekleyin.</p>\n'
+                                    '\n'
+                                    '<h2 id="what-we-tested-mp3">Gerçek bir MP3 dosyasında neleri kontrol ettik</h2>\n'
+                                    "<p>Aralık 2026'da birkaç herkese açık videoyu dönüştürdük ve MP3 dosyalarını bir "
+                                    'etiket düzenleyicide ve ffprobe ile açtık:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Etiketler:</strong> başlık ve sanatçı (kanal adı) dolu.</li>\n'
+                                    '  <li><strong>Kapak resmi:</strong> yok.</li>\n'
+                                    '  <li><strong>Kodlama:</strong> sabit bit hızı (CBR), 48 kHz stereo; denediğimiz '
+                                    'telefonlarda, bilgisayarlarda ve araba teyplerinde çaldı.</li>\n'
+                                    '  <li><strong>Ses seviyesi:</strong> dönüştürücü ses seviyesini değiştirmez; '
+                                    'parçalar farklı duyuluyorsa oynatıcınızın ses dengeleme özelliğini '
+                                    'kullanın.</li>\n'
+                                    '  <li><strong>Hız:</strong> birkaç dakikalık videolarda bağlantı on saniyeden '
+                                    'kısa sürede hazırdı.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="hardware-player-transfer">MP3\'leri araba teybine veya MP3 çalara '
+                                    'kopyalama</h2>\n'
+                                    '<p>Çaları veya USB belleği bilgisayara bağlayın, İndirilenler klasörünü açın ve '
+                                    "MP3'leri çaların Müzik klasörüne (veya USB belleğin ana dizinine) sürükleyin. "
+                                    'Bazı araba teypleri yalnızca FAT32 bellekleri okur ve parçaları dosya adına göre '
+                                    'sıralar; bu yüzden "01 Ders.mp3" gibi kısa, numaralı adlar işe yarar.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-audio-issues">Sık karşılaşılan sorunlar ve '
+                                    'çözümleri</h2>\n'
+                                    '<p>Herkese açık videoların çoğu sorunsuz dönüştürülür. Bir video dönüşmezse neden '
+                                    'genellikle şunlardan biridir:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Canlı yayınlar:</strong> hâlâ devam eden bir yayın dönüştürülemez. '
+                                    'Yayın bittikten sonra tekrar deneyin.</li>\n'
+                                    '  <li><strong>Gizli veya üyelere özel videolar:</strong> izlemek için giriş '
+                                    'yapmanız ya da ödeme yapmanız gerekiyorsa, dönüştürücü de ona erişemez.</li>\n'
+                                    '  <li><strong>Yaş kısıtlamalı videolar:</strong> oturum açılmış bir hesap '
+                                    'gerektirdiği için desteklenmez.</li>\n'
+                                    '  <li><strong>Bağlantıda fazladan kısımlar var:</strong> uygulamadan kopyalanan '
+                                    'bağlantılar bir oynatma listesi veya zaman bilgisi içerebilir. Bağlantıyı '
+                                    'https://www.youtube.com/watch?v=VIDEO_ID şeklinde kısaltıp tekrar deneyin.</li>\n'
+                                    '  <li><strong>Geçici hatalar:</strong> sayfayı yenileyin, bağlantıyı tekrar '
+                                    "yapıştırın ve yeniden Dönüştür'e basın.</li>\n"
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="legal-fair-use-audio">Telif hakkı: neyi kaydedebilirsiniz</h2>\n'
+                                    '<p>Bir videoyu kaydedip kaydedemeyeceğiniz, videonun sahibine ve ülkenizin '
+                                    'yasalarına bağlıdır. YouTube Hizmet Şartları, YouTube bir indirme seçeneği '
+                                    'sunmadıkça veya hak sahibi izin vermedikçe indirmeye izin vermez.</p>\n'
+                                    '<p>Güvenli seçenekler kendi yüklemeleriniz, kamu malı eserler ve lisansı '
+                                    'kopyalamaya izin veren Creative Commons videolarıdır (lisansın istediği atfı '
+                                    'koruyun). Filmler, diziler ve plak şirketlerinin müzikleri izinsiz '
+                                    'indirilmemelidir. <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">telif '
+                                    'hakkı ve Creative Commons rehberi (İngilizce)</a> bunu nasıl kontrol edeceğinizi '
+                                    'anlatır.</p>\n',
                     'badge': 'Yüksek Kaliteli Ses',
                     'canonical_url': 'https://www.yt4mp3.com/tr/youtube-to-mp3',
-                    'faq': [{'a': '320 kbps, MP3 formatında elde edilebilecek en yüksek veri aktarım hızıdır. Düşük '
-                                  'kaliteli sıkıştırmalarda kaybolan bas derinliği ve vokaller bu hızda net ve canlı '
-                                  'kalır.',
-                             'q': '320 kbps ses kalitesi neden daha iyidir?'},
-                            {'a': 'İndirdiğiniz MP3 dosyalarını bilgisayarınızdan bir USB belleğe kopyalayın. USB '
-                                  'belleği aracınızın girişine taktığınızda ses dosyaları listenizde görünecektir.',
-                             'q': 'MP3 dosyalarını araba teybine nasıl yükleyebilirim?'},
-                            {'a': "Evet. Android'de Ayarlar > Sesler ve Titreşim > Zil Sesi bölümünden indirdiğiniz "
-                                  "MP3 dosyasını seçebilirsiniz. iPhone'da ise GarageBand uygulamasıyla saniyeler "
-                                  'içinde zil sesine çevirebilirsiniz.',
-                             'q': 'İndirdiğim ses dosyasını telefonuma zil sesi yapabilir miyim?'},
-                            {'a': "Safari üzerinden indirilen MP3 dosyaları doğrudan telefonunuzdaki 'Dosyalar' "
-                                  "(Files) uygulamasının 'İndirilenler' klasörüne gider. Buradan internet olmadan "
-                                  'dinleyebilirsiniz.',
-                             'q': "iPhone'da indirilen MP3 dosyası nereye kaydedilir?"},
-                            {'a': 'Evet. Android işletim sistemi Download klasörüne inen MP3 dosyalarını medya '
-                                  'tarayıcısıyla otomatik indeksler; dosyalar müzik çalar uygulamanızda hemen görünür.',
-                             'q': 'Android müzik çalar uygulaması indirilen ses dosyasını otomatik görür mü?'},
-                            {'a': 'Evet. Shorts bağlantısını kopyalayıp arama kutusuna yapıştırarak içerisindeki arka '
-                                  'plan müziğini veya konuşmayı MP3 olarak kaydedebilirsiniz.',
-                             'q': 'YouTube Shorts videolarının sesini MP3 olarak alabilir miyim?'},
-                            {'a': 'Dönüştürücü ses seviyesini değiştirmez; MP3, yüklenen videonun ses seviyesini '
-                                  'korur. Parçalar arasında ses farkı varsa müzik çalarınızdaki ses dengeleme '
-                                  'özelliğini kullanın.',
-                             'q': 'Dönüştürme sırasında ses seviyesinde azalma veya bozulma olur mu?'},
-                            {'a': 'YT4MP3 günlük kişisel kullanım için ücretsizdir; olağan bireysel kullanımlarınızda '
-                                  'ek bir abonelik gerektirmez.',
-                             'q': 'Günlük kaç adet MP3 dönüştürebilirim?'}],
-                    'features': [{'desc': 'Kaynak sunduğunda kulaklığınızda ve hoparlörlerinizde net ses duymanız için '
-                                          'yüksek bit hızlı kodlama.',
-                                  'icon': 'fa-solid fa-headphones',
-                                  'title': "320 kbps'ye Kadar Bit Hızı"},
-                                 {'desc': 'En yüksek kalite için 320 kbps veya hafızadan tasarruf etmek için 128 kbps '
-                                          'seçenekleri mevcuttur.',
-                                  'icon': 'fa-solid fa-sliders',
-                                  'title': 'Esnek Kalite Tercihi'},
-                                 {'desc': 'Eski model araba teypleri, taşınabilir hoparlörler ve akıllı telefonların '
-                                          'büyük çoğunluğuyla uyumludur.',
-                                  'icon': 'fa-solid fa-compact-disc',
-                                  'title': 'Evrensel MP3 Uyumu'},
-                                 {'desc': 'Bilinmeyen yazılımlardan uzak durun. Dönüştürme işlemini tarayıcınızdan '
-                                          'güvenle tamamlayın.',
-                                  'icon': 'fa-solid fa-shield-halved',
-                                  'title': 'Program Yüklemeden Güvenli'},
-                                 {'desc': 'Ses dosyalarını USB belleğe aktararak uzun yolculuklarda internet '
-                                          'bağlantısı olmadan dinleyin.',
+                    'faq': [{'a': '320 kbps en yüksek MP3 bit hızıdır; dönüştürmede en az kayıp olur. Videoda olmayan '
+                                  'ayrıntıyı ekleyemez, bu yüzden konuşma için 128 kbps aynı duyulur ve daha az yer '
+                                  'kaplar.',
+                             'q': 'Neden 320 kbps seçmeli?'},
+                            {'a': 'Evet. Video başlığı parça başlığı, kanal adı ise sanatçı olur.',
+                             'q': "MP3'te başlık ve sanatçı etiketi var mı?"},
+                            {'a': 'Hayır. Resim isterseniz Küçük Resmi Kaydet (HD) ile kaydedip bir etiket '
+                                  'düzenleyiciyle ekleyin.',
+                             'q': "MP3'te kapak resmi var mı?"},
+                            {'a': 'Hayır. MP3 videoyla aynı yükseklikte çalar. Parçalar farklı duyuluyorsa '
+                                  'oynatıcınızda ses dengelemeyi açın.',
+                             'q': 'Dönüştürücü ses seviyesini değiştirir mi?'},
+                            {'a': 'Tek adımda hayır. Videoları tek tek dönüştürün; her biri kendi etiketlerini alır.',
+                             'q': 'Bütün bir oynatma listesini dönüştürebilir miyim?'},
+                            {'a': "Hayır, ses kanalının tamamı dönüştürülür. MP3'ü sonra Audacity gibi ücretsiz bir "
+                                  'düzenleyiciyle kesin.',
+                             'q': 'Videonun yalnızca bir kısmını dönüştürebilir miyim?'},
+                            {'a': "Yaklaşık 12 MB. 256 kbps'de yaklaşık 9,6 MB, 128 kbps'de yaklaşık 4,8 MB.",
+                             'q': '5 dakikalık 320 kbps MP3 ne kadar yer tutar?'},
+                            {'a': 'İndirilenler klasörüne; Samsung Music, VLC ve Google Files bunları otomatik '
+                                  'gösterir.',
+                             'q': "Android'de MP3'ler nereye kaydedilir?"}],
+                    'features': [{'desc': 'Dönüştürmeden önce 320, 256 veya 128 kbps MP3 seçin.',
+                                  'icon': 'fa-solid fa-music',
+                                  'title': '320 kbps MP3 kalitesi'},
+                                 {'desc': 'Video başlığı ve kanal adı ID3 başlık ve sanatçı olarak kaydedilir.',
+                                  'icon': 'fa-solid fa-tags',
+                                  'title': 'Otomatik şarkı etiketleri'},
+                                 {'desc': "Normal videoları, YouTube Music parçalarını ve Shorts'u MP3'e dönüştürün.",
+                                  'icon': 'fa-solid fa-bolt',
+                                  'title': 'Shorts ve müzik sesi'},
+                                 {'desc': "MP3'te kapak yok, ama küçük resmi kaydedip bir etiket düzenleyiciyle "
+                                          'ekleyebilirsiniz.',
+                                  'icon': 'fa-solid fa-image',
+                                  'title': 'Küçük resim ayrıca'},
+                                 {'desc': "Sabit bit hızlı MP3'ler telefon, bilgisayar, araba teybi ve MP3 çalarda "
+                                          'çalar.',
                                   'icon': 'fa-solid fa-car',
-                                  'title': "Araba USB'si İçin Uygun"},
-                                 {'desc': 'Gizli ücretler veya üyelik şartı olmadan günlük kişisel kullanım için '
-                                          'ücretsiz ses dönüştürün.',
-                                  'icon': 'fa-solid fa-infinity',
-                                  'title': 'Günlük Kişisel Kullanım İçin Ücretsiz'}],
+                                  'title': 'Yaygın çalarlarda çalışır'},
+                                 {'desc': 'Kayıt gerekmez ve dönüştürdüğünüz dosyaların kopyalarını saklamayız.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Hesap yok, kopya saklanmaz'}],
                     'h1': 'YouTube MP3 Dönüştürücü Yüksek Kalite',
                     'meta_desc': "YouTube videolarını kaynak kalitesine bağlı olarak 320 kbps'ye kadar MP3 formatına "
                                  'ücretsiz dönüştürün. Hızlı, temiz ses, programsız, telefon ve araba USB için uygun.',
@@ -803,133 +736,183 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp4': {'active_tab': 'yt-mp4',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Video Rehberi Başlıkları</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-blue-600"></i>İçindekiler</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#mp4-h264-avantajlari" class="hover:text-rose-600 '
-                                    'transition-colors">1. MP4 Formatı ve H.264 Standardının Avantajları</a></li>\n'
-                                    '  <li><a href="#cozunurluk-tablosu" class="hover:text-rose-600 '
-                                    'transition-colors">2. Video Çözünürlük ve Kalite Karşılaştırması</a></li>\n'
-                                    '  <li><a href="#video-montaj" class="hover:text-rose-600 transition-colors">3. '
-                                    'İçerik Üreticileri İçin Montaj Uyumluluğu</a></li>\n'
-                                    '  <li><a href="#smart-tv-izleme" class="hover:text-rose-600 transition-colors">4. '
-                                    'Smart TV ve Büyük Ekranda Oynatma</a></li>\n'
+                                    '  <li><a href="#video-resolution-codec-matrix" class="hover:text-blue-600 '
+                                    'transition-colors">1. Video çözünürlükleri ve dosya boyutları</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp4-guide" class="hover:text-blue-600 '
+                                    'transition-colors">2. Adım adım: YouTube\'dan MP4\'e</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp4" class="hover:text-blue-600 '
+                                    'transition-colors">3. Gerçek bir MP4 dosyasında neleri kontrol ettik</a></li>\n'
+                                    '  <li><a href="#preserving-60fps-fluidity" class="hover:text-blue-600 '
+                                    'transition-colors">4. 60 fps videolar ve kare hızı</a></li>\n'
+                                    '  <li><a href="#mp4-container-universality" class="hover:text-blue-600 '
+                                    'transition-colors">5. MP4 neden neredeyse her yerde çalışır</a></li>\n'
+                                    '  <li><a href="#troubleshooting-video-downloads" class="hover:text-blue-600 '
+                                    'transition-colors">6. Sık karşılaşılan sorunlar ve çözümleri</a></li>\n'
+                                    '  <li><a href="#copyright-fair-use-video" class="hover:text-blue-600 '
+                                    'transition-colors">7. Telif hakkı: neyi kaydedebilirsiniz</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="mp4-h264-avantajlari">MP4 Formatı ve H.264 Standardının Avantajları</h2>\n'
-                                    '<p>Görsel içerikler günümüzün en etkili öğrenme ve paylaşım aracıdır. Önemli bir '
-                                    'seminer sunumu yaparken ya da ders çalışırken internet bağlantısının kopması '
-                                    'riskine karşı videoları MP4 olarak indirmek en güvenli yoldur. YouTube MP4 '
-                                    'dönüştürücü, video akışlarını standart H.264 kodeğiyle paketleyerek geniş cihaz '
-                                    'uyumluluğu sağlar.</p>\n'
-                                    '\n'
-                                    '<h2 id="cozunurluk-tablosu">Video Çözünürlük ve Kalite Karşılaştırması</h2>\n'
+                                    '<h2 id="video-resolution-codec-matrix">Video çözünürlükleri ve dosya '
+                                    'boyutları</h2>\n'
+                                    '<p>Doğru çözünürlük ekranınıza ve depolama alanınıza bağlıdır. 4K yalnızca büyük '
+                                    'bir 4K televizyon veya monitörde fark edilir; telefonda 720p ile 1080p neredeyse '
+                                    'aynı görünür. YouTube videolarının tipik boyutları:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Çözünürlük</th>\n'
-                                    '<th>Piksel Boyutu</th>\n'
-                                    '<th>Kare Hızı</th>\n'
-                                    '<th>Ses Kodeği</th>\n'
-                                    '<th>En İdeal Kullanım Alanı</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Çözünürlük</th><th>Piksel</th><th>10 dakikalık video</th><th>Uygun olduğu '
+                                    'kullanım</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>4K Ultra HD</strong></td>\n'
-                                    '<td>3840 x 2160 (kaynak sunduğunda)</td>\n'
-                                    '<td>60 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Geniş ekran 4K televizyonlar, profesyonel sunumlar</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>1080p Full HD</strong></td>\n'
-                                    '<td>1920 x 1080 (kaynak sunduğunda)</td>\n'
-                                    '<td>60 fps / 30 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Dizüstü bilgisayarlar, tabletler, YouTube arşivleme</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>720p HD</strong></td>\n'
-                                    '<td>1280 x 720</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Akıllı telefonlar, hızlı indirme, veri tasarrufu</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>480p SD</strong></td>\n'
-                                    '<td>854 x 480</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC Standart</td>\n'
-                                    '<td>Eski telefonlar, düşük hafıza kapasiteli cihazlar</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>4K (2160p)</strong></td><td>3840 x 2160</td><td>≈ 0.9–1.8 '
+                                    'GB</td><td>Büyük 4K televizyon ve monitörler</td></tr>\n'
+                                    '<tr><td><strong>1440p</strong></td><td>2560 x 1440</td><td>≈ 500–900 '
+                                    'MB</td><td>1440p monitörler, büyük tabletler</td></tr>\n'
+                                    '<tr><td><strong>1080p</strong></td><td>1920 x 1080</td><td>≈ 150–450 '
+                                    'MB</td><td>Dizüstü, televizyon, kurgu</td></tr>\n'
+                                    '<tr><td><strong>720p</strong></td><td>1280 x 720</td><td>≈ 80–200 '
+                                    'MB</td><td>Telefon, az depolama</td></tr>\n'
+                                    '<tr><td><strong>480p</strong></td><td>854 x 480</td><td>≈ 40–100 MB</td><td>Ders '
+                                    've slaytlar, yavaş bağlantı</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>60 fps 1080p test dosyamız dakikada yaklaşık 27 MB tuttu. <a '
+                                    'href="https://www.yt4mp3.com/blog/video-resolution-guide-360p-to-4k-file-size-and-quality">video '
+                                    'çözünürlüğü rehberi (İngilizce)</a> her çözünürlüğü telefon, dizüstü ve '
+                                    'televizyonda karşılaştırır.</p>\n'
                                     '\n'
-                                    '<h2 id="video-montaj">İçerik Üreticileri İçin Montaj Uyumluluğu</h2>\n'
-                                    '<p>YouTube üzerinden indirdiğiniz açık lisanslı veya serbest kullanımlı klipleri '
-                                    'CapCut, Adobe Premiere Pro veya DaVinci Resolve içerisine atarken kodek hatası '
-                                    'yaşamazsınız. Ses ve video izleri düzgün biçimde hizalanır.</p>\n'
+                                    '<h2 id="step-by-step-mp4-guide">Adım adım: YouTube\'dan MP4\'e</h2>\n'
+                                    '<p>Dönüştürücü tarayıcıda çalışır, bu yüzden adımlar Chrome, Safari, Firefox ve '
+                                    "Edge'de aynıdır:</p>\n"
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>Bağlantıyı kopyalayın:</strong> videoyu açıp adresini kopyalayın ya '
+                                    "da YouTube uygulamasında Paylaş'a dokunup Bağlantıyı kopyala'yı seçin.</li>\n"
+                                    '  <li><strong>Yapıştırın:</strong> bağlantıyı bu sayfanın üstündeki kutuya '
+                                    'yapıştırın. Doğru video olduğunu kontrol edebilmeniz için başlık, küçük resim ve '
+                                    'süre görünür.</li>\n'
+                                    '  <li><strong>Bir çözünürlük seçin:</strong> 720p, 1080p veya video sunuyorsa '
+                                    'daha yüksek bir seçenek seçin. Yalnızca ses gerekiyorsa <a '
+                                    'href="https://www.yt4mp3.com/tr/youtube-to-mp3">YouTube MP3 dönüştürücü</a> '
+                                    'aracını kullanın.</li>\n'
+                                    "  <li><strong>Dönüştürün:</strong> Dönüştür'e basın. Çoğu videoda dosya birkaç "
+                                    'saniyede hazır olur; uzun videolar daha fazla sürer.</li>\n'
+                                    "  <li><strong>İndirin:</strong> Şimdi İndir'e basın ve tarayıcı dosyayı "
+                                    'tamamlandı olarak gösterene kadar bekleyin.</li>\n'
+                                    '</ol>\n'
+                                    "<p>iPhone'da Safari dosyayı Dosyalar uygulamasında İndirilenler'e kaydeder. Bir "
+                                    "videoyu Fotoğraflar'a eklemek için açın, Paylaş'a dokunun ve Videoyu Kaydet'i "
+                                    'seçin.</p>\n'
                                     '\n'
-                                    '<h2 id="smart-tv-izleme">Smart TV ve Büyük Ekranda Oynatma</h2>\n'
-                                    '<p>Açık lisanslı eğitim videolarını, kendi çekimlerinizi veya kişisel video '
-                                    'arşivlerinizi bir flash belleğe yükleyip doğrudan televizyonunuzun USB girişine '
-                                    'takarak çevrimdışı seyredebilirsiniz.</p>',
+                                    '<h2 id="what-we-tested-mp4">Gerçek bir MP4 dosyasında neleri kontrol ettik</h2>\n'
+                                    "<p>Aralık 2026'da Blender Foundation'ın Big Buck Bunny filmini (Creative Commons "
+                                    "Atıf lisansı) 1080p'de dönüştürdük ve dosyayı ffprobe ile inceledik:</p>\n"
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Video:</strong> H.264, 1920 x 1080, orijinaliyle aynı şekilde '
+                                    'saniyede 60 kare.</li>\n'
+                                    "  <li><strong>Ses:</strong> 48 kHz AAC, MP4'ün içinde.</li>\n"
+                                    '  <li><strong>Dosya yapısı:</strong> dizin (moov) dosyanın başında; oynatıcılar '
+                                    'dosyanın tamamını okumadan başlayabilir.</li>\n'
+                                    '  <li><strong>Boyut:</strong> yaklaşık 3,6 Mbps, yani dakikada aşağı yukarı 27 '
+                                    'MB.</li>\n'
+                                    '  <li><strong>Hız:</strong> bağlantı yaklaşık yedi saniyede hazırdı; uzun bir '
+                                    'videonun indirilmesi ise birkaç dakika sürdü.</li>\n'
+                                    '</ul>\n'
+                                    '<p>Sonuç kaynağa bağlıdır. 720p yüklenmiş bir video 1080p olamaz ve YouTube 1440p '
+                                    "ile 4K'yı yalnızca VP9 veya AV1 olarak saklar; bu dosyalar H.264 "
+                                    'kullanmayabilir.</p>\n'
+                                    '\n'
+                                    '<h2 id="preserving-60fps-fluidity">60 fps videolar ve kare hızı</h2>\n'
+                                    '<p>Videoların çoğu saniyede 24, 25 veya 30 kareyle çekilir; oyun, spor ve birçok '
+                                    'telefon videosu 60 fps kullanır. Videonun 60 fps sürümü varsa MP4 bunu korur. Bu '
+                                    'dosyalar yaklaşık bir buçuk kat büyüktür ve derslerde fazladan kareler bir şey '
+                                    'katmaz.</p>\n'
+                                    '\n'
+                                    '<h2 id="mp4-container-universality">MP4 neden neredeyse her yerde çalışır</h2>\n'
+                                    '<p>MP4, bir video ve bir ses akışını bir arada tutan bir kapsayıcıdır. H.264 '
+                                    'video ve AAC sesle neredeyse her telefonda, bilgisayarda, akıllı televizyonda ve '
+                                    "video düzenleyicide çalışır, çünkü bu cihazlar H.264'ü donanımla çözer. Bir cihaz "
+                                    'dosyayı açmıyorsa neden genellikle MP4 kapsayıcısı değil, VP9 veya AV1 gibi daha '
+                                    'yeni bir kodektir.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-video-downloads">Sık karşılaşılan sorunlar ve '
+                                    'çözümleri</h2>\n'
+                                    '<p>Herkese açık videoların çoğu sorunsuz dönüştürülür. Bir video dönüşmezse neden '
+                                    'genellikle şunlardan biridir:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Videoda ses yok:</strong> YouTube HD görüntüyü ve sesi ayrı saklar; '
+                                    'bazı araçlar yalnızca görüntüyü kaydeder. Bizim MP4 dosyalarımız AAC sesi zaten '
+                                    'içerir.</li>\n'
+                                    '  <li><strong>1080p seçtiniz ama 720p geldi:</strong> video yalnızca 720p '
+                                    'yüklendiyse, mevcut en yüksek kalite budur. Çözünürlüğü büyütmeyiz, çünkü dosya '
+                                    'büyür ama netleşmez.</li>\n'
+                                    '  <li><strong>Büyük bir indirme yarıda kesiliyor:</strong> 4K dosyalar birkaç yüz '
+                                    'megabayt olabilir. Sayfayı açık tutun, sabit bir bağlantı kullanın ve kesilirse '
+                                    "İndir'e yeniden basın.</li>\n"
+                                    '  <li><strong>Dosya eski bir televizyonda açılmıyor:</strong> 1440p veya 4K '
+                                    'yerine 1080p seçin. Daha yüksek çözünürlükler VP9 veya AV1 kullanabilir ve birçok '
+                                    'eski televizyon bunları oynatamaz.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="copyright-fair-use-video">Telif hakkı: neyi kaydedebilirsiniz</h2>\n'
+                                    '<p>Bir videoyu kaydedip kaydedemeyeceğiniz, videonun sahibine ve ülkenizin '
+                                    'yasalarına bağlıdır. YouTube Hizmet Şartları, YouTube bir indirme seçeneği '
+                                    'sunmadıkça veya hak sahibi izin vermedikçe indirmeye izin vermez.</p>\n'
+                                    '<p>Güvenli seçenekler kendi yüklemeleriniz, kamu malı eserler ve lisansı '
+                                    'kopyalamaya izin veren Creative Commons videolarıdır (lisansın istediği atfı '
+                                    'koruyun). Filmler, diziler ve plak şirketlerinin müzikleri izinsiz '
+                                    'indirilmemelidir. <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">telif '
+                                    'hakkı ve Creative Commons rehberi (İngilizce)</a> bunu nasıl kontrol edeceğinizi '
+                                    'anlatır.</p>\n',
                     'badge': 'Yüksek Çözünürlüklü Video',
                     'canonical_url': 'https://www.yt4mp3.com/tr/youtube-to-mp4',
-                    'faq': [{'a': 'YouTube yüksek çözünürlüklü videolarda ses ve görüntüyü ayrı tutar. YT4MP3 '
-                                  'sunucuları bu iki akışı otomatik olarak birleştirerek sesi tam senkronize bir MP4 '
-                                  'dosyası oluşturur.',
-                             'q': '1080p videoyu sesli olarak nasıl indirebilirim?'},
-                            {'a': "Evet, MP4 H.264 formatı tüm Smart TV'ler ve projeksiyon cihazları tarafından "
-                                  'doğrudan desteklenir.',
-                             'q': 'İndirilen videoları televizyonda USB ile izleyebilir miyim?'},
-                            {'a': 'Evet. Standart H.264 video ve AAC ses formatı sayesinde kurgu programlarının zaman '
-                                  'çizelgesine kolayca ekleyebilirsiniz.',
-                             'q': 'İndirilen MP4 dosyaları CapCut veya Premiere ile uyumlu mu?'},
-                            {'a': '4K (2160p) videolar devasa dosya boyutlarına sahiptir. Sunucularımızın yüksek '
-                                  'kaliteli akışları birleştirmesi dosya boyutuna bağlı olarak birkaç saniye daha '
-                                  'sürebilir.',
-                             'q': '4K videoların dönüştürülmesi neden daha uzun sürer?'},
-                            {'a': 'Safari ile indirdikten sonra İndirilenler klasöründeki videoya dokunun, sol alttaki '
-                                  "'Paylaş' simgesine basın ve 'Videoyu Kaydet' seçeneğini seçin; video anında "
-                                  'Fotoğraflar uygulamanıza geçer.',
-                             'q': 'iPhone fotoğraf galerisine video nasıl kaydedilir?'},
-                            {'a': 'Evet. Shorts bağlantısını yapıştırdığınızda orijinal 9:16 dikey formatı ve yüksek '
-                                  'kalitesi korunarak MP4 olarak indirilir.',
-                             'q': 'YouTube Shorts videolarını dikey MP4 olarak indirebilir miyim?'},
-                            {'a': 'Platformumuz 1-2 saate varan uzun ders ve konferans kayıtlarını da başarıyla '
-                                  'dönüştürebilir.',
-                             'q': 'Uzun ders videolarında veya konferans kayıtlarında süre sınırı var mı?'},
-                            {'a': 'Hayır. YT4MP3 günlük kişisel kullanım için ücretsizdir ve herhangi bir hesap açma '
-                                  'zorunluluğu yoktur.',
-                             'q': 'İndirme için üye olmak veya ücret ödemek gerekir mi?'}],
-                    'features': [{'desc': 'Kaynak video yüksek çözünürlük sunduğunda büyük ekranlarda net ve keskin '
-                                          'izleme deneyimi yaşayın.',
+                    'faq': [{'a': 'Evet. YouTube 1080p görüntüyü ve sesi ayrı saklar; YT4MP3 ikisini birleştirir, bu '
+                                  "yüzden MP4'te ses vardır.",
+                             'q': "1080p'yi sesiyle indirebilir miyim?"},
+                            {'a': 'Evet, video 4K yüklendiyse. Kare hızı orijinaliyle aynı kalır.',
+                             'q': '4K 60 fps destekleniyor mu?'},
+                            {'a': "1080p test dosyamız H.264 video ve AAC ses kullanıyordu. YouTube'da 1440p ve 4K "
+                                  'yalnızca VP9 veya AV1 olarak bulunur; bu dosyalar bazı eski televizyonların '
+                                  'oynatamadığı daha yeni bir kodek kullanabilir.',
+                             'q': 'MP4 dosyaları hangi kodeki kullanıyor?'},
+                            {'a': 'Bir USB belleğe kopyalayıp televizyona takın. Çoğu televizyon 1080p H.264 MP4 '
+                                  'oynatır.',
+                             'q': "MP4'ü akıllı televizyonda nasıl izlerim?"},
+                            {'a': "Safari'de indirin, Dosyalar > İndirilenler'de açın, Paylaş'a dokunup Videoyu "
+                                  "Kaydet'i seçin.",
+                             'q': "Bir videoyu iPhone Fotoğraflar'a nasıl kaydederim?"},
+                            {'a': 'On dakika için genellikle 150-450 MB. 60 fps 1080p test dosyamız dakikada yaklaşık '
+                                  '27 MB kullandı.',
+                             'q': '1080p bir MP4 ne kadar yer tutar?'},
+                            {'a': 'Yalnızca içerik üreticisinin yüklediği çözünürlükler vardır. Video 1080p '
+                                  'yüklendiyse 4K sürümü yoktur.',
+                             'q': 'Neden bazı videolarda 4K yok?'},
+                            {'a': 'Hayır. Logo, filigran veya afiş eklemeyiz.',
+                             'q': 'Videoya bir şey ekliyor musunuz?'}],
+                    'features': [{'desc': "Videonun yüklendiği her çözünürlüğü, 360p'den 4K'ya kadar indirin.",
+                                  'icon': 'fa-solid fa-video',
+                                  'title': '1080p, 2K ve 4K video'},
+                                 {'desc': 'Saniyede 60 kareyle yüklenen videolar 60 fps kalır.',
+                                  'icon': 'fa-solid fa-gauge-high',
+                                  'title': '60 fps korunur'},
+                                 {'desc': 'YouTube HD görüntüyü ve sesi ayrı saklar; aldığınız MP4 ikisini de içerir, '
+                                          'sessiz değildir.',
+                                  'icon': 'fa-solid fa-volume-high',
+                                  'title': 'Ses dahil'},
+                                 {'desc': '1080p dosyalar, çoğu akıllı televizyonun USB bellekten oynattığı H.264 '
+                                          'videoyu kullanır.',
                                   'icon': 'fa-solid fa-tv',
-                                  'title': 'Full HD 1080p & 4K'},
-                                 {'desc': 'H.264 video ve AAC ses kodeği sayesinde tüm akıllı televizyonlarda ve '
-                                          'telefonlarda doğrudan oynatılır.',
-                                  'icon': 'fa-solid fa-file-video',
-                                  'title': 'Standart MP4 Formatı'},
-                                 {'desc': 'İndirilen MP4 dosyalarını CapCut, Premiere veya DaVinci Resolve '
-                                          'programlarına doğrudan aktarabilirsiniz.',
-                                  'icon': 'fa-solid fa-scissors',
-                                  'title': 'Video Montajına Hazır'},
-                                 {'desc': 'Hizmetimiz videoya logo veya ek katman eklemez; dosyayı temiz haliyle '
-                                          'sunar.',
-                                  'icon': 'fa-solid fa-stamp',
-                                  'title': 'Temiz Dosya: Logo Eklenmez'},
-                                 {'desc': 'Dosyaları USB belleğe atıp televizyonunuza veya projeksiyon cihazınıza '
-                                          'takarak hemen izleyin.',
-                                  'icon': 'fa-solid fa-hard-drive',
-                                  'title': 'Smart TV ve USB Uyumu'},
-                                 {'desc': 'Video ve ses akışları sunucu tarafında hızlıca birleştirilir, bekleme '
-                                          'süresi minimuma iner.',
-                                  'icon': 'fa-solid fa-bolt',
-                                  'title': 'Hızlı Bulut İşleme'}],
+                                  'title': 'Çoğu televizyonda oynar'},
+                                 {'desc': "Dizin MP4'ün başındadır; oynatma tüm dosya okunmadan başlayabilir.",
+                                  'icon': 'fa-solid fa-forward-fast',
+                                  'title': 'Hızlı başlar'},
+                                 {'desc': 'Her şey tarayıcıda HTTPS üzerinden olur. Kurulacak bir şey yok.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Kurulum yok'}],
                     'h1': 'YouTube MP4 Video İndirme Full HD',
                     'meta_desc': 'YouTube videolarını kaynak sunduğunda MP4 Full HD (1080p) ve 4K formatında ücretsiz '
                                  'indirin. Temiz dosya, hizmetimiz logo veya ek katman eklemez; hızlı ve kurguya '

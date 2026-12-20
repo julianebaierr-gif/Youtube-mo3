@@ -184,142 +184,170 @@ KEYWORDS_RESEARCH = {'content_gap': ['Interfaccia pulita priva di banner inganne
 PAGES = {'home': {'active_tab': 'all',
           'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                           '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i class="fa-solid '
-                          'fa-list-ul mr-2 text-rose-600"></i>Indice dei Contenuti</p>\n'
+                          'fa-list-ul mr-2 text-rose-600"></i>Indice</p>\n'
                           '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                          '  <li><a href="#perche-usare-convertitore" class="hover:text-rose-600 transition-colors">1. '
-                          'Perché utilizzare un convertitore online?</a></li>\n'
-                          '  <li><a href="#tabella-formati" class="hover:text-rose-600 transition-colors">2. Tabella '
-                          'comparativa dei formati MP3 e MP4</a></li>\n'
-                          '  <li><a href="#guida-passo-passo" class="hover:text-rose-600 transition-colors">3. Come '
-                          'scaricare senza installare software</a></li>\n'
-                          '  <li><a href="#compatibilita-dispositivi" class="hover:text-rose-600 transition-colors">4. '
-                          'Compatibilità con smartphone e computer</a></li>\n'
+                          '  <li><a href="#media-format-comparison" class="hover:text-rose-600 transition-colors">1. '
+                          'MP3 o MP4: quale formato scegliere</a></li>\n'
+                          '  <li><a href="#cross-platform-conversion-process" class="hover:text-rose-600 '
+                          'transition-colors">2. Passo dopo passo su computer, Android e iPhone</a></li>\n'
+                          '  <li><a href="#bitrate-and-resolution-specs" class="hover:text-rose-600 '
+                          'transition-colors">3. Bitrate audio e risoluzioni video</a></li>\n'
+                          '  <li><a href="#troubleshooting-common-issues" class="hover:text-rose-600 '
+                          'transition-colors">4. Problemi comuni e come risolverli</a></li>\n'
+                          '  <li><a href="#safe-browsing-fair-use" class="hover:text-rose-600 transition-colors">5. '
+                          'Privacy, pubblicità e uso responsabile</a></li>\n'
                           '</ul>\n'
                           '</div>\n'
                           '\n'
-                          '<h2 id="perche-usare-convertitore">Perché utilizzare un convertitore online?</h2>\n'
-                          '<p>YouTube è la principale piattaforma di contenuti educativi, musicali e di '
-                          'intrattenimento al mondo. Tuttavia, quando siamo in viaggio in aereo o in treno, oppure ci '
-                          "troviamo in luoghi privi di copertura mobile, l'impossibilità di accedere alla rete rende "
-                          'lo streaming inaccessibile. Un affidabile convertitore YouTube in MP3 e MP4 permette di '
-                          'salvare i tuoi video preferiti per la riproduzione offline.</p>\n'
-                          '<p><strong>YT4MP3</strong> è stato sviluppato per offrire un servizio immediato e pulito. A '
-                          "differenza dei vecchi portali pieni di pubblicità ingannevoli, offre un'esperienza lineare, "
-                          "chiara e pensata per l'uso quotidiano.</p>\n"
-                          '\n'
-                          '<h2 id="tabella-formati">Tabella comparativa dei formati MP3 e MP4</h2>\n'
+                          '<h2 id="media-format-comparison">MP3 o MP4: quale formato scegliere</h2>\n'
+                          "<p>Scegli MP3 quando ti serve solo l'audio, per esempio una lezione, un podcast o una "
+                          "canzone per l'auto. Scegli MP4 quando ti serve anche l'immagine. L'MP3 si ascolta su quasi "
+                          "tutti i dispositivi audio; l'MP4 con video H.264 si riproduce su quasi tutti gli "
+                          'smartphone, computer e televisori.</p>\n'
                           '<div style="overflow-x: auto; margin: 24px 0;">\n'
                           '<table>\n'
                           '<thead>\n'
-                          '<tr>\n'
-                          '<th>Formato</th>\n'
-                          '<th>Qualità / Risoluzione</th>\n'
-                          '<th>Dimensione Media (4 min)</th>\n'
-                          '<th>Utilizzo Ideale</th>\n'
-                          '<th>Compatibilità</th>\n'
-                          '</tr>\n'
+                          '<tr><th>Formato e qualità</th><th>Contenuto</th><th>Dimensione di una clip di 5 '
+                          'minuti</th><th>Adatto a</th></tr>\n'
                           '</thead>\n'
                           '<tbody>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 Audio (Alto)</strong></td>\n'
-                          '<td>Fino a 320 kbps (se disponibile)</td>\n'
-                          '<td>9.2 MB</td>\n'
-                          '<td>Cuffie Hi-Fi, lettore musicale, autoradio</td>\n'
-                          '<td>Universale (Tutti i dispositivi)</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 Audio (Standard)</strong></td>\n'
-                          '<td>128 kbps (Leggero)</td>\n'
-                          '<td>3.8 MB</td>\n'
-                          '<td>Podcast, corsi di lingua, audiolibri</td>\n'
-                          '<td>Universale (Risparmio memoria)</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (Full HD)</strong></td>\n'
-                          '<td>Fino a 1080p (se disponibile)</td>\n'
-                          '<td>80 - 150 MB</td>\n'
-                          '<td>Schermi PC, Smart TV, presentazioni</td>\n'
-                          '<td>Computer e tablet moderni</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (HD)</strong></td>\n'
-                          '<td>Fino a 720p (se disponibile)</td>\n'
-                          '<td>40 - 75 MB</td>\n'
-                          '<td>Smartphone, condivisione rapida</td>\n'
-                          '<td>Tutti gli smartphone</td>\n'
-                          '</tr>\n'
+                          '<tr><td><strong>MP3, 320 kbps</strong></td><td>Solo audio</td><td>≈ 12 MB</td><td>Musica, '
+                          'buone cuffie</td></tr>\n'
+                          '<tr><td><strong>MP3, 256 kbps</strong></td><td>Solo audio</td><td>≈ 9.6 MB</td><td>Musica '
+                          'con auricolari e in auto</td></tr>\n'
+                          '<tr><td><strong>MP3, 128 kbps</strong></td><td>Solo audio</td><td>≈ 4.8 MB</td><td>Podcast, '
+                          'lezioni, audiolibri</td></tr>\n'
+                          '<tr><td><strong>MP4, 720p</strong></td><td>Video H.264 + audio AAC</td><td>≈ 40–100 '
+                          'MB</td><td>Smartphone, poco spazio</td></tr>\n'
+                          '<tr><td><strong>MP4, 1080p</strong></td><td>Video H.264 + audio AAC</td><td>≈ 75–225 '
+                          'MB</td><td>Portatili, TV, montaggio</td></tr>\n'
+                          '<tr><td><strong>MP4, 4K</strong></td><td>Video + audio AAC</td><td>≈ 450–900 '
+                          'MB</td><td>Grandi schermi 4K</td></tr>\n'
                           '</tbody>\n'
                           '</table>\n'
                           '</div>\n'
+                          '<p>La dimensione di un MP3 è un semplice calcolo (bitrate x durata). Quella di un video '
+                          'dipende dal movimento: un file 1080p a 60 fps che abbiamo provato occupava circa 27 MB al '
+                          'minuto.</p>\n'
                           '\n'
-                          '<h2 id="guida-passo-passo">Come scaricare senza installare software</h2>\n'
-                          '<p>La procedura è intuitiva e non richiede competenze tecniche:</p>\n'
-                          '<ul>\n'
-                          '<li><strong>Copia il link:</strong> Apri YouTube e copia il link del video che desideri '
-                          'salvare.</li>\n'
-                          "<li><strong>Incolla nel convertitore:</strong> Inserisci l'indirizzo nel modulo in alto e "
-                          'scegli il formato appropriato.</li>\n'
-                          '<li><strong>Salva con un clic:</strong> Premi Converti e scarica il file pronto per '
-                          "l'ascolto o la visione offline.</li>\n"
+                          '<h2 id="cross-platform-conversion-process">Passo dopo passo su computer, Android e '
+                          'iPhone</h2>\n'
+                          "<p>Non c'è nulla da installare. I passaggi cambiano un po' a seconda del dispositivo:</p>\n"
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Computer:</strong> copia il link del video dalla barra degli indirizzi, '
+                          'incollalo nella casella in cima a questa pagina, scegli MP3 o MP4 e la qualità e premi '
+                          'Converti. Il file finisce nella cartella Download.</li>\n'
+                          "  <li><strong>Android:</strong> nell'app di YouTube tocca Condividi e poi Copia link. Apri "
+                          'questo sito in Chrome o Samsung Internet, incolla il link e premi Converti. Il file viene '
+                          'salvato in Download.</li>\n'
+                          "  <li><strong>iPhone e iPad:</strong> copia il link nell'app di YouTube, incollalo qui in "
+                          "Safari, scegli il formato e conferma il download. Safari lo salva nell'app File, in "
+                          'Download.</li>\n'
+                          '</ul>\n'
+                          '<p>La conversione avviene sul nostro server, quindi il telefono scarica solo il file '
+                          'finito. I video grandi richiedono comunque tempo con una connessione lenta.</p>\n'
+                          '\n'
+                          '<h2 id="bitrate-and-resolution-specs">Bitrate audio e risoluzioni video</h2>\n'
+                          "<p>Nell'MP3, il bitrate indica quanti dati si usano per ogni secondo di audio. Il "
+                          'convertitore ne offre tre:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>320 kbps:</strong> il bitrate MP3 più alto. Una buona scelta per la musica '
+                          'quando lo spazio non è un problema.</li>\n'
+                          '  <li><strong>256 kbps:</strong> circa il 20% più leggero di 320 kbps; con normali '
+                          'auricolari la maggior parte delle persone non sente differenze.</li>\n'
+                          '  <li><strong>128 kbps:</strong> meno della metà di 320 kbps e sufficiente per la voce, '
+                          'come lezioni e podcast.</li>\n'
+                          '</ul>\n'
+                          '<p>Un bitrate MP3 più alto non può aggiungere dettagli che il video di YouTube non ha, '
+                          'quindi per la voce un bitrate più basso non ti fa perdere nulla. Per i video, il menu '
+                          'mostra solo le risoluzioni che ogni video ha davvero:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>720p (1280 x 720):</strong> nitido su smartphone, con file piccoli.</li>\n'
+                          '  <li><strong>1080p (1920 x 1080):</strong> la scelta abituale per portatili, TV e '
+                          'montaggio, a 30 o 60 fps a seconda del video.</li>\n'
+                          '  <li><strong>4K (3840 x 2160):</strong> quattro volte i pixel del 1080p. Conviene solo su '
+                          'un grande schermo 4K, e i file sono molto più grandi.</li>\n'
                           '</ul>\n'
                           '\n'
-                          '<h2 id="compatibilita-dispositivi">Compatibilità con smartphone e computer</h2>\n'
-                          '<p>La nostra piattaforma supporta pienamente gli standard web attuali. È utilizzabile su '
-                          'Android con Chrome, su iPhone e iPad tramite Safari e su PC Windows o Mac con qualsiasi '
-                          'browser moderno.</p>',
+                          '<h2 id="troubleshooting-common-issues">Problemi comuni e come risolverli</h2>\n'
+                          '<p>La maggior parte dei video pubblici si converte senza problemi. Quando uno non funziona, '
+                          'di solito la causa è una di queste:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Il video non è pubblico:</strong> i video privati, riservati ai membri, con '
+                          "limiti di età o a pagamento richiedono l'accesso, quindi il convertitore non può "
+                          'raggiungerli. Le dirette funzionano solo dopo la fine.</li>\n'
+                          "  <li><strong>Il link contiene parti in più:</strong> i link copiati da un'app possono "
+                          'includere una playlist o un minuto preciso. Accorcia il link a '
+                          'https://www.youtube.com/watch?v=VIDEO_ID e riprova.</li>\n'
+                          '  <li><strong>Un download grande si interrompe:</strong> i file 4K possono pesare diverse '
+                          'centinaia di megabyte. Tieni la pagina aperta, usa una connessione stabile e premi di nuovo '
+                          'Scarica se si interrompe.</li>\n'
+                          '  <li><strong>Premendo Scarica non succede nulla:</strong> controlla di avere spazio libero '
+                          'e che il browser consenta i download per questo sito, poi riprova.</li>\n'
+                          '</ul>\n'
+                          '<p>Se un video continua a non funzionare, il pulsante per segnalare il link non funzionante '
+                          "che compare con l'errore ci invia il link da controllare.</p>\n"
+                          '\n'
+                          '<h2 id="safe-browsing-fair-use">Privacy, pubblicità e uso responsabile</h2>\n'
+                          '<p>Non conserviamo copie dei file che converti e non ci sono account, quindi non esiste una '
+                          'cronologia dei download legata a te. Come la maggior parte dei siti, YT4MP3 usa cookie di '
+                          'analisi e pubblicitari e conserva i normali log del server; la nostra <a '
+                          'href="/privacy-policy">informativa sulla privacy</a> spiega cosa viene raccolto.</p>\n'
+                          '<p>Il sito è gratuito perché mostra pubblicità. Non usiamo pop-under, falsi pulsanti di '
+                          'download o estensioni del browser. Usa il <a '
+                          'href="https://www.yt4mp3.com/it/youtube-to-mp3">convertitore da YouTube a MP3</a> per '
+                          'l\'audio, il <a href="https://www.yt4mp3.com/it/youtube-to-mp4">convertitore da YouTube a '
+                          'MP4</a> per i video e il <a '
+                          'href="https://www.yt4mp3.com/it/youtube-shorts-downloader">downloader di YouTube Shorts</a> '
+                          'per le clip verticali, solo per contenuti che puoi conservare.</p>\n',
           'badge': 'Convertitore Multimediale Rapido',
           'canonical_url': 'https://www.yt4mp3.com/it/',
-          'faq': [{'a': "Basta seguire 3 semplici passaggi: 1) Copia l'indirizzo web (URL) del video da YouTube. 2) "
-                        'Incolla il link nella barra di ricerca su YT4MP3. 3) Seleziona il formato desiderato (audio '
-                        'MP3 fino a 320 kbps o video MP4 fino a 1080p, quando disponibile nella sorgente) e fai clic '
-                        'su Scarica.',
-                   'q': 'Come posso convertire un video di YouTube in MP3 o MP4?'},
-                  {'a': 'No. YT4MP3 è una web app che funziona interamente online attraverso qualsiasi browser moderno '
-                        '(Chrome, Safari, Firefox, Edge). Non devi scaricare file eseguibili o App.',
-                   'q': 'È necessario installare qualche programma sul computer o telefono?'},
-                  {'a': 'Apri Safari sul tuo dispositivo iOS, incolla il link su YT4MP3 e tocca Scarica. Safari ti '
-                        "chiederà conferma e salverà il file nella cartella 'Download' dell'app File nativa di Apple.",
-                   'q': 'Come posso salvare file audio MP3 su iPhone o iPad?'},
-                  {'a': "Su Android i file MP3 e MP4 vengono memorizzati automaticamente nella cartella 'Download' "
-                        'della memoria interna. Puoi riprodurli immediatamente con qualsiasi lettore musicale o video.',
-                   'q': 'Dove vengono salvati i file scaricati su smartphone Android?'},
-                  {'a': '128 kbps è un formato compatto ideale per risparmiare spazio di archiviazione, ottimo per '
-                        'podcast e conferenze. 320 kbps offre la massima qualità prevista dallo standard MP3, '
-                        'preservando i dettagli sonori quando il video originale lo consente.',
-                   'q': 'Qual è la differenza pratica tra 128 kbps e 320 kbps?'},
-                  {'a': 'Certamente. I file MP3 generati sono in formato standard universale. Puoi copiarli su '
-                        "qualsiasi chiavetta USB o scheda microSD e collegarla all'autoradio o a una cassa portatile.",
-                   'q': "Posso trasferire i file MP3 convertiti su una chiavetta USB per l'auto?"},
-                  {'a': 'Sì, YT4MP3 supporta pienamente i video Shorts. Incolla il link del video verticale per '
-                        'scaricarlo in MP4 a schermo intero oppure estrarne unicamente la traccia audio in MP3.',
-                   'q': 'È possibile scaricare anche i video brevi di YouTube Shorts?'},
-                  {'a': 'Sì! Essendo file MP3 locali presenti nella memoria del telefono, puoi ascoltarli con lo '
-                        'schermo bloccato risparmiando molta batteria rispetto allo streaming video continuo.',
-                   'q': 'Posso ascoltare i file audio con lo schermo del telefono spento?'}],
-          'features': [{'desc': 'I nostri server gestiscono la conversione nel cloud per offrire un download rapido '
-                                'senza appesantire il tuo dispositivo.',
+          'faq': [{'a': "Sì. Non c'è un piano a pagamento né registrazione. Il sito si finanzia con la pubblicità che "
+                        'mostra.',
+                   'q': 'YT4MP3 è gratuito?'},
+                  {'a': 'No. YT4MP3 funziona nel browser di smartphone, tablet e computer.',
+                   'q': 'Devo installare qualcosa?'},
+                  {'a': '320, 256 o 128 kbps. Usa 320 o 256 kbps per la musica e 128 kbps per la voce se vuoi '
+                        'risparmiare spazio.',
+                   'q': 'Quali qualità MP3 posso scegliere?'},
+                  {'a': 'Quelle con cui il video è stato caricato, di solito da 360p a 1080p, più 1440p e 4K se '
+                        "l'originale le ha. L'MP4 include l'audio.",
+                   'q': 'Quali risoluzioni video sono disponibili?'},
+                  {'a': 'Apri YT4MP3 in Safari, incolla il link, scegli il formato e tocca Scarica. Il file si trova '
+                        'in File > Download; per un video tocca Condividi e Salva video per aggiungerlo a Foto.',
+                   'q': 'Come scarico su iPhone?'},
+                  {'a': 'Nella cartella Download. Le app di musica e la galleria li trovano lì.',
+                   'q': 'Dove vengono salvati i file su Android?'},
+                  {'a': 'No. Il sito mostra pubblicità normale, ma senza pop-under, reindirizzamenti, pulsanti falsi o '
+                        'installer.',
+                   'q': 'Ci sono pop-up o pulsanti di download falsi?'},
+                  {'a': 'No. I Termini di servizio di YouTube consentono il download solo quando YouTube lo offre o il '
+                        "titolare dei diritti è d'accordo. Usa YT4MP3 per i tuoi caricamenti, contenuti di pubblico "
+                        'dominio o Creative Commons, o contenuti che hai il permesso di conservare.',
+                   'q': 'Posso scaricare qualsiasi video di YouTube?'}],
+          'features': [{'desc': 'La conversione avviene sul nostro server; il telefono o il computer scarica solo il '
+                                'file finito.',
                         'icon': 'fa-solid fa-bolt',
-                        'title': 'Elaborazione Cloud Rapida'},
-                       {'desc': 'Goditi frequenze bilanciate, bassi corposi e alti definiti per un ascolto chiaro in '
-                                'cuffia o sul tuo lettore musicale.',
+                        'title': 'Conversione sul nostro server'},
+                       {'desc': 'Salva lezioni, podcast e musica in MP3 a 320, 256 o 128 kbps, con tag di titolo e '
+                                'artista.',
                         'icon': 'fa-solid fa-music',
-                        'title': 'Qualità Audio fino a 320 kbps'},
-                       {'desc': 'Salva video nitidi fino a 60 fotogrammi al secondo, quando il video originale lo '
-                                'offre, nel formato standard MP4 compatibile con la maggior parte degli schermi.',
+                        'title': 'Audio MP3 a 320 kbps'},
+                       {'desc': "Scarica MP4 in 720p, 1080p o 4K se il video è stato caricato in 4K, con l'audio "
+                                'incluso.',
                         'icon': 'fa-solid fa-film',
-                        'title': 'Video fino a 1080p Full HD e 4K'},
-                       {'desc': 'Funziona senza problemi su iPhone Safari, smartphone Android, tablet, Mac e computer '
-                                'Windows.',
-                        'icon': 'fa-solid fa-mobile-screen',
-                        'title': 'Compatibilità Smartphone e PC'},
-                       {'desc': 'Niente pop-up ingannevoli, notifiche push fastidiose o estensioni obbligatorie. '
-                                'Esperienza pulita e trasparente.',
+                        'title': 'Video MP4 1080p e 4K'},
+                       {'desc': 'Funziona nel browser. Niente app, niente estensioni, niente account.',
                         'icon': 'fa-solid fa-shield-halved',
-                        'title': 'Nessun Annuncio Invasivo o Pop-up'},
-                       {'desc': 'Converti gratuitamente tutorial, lezioni e podcast per il tuo uso personale '
-                                'quotidiano, senza abbonamenti richiesti.',
-                        'icon': 'fa-solid fa-infinity',
-                        'title': "Gratuito per l'Uso Quotidiano"}],
+                        'title': 'Nessun software'},
+                       {'desc': 'Funziona in Chrome, Safari, Firefox ed Edge su Android, iPhone, Windows, macOS e '
+                                'Linux.',
+                        'icon': 'fa-solid fa-mobile-screen',
+                        'title': 'Smartphone e computer'},
+                       {'desc': 'Per la maggior parte dei video il link è pronto in pochi secondi. I video lunghi e 4K '
+                                'richiedono più tempo per il download.',
+                        'icon': 'fa-solid fa-gauge-high',
+                        'title': 'Link pronto in pochi secondi'}],
           'h1': 'Convertitore YouTube in MP3 e MP4 Online',
           'meta_desc': 'Converti video YouTube in MP3 (fino a 320 kbps) e MP4 (fino a 1080p/4K quando offerto dalla '
                        'sorgente) gratis senza programmi. Rapido, sicuro, compatibile con iPhone, Android e PC.',
@@ -331,250 +359,201 @@ PAGES = {'home': {'active_tab': 'all',
                                'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 '
                                                'rounded-2xl">\n'
                                                '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 '
-                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Indice dei '
-                                               'Contenuti</p>\n'
+                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 '
+                                               'text-amber-600"></i>Indice</p>\n'
                                                '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                               '  <li><a href="#architettura-video-verticale-it" '
-                                               'class="hover:text-rose-600 transition-colors">1. Architettura Video '
-                                               'Verticale 9:16 e Risoluzione Full HD</a></li>\n'
-                                               '  <li><a href="#istruzioni-dispositivi-it" class="hover:text-rose-600 '
-                                               'transition-colors">2. Istruzioni Passo dopo Passo per iPhone, Android '
-                                               'e PC</a></li>\n'
-                                               '  <li><a href="#sincronizzazione-dash-it" class="hover:text-rose-600 '
-                                               'transition-colors">3. Risoluzione dei Problemi di Audio Fuori Sincrono '
-                                               'con Flussi DASH</a></li>\n'
+                                               '  <li><a href="#rise-of-short-form-video" class="hover:text-amber-600 '
+                                               'transition-colors">1. Cosa fa il downloader di YouTube '
+                                               'Shorts</a></li>\n'
+                                               '  <li><a href="#vertical-video-standards" class="hover:text-amber-600 '
+                                               'transition-colors">2. Video verticale: 9:16 e 1080 x 1920</a></li>\n'
+                                               '  <li><a href="#shorts-vs-widescreen-matrix" '
+                                               'class="hover:text-amber-600 transition-colors">3. Shorts e video '
+                                               'normali a confronto</a></li>\n'
+                                               '  <li><a href="#step-by-step-shorts-guide" class="hover:text-amber-600 '
+                                               'transition-colors">4. Passo dopo passo: salvare uno Short</a></li>\n'
+                                               '  <li><a href="#converting-viral-audio-hooks" '
+                                               'class="hover:text-amber-600 transition-colors">5. Salvare solo '
+                                               "l'audio di uno Short</a></li>\n"
+                                               '  <li><a href="#cross-platform-shorts-saving" '
+                                               'class="hover:text-amber-600 transition-colors">6. Dove finisce il file '
+                                               'su iPhone, Android e PC</a></li>\n'
+                                               '  <li><a href="#diagnosing-shorts-issues" class="hover:text-amber-600 '
+                                               'transition-colors">7. Problemi comuni e come risolverli</a></li>\n'
+                                               '  <li><a href="#intellectual-property-shorts" '
+                                               'class="hover:text-amber-600 transition-colors">8. Diritto d\'autore: '
+                                               'cosa puoi salvare</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
                                                '\n'
-                                               '<h2 id="architettura-video-verticale-it">1. Architettura Video '
-                                               'Verticale 9:16 e Risoluzione Full HD</h2>\n'
-                                               '<p>I video brevi di YouTube Shorts hanno mutato profondamente le '
-                                               'modalità di intrattenimento su dispositivi tascabili. A differenza dei '
-                                               'formati cinematografici panoramici in 16:9, gli Shorts vengono '
-                                               "realizzati nell'orientamento verticale 9:16, di norma con risoluzione "
-                                               'di 1080x1920 pixel. Questa proporzione occupa per intero i display dei '
-                                               'telefoni di ultima generazione, azzerando le fastidiose barre nere e '
-                                               'offrendo una fruizione visiva coinvolgente. Quando desideri '
-                                               '<strong>scaricare youtube shorts</strong> per salvare tutorial di '
-                                               'cucina, pillole di allenamento, meme o consigli pratici da riguardare '
-                                               "offline, mantenere intatta tale risoluzione d'origine è "
-                                               'essenziale.</p>\n'
+                                               '<h2 id="rise-of-short-form-video">Cosa fa il downloader di YouTube '
+                                               'Shorts</h2>\n'
+                                               '<p>Gli Shorts si guardano facilmente ma si ritrovano a fatica. Questo '
+                                               'downloader salva uno Short come video MP4 verticale o come audio MP3, '
+                                               'nel browser e senza app.</p>\n'
+                                               '<p>I link degli Shorts hanno la forma youtube.com/shorts/VIDEO_ID o '
+                                               'youtu.be/VIDEO_ID; funzionano entrambi. Per i video lunghi usa il <a '
+                                               'href="https://www.yt4mp3.com/it/youtube-to-mp4">convertitore da '
+                                               'YouTube a MP4</a> o il <a '
+                                               'href="https://www.yt4mp3.com/it/youtube-to-mp3">convertitore da '
+                                               'YouTube a MP3</a>.</p>\n'
                                                '\n'
-                                               '<p>I comuni siti di conversione manifestano spesso limiti evidenti di '
-                                               'fronte a formati verticali. Tendono ad allargare scorrettamente i '
-                                               'frame o riducono il flusso visivo a un modesto 360p. YouTube gestisce '
-                                               'i contenuti ad alta definizione mediante protocolli di streaming '
-                                               'dinamico DASH, separando il flusso video dalla traccia audio stereo. '
-                                               'Uno <strong>scaricatore youtube shorts</strong> affidabile deve '
-                                               "catturare entrambi i canali all'unisono e amalgamarli dentro un file "
-                                               'MP4 con codifica H.264, preservando vivacità cromatica e fluidità dei '
-                                               'movimenti.</p>\n'
+                                               '<h2 id="vertical-video-standards">Video verticale: 9:16 e 1080 x '
+                                               '1920</h2>\n'
+                                               '<p>I video normali sono orizzontali (16:9). Gli Shorts sono verticali '
+                                               "(9:16), di solito 1080 pixel di larghezza e 1920 di altezza. L'MP4 "
+                                               'mantiene questo formato verticale, quindi riempie lo schermo del '
+                                               'telefono senza bande nere, e uno Short a 60 fps resta a 60 fps.</p>\n'
                                                '\n'
-                                               "<p>Su YT4MP3 i nostri server identificano all'istante le "
-                                               'caratteristiche dei video verticali. Sia che si tratti di una clip di '
-                                               'gameplay a 60 fotogrammi al secondo o di una spiegazione di pochi '
-                                               "secondi, l'elaborazione avviene in tempo reale restituendo un file MP4 "
-                                               'pienamente compatibile con qualsiasi lettore o galleria '
-                                               'multimediale.</p>\n'
-                                               '\n'
+                                               '<h2 id="shorts-vs-widescreen-matrix">Shorts e video normali a '
+                                               'confronto</h2>\n'
+                                               '<p>Le differenze principali e cosa significano per il file che '
+                                               'salvi:</p>\n'
                                                '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                                '<table>\n'
                                                '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>Profilo di Qualità</th>\n'
-                                               '<th>Risoluzione e Formato</th>\n'
-                                               '<th>Frequenza Frame</th>\n'
-                                               '<th>Dimensione Media (60s)</th>\n'
-                                               '<th>Uso Ottimale</th>\n'
-                                               '</tr>\n'
+                                               '<tr><th>Caratteristica</th><th>YouTube Shorts</th><th>Video '
+                                               'normale</th></tr>\n'
                                                '</thead>\n'
                                                '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>1080p Full HD (se disponibile)</strong></td>\n'
-                                               '<td>1080 x 1920 (9:16)</td>\n'
-                                               '<td>30 / 60 FPS</td>\n'
-                                               '<td>15 MB &ndash; 35 MB</td>\n'
-                                               '<td>Archivio, editing video, visione impeccabile a schermo '
-                                               'intero</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>720p HD Standard</strong></td>\n'
-                                               '<td>720 x 1280 (9:16)</td>\n'
-                                               '<td>30 FPS</td>\n'
-                                               '<td>8 MB &ndash; 16 MB</td>\n'
-                                               '<td>Condivisione su app di messaggistica, risparmio spazio</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Audio MP3 fino a 320 kbps</strong></td>\n'
-                                               '<td>Puro Audio Stereo</td>\n'
-                                               '<td>44.1 / 48 kHz</td>\n'
-                                               '<td>2.5 MB &ndash; 4.5 MB</td>\n'
-                                               '<td>Effetti audio, parlato, contenuti liberi da diritti</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Audio MP3 a 128 kbps</strong></td>\n'
-                                               '<td>Ottimizzato Voce</td>\n'
-                                               '<td>44.1 kHz</td>\n'
-                                               '<td>1.0 MB &ndash; 1.8 MB</td>\n'
-                                               '<td>Dialoghi parlati, memo vocali, peso file minimo</td>\n'
-                                               '</tr>\n'
+                                               '<tr><td><strong>Formato</strong></td><td>9:16</td><td>16:9</td></tr>\n'
+                                               '<tr><td><strong>Dimensione Full HD</strong></td><td>1080 x '
+                                               '1920</td><td>1920 x 1080</td></tr>\n'
+                                               '<tr><td><strong>Durata</strong></td><td>Fino a 3 minuti</td><td>Da '
+                                               'minuti a ore</td></tr>\n'
+                                               '<tr><td><strong>Dimensione tipica in MP4</strong></td><td>≈ 5–35 '
+                                               'MB</td><td>Centinaia di MB o più</td></tr>\n'
+                                               '<tr><td><strong>Fotogrammi al secondo</strong></td><td>30 / 60 '
+                                               'fps</td><td>24 / 25 / 30 / 60 fps</td></tr>\n'
+                                               '<tr><td><strong>Download audio</strong></td><td>MP3 320 / 256 / 128 '
+                                               'kbps</td><td>MP3 320 / 256 / 128 kbps</td></tr>\n'
                                                '</tbody>\n'
                                                '</table>\n'
                                                '</div>\n'
+                                               '<p>Uno Short di un minuto in 1080p pesa di solito tra 15 e 30 MB in '
+                                               'MP4, e circa 2,4 MB come MP3 a 320 kbps.</p>\n'
                                                '\n'
-                                               '<h2 id="istruzioni-dispositivi-it">2. Istruzioni Passo dopo Passo per '
-                                               'iPhone, Android e PC</h2>\n'
-                                               '<p>Salvare i tuoi video preferiti sul telefono non deve richiedere '
-                                               'passaggi astrusi o il download di archivi sconosciuti. Ecco il '
-                                               'procedimento chiaro per impiegare il nostro <strong>convertitore '
-                                               'youtube shorts</strong> su ogni dispositivo:</p>\n'
+                                               '<h2 id="step-by-step-shorts-guide">Passo dopo passo: salvare uno '
+                                               'Short</h2>\n'
+                                               '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                               "  <li><strong>Trova lo Short:</strong> aprilo nell'app o sul sito di "
+                                               "YouTube e tocca l'icona Condividi.</li>\n"
+                                               '  <li><strong>Copia il link:</strong> scegli Copia link.</li>\n'
+                                               '  <li><strong>Incollalo qui:</strong> apri questa pagina nel browser e '
+                                               'incolla il link nella casella in alto.</li>\n'
+                                               '  <li><strong>Scegli MP4 o MP3:</strong> MP4 per il video (1080p se lo '
+                                               "Short lo ha) o MP3 solo per l'audio.</li>\n"
+                                               '  <li><strong>Scarica:</strong> premi Converti, aspetta qualche '
+                                               'secondo e premi Scarica ora.</li>\n'
+                                               '</ol>\n'
+                                               '<p>Il file è lo Short così come è stato caricato: non aggiungiamo '
+                                               'logo, filigrana o altro.</p>\n'
                                                '\n'
-                                               '<h3>Come Scaricare YouTube Shorts su iPhone e iPad (iOS)</h3>\n'
-                                               "<p>L'ambiente operativo di Apple adotta criteri rigorosi all'interno "
-                                               'di Safari, ma salvare il filmato nel rullino Foto richiede soltanto '
-                                               'pochi tocchi:</p>\n'
-                                               '<ul>\n'
-                                               "  <li>Avvia l'app YouTube su iPhone e portati sul video Short "
-                                               'desiderato.</li>\n'
-                                               "  <li>Tocca l'icona <strong>Condividi</strong> sul lato destro e premi "
-                                               '<strong>Copia link</strong>.</li>\n'
-                                               '  <li>Apri Safari, entra su '
-                                               '<strong>yt4mp3.com/it/youtube-shorts-downloader</strong> e incolla il '
-                                               'testo nel riquadro di ricerca.</li>\n'
-                                               '  <li>Seleziona il formato MP4 per il video o MP3 per il suono e premi '
-                                               '<strong>Converti</strong>.</li>\n'
-                                               '  <li>Dopo pochissimi secondi tocca <strong>Scarica ora</strong> e dai '
-                                               'conferma nella finestra di Safari.</li>\n'
-                                               "  <li>Per spostare il clip nella galleria Foto, tocca l'icona con la "
-                                               'freccia di download in Safari, apri il file, premi il tasto Condividi '
-                                               'di iOS e scegli <strong>Salva video</strong>. Il filmato sarà pronto '
-                                               'per la visione offline.</li>\n'
+                                               '<h2 id="converting-viral-audio-hooks">Salvare solo l\'audio di uno '
+                                               'Short</h2>\n'
+                                               '<p>Scegli MP3 e ottieni solo la traccia audio, in MP3 a 320, 256 o 128 '
+                                               'kbps. Utile per un consiglio parlato, un esempio di pronuncia o una '
+                                               'tua clip da usare come suoneria.</p>\n'
+                                               '<p>Molti Shorts usano musica delle case discografiche. Quella musica '
+                                               'resta protetta e salvarla non dà il diritto di riutilizzarla. Per '
+                                               'musica riutilizzabile, cerca nella Raccolta audio di YouTube o tra i '
+                                               'brani Creative Commons.</p>\n'
+                                               '\n'
+                                               '<h2 id="cross-platform-shorts-saving">Dove finisce il file su iPhone, '
+                                               'Android e PC</h2>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               "  <li><strong>iPhone e iPad:</strong> Safari salva l'MP4 nell'app "
+                                               'File, in Download. Per spostarlo in Foto, aprilo, tocca Condividi e '
+                                               'scegli Salva video.</li>\n'
+                                               '  <li><strong>Android:</strong> Chrome e Samsung Internet lo salvano '
+                                               'in Download; poi compare in Google Foto e nella maggior parte delle '
+                                               'gallerie.</li>\n'
+                                               '  <li><strong>Windows e Mac:</strong> il file va in Download e si apre '
+                                               'in qualsiasi lettore o programma di montaggio, come CapCut o DaVinci '
+                                               'Resolve. La nostra <a '
+                                               'href="https://www.yt4mp3.com/blog/save-youtube-shorts-offline-formats-and-best-practices">guida '
+                                               'per salvare gli Shorts (in inglese)</a> parla di archiviazione e '
+                                               'montaggio.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Come Scaricare YouTube Shorts su Smartphone Android</h3>\n'
-                                               '<p>Su Android la memorizzazione dei file è lineare tramite il browser '
-                                               'Google Chrome:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Mentre riproduci uno Short su YouTube, premi su '
-                                               '<strong>Condividi</strong> e copia il link.</li>\n'
-                                               '  <li>Raggiungi la pagina di YT4MP3 dal browser Chrome del '
-                                               'cellulare.</li>\n'
-                                               "  <li>Incolla l'indirizzo, tocca <strong>Converti</strong> e poi "
-                                               '<strong>Scarica ora</strong>.</li>\n'
-                                               '  <li>Il file MP4 viene posizionato nella cartella '
-                                               "<code>Download</code> ed è subito visibile nell'app Google Foto e "
-                                               'nella Galleria.</li>\n'
+                                               '<h2 id="diagnosing-shorts-issues">Problemi comuni e come '
+                                               'risolverli</h2>\n'
+                                               '<p>La maggior parte dei video pubblici si converte senza problemi. '
+                                               'Quando uno non funziona, di solito la causa è una di queste:</p>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>Controlla il link:</strong> deve puntare a un solo Short '
+                                               '(youtube.com/shorts/... o youtu.be/...), non alla pagina di un '
+                                               'canale.</li>\n'
+                                               '  <li><strong>Video privati o riservati ai membri:</strong> se per '
+                                               'guardarlo devi accedere o pagare, nemmeno il convertitore può '
+                                               'raggiungerlo.</li>\n'
+                                               '  <li><strong>Premendo Scarica non succede nulla:</strong> controlla '
+                                               'di avere spazio libero e che il browser consenta i download per questo '
+                                               'sito, poi riprova.</li>\n'
+                                               '  <li><strong>Errori temporanei:</strong> ricarica la pagina, incolla '
+                                               'di nuovo il link e premi ancora Converti.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Aggiungi la Web App (PWA) alla Schermata Home</h3>\n'
-                                               '<p>Puoi collocare YT4MP3 sulla schermata principale del tuo cellulare '
-                                               'come una comune app. Tocca il pulsante <strong>Installa App</strong> '
-                                               'posizionato in testata oppure scegli &ldquo;Aggiungi a schermata '
-                                               "Home&rdquo; nelle opzioni del browser. Comparirà un'icona che aprirà "
-                                               'il convertitore a schermo pieno senza sottrarre memoria preziosa e '
-                                               'senza profilare i tuoi dati personali.</p>\n'
-                                               '\n'
-                                               '<h2 id="sincronizzazione-dash-it">3. Risoluzione dei Problemi di Audio '
-                                               'Fuori Sincrono con Flussi DASH</h2>\n'
-                                               '<p>A molti è capitato di prelevare un filmato da siti scadenti e '
-                                               'rilevare che il labiale non combaciava con le voci ascoltate. Tale '
-                                               'difetto si ricollega al modo in cui YouTube distribuisce i file ad '
-                                               'alta definizione.</p>\n'
-                                               '\n'
-                                               '<p>Oltre la risoluzione 720p, YouTube scinde la componente video da '
-                                               'quella sonora tramite tecnologia DASH. I convertitori approssimativi '
-                                               'accostano queste due tracce in modo maldestro. Una minima discrepanza '
-                                               'nei tempi basta a generare un fastidioso sfasamento temporale tra '
-                                               'parole e gesti.</p>\n'
-                                               '\n'
-                                               '<p>Su YT4MP3 il server unisce la traccia video e quella audio in un '
-                                               'unico file MP4, usando i timestamp già presenti nei flussi di YouTube. '
-                                               'Ricevi così un solo file con immagine e audio. Se noti uno sfasamento, '
-                                               'usa il pulsante di segnalazione e controlleremo quel video.</p>',
+                                               '<h2 id="intellectual-property-shorts">Diritto d\'autore: cosa puoi '
+                                               'salvare</h2>\n'
+                                               '<p>Poter salvare un video dipende da chi ne è il proprietario e dalla '
+                                               'legge del tuo Paese. I Termini di servizio di YouTube non consentono '
+                                               "il download, a meno che YouTube mostri un'opzione di download o il "
+                                               'titolare dei diritti abbia dato il permesso.</p>\n'
+                                               '<p>Scelte sicure sono i tuoi caricamenti, le opere di pubblico dominio '
+                                               'e i video Creative Commons la cui licenza consente la copia (mantieni '
+                                               'il credito richiesto dalla licenza). Film, serie TV e musica delle '
+                                               'case discografiche non vanno scaricati senza permesso. La nostra <a '
+                                               'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">guida '
+                                               "a diritto d'autore e Creative Commons (in inglese)</a> spiega come "
+                                               'verificarlo.</p>\n',
                                'badge': 'Downloader YouTube Shorts',
                                'canonical_url': 'https://www.yt4mp3.com/it/youtube-shorts-downloader',
-                               'faq': [{'a': "Apri il video nell'app di YouTube, tocca Condividi e seleziona Copia "
-                                             "link. Incolla l'indirizzo nella barra di ricerca di YT4MP3, scegli il "
-                                             'formato MP4 e premi Scarica per salvarlo sul dispositivo.',
-                                        'q': 'Come posso scaricare un video YouTube Shorts sul mio telefono?'},
-                                       {'a': "Scarica il file tramite Safari. Tocca l'icona dei download del browser, "
-                                             "apri il video, tocca il pulsante Condividi di iOS e scegli 'Salva "
-                                             "video'. Il filmato apparirà subito nella tua app Foto.",
-                                        'q': 'Come salvare i video di Shorts nel rullino Foto di iPhone?'},
-                                       {'a': 'No. Ottieni un file pulito: il nostro servizio non aggiunge loghi né '
-                                             'sovrapposizioni al contenuto originale.',
-                                        'q': 'Il servizio aggiunge loghi o sovrapposizioni ai video Shorts?'},
-                                       {'a': 'Sì. Seleziona semplicemente il formato MP3 prima di procedere al '
-                                             'download. Il nostro server estrae la traccia sonora in formato MP3 fino '
-                                             "a 320 kbps (quando disponibile nella sorgente) per l'ascolto offline.",
-                                        'q': 'Posso convertire un video YouTube Shorts in file audio MP3?'},
-                                       {'a': 'Supportiamo le risoluzioni rese disponibili dal video originale, fino a '
-                                             '1080p Full HD (1080x1920) a 60 o 30 fps quando offerte dalla sorgente, '
-                                             'oltre al formato 720p HD.',
-                                        'q': 'Quale risoluzione video viene supportata per gli Shorts?'},
-                                       {'a': "Il servizio è gratuito per l'uso personale quotidiano, pensato per "
-                                             'backup personali e fruizione offline.',
-                                        'q': "C'è un limite al numero di Shorts che posso scaricare al giorno?"},
-                                       {'a': 'Non serve installare software né registrare un account. La piattaforma '
-                                             'funziona direttamente dal browser web su Android, iOS, Windows, Mac e '
-                                             'Linux.',
-                                        'q': 'Devo installare qualche programma o effettuare una registrazione?'},
-                                       {'a': "Apri il menu del browser e seleziona 'Aggiungi alla schermata Home' per "
-                                             'installare la web app leggera (PWA) e aprirla con un tocco.',
-                                        'q': 'Come posso aggiungere YT4MP3 alla schermata home dello smartphone?'},
-                                       {'a': 'Gli Shorts vengono girati in formato verticale 9:16 per riempire lo '
-                                             'schermo dei telefoni. Conserviamo questa proporzione originale per una '
-                                             'visione immersiva a tutto schermo.',
-                                        'q': 'Perché i video scaricati hanno un orientamento verticale?'},
-                                       {'a': 'YouTube trasmette audio e video ad alta definizione su flussi DASH '
-                                             'separati. Il nostro server unisce le due tracce in un unico file MP4, '
-                                             'così ricevi un solo file con immagine e audio. Se noti uno sfasamento, '
-                                             'segnalacelo con il pulsante di segnalazione.',
-                                        'q': 'In che modo YT4MP3 mantiene audio e video sincronizzati?'},
-                                       {'a': 'Certamente. I file vengono generati nello standard MP4 H.264 con audio '
-                                             'AAC, compatibile nativamente con CapCut, Adobe Premiere, DaVinci Resolve '
-                                             'e Final Cut Pro.',
-                                        'q': 'Posso importare i video scaricati in app di montaggio come CapCut?'},
-                                       {'a': 'Il nostro servizio online supporta esclusivamente i video Shorts '
-                                             'pubblici e liberamente accessibili su YouTube. I contenuti privati non '
-                                             'possono essere elaborati.',
-                                        'q': 'Il download funziona con Shorts privati o con limiti di età?'},
-                                       {'a': 'Un filmato di 60 secondi a 1080p occupa indicativamente tra 15 MB e 35 '
-                                             "MB. L'estrazione audio in formato MP3 richiede circa 2,5 MB - 4 MB.",
-                                        'q': 'Quanto spazio di memoria occupa in media un video Shorts?'},
-                                       {'a': 'Assolutamente sì. Adottiamo una politica rigorosa senza pop-up '
-                                             'fastidiosi, senza falsi pulsanti di download e senza richieste di '
-                                             'autorizzazioni sospette.',
-                                        'q': 'YT4MP3 è sicuro e privo di finestre pop-up?'},
-                                       {'a': 'Il salvataggio di contenuti per studio, archivio personale o visione '
-                                             "offline rientra nell'uso lecito (fair use). È sempre fondamentale "
-                                             'rispettare il lavoro e i diritti degli autori originali.',
-                                        'q': 'È legale scaricare i video YouTube Shorts per uso personale?'}],
-                               'features': [{'desc': 'Ottieni un file pulito: il nostro servizio non aggiunge loghi né '
-                                                     'sovrapposizioni al video originale.',
+                               'faq': [{'a': "Nell'app di YouTube tocca Condividi e poi Copia link. Apri YT4MP3 nel "
+                                             'browser, incolla il link, premi Converti, scegli MP4 e premi Scarica.',
+                                        'q': 'Come scarico uno Short sul telefono?'},
+                                       {'a': 'Sì, in due passaggi: Safari lo salva in File > Download; aprilo, tocca '
+                                             'Condividi e scegli Salva video.',
+                                        'q': "Posso salvare uno Short nell'app Foto dell'iPhone?"},
+                                       {'a': 'No. Ricevi lo Short così come è stato caricato.',
+                                        'q': 'Aggiungete un logo agli Shorts?'},
+                                       {'a': 'Sì. Scegli MP3 (320, 256 o 128 kbps) e ottieni solo la traccia audio.',
+                                        'q': "Posso salvare solo l'audio di uno Short?"},
+                                       {'a': 'Quella del caricamento, di solito 1080 x 1920 o 720 x 1280, a 30 o 60 '
+                                             'fps.',
+                                        'q': 'Che risoluzione hanno gli Shorts?'},
+                                       {'a': "Sì. L'MP4 contiene video e audio.",
+                                        'q': "Lo Short scaricato ha l'audio?"},
+                                       {'a': 'Uno Short di un minuto in 1080p pesa di solito tra 15 e 30 MB in MP4, e '
+                                             'circa 2,4 MB come MP3 a 320 kbps.',
+                                        'q': 'Quanto spazio occupa uno Short?'},
+                                       {'a': 'Dipende dallo Short e dal tuo Paese. I Termini di servizio di YouTube '
+                                             'consentono il download solo quando YouTube lo offre o il creatore è '
+                                             "d'accordo. I tuoi Shorts e le clip Creative Commons sono scelte sicure.",
+                                        'q': 'È legale scaricare gli Shorts?'}],
+                               'features': [{'desc': 'Non aggiungiamo logo, filigrana o sovrimpressioni agli Shorts '
+                                                     'che salvi.',
                                              'icon': 'fa-solid fa-wand-magic-sparkles',
-                                             'title': 'File Pulito Senza Loghi Aggiunti'},
-                                            {'desc': 'Mantiene il formato verticale nativo 9:16 e la risoluzione Full '
-                                                     'HD a 60 fps quando il video sorgente la offre.',
+                                             'title': 'File puliti, senza logo'},
+                                            {'desc': 'Mantiene il formato 9:16, in 1080p e 60 fps se lo Short è stato '
+                                                     'caricato così.',
                                              'icon': 'fa-solid fa-mobile-screen',
-                                             'title': 'Video Verticale fino a 1080p 60fps'},
-                                            {'desc': 'Estrai parlato, effetti sonori e tracce audio da video brevi '
-                                                     'pubblici in formato MP3.',
+                                             'title': 'Video verticale 1080p a 60 fps'},
+                                            {'desc': "Salva solo l'audio di uno Short in MP3 a 320, 256 o 128 kbps.",
                                              'icon': 'fa-solid fa-music',
-                                             'title': 'Estrazione Audio MP3 fino a 320 kbps'},
-                                            {'desc': 'Navigazione piacevole e sicura senza fastidiose finestre pop-up, '
-                                                     'banner invadenti o richieste di installazione app.',
+                                             'title': 'Audio MP3 a 320 kbps'},
+                                            {'desc': 'Un pulsante Converti e un pulsante Scarica. Nessun '
+                                                     'reindirizzamento, nessuna installazione.',
                                              'icon': 'fa-solid fa-shield-halved',
-                                             'title': 'Interfaccia Pulita e Chiara'},
-                                            {'desc': "Su iPhone Safari salva il file nell'app File; con «Salva video» "
-                                                     'lo sposti in Foto. Su Android e PC finisce nella cartella '
-                                                     'Download.',
+                                             'title': 'Niente pop-up né pulsanti falsi'},
+                                            {'desc': "Su iPhone il file va nell'app File (Salva video lo sposta in "
+                                                     'Foto); su Android in Download.',
                                              'icon': 'fa-solid fa-apple-whole',
-                                             'title': 'Compatibile con iPhone e Android'},
-                                            {'desc': "Installa l'icona della nostra web app leggera sulla schermata "
-                                                     'home per accedere rapidamente dal browser.',
+                                             'title': 'iPhone e Android'},
+                                            {'desc': 'Aggiungi YT4MP3 alla schermata Home dal menu del browser per '
+                                                     'aprirlo con un tocco.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Web App Rapida (PWA)'}],
+                                             'title': 'Web app nella schermata Home'}],
                                'h1': 'Scaricare YouTube Shorts Online',
                                'meta_desc': 'Salva YouTube Shorts in MP4 fino a 1080p Full HD (quando offerto dalla '
                                             'sorgente) e audio MP3 fino a 320 kbps. File pulito senza loghi aggiunti '
@@ -588,131 +567,191 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp3': {'active_tab': 'yt-mp3',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Argomenti della Guida</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Indice</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#perche-320kbps" class="hover:text-rose-600 transition-colors">1. '
-                                    'Perché scegliere il bitrate fino a 320 kbps?</a></li>\n'
-                                    '  <li><a href="#tabella-bitrate" class="hover:text-rose-600 transition-colors">2. '
-                                    'Tabella comparativa della qualità audio</a></li>\n'
-                                    '  <li><a href="#musica-offline-auto" class="hover:text-rose-600 '
-                                    'transition-colors">3. Audio offline per autoradio e allenamenti</a></li>\n'
-                                    '  <li><a href="#sicurezza-conversione" class="hover:text-rose-600 '
-                                    'transition-colors">4. Estrazione audio sicura nel cloud</a></li>\n'
+                                    '  <li><a href="#audio-codec-dynamics" class="hover:text-rose-600 '
+                                    'transition-colors">1. Come l\'audio di YouTube diventa un file MP3</a></li>\n'
+                                    '  <li><a href="#bitrate-frequency-matrix" class="hover:text-rose-600 '
+                                    'transition-colors">2. Bitrate MP3 e dimensioni dei file</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp3-guide" class="hover:text-rose-600 '
+                                    'transition-colors">3. Passo dopo passo: da YouTube a MP3</a></li>\n'
+                                    '  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 '
+                                    'transition-colors">4. Tag ID3 automatici: titolo e artista</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp3" class="hover:text-rose-600 '
+                                    'transition-colors">5. Cosa abbiamo controllato in un vero MP3</a></li>\n'
+                                    '  <li><a href="#hardware-player-transfer" class="hover:text-rose-600 '
+                                    'transition-colors">6. Copiare MP3 sull\'autoradio o su un lettore</a></li>\n'
+                                    '  <li><a href="#troubleshooting-audio-issues" class="hover:text-rose-600 '
+                                    'transition-colors">7. Problemi comuni e come risolverli</a></li>\n'
+                                    '  <li><a href="#legal-fair-use-audio" class="hover:text-rose-600 '
+                                    'transition-colors">8. Diritto d\'autore: cosa puoi salvare</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="perche-320kbps">Perché scegliere il bitrate fino a 320 kbps?</h2>\n'
-                                    "<p>Nel panorama dei formati digitali, l'MP3 resta il re incontrastato della "
-                                    'praticità. Per chi desidera un ascolto nitido, la qualità del flusso è '
-                                    'fondamentale: il nostro convertitore YouTube in MP3 supporta il campionamento '
-                                    'fino a 320 kbps quando disponibile nella sorgente.</p>\n'
-                                    "<p>Un bitrate elevato consente di preservare l'intero spettro sonoro fino a 20 "
-                                    "kHz, evitando la sensazione di suono 'inscatolato' tipica delle conversioni a "
-                                    'bassa risoluzione.</p>\n'
+                                    '<h2 id="audio-codec-dynamics">Come l\'audio di YouTube diventa un file MP3</h2>\n'
+                                    "<p>YouTube non conserva file MP3. L'audio di un video è salvato in Opus o AAC, di "
+                                    'solito intorno a 128-160 kbps. Entrambi funzionano nel browser, ma molte '
+                                    "autoradio e vecchi lettori MP3 non aprono l'Opus.</p>\n"
+                                    "<p>Il convertitore decodifica quell'audio e lo ricodifica in MP3, il formato che "
+                                    'quasi ogni dispositivo riproduce. Un bitrate alto come 320 kbps riduce al minimo '
+                                    'la perdita aggiuntiva, ma non può aggiungere dettagli che nel video non '
+                                    "c'erano.</p>\n"
                                     '\n'
-                                    '<h2 id="tabella-bitrate">Tabella comparativa della qualità audio</h2>\n'
+                                    '<h2 id="bitrate-frequency-matrix">Bitrate MP3 e dimensioni dei file</h2>\n'
+                                    '<p>Le dimensioni qui sotto sono un semplice calcolo (bitrate x durata), quindi '
+                                    'valgono per qualsiasi MP3:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Bitrate</th>\n'
-                                    '<th>Fedeltà Acustica</th>\n'
-                                    '<th>Dimensione Media (4 min)</th>\n'
-                                    '<th>Utilizzo Consigliato</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Bitrate MP3</th><th>Al minuto</th><th>Canzone di 4 minuti</th><th>Lezione '
+                                    'di 1 ora</th><th>Uso consigliato</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>Fino a 320 kbps</strong></td>\n'
-                                    '<td>Alta qualità MP3 (se disponibile)</td>\n'
-                                    '<td>~9.2 MB</td>\n'
-                                    '<td>Cuffie Hi-Fi, impianti auto, archivio personale</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>256 kbps</strong></td>\n'
-                                    '<td>Qualità elevata</td>\n'
-                                    '<td>~7.4 MB</td>\n'
-                                    '<td>Concerti dal vivo, esibizioni acustiche</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>192 kbps</strong></td>\n'
-                                    '<td>Qualità bilanciata</td>\n'
-                                    '<td>~5.5 MB</td>\n'
-                                    '<td>Ascolto quotidiano, memoria limitata</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>128 kbps</strong></td>\n'
-                                    '<td>Compressione leggera</td>\n'
-                                    '<td>~3.7 MB</td>\n'
-                                    '<td>Podcast parlati, lezioni, audiolibri</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>320 kbps</strong></td><td>2.4 MB</td><td>9.6 MB</td><td>144 '
+                                    'MB</td><td>Musica a cui tieni</td></tr>\n'
+                                    '<tr><td><strong>256 kbps</strong></td><td>1.9 MB</td><td>7.7 MB</td><td>115 '
+                                    'MB</td><td>Musica con auricolari e in auto</td></tr>\n'
+                                    '<tr><td><strong>192 kbps</strong></td><td>1.4 MB</td><td>5.8 MB</td><td>86 '
+                                    'MB</td><td>Ascolto generale</td></tr>\n'
+                                    '<tr><td><strong>128 kbps</strong></td><td>0.96 MB</td><td>3.8 MB</td><td>58 '
+                                    'MB</td><td>Podcast, lezioni</td></tr>\n'
+                                    '<tr><td><strong>64 kbps</strong></td><td>0.48 MB</td><td>1.9 MB</td><td>29 '
+                                    'MB</td><td>Solo voce</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>Il convertitore offre 320 kbps, 256 kbps e 128 kbps. Per la musica si sceglie '
+                                    'di solito 320 o 256 kbps; per la voce, 128 kbps suona uguale per quasi tutti e '
+                                    'occupa meno della metà. La nostra <a '
+                                    'href="https://www.yt4mp3.com/blog/mp3-bitrate-explained-128-192-256-320-kbps">guida '
+                                    'ai bitrate MP3 (in inglese)</a> entra nei dettagli.</p>\n'
                                     '\n'
-                                    '<h2 id="musica-offline-auto">Audio offline per autoradio e allenamenti</h2>\n'
-                                    '<p>Quando corri al parco o guidi in autostrada, poter ascoltare i tuoi file '
-                                    'locali senza dipendere dalla copertura cellulare significa evitare interruzioni e '
-                                    'risparmiare traffico dati. I file MP3 risultanti sono in formato standard, pronti '
-                                    'per il tuo lettore musicale.</p>\n'
+                                    '<h2 id="step-by-step-mp3-guide">Passo dopo passo: da YouTube a MP3</h2>\n'
+                                    '<p>Il convertitore funziona nel browser, quindi i passaggi sono gli stessi in '
+                                    'Chrome, Safari, Firefox ed Edge:</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    "  <li><strong>Copia il link:</strong> apri il video e copia l'indirizzo, oppure "
+                                    "tocca Condividi nell'app di YouTube e scegli Copia link.</li>\n"
+                                    '  <li><strong>Incollalo:</strong> incolla il link nella casella in cima a questa '
+                                    'pagina. Compaiono titolo, miniatura e durata, così puoi verificare che sia il '
+                                    'video giusto.</li>\n'
+                                    '  <li><strong>Scegli la qualità MP3:</strong> in Audio, scegli 320, 256 o 128 '
+                                    "kbps. Se vuoi anche l'immagine, usa il <a "
+                                    'href="https://www.yt4mp3.com/it/youtube-to-mp4">convertitore da YouTube a '
+                                    'MP4</a>.</li>\n'
+                                    '  <li><strong>Converti:</strong> premi Converti. Per la maggior parte dei video '
+                                    'il file è pronto in pochi secondi; i video lunghi richiedono più tempo.</li>\n'
+                                    '  <li><strong>Scarica:</strong> premi Scarica ora e aspetta che il browser mostri '
+                                    'il file come completato.</li>\n'
+                                    '</ol>\n'
+                                    "<p>Su iPhone, Safari salva il file nell'app File, in Download. Se è un video, "
+                                    'aprilo, tocca Condividi e scegli Salva video per aggiungerlo a Foto.</p>\n'
                                     '\n'
-                                    '<h2 id="sicurezza-conversione">Estrazione audio sicura nel cloud</h2>\n'
-                                    "<p>L'elaborazione si svolge interamente nel cloud. Non dovrai scaricare programmi "
-                                    'pesanti sul computer o estensioni aggiuntive per il browser.</p>',
+                                    '<h2 id="automated-id3-metadata">Tag ID3 automatici: titolo e artista</h2>\n'
+                                    '<p>Ogni MP3 prende il nome del video e contiene tag ID3 con il titolo del video e '
+                                    'il nome del canale come artista, così le app musicali lo mostrano '
+                                    'correttamente.</p>\n'
+                                    "<p>L'MP3 non ha copertina. Se ne vuoi una, usa Salva miniatura (HD) accanto "
+                                    "all'anteprima e aggiungi l'immagine con un editor di tag gratuito come "
+                                    'Mp3tag.</p>\n'
+                                    '\n'
+                                    '<h2 id="what-we-tested-mp3">Cosa abbiamo controllato in un vero MP3</h2>\n'
+                                    '<p>A dicembre 2026 abbiamo convertito diversi video pubblici e aperto gli MP3 in '
+                                    'un editor di tag e con ffprobe:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Tag:</strong> titolo e artista (nome del canale) sono '
+                                    'compilati.</li>\n'
+                                    '  <li><strong>Copertina:</strong> nessuna.</li>\n'
+                                    '  <li><strong>Codifica:</strong> bitrate costante (CBR), 48 kHz stereo; '
+                                    'funzionava sugli smartphone, computer e autoradio che abbiamo provato.</li>\n'
+                                    '  <li><strong>Volume:</strong> il convertitore non modifica il volume; usa la '
+                                    'normalizzazione del tuo lettore se i brani suonano diversi.</li>\n'
+                                    '  <li><strong>Velocità:</strong> con video di pochi minuti, il link era pronto in '
+                                    'meno di dieci secondi.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="hardware-player-transfer">Copiare MP3 sull\'autoradio o su un '
+                                    'lettore</h2>\n'
+                                    '<p>Collega il lettore o la chiavetta USB al computer, apri la cartella Download e '
+                                    'trascina gli MP3 nella cartella Musica del lettore (o nella radice della '
+                                    'chiavetta). Alcune autoradio leggono solo chiavette FAT32 e ordinano per nome del '
+                                    'file, quindi aiutano nomi brevi e numerati come "01 Lezione.mp3".</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-audio-issues">Problemi comuni e come risolverli</h2>\n'
+                                    '<p>La maggior parte dei video pubblici si converte senza problemi. Quando uno non '
+                                    'funziona, di solito la causa è una di queste:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Dirette:</strong> una diretta ancora in corso non si può '
+                                    'convertire. Riprova quando è finita.</li>\n'
+                                    '  <li><strong>Video privati o riservati ai membri:</strong> se per guardarlo devi '
+                                    'accedere o pagare, nemmeno il convertitore può raggiungerlo.</li>\n'
+                                    '  <li><strong>Video con limiti di età:</strong> richiedono un account connesso, '
+                                    'quindi non sono supportati.</li>\n'
+                                    "  <li><strong>Il link contiene parti in più:</strong> i link copiati da un'app "
+                                    'possono includere una playlist o un minuto preciso. Accorcia il link a '
+                                    'https://www.youtube.com/watch?v=VIDEO_ID e riprova.</li>\n'
+                                    '  <li><strong>Errori temporanei:</strong> ricarica la pagina, incolla di nuovo il '
+                                    'link e premi ancora Converti.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="legal-fair-use-audio">Diritto d\'autore: cosa puoi salvare</h2>\n'
+                                    '<p>Poter salvare un video dipende da chi ne è il proprietario e dalla legge del '
+                                    'tuo Paese. I Termini di servizio di YouTube non consentono il download, a meno '
+                                    "che YouTube mostri un'opzione di download o il titolare dei diritti abbia dato il "
+                                    'permesso.</p>\n'
+                                    '<p>Scelte sicure sono i tuoi caricamenti, le opere di pubblico dominio e i video '
+                                    'Creative Commons la cui licenza consente la copia (mantieni il credito richiesto '
+                                    'dalla licenza). Film, serie TV e musica delle case discografiche non vanno '
+                                    'scaricati senza permesso. La nostra <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">guida '
+                                    "a diritto d'autore e Creative Commons (in inglese)</a> spiega come "
+                                    'verificarlo.</p>\n',
                     'badge': 'Audio ad Alta Definizione',
                     'canonical_url': 'https://www.yt4mp3.com/it/youtube-to-mp3',
-                    'faq': [{'a': '320 kbps rappresenta il livello massimo dello standard MP3 e aiuta a mantenere '
-                                  "naturalezza e dettaglio in voci e strumenti, quando l'audio originale offre tale "
-                                  'qualità.',
-                             'q': 'Perché il bitrate a 320 kbps è consigliato?'},
-                            {'a': 'Basta copiare i file MP3 scaricati dal tuo computer o telefono direttamente su una '
-                                  'comune chiavetta USB con formattazione FAT32 o exFAT e inserirla nella porta USB '
-                                  'della vettura.',
-                             'q': 'Come ascolto i file MP3 convertiti su chiavetta in auto?'},
-                            {'a': 'Sì. Su telefoni Android puoi impostarlo direttamente dalle Impostazioni Suoni. Su '
-                                  "iPhone puoi utilizzare l'app gratuita GarageBand per trasformare il file MP3 in "
-                                  'suoneria M4R.',
-                             'q': 'Posso impostare un file audio convertito come suoneria?'},
-                            {'a': 'I file scaricati tramite Safari vengono memorizzati automaticamente nella cartella '
-                                  "'Download' dell'applicazione 'File' integrata su iOS.",
-                             'q': 'Dove finisce il file MP3 scaricato su iPhone?'},
-                            {'a': 'Sì, il sistema operativo Android scansiona regolarmente la cartella Download; i '
-                                  'file appariranno nel tuo lettore musicale locale o in app multimediali compatibili '
-                                  'come VLC.',
-                             'q': 'I file MP3 salvati appaiono nel mio lettore musicale su Android?'},
-                            {'a': 'Certamente. Copia il link dello Short e incollalo nella barra di ricerca: il '
-                                  'sistema estrarrà la traccia audio in pochi secondi.',
-                             'q': "Posso estrarre l'audio da un video YouTube Shorts?"},
-                            {'a': 'No, i nostri algoritmi mantengono la curva di volume nativa del video senza causare '
-                                  'clipping digitale o cali di livello percepibili.',
-                             'q': "C'è perdita di volume o distorsione durante la conversione?"},
-                            {'a': "Il servizio è gratuito per l'uso personale quotidiano, pensato per convertire "
-                                  'lezioni, podcast e contenuti audio autorizzati senza abbonamenti.',
-                             'q': 'Esistono limiti giornalieri per le conversioni?'}],
-                    'features': [{'desc': 'Estrazione audio accurata per preservare la chiarezza sonora originale, '
-                                          'quando la sorgente lo consente.',
-                                  'icon': 'fa-solid fa-headphones',
-                                  'title': 'Bitrate fino a 320 kbps'},
-                                 {'desc': 'Scegli tra 320 kbps per la massima fedeltà e 128 kbps per contenere le '
-                                          'dimensioni del file.',
-                                  'icon': 'fa-solid fa-sliders',
-                                  'title': 'Flessibilità di Compressione'},
-                                 {'desc': 'Compatibile con impianti Hi-Fi, il tuo lettore musicale, autoradio e '
-                                          'smartphone.',
-                                  'icon': 'fa-solid fa-compact-disc',
-                                  'title': 'Compatibilità Universale MP3'},
-                                 {'desc': 'Tutto avviene sui nostri server web. Non serve installare estensioni o '
-                                          'programmi rischiosi.',
-                                  'icon': 'fa-solid fa-shield-halved',
-                                  'title': 'Nessun Software Richiesto'},
-                                 {'desc': 'Copia i file audio su una chiavetta USB per ascoltare i tuoi contenuti '
-                                          'preferiti durante i viaggi.',
+                    'faq': [{'a': '320 kbps è il bitrate MP3 più alto, quindi la conversione perde il meno possibile. '
+                                  'Non può aggiungere dettagli che il video non ha, per questo per la voce 128 kbps '
+                                  'suona uguale e occupa meno.',
+                             'q': 'Perché scegliere 320 kbps?'},
+                            {'a': "Sì. Il titolo del video diventa il titolo del brano e il nome del canale l'artista.",
+                             'q': "L'MP3 ha i tag di titolo e artista?"},
+                            {'a': 'No. Salva la miniatura con Salva miniatura (HD) e aggiungila con un editor di tag '
+                                  "se vuoi un'immagine.",
+                             'q': "L'MP3 ha la copertina?"},
+                            {'a': "No. L'MP3 ha lo stesso volume del video. Se i brani suonano diversi, attiva la "
+                                  'normalizzazione del volume nel tuo lettore.',
+                             'q': 'Il convertitore modifica il volume?'},
+                            {'a': 'Non in un solo passaggio. Converti i video uno alla volta; ognuno riceve i propri '
+                                  'tag.',
+                             'q': "Posso convertire un'intera playlist?"},
+                            {'a': "No, viene convertita l'intera traccia audio. Taglia poi l'MP3 con un editor "
+                                  'gratuito come Audacity.',
+                             'q': 'Posso convertire solo una parte del video?'},
+                            {'a': 'Circa 12 MB. A 256 kbps circa 9,6 MB e a 128 kbps circa 4,8 MB.',
+                             'q': 'Quanto pesa un MP3 di 5 minuti a 320 kbps?'},
+                            {'a': 'Nella cartella Download; Samsung Music, VLC e Files di Google li mostrano '
+                                  'automaticamente.',
+                             'q': 'Dove vengono salvati gli MP3 su Android?'}],
+                    'features': [{'desc': 'Scegli un MP3 a 320, 256 o 128 kbps prima di convertire.',
+                                  'icon': 'fa-solid fa-music',
+                                  'title': 'Qualità MP3 a 320 kbps'},
+                                 {'desc': 'Il titolo del video e il nome del canale vengono salvati come titolo e '
+                                          'artista ID3.',
+                                  'icon': 'fa-solid fa-tags',
+                                  'title': 'Tag automatici'},
+                                 {'desc': 'Converti in MP3 video normali, brani di YouTube Music e Shorts.',
+                                  'icon': 'fa-solid fa-bolt',
+                                  'title': 'Audio di Shorts e musica'},
+                                 {'desc': "L'MP3 non ha copertina, ma puoi salvare la miniatura e aggiungerla con un "
+                                          'editor di tag.',
+                                  'icon': 'fa-solid fa-image',
+                                  'title': 'Miniatura a parte'},
+                                 {'desc': 'Gli MP3 a bitrate costante funzionano su smartphone, computer, autoradio e '
+                                          'lettori MP3.',
                                   'icon': 'fa-solid fa-car',
-                                  'title': 'Ideale per Autoradio USB'},
-                                 {'desc': "Converti gratuitamente i tuoi contenuti audio per l'uso personale "
-                                          'quotidiano senza abbonamenti o pagamenti nascosti.',
-                                  'icon': 'fa-solid fa-infinity',
-                                  'title': 'Gratuito per Uso Personale'}],
+                                  'title': 'Funziona con i lettori comuni'},
+                                 {'desc': 'Non serve registrarsi e non conserviamo copie dei file convertiti.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Nessun account, nessuna copia conservata'}],
                     'h1': 'Convertitore YouTube in MP3 ad Alta Fedeltà',
                     'meta_desc': 'Converti video YouTube in MP3 fino a 320 kbps (quando disponibile nella sorgente). '
                                  'Rapido, senza registrazione, ideale per autoradio USB e smartphone.',
@@ -723,131 +762,187 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp4': {'active_tab': 'yt-mp4',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Sezioni della Guida Video</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-blue-600"></i>Indice</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#vantaggi-mp4-h264" class="hover:text-rose-600 '
-                                    'transition-colors">1. Vantaggi dello standard MP4 con H.264</a></li>\n'
-                                    '  <li><a href="#tabella-risoluzioni" class="hover:text-rose-600 '
-                                    'transition-colors">2. Tabella di confronto delle risoluzioni video</a></li>\n'
-                                    '  <li><a href="#editing-video" class="hover:text-rose-600 transition-colors">3. '
-                                    'Utilizzo per video editing e content creation</a></li>\n'
-                                    '  <li><a href="#visione-smart-tv" class="hover:text-rose-600 '
-                                    'transition-colors">4. Riproduzione su Smart TV e proiettori</a></li>\n'
+                                    '  <li><a href="#video-resolution-codec-matrix" class="hover:text-blue-600 '
+                                    'transition-colors">1. Risoluzioni video e dimensioni dei file</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp4-guide" class="hover:text-blue-600 '
+                                    'transition-colors">2. Passo dopo passo: da YouTube a MP4</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp4" class="hover:text-blue-600 '
+                                    'transition-colors">3. Cosa abbiamo controllato in un vero MP4</a></li>\n'
+                                    '  <li><a href="#preserving-60fps-fluidity" class="hover:text-blue-600 '
+                                    'transition-colors">4. Video a 60 fps e frequenza dei fotogrammi</a></li>\n'
+                                    '  <li><a href="#mp4-container-universality" class="hover:text-blue-600 '
+                                    'transition-colors">5. Perché l\'MP4 funziona quasi ovunque</a></li>\n'
+                                    '  <li><a href="#troubleshooting-video-downloads" class="hover:text-blue-600 '
+                                    'transition-colors">6. Problemi comuni e come risolverli</a></li>\n'
+                                    '  <li><a href="#copyright-fair-use-video" class="hover:text-blue-600 '
+                                    'transition-colors">7. Diritto d\'autore: cosa puoi salvare</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="vantaggi-mp4-h264">Vantaggi dello standard MP4 con H.264</h2>\n'
-                                    "<p>Nel campo dell'intrattenimento digitale e dell'istruzione, il formato MP4 "
-                                    "unito al codec H.264 rappresenta la combinazione perfetta tra qualità d'immagine "
-                                    'e leggerezza di archiviazione. Con il nostro convertitore YouTube in MP4 puoi '
-                                    'salvare i tuoi video pubblici in un formato pratico per la visione offline.</p>\n'
-                                    '\n'
-                                    '<h2 id="tabella-risoluzioni">Tabella di confronto delle risoluzioni video</h2>\n'
+                                    '<h2 id="video-resolution-codec-matrix">Risoluzioni video e dimensioni dei '
+                                    'file</h2>\n'
+                                    '<p>La risoluzione giusta dipende dallo schermo e dallo spazio disponibile. Il 4K '
+                                    'si nota solo su un grande televisore o monitor 4K; su uno smartphone, 720p e '
+                                    '1080p sembrano quasi uguali. Dimensioni tipiche dei video di YouTube:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Risoluzione</th>\n'
-                                    '<th>Dimensioni Pixel</th>\n'
-                                    '<th>Frame Rate</th>\n'
-                                    '<th>Codec Audio</th>\n'
-                                    '<th>Dispositivo Consigliato</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Risoluzione</th><th>Pixel</th><th>Video di 10 minuti</th><th>Adatto '
+                                    'a</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>4K Ultra HD (se disponibile)</strong></td>\n'
-                                    '<td>3840 x 2160</td>\n'
-                                    '<td>60 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Televisori 4K, monitor professionali</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>1080p Full HD (se disponibile)</strong></td>\n'
-                                    '<td>1920 x 1080</td>\n'
-                                    '<td>60 fps / 30 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Computer portatili, tablet, proiettori</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>720p HD</strong></td>\n'
-                                    '<td>1280 x 720</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Smartphone, salvataggio veloce, risparmio giga</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>480p SD</strong></td>\n'
-                                    '<td>854 x 480</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC Standard</td>\n'
-                                    '<td>Dispositivi datati con poca memoria libera</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>4K (2160p)</strong></td><td>3840 x 2160</td><td>≈ 0.9–1.8 '
+                                    'GB</td><td>Grandi TV e monitor 4K</td></tr>\n'
+                                    '<tr><td><strong>1440p</strong></td><td>2560 x 1440</td><td>≈ 500–900 '
+                                    'MB</td><td>Monitor 1440p, tablet grandi</td></tr>\n'
+                                    '<tr><td><strong>1080p</strong></td><td>1920 x 1080</td><td>≈ 150–450 '
+                                    'MB</td><td>Portatili, TV, montaggio</td></tr>\n'
+                                    '<tr><td><strong>720p</strong></td><td>1280 x 720</td><td>≈ 80–200 '
+                                    'MB</td><td>Smartphone, poco spazio</td></tr>\n'
+                                    '<tr><td><strong>480p</strong></td><td>854 x 480</td><td>≈ 40–100 '
+                                    'MB</td><td>Lezioni e slide, connessioni lente</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>Il nostro file di prova 1080p a 60 fps occupava circa 27 MB al minuto. La '
+                                    'nostra <a '
+                                    'href="https://www.yt4mp3.com/blog/video-resolution-guide-360p-to-4k-file-size-and-quality">guida '
+                                    'alle risoluzioni video (in inglese)</a> confronta ogni risoluzione su smartphone, '
+                                    'portatili e TV.</p>\n'
                                     '\n'
-                                    '<h2 id="editing-video">Utilizzo per video editing e content creation</h2>\n'
-                                    '<p>Chi lavora con video sa quanto sia fastidioso incappare in file corrotti o '
-                                    'incompatibili. I nostri MP4 sono codificati con testate standard, ideali per '
-                                    "l'importazione diretta in CapCut, Adobe Premiere o DaVinci Resolve.</p>\n"
+                                    '<h2 id="step-by-step-mp4-guide">Passo dopo passo: da YouTube a MP4</h2>\n'
+                                    '<p>Il convertitore funziona nel browser, quindi i passaggi sono gli stessi in '
+                                    'Chrome, Safari, Firefox ed Edge:</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    "  <li><strong>Copia il link:</strong> apri il video e copia l'indirizzo, oppure "
+                                    "tocca Condividi nell'app di YouTube e scegli Copia link.</li>\n"
+                                    '  <li><strong>Incollalo:</strong> incolla il link nella casella in cima a questa '
+                                    'pagina. Compaiono titolo, miniatura e durata, così puoi verificare che sia il '
+                                    'video giusto.</li>\n'
+                                    "  <li><strong>Scegli una risoluzione:</strong> scegli 720p, 1080p o un'opzione "
+                                    "più alta se il video ce l'ha. Se ti serve solo l'audio, usa il <a "
+                                    'href="https://www.yt4mp3.com/it/youtube-to-mp3">convertitore da YouTube a '
+                                    'MP3</a>.</li>\n'
+                                    '  <li><strong>Converti:</strong> premi Converti. Per la maggior parte dei video '
+                                    'il file è pronto in pochi secondi; i video lunghi richiedono più tempo.</li>\n'
+                                    '  <li><strong>Scarica:</strong> premi Scarica ora e aspetta che il browser mostri '
+                                    'il file come completato.</li>\n'
+                                    '</ol>\n'
+                                    "<p>Su iPhone, Safari salva il file nell'app File, in Download. Se è un video, "
+                                    'aprilo, tocca Condividi e scegli Salva video per aggiungerlo a Foto.</p>\n'
                                     '\n'
-                                    '<h2 id="visione-smart-tv">Riproduzione su Smart TV e proiettori</h2>\n'
-                                    '<p>I video possono essere trasferiti su pendrive per proiettare materiali '
-                                    'didattici in aula o rivedere ricordi e presentazioni in famiglia senza dipendere '
-                                    'dalla connessione a internet.</p>',
+                                    '<h2 id="what-we-tested-mp4">Cosa abbiamo controllato in un vero MP4</h2>\n'
+                                    '<p>A dicembre 2026 abbiamo convertito in 1080p il film Big Buck Bunny della '
+                                    'Blender Foundation (licenza Creative Commons Attribuzione) e analizzato il file '
+                                    'con ffprobe:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Video:</strong> H.264, 1920 x 1080, 60 fotogrammi al secondo, come '
+                                    "l'originale.</li>\n"
+                                    "  <li><strong>Audio:</strong> AAC a 48 kHz, già dentro l'MP4.</li>\n"
+                                    "  <li><strong>Struttura:</strong> l'indice (moov) è all'inizio del file, quindi i "
+                                    'lettori possono partire senza leggerlo tutto.</li>\n'
+                                    '  <li><strong>Dimensione:</strong> circa 3,6 Mbps, cioè circa 27 MB al '
+                                    'minuto.</li>\n'
+                                    '  <li><strong>Velocità:</strong> il link era pronto in circa sette secondi; il '
+                                    'download di un video lungo ha poi richiesto diversi minuti.</li>\n'
+                                    '</ul>\n'
+                                    "<p>Il risultato dipende dall'originale. Un video caricato in 720p non diventa "
+                                    '1080p, e YouTube conserva 1440p e 4K solo in VP9 o AV1, quindi quei file '
+                                    'potrebbero non usare H.264.</p>\n'
+                                    '\n'
+                                    '<h2 id="preserving-60fps-fluidity">Video a 60 fps e frequenza dei '
+                                    'fotogrammi</h2>\n'
+                                    '<p>La maggior parte dei video è girata a 24, 25 o 30 fotogrammi al secondo; '
+                                    'videogiochi, sport e molti video da smartphone usano 60 fps. Se un video ha una '
+                                    "versione a 60 fps, l'MP4 la mantiene. Questi file sono circa una volta e mezza "
+                                    'più grandi, e nelle lezioni i fotogrammi in più non aggiungono nulla.</p>\n'
+                                    '\n'
+                                    '<h2 id="mp4-container-universality">Perché l\'MP4 funziona quasi ovunque</h2>\n'
+                                    "<p>L'MP4 è un contenitore che racchiude una traccia video e una audio. Con video "
+                                    'H.264 e audio AAC si riproduce su quasi tutti gli smartphone, computer, smart TV '
+                                    "e programmi di montaggio, perché questi dispositivi decodificano l'H.264 in "
+                                    'hardware. Se un dispositivo rifiuta un file, di solito la causa è un codec più '
+                                    'recente come VP9 o AV1, non il contenitore MP4.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-video-downloads">Problemi comuni e come risolverli</h2>\n'
+                                    '<p>La maggior parte dei video pubblici si converte senza problemi. Quando uno non '
+                                    'funziona, di solito la causa è una di queste:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Il video non ha audio:</strong> YouTube conserva separati il video '
+                                    "HD e l'audio, e alcuni strumenti salvano solo il video. I nostri MP4 contengono "
+                                    "già l'audio AAC.</li>\n"
+                                    '  <li><strong>Hai scelto 1080p e hai ricevuto 720p:</strong> se il video è stato '
+                                    'caricato solo in 720p, quella è la qualità massima disponibile. Non ingrandiamo '
+                                    'la risoluzione, perché il file diventa più grande senza essere più nitido.</li>\n'
+                                    '  <li><strong>Un download grande si interrompe:</strong> i file 4K possono pesare '
+                                    'diverse centinaia di megabyte. Tieni la pagina aperta, usa una connessione '
+                                    'stabile e premi di nuovo Scarica se si interrompe.</li>\n'
+                                    '  <li><strong>Il file non si apre su un vecchio televisore:</strong> scegli 1080p '
+                                    'invece di 1440p o 4K. Le risoluzioni più alte possono usare VP9 o AV1, che molti '
+                                    'televisori più vecchi non riproducono.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="copyright-fair-use-video">Diritto d\'autore: cosa puoi salvare</h2>\n'
+                                    '<p>Poter salvare un video dipende da chi ne è il proprietario e dalla legge del '
+                                    'tuo Paese. I Termini di servizio di YouTube non consentono il download, a meno '
+                                    "che YouTube mostri un'opzione di download o il titolare dei diritti abbia dato il "
+                                    'permesso.</p>\n'
+                                    '<p>Scelte sicure sono i tuoi caricamenti, le opere di pubblico dominio e i video '
+                                    'Creative Commons la cui licenza consente la copia (mantieni il credito richiesto '
+                                    'dalla licenza). Film, serie TV e musica delle case discografiche non vanno '
+                                    'scaricati senza permesso. La nostra <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">guida '
+                                    "a diritto d'autore e Creative Commons (in inglese)</a> spiega come "
+                                    'verificarlo.</p>\n',
                     'badge': 'Video ad Alta Definizione',
                     'canonical_url': 'https://www.yt4mp3.com/it/youtube-to-mp4',
-                    'faq': [{'a': 'YouTube separa i flussi video e audio per i contenuti ad alta definizione. Il '
-                                  'motore di YT4MP3 effettua il multiplexing automatico, restituendo un unico file MP4 '
-                                  'con audio sincronizzato alla qualità disponibile nella sorgente.',
-                             'q': 'Come scarico video a 1080p con audio sincronizzato?'},
-                            {'a': 'Sì, i file MP4 con codifica H.264 sono universalmente compatibili con tutti i '
-                                  'moderni televisori Samsung, LG, Sony e Philips dotati di porta USB.',
-                             'q': 'Posso guardare i video su Smart TV tramite chiavetta USB?'},
-                            {'a': 'Certamente. Puoi trascinare direttamente il video sulla timeline di CapCut, Adobe '
-                                  'Premiere, Final Cut Pro o DaVinci Resolve senza bisogno di transcodifica.',
-                             'q': 'I file MP4 sono compatibili con CapCut o Premiere?'},
-                            {'a': 'I file in formato 4K (2160p) contengono una quantità enorme di dati visivi. I '
-                                  'server impiegano qualche istante aggiuntivo per unire il flusso video ad altissima '
-                                  'risoluzione.',
-                             'q': 'Perché i video in 4K richiedono qualche secondo in più?'},
-                            {'a': 'Dopo il download in Safari, tocca il file nella schermata Download, premi il '
-                                  "pulsante 'Condividi' in basso a sinistra e seleziona 'Salva video'.",
-                             'q': 'Come posso salvare il video nel rullino foto su iPhone?'},
-                            {'a': 'Sì, gli Shorts vengono convertiti mantenendo le proporzioni 9:16 native e la '
-                                  'risoluzione offerta dal video originale.',
-                             'q': 'Si possono scaricare gli Shorts in MP4 verticale?'},
-                            {'a': 'La nostra piattaforma è in grado di gestire video lunghi come lezioni, conferenze e '
-                                  'concerti fino a diverse ore di durata.',
-                             'q': 'Ci sono limiti di durata per i video lunghi?'},
-                            {'a': 'Sì, YT4MP3 è accessibile a tutti senza dover creare un account o inserire dati di '
-                                  'pagamento.',
-                             'q': 'Il servizio è gratuito senza registrazione?'}],
-                    'features': [{'desc': "Immagini nitide e dettagliate quando il video originale offre l'alta "
-                                          'definizione, adatte anche agli schermi più grandi.',
+                    'faq': [{'a': "Sì. YouTube conserva separati video 1080p e audio; YT4MP3 li unisce, quindi l'MP4 "
+                                  "ha l'audio.",
+                             'q': "Posso scaricare in 1080p con l'audio?"},
+                            {'a': 'Sì, se il video è stato caricato in 4K. La frequenza dei fotogrammi resta quella '
+                                  "dell'originale.",
+                             'q': 'Il 4K a 60 fps è supportato?'},
+                            {'a': 'Il nostro file di prova in 1080p usava video H.264 e audio AAC. Su YouTube 1440p e '
+                                  '4K esistono solo in VP9 o AV1, quindi quei file possono usare un codec più recente '
+                                  'che alcuni vecchi televisori non riproducono.',
+                             'q': 'Quale codec usano gli MP4?'},
+                            {'a': 'Copialo su una chiavetta USB e collegala al televisore. La maggior parte delle TV '
+                                  'riproduce MP4 H.264 in 1080p.',
+                             'q': "Come guardo l'MP4 su una smart TV?"},
+                            {'a': 'Scaricalo in Safari, aprilo in File > Download, tocca Condividi e scegli Salva '
+                                  'video.',
+                             'q': "Come salvo un video nell'app Foto dell'iPhone?"},
+                            {'a': 'Di solito tra 150 e 450 MB per dieci minuti. Il nostro file di prova 1080p a 60 fps '
+                                  'occupava circa 27 MB al minuto.',
+                             'q': 'Quanto pesa un MP4 in 1080p?'},
+                            {'a': 'Sono disponibili solo le risoluzioni caricate dal creatore. Se un video è stato '
+                                  'caricato in 1080p, non esiste in 4K.',
+                             'q': 'Perché alcuni video non hanno il 4K?'},
+                            {'a': 'No. Non aggiungiamo logo, filigrana o banner.',
+                             'q': 'Aggiungete qualcosa al video?'}],
+                    'features': [{'desc': 'Scarica ogni risoluzione con cui il video è stato caricato, da 360p a 4K.',
+                                  'icon': 'fa-solid fa-video',
+                                  'title': 'Video 1080p, 2K e 4K'},
+                                 {'desc': 'I video caricati a 60 fotogrammi al secondo restano a 60 fps.',
+                                  'icon': 'fa-solid fa-gauge-high',
+                                  'title': '60 fps mantenuti'},
+                                 {'desc': 'YouTube conserva separati video HD e audio; il tuo MP4 li contiene '
+                                          'entrambi, quindi non è muto.',
+                                  'icon': 'fa-solid fa-volume-high',
+                                  'title': 'Con audio'},
+                                 {'desc': 'I file 1080p usano video H.264, che la maggior parte delle smart TV '
+                                          'riproduce da una chiavetta USB.',
                                   'icon': 'fa-solid fa-tv',
-                                  'title': 'Risoluzione fino a 1080p & 4K'},
-                                 {'desc': "Il codec H.264 favorisce un'ampia compatibilità di riproduzione sulla "
-                                          'maggior parte dei dispositivi senza lettori speciali.',
-                                  'icon': 'fa-solid fa-file-video',
-                                  'title': 'Standard MP4 Universale (H.264/AAC)'},
-                                 {'desc': 'Importa i video salvati direttamente su CapCut, Premiere Pro o DaVinci '
-                                          'Resolve con buona compatibilità di formato.',
-                                  'icon': 'fa-solid fa-scissors',
-                                  'title': 'Pronto per il Montaggio Video'},
-                                 {'desc': 'File pulito: il nostro servizio non aggiunge loghi né sovrapposizioni al '
-                                          'video originale.',
-                                  'icon': 'fa-solid fa-stamp',
-                                  'title': 'File Pulito Senza Loghi Aggiunti'},
-                                 {'desc': 'Carica i video su chiavetta per guardarli sul grande schermo della tua '
-                                          'televisione in salotto.',
-                                  'icon': 'fa-solid fa-hard-drive',
-                                  'title': 'Compatibilità Smart TV e USB'},
-                                 {'desc': 'Flussi video e audio unificati in tempo reale sui nostri server ad alte '
-                                          'prestazioni.',
-                                  'icon': 'fa-solid fa-bolt',
-                                  'title': 'Elaborazione Cloud Rapida'}],
+                                  'title': 'Funziona sulla maggior parte delle TV'},
+                                 {'desc': "L'indice è all'inizio dell'MP4, quindi la riproduzione può iniziare prima "
+                                          'di leggere tutto il file.',
+                                  'icon': 'fa-solid fa-forward-fast',
+                                  'title': 'Avvio rapido'},
+                                 {'desc': 'Tutto avviene nel browser tramite HTTPS. Niente da installare.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Nessuna installazione'}],
                     'h1': 'Convertitore Video YouTube in MP4',
                     'meta_desc': 'Salva video YouTube in MP4 fino a Full HD (1080p) e 4K quando offerto dalla '
                                  'sorgente, gratis. File puliti senza loghi aggiunti dal servizio, con audio '

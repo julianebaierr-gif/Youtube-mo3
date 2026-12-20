@@ -171,139 +171,163 @@ KEYWORDS_RESEARCH = {'content_gap': ['Giảm thiểu cửa sổ quảng cáo b�
 PAGES = {'home': {'active_tab': 'all',
           'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                           '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i class="fa-solid '
-                          'fa-list-ul mr-2 text-rose-600"></i>Mục Lục Hướng Dẫn</p>\n'
+                          'fa-list-ul mr-2 text-rose-600"></i>Mục lục</p>\n'
                           '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                          '  <li><a href="#tai-sao-can-cong-cu" class="hover:text-rose-600 transition-colors">1. Tại '
-                          'sao nên chọn công cụ tải video trực tuyến?</a></li>\n'
-                          '  <li><a href="#bang-so-sanh-dinh-dang" class="hover:text-rose-600 transition-colors">2. '
-                          'Bảng so sánh định dạng MP3 và MP4</a></li>\n'
-                          '  <li><a href="#huong-dan-ba-buoc" class="hover:text-rose-600 transition-colors">3. Hướng '
-                          'dẫn tải nhanh trong 3 bước</a></li>\n'
-                          '  <li><a href="#kha-nang-tuong-thich" class="hover:text-rose-600 transition-colors">4. '
-                          'Tương thích thiết bị di động và máy tính</a></li>\n'
+                          '  <li><a href="#media-format-comparison" class="hover:text-rose-600 transition-colors">1. '
+                          'MP3 hay MP4: chọn định dạng nào</a></li>\n'
+                          '  <li><a href="#cross-platform-conversion-process" class="hover:text-rose-600 '
+                          'transition-colors">2. Từng bước trên máy tính, Android và iPhone</a></li>\n'
+                          '  <li><a href="#bitrate-and-resolution-specs" class="hover:text-rose-600 '
+                          'transition-colors">3. Bitrate âm thanh và độ phân giải video</a></li>\n'
+                          '  <li><a href="#troubleshooting-common-issues" class="hover:text-rose-600 '
+                          'transition-colors">4. Sự cố thường gặp và cách khắc phục</a></li>\n'
+                          '  <li><a href="#safe-browsing-fair-use" class="hover:text-rose-600 transition-colors">5. '
+                          'Quyền riêng tư, quảng cáo và sử dụng có trách nhiệm</a></li>\n'
                           '</ul>\n'
                           '</div>\n'
                           '\n'
-                          '<h2 id="tai-sao-can-cong-cu">Tại sao nên chọn công cụ tải video trực tuyến?</h2>\n'
-                          '<p>YouTube hiện là kho tàng tài liệu học tập, các khóa học kỹ năng và nội dung âm thanh, '
-                          'video giải trí phong phú. Tuy nhiên, khi đi tàu xe, máy bay hoặc ở những nơi sóng 4G chập '
-                          'chờn, việc xem video trực tuyến dễ bị gián đoạn hoặc ngốn nhiều dung lượng mạng. Sử dụng '
-                          'công cụ chuyển đổi YouTube sang MP3 và MP4 giúp bạn dễ dàng lưu lại nội dung vào máy để '
-                          'thưởng thức ngoại tuyến.</p>\n'
-                          '<p><strong>YT4MP3</strong> được phát triển nhằm mang lại trải nghiệm tiện dụng và gọn gàng '
-                          'cho người dùng. Chúng tôi chú trọng vào thao tác đơn giản, minh bạch và bảo mật trên trình '
-                          'duyệt.</p>\n'
-                          '\n'
-                          '<h2 id="bang-so-sanh-dinh-dang">Bảng so sánh định dạng MP3 và MP4</h2>\n'
+                          '<h2 id="media-format-comparison">MP3 hay MP4: chọn định dạng nào</h2>\n'
+                          '<p>Chọn MP3 khi bạn chỉ cần âm thanh, ví dụ bài giảng, podcast hoặc bài hát để nghe trên ô '
+                          'tô. Chọn MP4 khi bạn cần cả hình ảnh. MP3 phát được trên hầu hết thiết bị âm thanh; MP4 với '
+                          'video H.264 phát được trên hầu hết điện thoại, máy tính và TV.</p>\n'
                           '<div style="overflow-x: auto; margin: 24px 0;">\n'
                           '<table>\n'
                           '<thead>\n'
-                          '<tr>\n'
-                          '<th>Định dạng</th>\n'
-                          '<th>Chất lượng / Độ phân giải</th>\n'
-                          '<th>Dung lượng ước tính (4 phút)</th>\n'
-                          '<th>Mục đích sử dụng</th>\n'
-                          '<th>Khả năng tương thích</th>\n'
-                          '</tr>\n'
+                          '<tr><th>Định dạng và chất lượng</th><th>Nội dung</th><th>Dung lượng đoạn 5 phút</th><th>Phù '
+                          'hợp với</th></tr>\n'
                           '</thead>\n'
                           '<tbody>\n'
-                          '<tr>\n'
-                          '<td><strong>Nhạc MP3 (Cao cấp)</strong></td>\n'
-                          '<td>Tới 320 kbps (Chất lượng cao)</td>\n'
-                          '<td>9.2 MB</td>\n'
-                          '<td>Nghe nhạc, tai nghe cao cấp, loa ô tô</td>\n'
-                          '<td>Phổ thông (Mọi thiết bị)</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>Nhạc MP3 (Tiêu chuẩn)</strong></td>\n'
-                          '<td>128 kbps (Nhẹ máy)</td>\n'
-                          '<td>3.8 MB</td>\n'
-                          '<td>Podcast, bài giảng, sách nói</td>\n'
-                          '<td>Phổ thông (Tiết kiệm bộ nhớ)</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>Video MP4 (Full HD)</strong></td>\n'
-                          '<td>1080p (1920x1080, khi nguồn hỗ trợ)</td>\n'
-                          '<td>80 - 150 MB</td>\n'
-                          '<td>Màn hình máy tính, Smart TV, làm tư liệu</td>\n'
-                          '<td>Máy tính và máy tính bảng</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>Video MP4 (HD)</strong></td>\n'
-                          '<td>720p (1280x720, khi nguồn hỗ trợ)</td>\n'
-                          '<td>40 - 75 MB</td>\n'
-                          '<td>Điện thoại di động, chia sẻ tin nhắn</td>\n'
-                          '<td>Tất cả các dòng smartphone</td>\n'
-                          '</tr>\n'
+                          '<tr><td><strong>MP3, 320 kbps</strong></td><td>Chỉ âm thanh</td><td>≈ 12 MB</td><td>Nghe '
+                          'nhạc, tai nghe tốt</td></tr>\n'
+                          '<tr><td><strong>MP3, 256 kbps</strong></td><td>Chỉ âm thanh</td><td>≈ 9.6 MB</td><td>Nhạc '
+                          'trên tai nghe và ô tô</td></tr>\n'
+                          '<tr><td><strong>MP3, 128 kbps</strong></td><td>Chỉ âm thanh</td><td>≈ 4.8 '
+                          'MB</td><td>Podcast, bài giảng, sách nói</td></tr>\n'
+                          '<tr><td><strong>MP4, 720p</strong></td><td>Video H.264 + âm thanh AAC</td><td>≈ 40–100 '
+                          'MB</td><td>Điện thoại, ít bộ nhớ</td></tr>\n'
+                          '<tr><td><strong>MP4, 1080p</strong></td><td>Video H.264 + âm thanh AAC</td><td>≈ 75–225 '
+                          'MB</td><td>Laptop, TV, dựng video</td></tr>\n'
+                          '<tr><td><strong>MP4, 4K</strong></td><td>Video + âm thanh AAC</td><td>≈ 450–900 '
+                          'MB</td><td>Màn hình 4K lớn</td></tr>\n'
                           '</tbody>\n'
                           '</table>\n'
                           '</div>\n'
+                          '<p>Dung lượng MP3 chỉ là phép tính đơn giản (bitrate x thời gian). Dung lượng video phụ '
+                          'thuộc vào mức chuyển động: một tệp 1080p 60 fps mà chúng tôi thử dùng khoảng 27 MB mỗi '
+                          'phút.</p>\n'
                           '\n'
-                          '<h2 id="huong-dan-ba-buoc">Hướng dẫn tải nhanh trong 3 bước</h2>\n'
-                          '<p>Bạn không cần phải có kiến thức công nghệ phức tạp để tải nội dung:</p>\n'
-                          '<ul>\n'
-                          '<li><strong>Sao chép đường dẫn:</strong> Mở ứng dụng YouTube hoặc trình duyệt, bấm chia sẻ '
-                          'và sao chép liên kết video.</li>\n'
-                          '<li><strong>Dán vào ô chuyển đổi:</strong> Dán đường dẫn vào ô tìm kiếm ở phía trên và chọn '
-                          'định dạng phù hợp.</li>\n'
-                          '<li><strong>Tải xuống máy:</strong> Bấm nút Chuyển đổi và lưu tệp về máy chỉ trong chớp '
-                          'mắt.</li>\n'
+                          '<h2 id="cross-platform-conversion-process">Từng bước trên máy tính, Android và iPhone</h2>\n'
+                          '<p>Không cần cài đặt gì. Các bước hơi khác nhau tùy thiết bị:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Máy tính:</strong> sao chép liên kết video trên thanh địa chỉ, dán vào ô ở '
+                          'đầu trang này, chọn MP3 hoặc MP4 và chất lượng, rồi bấm Chuyển đổi. Tệp được lưu vào thư '
+                          'mục Tải xuống.</li>\n'
+                          '  <li><strong>Android:</strong> trong ứng dụng YouTube chạm Chia sẻ, rồi Sao chép đường '
+                          'liên kết. Mở trang này bằng Chrome hoặc Samsung Internet, dán liên kết và chạm Chuyển đổi. '
+                          'Tệp được lưu vào mục Tải xuống.</li>\n'
+                          '  <li><strong>iPhone và iPad:</strong> sao chép liên kết trong ứng dụng YouTube, dán vào '
+                          'đây bằng Safari, chọn định dạng và xác nhận tải xuống. Safari lưu tệp vào ứng dụng Tệp, mục '
+                          'Tải về.</li>\n'
+                          '</ul>\n'
+                          '<p>Việc chuyển đổi chạy trên máy chủ của chúng tôi, nên điện thoại chỉ tải tệp đã xong. Dù '
+                          'vậy video lớn vẫn mất thời gian nếu mạng chậm.</p>\n'
+                          '\n'
+                          '<h2 id="bitrate-and-resolution-specs">Bitrate âm thanh và độ phân giải video</h2>\n'
+                          '<p>Với MP3, bitrate quyết định lượng dữ liệu cho mỗi giây âm thanh. Công cụ có ba mức:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>320 kbps:</strong> bitrate MP3 cao nhất. Lựa chọn tốt cho âm nhạc khi bạn '
+                          'không lo về bộ nhớ.</li>\n'
+                          '  <li><strong>256 kbps:</strong> nhẹ hơn 320 kbps khoảng 20%; phần lớn mọi người không nghe '
+                          'ra khác biệt với tai nghe thông thường.</li>\n'
+                          '  <li><strong>128 kbps:</strong> chưa bằng một nửa dung lượng 320 kbps và đủ cho giọng nói '
+                          'như bài giảng, podcast.</li>\n'
+                          '</ul>\n'
+                          '<p>Bitrate MP3 cao hơn không thể thêm chi tiết mà video YouTube không có, nên với giọng '
+                          'nói, bitrate thấp hơn không làm bạn mất gì. Với video, menu chỉ hiện những độ phân giải mà '
+                          'video thật sự có:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>720p (1280 x 720):</strong> nét trên điện thoại, tệp nhỏ.</li>\n'
+                          '  <li><strong>1080p (1920 x 1080):</strong> lựa chọn phổ biến cho laptop, TV và dựng video, '
+                          '30 hoặc 60 fps tùy video.</li>\n'
+                          '  <li><strong>4K (3840 x 2160):</strong> gấp bốn lần số điểm ảnh của 1080p. Chỉ đáng dùng '
+                          'trên màn hình 4K lớn, và tệp nặng hơn nhiều.</li>\n'
                           '</ul>\n'
                           '\n'
-                          '<h2 id="kha-nang-tuong-thich">Tương thích thiết bị di động và máy tính</h2>\n'
-                          '<p>Trang web vận hành trơn tru trên mọi hệ điều hành phổ biến: từ điện thoại iPhone '
-                          '(Safari), Samsung, Xiaomi, Oppo (Chrome/Cốc Cốc) cho đến máy tính Windows và MacBook.</p>',
+                          '<h2 id="troubleshooting-common-issues">Sự cố thường gặp và cách khắc phục</h2>\n'
+                          '<p>Hầu hết video công khai đều chuyển đổi bình thường. Khi một video không chuyển được, '
+                          'nguyên nhân thường là một trong các trường hợp sau:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Video không công khai:</strong> video riêng tư, chỉ dành cho hội viên, giới '
+                          'hạn độ tuổi hoặc trả phí đều cần đăng nhập, nên công cụ không truy cập được. Video phát '
+                          'trực tiếp chỉ chuyển được sau khi đã kết thúc.</li>\n'
+                          '  <li><strong>Liên kết có thêm phần thừa:</strong> liên kết sao chép từ ứng dụng có thể kèm '
+                          'danh sách phát hoặc mốc thời gian. Hãy rút gọn thành '
+                          'https://www.youtube.com/watch?v=VIDEO_ID rồi thử lại.</li>\n'
+                          '  <li><strong>Tệp lớn tải giữa chừng thì dừng:</strong> tệp 4K có thể nặng vài trăm '
+                          'megabyte. Hãy giữ trang mở, dùng kết nối ổn định và bấm Tải xuống lại nếu bị ngắt.</li>\n'
+                          '  <li><strong>Bấm Tải xuống nhưng không có gì xảy ra:</strong> hãy kiểm tra bộ nhớ còn '
+                          'trống và trình duyệt có cho phép tải xuống từ trang này không, rồi thử lại.</li>\n'
+                          '</ul>\n'
+                          '<p>Nếu một video vẫn lỗi, nút báo liên kết hỏng xuất hiện cùng thông báo lỗi sẽ gửi liên '
+                          'kết cho chúng tôi kiểm tra.</p>\n'
+                          '\n'
+                          '<h2 id="safe-browsing-fair-use">Quyền riêng tư, quảng cáo và sử dụng có trách nhiệm</h2>\n'
+                          '<p>Chúng tôi không giữ bản sao các tệp bạn chuyển đổi và không có tài khoản, nên không có '
+                          'lịch sử tải xuống gắn với bạn. Giống phần lớn trang web, YT4MP3 dùng cookie phân tích và '
+                          'quảng cáo và lưu nhật ký máy chủ thông thường; <a href="/privacy-policy">chính sách quyền '
+                          'riêng tư</a> của chúng tôi giải thích những gì được thu thập.</p>\n'
+                          '<p>Trang miễn phí vì có hiển thị quảng cáo. Chúng tôi không dùng cửa sổ bật ngầm, nút tải '
+                          'giả hay tiện ích trình duyệt. Hãy dùng <a '
+                          'href="https://www.yt4mp3.com/vi/youtube-to-mp3">công cụ chuyển YouTube sang MP3</a> cho âm '
+                          'thanh, <a href="https://www.yt4mp3.com/vi/youtube-to-mp4">công cụ chuyển YouTube sang '
+                          'MP4</a> cho video và <a href="https://www.yt4mp3.com/vi/youtube-shorts-downloader">công cụ '
+                          'tải YouTube Shorts</a> cho clip dọc, chỉ với nội dung bạn được phép lưu.</p>\n',
           'badge': 'Công Cụ Tải Video Nhanh Chóng',
           'canonical_url': 'https://www.yt4mp3.com/vi/',
-          'faq': [{'a': 'Chỉ với 3 thao tác đơn giản: 1) Sao chép liên kết video trên YouTube. 2) Dán link vào thanh '
-                        'tìm kiếm của YT4MP3. 3) Chọn định dạng mong muốn (MP3 tới 320 kbps hoặc MP4 tới 1080p khi '
-                        'nguồn hỗ trợ) rồi bấm Tải xuống.',
-                   'q': 'Làm thế nào để tải video YouTube sang định dạng MP3 hoặc MP4?'},
-                  {'a': 'Không cần. YT4MP3 hoạt động hoàn toàn trực tuyến trên nền tảng web thông qua các trình duyệt '
-                        'thông dụng như Chrome, Safari, Cốc Cốc, Firefox.',
-                   'q': 'Tôi có cần cài đặt phần mềm nào vào máy không?'},
-                  {'a': 'Trên iPhone, bạn dùng Safari truy cập trang web, dán link và bấm Tải xuống. Tệp tải về sẽ tự '
-                        "động được lưu vào mục 'Tải về' trong ứng dụng Tệp (Files) của máy.",
-                   'q': 'Cách lưu tệp âm thanh hoặc video về iPhone hoặc iPad như thế nào?'},
-                  {'a': "Trên Android, tệp MP3 hoặc MP4 sẽ được lưu trực tiếp vào thư mục 'Download' (Tải về) của bộ "
-                        'nhớ máy. Bạn có thể mở ngay bằng trình phát nhạc trên máy hoặc trình quản lý tệp.',
-                   'q': 'Tệp đã tải về sẽ nằm ở đâu trên điện thoại Android?'},
-                  {'a': '128 kbps có dung lượng nhẹ, phù hợp cho podcast, sách nói và tiết kiệm bộ nhớ. 320 kbps giữ '
-                        'được độ chi tiết cao cho các tệp âm thanh khi nguồn gốc hỗ trợ.',
-                   'q': 'Chất lượng âm thanh 128 kbps và 320 kbps khác nhau ra sao?'},
-                  {'a': 'Được chứ. Các tệp MP3 tải về thuộc định dạng chuẩn quốc tế, bạn chỉ cần sao chép sang thẻ nhớ '
-                        'hoặc USB để nghe nhạc trên xe mà không cần mạng.',
-                   'q': 'Tôi có thể chép nhạc tải về vào USB để cắm trên xe ô tô không?'},
-                  {'a': 'Có, bạn chỉ cần dán liên kết video Shorts dạng dọc vào để tải về định dạng video MP4 nguyên '
-                        'gốc hoặc trích xuất riêng bản nhạc nền MP3.',
-                   'q': 'Công cụ có hỗ trợ tải video ngắn YouTube Shorts không?'},
-                  {'a': 'Được chứ. Vì đây là tệp MP3 lưu trực tiếp trên bộ nhớ máy, bạn có thể phát bằng trình phát '
-                        'nhạc trên thiết bị khi màn hình khóa để tiết kiệm pin.',
-                   'q': 'Tôi có thể nghe nhạc khi tắt màn hình điện thoại không?'}],
-          'features': [{'desc': 'Hệ thống máy chủ thực hiện tách âm thanh và ghép video nhanh chóng trên đám mây, giúp '
-                                'tiết kiệm pin cho thiết bị.',
+          'faq': [{'a': 'Có. Không có gói trả phí và không cần đăng ký. Trang hoạt động nhờ quảng cáo hiển thị trên '
+                        'trang.',
+                   'q': 'YT4MP3 có miễn phí không?'},
+                  {'a': 'Không. YT4MP3 chạy trong trình duyệt trên điện thoại, máy tính bảng và máy tính.',
+                   'q': 'Tôi có cần cài gì không?'},
+                  {'a': '320, 256 hoặc 128 kbps. Dùng 320 hoặc 256 kbps cho nhạc và 128 kbps cho giọng nói nếu muốn '
+                        'tiết kiệm bộ nhớ.',
+                   'q': 'Tôi chọn được những chất lượng MP3 nào?'},
+                  {'a': 'Những độ phân giải mà video được tải lên, thường từ 360p đến 1080p, cùng 1440p và 4K nếu bản '
+                        'gốc có. Tệp MP4 có kèm âm thanh.',
+                   'q': 'Có những độ phân giải video nào?'},
+                  {'a': 'Mở YT4MP3 bằng Safari, dán liên kết, chọn định dạng và chạm Tải xuống. Tệp nằm ở Tệp > Tải '
+                        'về; với video, chạm Chia sẻ rồi Lưu video để đưa vào Ảnh.',
+                   'q': 'Tải trên iPhone thế nào?'},
+                  {'a': 'Trong thư mục Tải xuống. Ứng dụng nghe nhạc và thư viện ảnh sẽ tìm thấy ở đó.',
+                   'q': 'Tệp được lưu ở đâu trên Android?'},
+                  {'a': 'Không. Trang có quảng cáo thông thường nhưng không có cửa sổ bật ngầm, chuyển hướng, nút giả '
+                        'hay trình cài đặt.',
+                   'q': 'Có cửa sổ bật lên hay nút tải giả không?'},
+                  {'a': 'Không. Điều khoản dịch vụ của YouTube chỉ cho phép tải khi YouTube cung cấp hoặc chủ sở hữu '
+                        'quyền đồng ý. Hãy dùng YT4MP3 cho video bạn tự tải lên, nội dung thuộc phạm vi công cộng hoặc '
+                        'Creative Commons, hay nội dung bạn được phép lưu.',
+                   'q': 'Tôi có được tải bất kỳ video YouTube nào không?'}],
+          'features': [{'desc': 'Việc chuyển đổi chạy trên máy chủ; điện thoại hay máy tính của bạn chỉ tải tệp đã '
+                                'xong.',
                         'icon': 'fa-solid fa-bolt',
-                        'title': 'Xử lý đám mây nhanh chóng'},
-                       {'desc': 'Chất lượng âm thanh rõ ràng, cân bằng trên tai nghe và loa ô tô khi nguồn âm thanh hỗ '
-                                'trợ.',
+                        'title': 'Chuyển đổi trên máy chủ của chúng tôi'},
+                       {'desc': 'Lưu bài giảng, podcast và nhạc dưới dạng MP3 320, 256 hoặc 128 kbps, có thẻ tiêu đề '
+                                'và nghệ sĩ.',
                         'icon': 'fa-solid fa-music',
-                        'title': 'Âm thanh rõ nét tới 320 kbps'},
-                       {'desc': 'Hỗ trợ xuất video độ nét cao lên đến 1080p và 4K 60fps (khi video nguồn cung cấp) ở '
-                                'định dạng MP4 tương thích rộng rãi với TV và máy tính.',
+                        'title': 'Âm thanh MP3 320 kbps'},
+                       {'desc': 'Tải MP4 720p, 1080p hoặc 4K nếu video được tải lên ở 4K, kèm âm thanh.',
                         'icon': 'fa-solid fa-film',
-                        'title': 'Hỗ trợ Video Full HD 1080p & 4K'},
-                       {'desc': 'Hoạt động mượt mà trên iPhone với Safari, các dòng điện thoại Android, máy tính bảng '
-                                'và laptop Windows/Mac.',
-                        'icon': 'fa-solid fa-mobile-screen',
-                        'title': 'Tương thích điện thoại & máy tính'},
-                       {'desc': 'Không có thông báo nhảy phiền toái, không yêu cầu cài ứng dụng lạ hay tiện ích mở '
-                                'rộng gây hại máy.',
+                        'title': 'Video MP4 1080p & 4K'},
+                       {'desc': 'Chạy trong trình duyệt. Không ứng dụng, không tiện ích, không tài khoản.',
                         'icon': 'fa-solid fa-shield-halved',
-                        'title': 'Giao diện sạch sẽ không quảng cáo bật lên'},
-                       {'desc': 'Miễn phí cho nhu cầu sử dụng cá nhân hằng ngày để chuyển đổi bài giảng, podcast và tư '
-                                'liệu học tập mà không thu phí.',
-                        'icon': 'fa-solid fa-infinity',
-                        'title': 'Miễn phí cho nhu cầu cá nhân'}],
+                        'title': 'Không cần phần mềm'},
+                       {'desc': 'Dùng được trên Chrome, Safari, Firefox và Edge với Android, iPhone, Windows, macOS và '
+                                'Linux.',
+                        'icon': 'fa-solid fa-mobile-screen',
+                        'title': 'Điện thoại & máy tính'},
+                       {'desc': 'Với hầu hết video, liên kết sẵn sàng sau vài giây. Video dài và 4K tải lâu hơn.',
+                        'icon': 'fa-solid fa-gauge-high',
+                        'title': 'Liên kết sẵn sàng sau vài giây'}],
           'h1': 'Chuyển Đổi Video YouTube sang MP3 & MP4 Online',
           'meta_desc': 'Chuyển đổi video YouTube sang MP3 (tới 320kbps) và MP4 (tới 1080p/4K khi nguồn hỗ trợ) miễn '
                        'phí trên trình duyệt, không cần cài ứng dụng, hỗ trợ iPhone và Android.',
@@ -315,340 +339,201 @@ PAGES = {'home': {'active_tab': 'all',
                                'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 '
                                                'rounded-2xl">\n'
                                                '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 '
-                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Nội Dung '
-                                               'Hướng Dẫn</p>\n'
+                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-amber-600"></i>Mục '
+                                               'lục</p>\n'
                                                '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                               '  <li><a href="#kien-truc-video-doc-vi" class="hover:text-rose-600 '
-                                               'transition-colors">1. Kiến Trúc Video Dọc 9:16 và Mã Hóa Độ Nét Cao '
-                                               'Full HD</a></li>\n'
-                                               '  <li><a href="#huong-dan-thiet-bi-vi" class="hover:text-rose-600 '
-                                               'transition-colors">2. Hướng Dẫn Chi Tiết Cho iPhone, Android và Máy '
-                                               'Tính</a></li>\n'
-                                               '  <li><a href="#tach-nhac-mp3-vi" class="hover:text-rose-600 '
-                                               'transition-colors">3. Tách Âm Thanh MP3 320kbps từ Các Đoạn Shorts '
-                                               'Thịnh Hành</a></li>\n'
-                                               '  <li><a href="#khong-dinh-hinh-mo-vi" class="hover:text-rose-600 '
-                                               'transition-colors">4. Tệp Sạch Không Chèn Thêm Logo Hay Lớp '
-                                               'Phủ</a></li>\n'
-                                               '  <li><a href="#danh-cho-nha-sang-tao-vi" class="hover:text-rose-600 '
-                                               'transition-colors">5. Dành Cho Nhà Sáng Tạo: Sao Lưu Và Biên Tập Video '
-                                               'Cá Nhân</a></li>\n'
-                                               '  <li><a href="#meo-url-va-pwa-vi" class="hover:text-rose-600 '
-                                               'transition-colors">6. Mẹo Gõ Tắt Đường Dẫn và Ứng Dụng Web PWA Tiện '
-                                               'Lợi</a></li>\n'
-                                               '  <li><a href="#dong-bo-luong-dash-vi" class="hover:text-rose-600 '
-                                               'transition-colors">7. Khắc Phục Hiện Tượng Lệch Tiếng Bằng Luồng DASH '
-                                               'Chuẩn</a></li>\n'
+                                               '  <li><a href="#rise-of-short-form-video" class="hover:text-amber-600 '
+                                               'transition-colors">1. Công cụ tải YouTube Shorts làm gì</a></li>\n'
+                                               '  <li><a href="#vertical-video-standards" class="hover:text-amber-600 '
+                                               'transition-colors">2. Video dọc: 9:16 và 1080 x 1920</a></li>\n'
+                                               '  <li><a href="#shorts-vs-widescreen-matrix" '
+                                               'class="hover:text-amber-600 transition-colors">3. So sánh Shorts và '
+                                               'video thường</a></li>\n'
+                                               '  <li><a href="#step-by-step-shorts-guide" class="hover:text-amber-600 '
+                                               'transition-colors">4. Từng bước: lưu một Short</a></li>\n'
+                                               '  <li><a href="#converting-viral-audio-hooks" '
+                                               'class="hover:text-amber-600 transition-colors">5. Chỉ lưu âm thanh của '
+                                               'một Short</a></li>\n'
+                                               '  <li><a href="#cross-platform-shorts-saving" '
+                                               'class="hover:text-amber-600 transition-colors">6. Tệp được lưu ở đâu '
+                                               'trên iPhone, Android và máy tính</a></li>\n'
+                                               '  <li><a href="#diagnosing-shorts-issues" class="hover:text-amber-600 '
+                                               'transition-colors">7. Sự cố thường gặp và cách khắc phục</a></li>\n'
+                                               '  <li><a href="#intellectual-property-shorts" '
+                                               'class="hover:text-amber-600 transition-colors">8. Bản quyền: bạn được '
+                                               'lưu những gì</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
                                                '\n'
-                                               '<h2 id="kien-truc-video-doc-vi">1. Kiến Trúc Video Dọc 9:16 và Mã Hóa '
-                                               'Độ Nét Cao Full HD</h2>\n'
-                                               '<p>Định dạng video ngắn YouTube Shorts đã làm thay đổi hoàn toàn cách '
-                                               'chúng ta theo dõi video trên điện thoại di động. Thay vì những thước '
-                                               'phim ngang truyền thống với tỷ lệ 16:9, Shorts được sản xuất chuyên '
-                                               'biệt theo chiều dọc 9:16, phổ biến ở độ phân giải 1080x1920 pixel. Tỷ '
-                                               'lệ này vừa khít với màn hình smartphone, loại bỏ hoàn toàn viền đen '
-                                               'hai bên và mang lại trải nghiệm xem trọn vẹn. Khi có nhu cầu '
-                                               '<strong>tải youtube shorts</strong> để lưu lại các mẹo nấu ăn nhanh, '
-                                               'bài tập thể lực hay trích đoạn giải trí xem khi không có mạng, việc '
-                                               'bảo toàn độ sắc nét ban đầu là điều vô cùng cần thiết.</p>\n'
+                                               '<h2 id="rise-of-short-form-video">Công cụ tải YouTube Shorts làm '
+                                               'gì</h2>\n'
+                                               '<p>Shorts xem thì dễ nhưng tìm lại thì khó. Công cụ này lưu một Short '
+                                               'thành video MP4 dọc hoặc âm thanh MP3, ngay trong trình duyệt, không '
+                                               'cần ứng dụng.</p>\n'
+                                               '<p>Liên kết Shorts có dạng youtube.com/shorts/VIDEO_ID hoặc '
+                                               'youtu.be/VIDEO_ID; cả hai đều dùng được ở đây. Với video dài, hãy dùng '
+                                               '<a href="https://www.yt4mp3.com/vi/youtube-to-mp4">công cụ chuyển '
+                                               'YouTube sang MP4</a> hoặc <a '
+                                               'href="https://www.yt4mp3.com/vi/youtube-to-mp3">công cụ chuyển YouTube '
+                                               'sang MP3</a>.</p>\n'
                                                '\n'
-                                               '<p>Nhiều trang web tải video thông thường thường gặp trục trặc với các '
-                                               'video định dạng đứng. Chúng dễ làm méo hình ảnh theo chiều ngang hoặc '
-                                               'ép giảm chất lượng xuống mức 360p mờ nhạt. YouTube phát video độ nét '
-                                               'cao bằng giao thức truyền tải thích ứng DASH, tách riêng dòng hình ảnh '
-                                               'sắc nét và dòng âm thanh nổi. Một công cụ <strong>tải video shorts '
-                                               'youtube</strong> chất lượng phải thu nhận đồng thời cả hai luồng dữ '
-                                               'liệu này và ghép chúng vào tệp MP4 H.264 tiêu chuẩn mà không làm mất '
-                                               'khung hình hay biến đổi màu sắc.</p>\n'
+                                               '<h2 id="vertical-video-standards">Video dọc: 9:16 và 1080 x 1920</h2>\n'
+                                               '<p>Video thường nằm ngang (16:9). Shorts là video dọc (9:16), thường '
+                                               'rộng 1080 điểm ảnh và cao 1920. Tệp MP4 giữ nguyên khung dọc, nên lấp '
+                                               'đầy màn hình điện thoại mà không có viền đen, và Short 60 fps vẫn giữ '
+                                               '60 fps.</p>\n'
                                                '\n'
-                                               '<p>Tại YT4MP3, hệ thống máy chủ đám mây của chúng tôi nhận diện tức '
-                                               'thì các video khung hình dọc. Cho dù đó là pha xử lý game đẹp mắt ở '
-                                               'tốc độ 60 khung hình/giây hay một chia sẻ ngắn gọn ba mươi giây, máy '
-                                               'chủ sẽ xử lý nhanh chóng để gửi về cho bạn tệp MP4 tiêu chuẩn, mở mượt '
-                                               'mà trên mọi thư viện ảnh điện thoại hay máy tính.</p>\n'
-                                               '\n'
+                                               '<h2 id="shorts-vs-widescreen-matrix">So sánh Shorts và video '
+                                               'thường</h2>\n'
+                                               '<p>Những khác biệt chính và ý nghĩa đối với tệp bạn lưu:</p>\n'
                                                '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                                '<table>\n'
                                                '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>Cấp Độ Chất Lượng</th>\n'
-                                               '<th>Độ Phân Giải & Tỷ Lệ</th>\n'
-                                               '<th>Tốc Độ Khung Hình</th>\n'
-                                               '<th>Dung Lượng Ước Tính (60s)</th>\n'
-                                               '<th>Mục Đích Sử Dụng</th>\n'
-                                               '</tr>\n'
+                                               '<tr><th>Đặc điểm</th><th>YouTube Shorts</th><th>Video '
+                                               'thường</th></tr>\n'
                                                '</thead>\n'
                                                '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>1080p Full HD (khi nguồn hỗ trợ)</strong></td>\n'
-                                               '<td>1080 x 1920 (9:16)</td>\n'
-                                               '<td>30 / 60 FPS</td>\n'
-                                               '<td>15 MB &ndash; 35 MB</td>\n'
-                                               '<td>Lưu trữ, chỉnh sửa video, xem toàn màn hình sắc nét</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>720p HD Tiêu Chuẩn</strong></td>\n'
-                                               '<td>720 x 1280 (9:16)</td>\n'
-                                               '<td>30 FPS</td>\n'
-                                               '<td>8 MB &ndash; 16 MB</td>\n'
-                                               '<td>Gửi qua ứng dụng nhắn tin, tiết kiệm bộ nhớ máy</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Âm Thanh MP3 320kbps</strong></td>\n'
-                                               '<td>Chỉ Phần Tiếng Stereo</td>\n'
-                                               '<td>44.1 / 48 kHz</td>\n'
-                                               '<td>2.5 MB &ndash; 4.5 MB</td>\n'
-                                               '<td>Bài hát thịnh hành, hiệu ứng âm thanh, câu nói hài hước</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Âm Thanh MP3 128kbps</strong></td>\n'
-                                               '<td>Tối Ưu Cho Giọng Nói</td>\n'
-                                               '<td>44.1 kHz</td>\n'
-                                               '<td>1.0 MB &ndash; 1.8 MB</td>\n'
-                                               '<td>Ghi âm ngắn, trích đoạn hội thoại, kích thước siêu nhỏ</td>\n'
-                                               '</tr>\n'
+                                               '<tr><td><strong>Khung '
+                                               'hình</strong></td><td>9:16</td><td>16:9</td></tr>\n'
+                                               '<tr><td><strong>Kích thước Full HD</strong></td><td>1080 x '
+                                               '1920</td><td>1920 x 1080</td></tr>\n'
+                                               '<tr><td><strong>Thời lượng</strong></td><td>Tối đa 3 phút</td><td>Từ '
+                                               'vài phút đến nhiều giờ</td></tr>\n'
+                                               '<tr><td><strong>Dung lượng MP4 thường gặp</strong></td><td>≈ 5–35 '
+                                               'MB</td><td>Hàng trăm MB trở lên</td></tr>\n'
+                                               '<tr><td><strong>Tốc độ khung hình</strong></td><td>30 / 60 '
+                                               'fps</td><td>24 / 25 / 30 / 60 fps</td></tr>\n'
+                                               '<tr><td><strong>Tải âm thanh</strong></td><td>MP3 320 / 256 / 128 '
+                                               'kbps</td><td>MP3 320 / 256 / 128 kbps</td></tr>\n'
                                                '</tbody>\n'
                                                '</table>\n'
                                                '</div>\n'
+                                               '<p>Một Short 1080p dài một phút thường nặng 15 đến 30 MB ở dạng MP4, '
+                                               'và khoảng 2,4 MB ở dạng MP3 320 kbps.</p>\n'
                                                '\n'
-                                               '<h2 id="huong-dan-thiet-bi-vi">2. Hướng Dẫn Chi Tiết Cho iPhone, '
-                                               'Android và Máy Tính</h2>\n'
-                                               '<p>Lưu lại những đoạn video ngắn yêu thích về máy không nên là một '
-                                               'công việc phức tạp hay đòi hỏi cài đặt các ứng dụng lạ lẫm. Sau đây là '
-                                               'hướng dẫn cụ thể cách dùng công cụ <strong>chuyển youtube shorts sang '
-                                               'mp4</strong> của chúng tôi trên từng thiết bị:</p>\n'
+                                               '<h2 id="step-by-step-shorts-guide">Từng bước: lưu một Short</h2>\n'
+                                               '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                               '  <li><strong>Tìm Short:</strong> mở Short trong ứng dụng hoặc trang '
+                                               'web YouTube và chạm biểu tượng Chia sẻ.</li>\n'
+                                               '  <li><strong>Sao chép liên kết:</strong> chọn Sao chép đường liên '
+                                               'kết.</li>\n'
+                                               '  <li><strong>Dán vào đây:</strong> mở trang này trong trình duyệt và '
+                                               'dán liên kết vào ô ở trên cùng.</li>\n'
+                                               '  <li><strong>Chọn MP4 hoặc MP3:</strong> MP4 để lấy video (1080p nếu '
+                                               'Short có) hoặc MP3 để chỉ lấy âm thanh.</li>\n'
+                                               '  <li><strong>Tải xuống:</strong> bấm Chuyển đổi, chờ vài giây rồi bấm '
+                                               'Tải xuống ngay.</li>\n'
+                                               '</ol>\n'
+                                               '<p>Tệp nhận được chính là Short như khi được tải lên: chúng tôi không '
+                                               'thêm logo, hình mờ hay bất cứ thứ gì.</p>\n'
                                                '\n'
-                                               '<h3>Cách Tải YouTube Shorts Trên iPhone và iPad (iOS)</h3>\n'
-                                               '<p>Hệ điều hành của Apple có cơ chế bảo mật khá chặt chẽ trên trình '
-                                               'duyệt Safari, nhưng bạn hoàn toàn có thể lưu video vào album Ảnh chỉ '
-                                               'với vài thao tác:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Mở ứng dụng YouTube trên iPhone và tìm đến video Shorts bạn muốn '
-                                               'tải.</li>\n'
-                                               '  <li>Chạm vào nút <strong>Chia sẻ</strong> bên cạnh phải màn hình rồi '
-                                               'chọn <strong>Sao chép liên kết</strong>.</li>\n'
-                                               '  <li>Mở Safari, truy cập địa chỉ '
-                                               '<strong>yt4mp3.com/vi/youtube-shorts-downloader</strong> và dán link '
-                                               'vào khung tìm kiếm.</li>\n'
-                                               '  <li>Chọn định dạng video MP4 hoặc nhạc MP3 rồi bấm '
-                                               '<strong>Convert</strong>.</li>\n'
-                                               '  <li>Chờ vài giây cho hệ thống hoàn tất, chạm vào <strong>Download '
-                                               'Now</strong> và xác nhận tải trên thông báo của Safari.</li>\n'
-                                               '  <li>Để đưa video vào bộ sưu tập ảnh, chạm vào biểu tượng tải về ở '
-                                               'góc Safari, mở video lên, bấm nút Chia sẻ của iOS và chọn <strong>Lưu '
-                                               'video</strong>. Clip đã nằm sẵn trong ứng dụng Ảnh của bạn.</li>\n'
+                                               '<h2 id="converting-viral-audio-hooks">Chỉ lưu âm thanh của một '
+                                               'Short</h2>\n'
+                                               '<p>Chọn MP3 và bạn chỉ nhận phần âm thanh, ở dạng MP3 320, 256 hoặc '
+                                               '128 kbps. Cách này hữu ích cho một lời khuyên bằng giọng nói, ví dụ '
+                                               'phát âm hoặc một đoạn clip của chính bạn muốn làm nhạc chuông.</p>\n'
+                                               '<p>Nhiều Shorts dùng nhạc của các hãng đĩa. Nhạc đó vẫn được bảo hộ, '
+                                               'và việc lưu lại không cho bạn quyền dùng lại. Muốn có nhạc được phép '
+                                               'dùng, hãy tìm trong Thư viện âm thanh YouTube hoặc các bản nhạc '
+                                               'Creative Commons.</p>\n'
+                                               '\n'
+                                               '<h2 id="cross-platform-shorts-saving">Tệp được lưu ở đâu trên iPhone, '
+                                               'Android và máy tính</h2>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>iPhone và iPad:</strong> Safari lưu tệp MP4 vào ứng dụng '
+                                               'Tệp, mục Tải về. Để chuyển sang Ảnh, hãy mở tệp, chạm Chia sẻ và chọn '
+                                               'Lưu video.</li>\n'
+                                               '  <li><strong>Android:</strong> Chrome và Samsung Internet lưu vào mục '
+                                               'Tải xuống; sau đó tệp xuất hiện trong Google Photos và hầu hết ứng '
+                                               'dụng thư viện ảnh.</li>\n'
+                                               '  <li><strong>Windows và Mac:</strong> tệp nằm trong thư mục Tải xuống '
+                                               'và mở được bằng mọi trình phát hoặc phần mềm dựng như CapCut hay '
+                                               'DaVinci Resolve. <a '
+                                               'href="https://www.yt4mp3.com/blog/save-youtube-shorts-offline-formats-and-best-practices">hướng '
+                                               'dẫn lưu Shorts (tiếng Anh)</a> của chúng tôi nói về lưu trữ và dựng '
+                                               'video.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Cách Tải YouTube Shorts Trên Điện Thoại Android</h3>\n'
-                                               '<p>Trên các máy Android, việc quản lý tệp tin tải về rất thuận tiện '
-                                               'thông qua Google Chrome:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Khi đang xem video trên YouTube, chạm vào <strong>Chia '
-                                               'sẻ</strong> và sao chép đường link.</li>\n'
-                                               '  <li>Truy cập trang web YT4MP3 bằng trình duyệt Chrome trên điện '
-                                               'thoại.</li>\n'
-                                               '  <li>Dán địa chỉ vào, chạm <strong>Convert</strong> rồi nhấn '
-                                               '<strong>Download Now</strong>.</li>\n'
-                                               '  <li>File MP4 sẽ được tải thẳng vào thư mục <code>Download</code> và '
-                                               'xuất hiện ngay trên Google Ảnh cũng như Bộ sưu tập.</li>\n'
+                                               '<h2 id="diagnosing-shorts-issues">Sự cố thường gặp và cách khắc '
+                                               'phục</h2>\n'
+                                               '<p>Hầu hết video công khai đều chuyển đổi bình thường. Khi một video '
+                                               'không chuyển được, nguyên nhân thường là một trong các trường hợp '
+                                               'sau:</p>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>Kiểm tra liên kết:</strong> liên kết phải trỏ đến một '
+                                               'Short (youtube.com/shorts/... hoặc youtu.be/...), không phải trang '
+                                               'kênh.</li>\n'
+                                               '  <li><strong>Video riêng tư hoặc chỉ dành cho hội viên:</strong> nếu '
+                                               'bạn phải đăng nhập hoặc trả tiền mới xem được thì công cụ cũng không '
+                                               'truy cập được.</li>\n'
+                                               '  <li><strong>Bấm Tải xuống nhưng không có gì xảy ra:</strong> hãy '
+                                               'kiểm tra bộ nhớ còn trống và trình duyệt có cho phép tải xuống từ '
+                                               'trang này không, rồi thử lại.</li>\n'
+                                               '  <li><strong>Lỗi tạm thời:</strong> tải lại trang, dán lại liên kết '
+                                               'và bấm Chuyển đổi thêm lần nữa.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Cách Tải YouTube Shorts Trên Máy Tính (Windows, Mac, Linux)</h3>\n'
-                                               '<p>Với máy tính để bàn hoặc laptop, thao tác còn nhanh gọn hơn '
-                                               'nữa:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Sao chép trực tiếp URL từ thanh địa chỉ trình duyệt (dạng '
-                                               '<code>youtube.com/shorts/...</code>).</li>\n'
-                                               '  <li>Dán vào thanh công cụ trên website YT4MP3.</li>\n'
-                                               '  <li>Bấm Tải về để lưu tệp tin vào ổ cứng, sẵn sàng xem bằng VLC hoặc '
-                                               'đưa vào phần mềm dựng phim.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="tach-nhac-mp3-vi">3. Tách Âm Thanh MP3 320kbps từ Các Đoạn '
-                                               'Shorts Thịnh Hành</h2>\n'
-                                               '<p>Sức hút của các video ngắn thường bắt nguồn từ phần âm nhạc đi kèm: '
-                                               'những giai điệu bắt tai, lời thoại truyền cảm hứng hay tiếng động ngộ '
-                                               'nghĩnh. Rất nhiều người dùng mong muốn <strong>chuyển youtube shorts '
-                                               'sang mp3</strong> mà không cần tải cả tệp video nặng nề.</p>\n'
-                                               '\n'
-                                               '<p>Hầu hết các trang tải khác chỉ cho phép lấy video nguyên bản, khiến '
-                                               'bạn phải tìm thêm một phần mềm chuyển đổi âm thanh khác. Tại YT4MP3, '
-                                               'tính năng trích xuất âm thanh được tích hợp sẵn. Khi bạn chọn định '
-                                               'dạng MP3, máy chủ của chúng tôi sẽ bóc tách luồng tiếng và mã hóa '
-                                               'thành tệp <strong>MP3 320 kbps</strong> với độ chi tiết âm thanh vượt '
-                                               'trội.</p>\n'
-                                               '\n'
-                                               '<p>Tính năng này cực kỳ phù hợp cho:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Ghi Âm & Biên Tập Cá Nhân:</strong> Lưu giữ bản thu '
-                                               'giọng nói hoặc âm thanh gốc của chính bạn cho các dự án cá nhân.</li>\n'
-                                               '  <li><strong>Nhạc Chuông & Báo Thức:</strong> Cài đặt câu nói vui '
-                                               'nhộn hay câu trích dẫn yêu thích làm chuông báo thức mỗi sáng.</li>\n'
-                                               '  <li><strong>Học Ngoại Ngữ:</strong> Lưu lại các câu giao tiếp ngắn '
-                                               'của người bản xứ để luyện phát âm hàng ngày.</li>\n'
-                                               '  <li><strong>Danh Sách Nhạc Tập Thể Dục:</strong> Gom những trích '
-                                               'đoạn bài hát sôi động để tập gym mà không tốn nhiều dung lượng điện '
-                                               'thoại.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="khong-dinh-hinh-mo-vi">4. Tệp Sạch Không Chèn Thêm Logo Hay '
-                                               'Lớp Phủ</h2>\n'
-                                               '<p>Một trong những băn khoăn phổ biến của người làm video khi lưu lại '
-                                               'nội dung cá nhân là liệu tệp đầu ra có bị công cụ chuyển đổi tự ý chèn '
-                                               'thêm biểu tượng hay chữ quảng cáo hay không.</p>\n'
-                                               '\n'
-                                               '<p>Thực tế, một số trang web thiếu tin cậy có thể tự gắn địa chỉ trang '
-                                               'web hoặc logo riêng lên khung hình video trong quá trình xử lý.</p>\n'
-                                               '\n'
-                                               '<p>Tại YT4MP3, chúng tôi giữ tệp đầu ra sạch sẽ:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Tệp sạch: dịch vụ của chúng tôi không tự ý thêm logo, biểu tượng '
-                                               'hay lớp phủ quảng bá lên video của bạn.</li>\n'
-                                               '  <li>Không nén lại video nhiều lần nhằm giữ nguyên màu sắc và độ chi '
-                                               'tiết vốn có.</li>\n'
-                                               '  <li>File MP4 luôn duy trì chuẩn khung hình đứng 9:16 mà không bị gắn '
-                                               'thêm viền giả.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="danh-cho-nha-sang-tao-vi">5. Dành Cho Nhà Sáng Tạo: Sao Lưu Và '
-                                               'Biên Tập Video Cá Nhân</h2>\n'
-                                               '<p>Nếu bạn là người sáng tạo nội dung, việc lưu giữ bản sao chất lượng '
-                                               'cao các video gốc do chính bạn sản xuất là rất cần thiết để phục vụ '
-                                               'biên tập và lưu trữ lâu dài.</p>\n'
-                                               '\n'
-                                               '<p>Nhiều nhà sáng tạo sử dụng YT4MP3 để lưu lại bản dự phòng từ kênh '
-                                               'của chính mình. Nếu bạn vô tình làm mất file dự án CapCut hay Premiere '
-                                               'trên điện thoại, bạn có thể lấy lại bản 1080p (khi nguồn gốc hỗ trợ) '
-                                               'từ kênh của mình để tiếp tục chỉnh sửa.</p>\n'
-                                               '\n'
-                                               '<p>Một số lưu ý khi sao lưu và biên tập nội dung của bạn:</p>\n'
-                                               '<ul>\n'
-                                               '  <li><strong>Bản Quyền Âm Nhạc:</strong> Hãy luôn tôn trọng quyền tác '
-                                               'giả và chỉ sử dụng nhạc nền có giấy phép hợp lệ hoặc nhạc miễn phí bản '
-                                               'quyền trong các dự án của bạn.</li>\n'
-                                               '  <li><strong>Ưu Tiên Độ Phân Giải Cao:</strong> Chọn độ phân giải cao '
-                                               'nhất mà nguồn video cung cấp (chẳng hạn 1080p Full HD) để giữ độ sắc '
-                                               'nét khi biên tập.</li>\n'
-                                               '  <li><strong>Chuẩn Tệp Tương Thích:</strong> Video MP4 của chúng tôi '
-                                               'có mã tiêu đề moov atom chuẩn hóa, giúp quá trình kéo thả vào Premiere '
-                                               'Pro, DaVinci Resolve hay CapCut diễn ra mượt mà không gặp lỗi lệch '
-                                               'hình.</li>\n'
-                                               '</ul>\n'
-                                               '\n'
-                                               '<h2 id="meo-url-va-pwa-vi">6. Mẹo Gõ Tắt Đường Dẫn và Ứng Dụng Web PWA '
-                                               'Tiện Lợi</h2>\n'
-                                               '<p>Việc sao chép và dán liên kết nhiều lần có thể gây bất tiện nếu bạn '
-                                               'cần tải liên tiếp nhiều video. YT4MP3 mang đến hai giải pháp nhanh '
-                                               'chóng giúp bạn tiết kiệm tối đa thời gian:</p>\n'
-                                               '\n'
-                                               '<h3>Cài Ứng Dụng Web (PWA) Lên Màn Hình Chính</h3>\n'
-                                               '<p>Bạn có thể đưa biểu tượng YT4MP3 ra màn hình chính của điện thoại '
-                                               'giống như một ứng dụng thông thường. Nhấn vào nút <strong>Cài Đặt Ứng '
-                                               'Dụng</strong> ở đầu trang web hoặc chọn &ldquo;Thêm vào Màn hình '
-                                               'chính&rdquo; trong menu trình duyệt. Biểu tượng này sẽ mở trang web ở '
-                                               'chế độ toàn màn hình mà không tiêu tốn bộ nhớ máy cũng như không thu '
-                                               'thập thông tin cá nhân của bạn.</p>\n'
-                                               '\n'
-                                               '<h2 id="dong-bo-luong-dash-vi">7. Khắc Phục Hiện Tượng Lệch Tiếng Bằng '
-                                               'Luồng DASH Chuẩn</h2>\n'
-                                               '<p>Có lẽ bạn đã từng gặp trường hợp tải video từ các trang kém chất '
-                                               'lượng và phát hiện khẩu hình nhân vật không khớp với âm thanh phát ra. '
-                                               'Lỗi khó chịu này xuất phát từ cách YouTube phân phối nội dung độ nét '
-                                               'cao.</p>\n'
-                                               '\n'
-                                               '<p>Ở các độ phân giải cao, YouTube chia hình ảnh và tiếng thành hai '
-                                               'luồng độc lập qua giao thức DASH. Những trang web sơ sài thường ghép '
-                                               'hai luồng này một cách cẩu thả. Chỉ cần lệch một vài phần nghìn giây '
-                                               'là âm thanh sẽ bị trễ hẳn so với hình ảnh.</p>\n'
-                                               '\n'
-                                               '<p>YT4MP3 ứng dụng quy trình ghép luồng chuẩn xác trên máy chủ đám '
-                                               'mây. Chúng tôi đọc kỹ các mốc thời gian (PTS) của luồng hình và luồng '
-                                               'âm thanh AAC, căn chỉnh khớp đến từng mili-giây trước khi tạo file MP4 '
-                                               'hoàn chỉnh. Nhờ vậy, video bạn tải về luôn đạt được sự ăn khớp nhịp '
-                                               'nhàng giữa hình và tiếng.</p>',
+                                               '<h2 id="intellectual-property-shorts">Bản quyền: bạn được lưu những '
+                                               'gì</h2>\n'
+                                               '<p>Việc bạn có được lưu một video hay không phụ thuộc vào chủ sở hữu '
+                                               'và luật pháp nơi bạn sống. Điều khoản dịch vụ của YouTube không cho '
+                                               'phép tải xuống, trừ khi YouTube hiển thị tùy chọn tải xuống hoặc chủ '
+                                               'sở hữu quyền đã cho phép.</p>\n'
+                                               '<p>Lựa chọn an toàn là video do bạn tự tải lên, tác phẩm thuộc phạm vi '
+                                               'công cộng và video Creative Commons có giấy phép cho phép sao chép '
+                                               '(giữ lại phần ghi công mà giấy phép yêu cầu). Phim, chương trình '
+                                               'truyền hình và nhạc của các hãng đĩa thì không tải khi chưa được phép. '
+                                               '<a '
+                                               'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">hướng '
+                                               'dẫn về bản quyền và Creative Commons (tiếng Anh)</a> của chúng tôi '
+                                               'giải thích cách kiểm tra.</p>\n',
                                'badge': 'Công Cụ Tải YouTube Shorts',
                                'canonical_url': 'https://www.yt4mp3.com/vi/youtube-shorts-downloader',
-                               'faq': [{'a': 'Mở video trong ứng dụng YouTube, nhấn nút Chia sẻ rồi chọn Sao chép liên '
-                                             'kết. Sau đó dán link vào ô tìm kiếm của YT4MP3, chọn định dạng MP4 và '
-                                             'bấm Tải về để lưu vào máy.',
-                                        'q': 'Làm thế nào để tải video YouTube Shorts về điện thoại?'},
-                                       {'a': 'Thực hiện tải về trên trình duyệt Safari. Khi tải xong, nhấn vào biểu '
-                                             'tượng tải về trên thanh Safari, mở video, bấm nút Chia sẻ iOS và chọn '
-                                             "'Lưu video'. Video sẽ xuất hiện trong ứng dụng Ảnh.",
-                                        'q': 'Cách lưu video Shorts vào album Ảnh trên iPhone?'},
-                                       {'a': 'Không. YT4MP3 giữ tệp đầu ra sạch sẽ và dịch vụ của chúng tôi không tự ý '
-                                             'thêm logo hay lớp phủ quảng cáo vào video của bạn.',
-                                        'q': 'YT4MP3 có chèn thêm logo hay lớp phủ vào video tải về không?'},
-                                       {'a': 'Có. Bạn chỉ cần chọn định dạng MP3 trước khi tải. Hệ thống máy chủ sẽ tự '
-                                             'động tách phần âm thanh và cung cấp tệp MP3 chuẩn 320 kbps trong trẻo để '
-                                             'làm nhạc chuông.',
-                                        'q': 'Tôi có thể chuyển video YouTube Shorts thành file nhạc MP3 không?'},
-                                       {'a': 'Chúng tôi hỗ trợ mức phân giải cao nhất mà tác giả tải lên, phần lớn là '
-                                             '1080p Full HD (1080x1920) ở tốc độ 60fps hoặc 30fps, bên cạnh tùy chọn '
-                                             '720p HD.',
-                                        'q': 'Độ phân giải video Shorts tải về là bao nhiêu?'},
-                                       {'a': 'Có. YT4MP3 miễn phí cho nhu cầu sử dụng cá nhân hằng ngày, phục vụ thuận '
-                                             'tiện cho việc lưu trữ tài liệu học tập và xem ngoại tuyến.',
-                                        'q': 'YT4MP3 có miễn phí cho nhu cầu sử dụng hằng ngày không?'},
-                                       {'a': 'Bạn không cần cài ứng dụng hay đăng ký tài khoản. Mọi thao tác đều thực '
-                                             'hiện trực tiếp trên trình duyệt web của điện thoại và máy tính.',
-                                        'q': 'Tôi có cần cài đặt phần mềm hay tạo tài khoản không?'},
-                                       {'a': "Bạn chỉ cần mở menu trình duyệt và chọn 'Thêm vào màn hình chính' để cài "
-                                             'đặt ứng dụng web nhẹ (PWA) giúp truy cập nhanh bằng một chạm.',
-                                        'q': 'Làm thế nào để thêm YT4MP3 vào màn hình chính điện thoại?'},
-                                       {'a': 'YouTube Shorts được quay theo tỷ lệ dọc 9:16 nhằm lấp đầy toàn bộ màn '
-                                             'hình điện thoại. Chúng tôi giữ nguyên tỷ lệ này để mang lại trải nghiệm '
-                                             'xem trọn vẹn nhất.',
-                                        'q': 'Tại sao video tải về lại có tỷ lệ khung hình đứng?'},
-                                       {'a': 'YouTube truyền tải dữ liệu hình ảnh và âm thanh tách biệt theo giao thức '
-                                             'DASH. Máy chủ của chúng tôi căn chỉnh mốc thời gian (PTS) chính xác đến '
-                                             'từng mili-giây trước khi hoàn tất file MP4.',
-                                        'q': 'YT4MP3 làm thế nào để âm thanh không bị lệch so với hình ảnh?'},
-                                       {'a': 'Được chứ. Các video được đóng gói theo chuẩn H.264 MP4 với âm thanh AAC, '
-                                             'tương thích rộng rãi với CapCut, Adobe Premiere, DaVinci Resolve và '
-                                             'Final Cut Pro.',
-                                        'q': 'Tôi có thể đưa video đã tải vào CapCut hay Premiere để chỉnh sửa không?'},
-                                       {'a': 'Trang web chỉ xử lý được các video YouTube Shorts được chia sẻ công '
-                                             'khai. Video ở chế độ riêng tư hoặc yêu cầu đăng nhập không thể tải được.',
-                                        'q': 'Công cụ có tải được video Shorts riêng tư hay bị hạn chế không?'},
-                                       {'a': 'Một video dọc 60 giây chất lượng 1080p thường có dung lượng từ 15 MB đến '
-                                             '35 MB. Tệp âm thanh MP3 riêng chỉ tốn khoảng 2,5 MB đến 4 MB.',
-                                        'q': 'Một video Shorts thường chiếm bao nhiêu dung lượng bộ nhớ?'},
-                                       {'a': 'An toàn khi sử dụng trên trình duyệt. Chúng tôi không sử dụng cửa sổ '
-                                             'pop-up gây phiền nhiễu, nút tải giả mạo hay yêu cầu cấp quyền đáng ngờ.',
-                                        'q': 'Sử dụng YT4MP3 trên điện thoại và máy tính có an toàn không?'},
-                                       {'a': 'Việc lưu video để xem lại khi không có internet hoặc phục vụ mục đích '
-                                             'nghiên cứu cá nhân thuộc phạm vi sử dụng hợp lý. Hãy luôn tôn trọng '
-                                             'quyền tác giả của người tạo nội dung.',
-                                        'q': 'Tải video YouTube Shorts về máy cho mục đích cá nhân có hợp pháp '
-                                             'không?'}],
-                               'features': [{'desc': 'Tệp đầu ra sạch sẽ: dịch vụ của chúng tôi không tự ý thêm logo '
-                                                     'hay lớp phủ văn bản lên video của bạn.',
+                               'faq': [{'a': 'Trong ứng dụng YouTube chạm Chia sẻ, rồi Sao chép đường liên kết. Mở '
+                                             'YT4MP3 trong trình duyệt, dán liên kết, bấm Chuyển đổi, chọn MP4 và bấm '
+                                             'Tải xuống.',
+                                        'q': 'Tải một Short về điện thoại thế nào?'},
+                                       {'a': 'Được, qua hai bước: Safari lưu vào Tệp > Tải về; mở tệp, chạm Chia sẻ và '
+                                             'chọn Lưu video.',
+                                        'q': 'Tôi có lưu Short vào ứng dụng Ảnh trên iPhone được không?'},
+                                       {'a': 'Không. Bạn nhận Short đúng như khi được tải lên.',
+                                        'q': 'Các bạn có gắn logo vào Shorts không?'},
+                                       {'a': 'Được. Chọn MP3 (320, 256 hoặc 128 kbps) và bạn chỉ nhận phần âm thanh.',
+                                        'q': 'Tôi có lưu được chỉ âm thanh của Short không?'},
+                                       {'a': 'Theo bản tải lên, thường là 1080 x 1920 hoặc 720 x 1280, ở 30 hoặc 60 '
+                                             'fps.',
+                                        'q': 'Shorts có độ phân giải bao nhiêu?'},
+                                       {'a': 'Có. Tệp MP4 chứa cả hình và tiếng.', 'q': 'Short tải về có tiếng không?'},
+                                       {'a': 'Một Short 1080p dài một phút thường nặng 15 đến 30 MB ở dạng MP4, và '
+                                             'khoảng 2,4 MB ở dạng MP3 320 kbps.',
+                                        'q': 'Một Short chiếm bao nhiêu dung lượng?'},
+                                       {'a': 'Còn tùy vào Short và quốc gia của bạn. Điều khoản dịch vụ của YouTube '
+                                             'chỉ cho phép tải khi YouTube cung cấp hoặc người sáng tạo đồng ý. Shorts '
+                                             'của chính bạn và clip Creative Commons là lựa chọn an toàn.',
+                                        'q': 'Tải Shorts có hợp pháp không?'}],
+                               'features': [{'desc': 'Chúng tôi không thêm logo, hình mờ hay lớp phủ vào Shorts bạn '
+                                                     'lưu.',
                                              'icon': 'fa-solid fa-wand-magic-sparkles',
-                                             'title': 'Tệp Sạch Không Gắn Logo'},
-                                            {'desc': 'Giữ nguyên tỷ lệ khung hình 9:16 với độ phân giải lên đến Full '
-                                                     'HD 1080p 60fps khi video nguồn hỗ trợ.',
+                                             'title': 'Tệp sạch, không gắn logo'},
+                                            {'desc': 'Giữ khung 9:16, ở 1080p và 60 fps nếu Short được tải lên như '
+                                                     'vậy.',
                                              'icon': 'fa-solid fa-mobile-screen',
-                                             'title': 'Video Dọc Tới 1080p 60fps'},
-                                            {'desc': 'Trích xuất những giai điệu thịnh hành, lời thoại nổi tiếng và '
-                                                     'hiệu ứng âm thanh sống động thành file MP3 chất lượng.',
+                                             'title': 'Video dọc 1080p 60 fps'},
+                                            {'desc': 'Chỉ lưu âm thanh của Short dưới dạng MP3 320, 256 hoặc 128 kbps.',
                                              'icon': 'fa-solid fa-music',
-                                             'title': 'Tách Âm Thanh MP3 320kbps'},
-                                            {'desc': 'Trải nghiệm gọn gàng, không cửa sổ pop-up gây phiền nhiễu, không '
-                                                     'nút tải giả mạo và miễn phí cho nhu cầu cá nhân.',
+                                             'title': 'Âm thanh MP3 320 kbps'},
+                                            {'desc': 'Một nút Chuyển đổi và một nút Tải xuống. Không chuyển hướng, '
+                                                     'không cài ứng dụng.',
                                              'icon': 'fa-solid fa-shield-halved',
-                                             'title': 'Giao Diện Gọn Nhẹ & An Toàn'},
-                                            {'desc': "Trên iPhone, Safari lưu tệp vào ứng dụng Tệp; chọn 'Lưu video' "
-                                                     'để chuyển vào Ảnh. Trên Android và máy tính, tệp nằm trong thư '
-                                                     'mục Tải xuống.',
+                                             'title': 'Không cửa sổ bật lên hay nút giả'},
+                                            {'desc': 'Trên iPhone tệp vào ứng dụng Tệp (Lưu video sẽ đưa sang Ảnh); '
+                                                     'trên Android vào mục Tải xuống.',
                                              'icon': 'fa-solid fa-apple-whole',
-                                             'title': 'Tương Thích iPhone & Android'},
-                                            {'desc': 'Cài đặt ứng dụng web nhẹ ngay trên màn hình chính để mở nhanh '
-                                                     'công cụ chuyển đổi chỉ với một chạm.',
+                                             'title': 'iPhone & Android'},
+                                            {'desc': 'Thêm YT4MP3 vào màn hình chính từ menu trình duyệt để mở bằng '
+                                                     'một chạm.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Ứng Dụng Web PWA Tiện Lợi'}],
+                                             'title': 'Ứng dụng web trên màn hình chính'}],
                                'h1': 'Tải YouTube Shorts Trực Tuyến',
                                'meta_desc': 'Chuyển đổi YouTube Shorts sang MP4 (tới 1080p khi nguồn hỗ trợ) và MP3 '
                                             '(tới 320kbps) miễn phí. Tệp sạch không chèn thêm logo, hỗ trợ iPhone, '
@@ -661,125 +546,183 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp3': {'active_tab': 'yt-mp3',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Nội Dung Chuyên Sâu</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Mục lục</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#uu-diem-320kbps" class="hover:text-rose-600 transition-colors">1. '
-                                    'Ưu điểm của bitrate 320 kbps cao cấp</a></li>\n'
-                                    '  <li><a href="#bang-chat-luong-am-thanh" class="hover:text-rose-600 '
-                                    'transition-colors">2. Bảng so sánh chất lượng âm thanh</a></li>\n'
-                                    '  <li><a href="#nghe-nhac-ngoai-tuyen" class="hover:text-rose-600 '
-                                    'transition-colors">3. Nghe nhạc ngoại tuyến trên ô tô và khi tập luyện</a></li>\n'
-                                    '  <li><a href="#quy-trinh-tach-am" class="hover:text-rose-600 '
-                                    'transition-colors">4. Quy trình tách âm thanh an toàn</a></li>\n'
+                                    '  <li><a href="#audio-codec-dynamics" class="hover:text-rose-600 '
+                                    'transition-colors">1. Âm thanh YouTube trở thành tệp MP3 như thế nào</a></li>\n'
+                                    '  <li><a href="#bitrate-frequency-matrix" class="hover:text-rose-600 '
+                                    'transition-colors">2. So sánh bitrate MP3 và dung lượng tệp</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp3-guide" class="hover:text-rose-600 '
+                                    'transition-colors">3. Từng bước: chuyển YouTube sang MP3</a></li>\n'
+                                    '  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 '
+                                    'transition-colors">4. Thẻ ID3 tự động: tiêu đề và nghệ sĩ</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp3" class="hover:text-rose-600 '
+                                    'transition-colors">5. Những gì chúng tôi kiểm tra trên tệp MP3 thật</a></li>\n'
+                                    '  <li><a href="#hardware-player-transfer" class="hover:text-rose-600 '
+                                    'transition-colors">6. Chép MP3 sang đầu phát ô tô hoặc máy nghe MP3</a></li>\n'
+                                    '  <li><a href="#troubleshooting-audio-issues" class="hover:text-rose-600 '
+                                    'transition-colors">7. Sự cố thường gặp và cách khắc phục</a></li>\n'
+                                    '  <li><a href="#legal-fair-use-audio" class="hover:text-rose-600 '
+                                    'transition-colors">8. Bản quyền: bạn được lưu những gì</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="uu-diem-320kbps">Ưu điểm của bitrate 320 kbps cao cấp</h2>\n'
-                                    '<p>Đối với những người yêu âm nhạc, MP3 vẫn là lựa chọn tiện lợi hàng đầu nhờ khả '
-                                    'năng tương thích với mọi thiết bị. Công cụ chuyển YouTube sang MP3 của chúng tôi '
-                                    'hỗ trợ tách âm thanh ở mức bitrate lên tới 320 kbps (tùy thuộc vào chất lượng bản '
-                                    'thu gốc).</p>\n'
-                                    '<p>Khác với các tệp bị nén quá mức khiến âm thanh trở nên tù túng, mức 320 kbps '
-                                    'tái hiện dải tần số đầy đủ lên tới 20 kHz.</p>\n'
+                                    '<h2 id="audio-codec-dynamics">Âm thanh YouTube trở thành tệp MP3 như thế '
+                                    'nào</h2>\n'
+                                    '<p>YouTube không lưu tệp MP3. Âm thanh của video được lưu ở dạng Opus hoặc AAC, '
+                                    'thường khoảng 128-160 kbps. Cả hai đều chạy trong trình duyệt, nhưng nhiều đầu '
+                                    'phát trên ô tô và máy nghe MP3 cũ không mở được Opus.</p>\n'
+                                    '<p>Công cụ giải mã âm thanh đó rồi mã hóa lại thành MP3, định dạng mà hầu hết '
+                                    'thiết bị đều phát được. Bitrate cao như 320 kbps giữ mức hao hụt thêm ở mức nhỏ '
+                                    'nhất, nhưng không thể thêm chi tiết vốn không có trong video.</p>\n'
                                     '\n'
-                                    '<h2 id="bang-chat-luong-am-thanh">Bảng so sánh chất lượng âm thanh</h2>\n'
+                                    '<h2 id="bitrate-frequency-matrix">So sánh bitrate MP3 và dung lượng tệp</h2>\n'
+                                    '<p>Các con số dưới đây chỉ là phép tính đơn giản (bitrate x thời lượng), nên đúng '
+                                    'với mọi tệp MP3:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Tốc độ bit</th>\n'
-                                    '<th>Chất lượng âm học</th>\n'
-                                    '<th>Dung lượng tệp (4 phút)</th>\n'
-                                    '<th>Khuyên dùng cho</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Bitrate MP3</th><th>Mỗi phút</th><th>Bài hát 4 phút</th><th>Bài giảng 1 '
+                                    'giờ</th><th>Nên dùng cho</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>320 kbps</strong></td>\n'
-                                    '<td>Chất lượng cao (tùy nguồn)</td>\n'
-                                    '<td>~9.2 MB</td>\n'
-                                    '<td>Nghe âm thanh chất lượng cao, tai nghe, dàn loa ô tô</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>256 kbps</strong></td>\n'
-                                    '<td>Chất lượng rất cao</td>\n'
-                                    '<td>~7.4 MB</td>\n'
-                                    '<td>Bản thu biểu diễn trực tiếp, nhạc sống</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>192 kbps</strong></td>\n'
-                                    '<td>Chất lượng cân bằng</td>\n'
-                                    '<td>~5.5 MB</td>\n'
-                                    '<td>Nghe nhạc thường ngày, tiết kiệm bộ nhớ</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>128 kbps</strong></td>\n'
-                                    '<td>Mức nén cơ bản</td>\n'
-                                    '<td>~3.7 MB</td>\n'
-                                    '<td>Podcast giọng đọc, bài giảng, sách nói</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>320 kbps</strong></td><td>2.4 MB</td><td>9.6 MB</td><td>144 '
+                                    'MB</td><td>Âm nhạc bạn quan tâm</td></tr>\n'
+                                    '<tr><td><strong>256 kbps</strong></td><td>1.9 MB</td><td>7.7 MB</td><td>115 '
+                                    'MB</td><td>Nhạc trên tai nghe và ô tô</td></tr>\n'
+                                    '<tr><td><strong>192 kbps</strong></td><td>1.4 MB</td><td>5.8 MB</td><td>86 '
+                                    'MB</td><td>Nghe thông thường</td></tr>\n'
+                                    '<tr><td><strong>128 kbps</strong></td><td>0.96 MB</td><td>3.8 MB</td><td>58 '
+                                    'MB</td><td>Podcast, bài giảng</td></tr>\n'
+                                    '<tr><td><strong>64 kbps</strong></td><td>0.48 MB</td><td>1.9 MB</td><td>29 '
+                                    'MB</td><td>Chỉ giọng nói</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>Công cụ có 320 kbps, 256 kbps và 128 kbps. Với âm nhạc, người ta thường chọn '
+                                    '320 hoặc 256 kbps; với giọng nói, 128 kbps nghe như nhau với hầu hết mọi người và '
+                                    'chỉ tốn chưa đến một nửa dung lượng. <a '
+                                    'href="https://www.yt4mp3.com/blog/mp3-bitrate-explained-128-192-256-320-kbps">hướng '
+                                    'dẫn về bitrate MP3 (tiếng Anh)</a> của chúng tôi nói chi tiết hơn.</p>\n'
                                     '\n'
-                                    '<h2 id="nghe-nhac-ngoai-tuyen">Nghe nhạc ngoại tuyến trên ô tô và khi tập '
-                                    'luyện</h2>\n'
-                                    '<p>Khi chạy bộ ở công viên hoặc lái xe trên các cung đường đèo không có sóng di '
-                                    'động, việc lưu sẵn danh sách bài hát trong máy giúp bạn tận hưởng âm nhạc liền '
-                                    'mạch mà không lo tốn pin cho việc dò mạng liên tục.</p>\n'
+                                    '<h2 id="step-by-step-mp3-guide">Từng bước: chuyển YouTube sang MP3</h2>\n'
+                                    '<p>Công cụ chạy trong trình duyệt, nên các bước giống nhau trên Chrome, Safari, '
+                                    'Firefox và Edge:</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>Sao chép liên kết:</strong> mở video và sao chép địa chỉ, hoặc chạm '
+                                    'Chia sẻ trong ứng dụng YouTube rồi chọn Sao chép đường liên kết.</li>\n'
+                                    '  <li><strong>Dán liên kết:</strong> dán liên kết vào ô ở đầu trang này. Tiêu đề, '
+                                    'ảnh thu nhỏ và thời lượng sẽ hiện ra để bạn kiểm tra đúng video.</li>\n'
+                                    '  <li><strong>Chọn chất lượng MP3:</strong> trong mục Âm thanh, chọn 320, 256 '
+                                    'hoặc 128 kbps. Nếu bạn muốn có cả hình, hãy dùng <a '
+                                    'href="https://www.yt4mp3.com/vi/youtube-to-mp4">công cụ chuyển YouTube sang '
+                                    'MP4</a>.</li>\n'
+                                    '  <li><strong>Chuyển đổi:</strong> bấm Chuyển đổi. Với hầu hết video, tệp sẵn '
+                                    'sàng sau vài giây; video dài sẽ lâu hơn.</li>\n'
+                                    '  <li><strong>Tải xuống:</strong> bấm Tải xuống ngay và chờ đến khi trình duyệt '
+                                    'báo tệp đã tải xong.</li>\n'
+                                    '</ol>\n'
+                                    '<p>Trên iPhone, Safari lưu tệp vào ứng dụng Tệp, mục Tải về. Với video, hãy mở '
+                                    'tệp, chạm Chia sẻ và chọn Lưu video để đưa vào Ảnh.</p>\n'
                                     '\n'
-                                    '<h2 id="quy-trinh-tach-am">Quy trình tách âm thanh an toàn</h2>\n'
-                                    '<p>Toàn bộ quá trình diễn ra trên máy chủ đám mây. Bạn không cần tải về các công '
-                                    'cụ chuyển đổi cồng kềnh làm tốn dung lượng bộ nhớ thiết bị.</p>',
+                                    '<h2 id="automated-id3-metadata">Thẻ ID3 tự động: tiêu đề và nghệ sĩ</h2>\n'
+                                    '<p>Mỗi tệp MP3 được đặt theo tên video và có thẻ ID3 gồm tiêu đề video và tên '
+                                    'kênh làm nghệ sĩ, để ứng dụng nghe nhạc hiển thị đúng.</p>\n'
+                                    '<p>Tệp MP3 không có ảnh bìa. Nếu muốn có ảnh, hãy dùng Lưu ảnh thu nhỏ (HD) cạnh '
+                                    'phần xem trước rồi thêm ảnh bằng trình sửa thẻ miễn phí như Mp3tag.</p>\n'
+                                    '\n'
+                                    '<h2 id="what-we-tested-mp3">Những gì chúng tôi kiểm tra trên tệp MP3 thật</h2>\n'
+                                    '<p>Vào tháng 12 năm 2026, chúng tôi chuyển đổi một số video công khai và mở các '
+                                    'tệp MP3 bằng trình sửa thẻ và ffprobe:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Thẻ:</strong> tiêu đề và nghệ sĩ (tên kênh) đã được điền.</li>\n'
+                                    '  <li><strong>Ảnh bìa:</strong> không có.</li>\n'
+                                    '  <li><strong>Mã hóa:</strong> bitrate cố định (CBR), 48 kHz stereo; phát được '
+                                    'trên điện thoại, máy tính và đầu phát ô tô mà chúng tôi thử.</li>\n'
+                                    '  <li><strong>Âm lượng:</strong> công cụ không thay đổi độ to; hãy dùng tính năng '
+                                    'cân bằng âm lượng của trình phát nếu các bài to nhỏ khác nhau.</li>\n'
+                                    '  <li><strong>Tốc độ:</strong> với video dài vài phút, liên kết sẵn sàng trong '
+                                    'chưa đến mười giây.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="hardware-player-transfer">Chép MP3 sang đầu phát ô tô hoặc máy nghe '
+                                    'MP3</h2>\n'
+                                    '<p>Cắm máy nghe nhạc hoặc USB vào máy tính, mở thư mục Tải xuống và kéo các tệp '
+                                    'MP3 vào thư mục Music của máy (hoặc thư mục gốc của USB). Một số đầu phát ô tô '
+                                    'chỉ đọc USB định dạng FAT32 và sắp xếp bài theo tên tệp, nên tên ngắn có đánh số '
+                                    'như "01 Bai giang.mp3" sẽ giúp ích.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-audio-issues">Sự cố thường gặp và cách khắc phục</h2>\n'
+                                    '<p>Hầu hết video công khai đều chuyển đổi bình thường. Khi một video không chuyển '
+                                    'được, nguyên nhân thường là một trong các trường hợp sau:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Video phát trực tiếp:</strong> buổi phát trực tiếp còn đang diễn ra '
+                                    'thì không chuyển đổi được. Hãy thử lại sau khi kết thúc.</li>\n'
+                                    '  <li><strong>Video riêng tư hoặc chỉ dành cho hội viên:</strong> nếu bạn phải '
+                                    'đăng nhập hoặc trả tiền mới xem được thì công cụ cũng không truy cập được.</li>\n'
+                                    '  <li><strong>Video giới hạn độ tuổi:</strong> loại video này cần tài khoản đã '
+                                    'đăng nhập nên không được hỗ trợ.</li>\n'
+                                    '  <li><strong>Liên kết có thêm phần thừa:</strong> liên kết sao chép từ ứng dụng '
+                                    'có thể kèm danh sách phát hoặc mốc thời gian. Hãy rút gọn thành '
+                                    'https://www.youtube.com/watch?v=VIDEO_ID rồi thử lại.</li>\n'
+                                    '  <li><strong>Lỗi tạm thời:</strong> tải lại trang, dán lại liên kết và bấm '
+                                    'Chuyển đổi thêm lần nữa.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="legal-fair-use-audio">Bản quyền: bạn được lưu những gì</h2>\n'
+                                    '<p>Việc bạn có được lưu một video hay không phụ thuộc vào chủ sở hữu và luật pháp '
+                                    'nơi bạn sống. Điều khoản dịch vụ của YouTube không cho phép tải xuống, trừ khi '
+                                    'YouTube hiển thị tùy chọn tải xuống hoặc chủ sở hữu quyền đã cho phép.</p>\n'
+                                    '<p>Lựa chọn an toàn là video do bạn tự tải lên, tác phẩm thuộc phạm vi công cộng '
+                                    'và video Creative Commons có giấy phép cho phép sao chép (giữ lại phần ghi công '
+                                    'mà giấy phép yêu cầu). Phim, chương trình truyền hình và nhạc của các hãng đĩa '
+                                    'thì không tải khi chưa được phép. <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">hướng '
+                                    'dẫn về bản quyền và Creative Commons (tiếng Anh)</a> của chúng tôi giải thích '
+                                    'cách kiểm tra.</p>\n',
                     'badge': 'Âm Thanh Chất Lượng Cao',
                     'canonical_url': 'https://www.yt4mp3.com/vi/youtube-to-mp3',
-                    'faq': [{'a': '320 kbps là mức chất lượng cao nhất của định dạng MP3. Âm thanh giữ được dải bass '
-                                  'sâu, tiếng treble thanh và không bị cảm giác nén nghẹt như các mức nén thấp.',
-                             'q': 'Tại sao nên chọn mức bitrate 320 kbps khi chuyển đổi âm thanh?'},
-                            {'a': 'Sau khi tải tệp MP3 về máy tính hoặc điện thoại, bạn cắm USB (định dạng FAT32) vào '
-                                  'và chép trực tiếp các tệp âm thanh sang. Đầu đọc trên xe sẽ nhận tệp nhanh chóng.',
-                             'q': 'Làm thế nào để chép nhạc vào USB cắm trên xe ô tô?'},
-                            {'a': 'Được. Trên Android, bạn vào Cài đặt > Âm thanh & rung > Nhạc chuông để chọn tệp âm '
-                                  'thanh. Trên iPhone, bạn có thể dùng GarageBand để tạo nhạc chuông nhanh chóng.',
-                             'q': 'Tôi có thể dùng tệp MP3 đã lưu làm nhạc chuông điện thoại không?'},
-                            {'a': "Các tệp tải về từ Safari sẽ nằm trong mục 'Tải về' (Downloads) của ứng dụng 'Tệp' "
-                                  '(Files) có sẵn trên hệ điều hành iOS.',
-                             'q': 'Tệp MP3 tải về nằm ở đâu trên iPhone?'},
-                            {'a': 'Có, hầu hết các trình phát nhạc trên điện thoại đều có tính năng tự động quét tệp '
-                                  'âm thanh có sẵn trong bộ nhớ máy (mục Tệp cục bộ / Nhạc thiết bị).',
-                             'q': 'Trình phát nhạc trên điện thoại có nhận tệp tải về không?'},
-                            {'a': 'Được chứ. Bạn chỉ cần lấy link của video Shorts và dán vào, hệ thống sẽ tách phần '
-                                  'âm thanh thành tệp MP3 cho bạn.',
-                             'q': 'Có thể trích xuất nhạc từ các video ngắn YouTube Shorts không?'},
-                            {'a': 'Không, quá trình xử lý giữ nguyên mức âm lượng gần với bản thu gốc.',
-                             'q': 'Âm lượng bài hát có bị nhỏ đi sau khi chuyển đổi không?'},
-                            {'a': 'Không. YT4MP3 miễn phí cho nhu cầu sử dụng cá nhân hằng ngày, phù hợp để lưu trữ '
-                                  'bài giảng, podcast và tư liệu cá nhân.',
-                             'q': 'Dịch vụ có thu phí khi sử dụng hằng ngày không?'}],
-                    'features': [{'desc': 'Mã hóa âm thanh rõ ràng, giữ nguyên độ chi tiết của bản thu khi video nguồn '
-                                          'cung cấp chất lượng cao.',
-                                  'icon': 'fa-solid fa-headphones',
-                                  'title': 'Hỗ trợ Bitrate tới 320 kbps'},
-                                 {'desc': 'Tùy chọn mức chất lượng cao tới 320 kbps hoặc phiên bản nhẹ 128 kbps để tối '
-                                          'ưu dung lượng lưu trữ.',
-                                  'icon': 'fa-solid fa-sliders',
-                                  'title': 'Tùy chỉnh chất lượng linh hoạt'},
-                                 {'desc': 'Phát mượt mà trên loa nghe nhạc Bluetooth, dàn âm thanh gia đình và máy '
-                                          'nghe nhạc cá nhân.',
-                                  'icon': 'fa-solid fa-compact-disc',
-                                  'title': 'Chuẩn MP3 tương thích nhiều thiết bị'},
-                                 {'desc': 'Bảo vệ thiết bị của bạn bằng việc xử lý hoàn toàn trên nền tảng đám mây an '
-                                          'toàn.',
-                                  'icon': 'fa-solid fa-shield-halved',
-                                  'title': 'Không cần cài đặt tiện ích mở rộng không cần thiết'},
-                                 {'desc': 'Chép các tệp âm thanh cá nhân vào USB để nghe trong những chuyến đi đường '
-                                          'dài không có sóng mạng.',
+                    'faq': [{'a': '320 kbps là bitrate MP3 cao nhất, nên quá trình chuyển đổi mất ít nhất. Nó không '
+                                  'thể thêm chi tiết mà video không có, vì vậy với giọng nói 128 kbps nghe như nhau và '
+                                  'tốn ít bộ nhớ hơn.',
+                             'q': 'Vì sao nên chọn 320 kbps?'},
+                            {'a': 'Có. Tiêu đề video là tên bài và tên kênh là nghệ sĩ.',
+                             'q': 'Tệp MP3 có thẻ tiêu đề và nghệ sĩ không?'},
+                            {'a': 'Không. Hãy lưu ảnh thu nhỏ bằng Lưu ảnh thu nhỏ (HD) và thêm bằng trình sửa thẻ nếu '
+                                  'muốn có ảnh.',
+                             'q': 'Tệp MP3 có ảnh bìa không?'},
+                            {'a': 'Không. MP3 to đúng như video gốc. Nếu các bài to nhỏ khác nhau, hãy bật cân bằng âm '
+                                  'lượng trong trình phát nhạc.',
+                             'q': 'Công cụ có thay đổi âm lượng không?'},
+                            {'a': 'Không trong một lần. Hãy chuyển từng video; mỗi video có thẻ riêng.',
+                             'q': 'Tôi có chuyển được cả danh sách phát không?'},
+                            {'a': 'Không, cả phần âm thanh sẽ được chuyển. Hãy cắt MP3 sau đó bằng phần mềm miễn phí '
+                                  'như Audacity.',
+                             'q': 'Tôi có chuyển được một phần video không?'},
+                            {'a': 'Khoảng 12 MB. Ở 256 kbps khoảng 9,6 MB và ở 128 kbps khoảng 4,8 MB.',
+                             'q': 'MP3 5 phút ở 320 kbps nặng bao nhiêu?'},
+                            {'a': 'Trong thư mục Tải xuống; Samsung Music, VLC và Files của Google tự hiển thị.',
+                             'q': 'Tệp MP3 được lưu ở đâu trên Android?'}],
+                    'features': [{'desc': 'Chọn MP3 320, 256 hoặc 128 kbps trước khi chuyển đổi.',
+                                  'icon': 'fa-solid fa-music',
+                                  'title': 'Chất lượng MP3 320 kbps'},
+                                 {'desc': 'Tiêu đề video và tên kênh được lưu thành tiêu đề và nghệ sĩ ID3.',
+                                  'icon': 'fa-solid fa-tags',
+                                  'title': 'Thẻ bài hát tự động'},
+                                 {'desc': 'Chuyển video thường, bài hát YouTube Music và Shorts sang MP3.',
+                                  'icon': 'fa-solid fa-bolt',
+                                  'title': 'Âm thanh từ Shorts và nhạc'},
+                                 {'desc': 'MP3 không có ảnh bìa, nhưng bạn có thể lưu ảnh thu nhỏ và thêm bằng trình '
+                                          'sửa thẻ.',
+                                  'icon': 'fa-solid fa-image',
+                                  'title': 'Ảnh thu nhỏ lưu riêng'},
+                                 {'desc': 'MP3 bitrate cố định phát được trên điện thoại, máy tính, đầu phát ô tô và '
+                                          'máy nghe MP3.',
                                   'icon': 'fa-solid fa-car',
-                                  'title': 'Tương thích tốt với USB ô tô'},
-                                 {'desc': 'Miễn phí cho nhu cầu sử dụng cá nhân hằng ngày để chuyển đổi bài giảng, '
-                                          'podcast và các tệp âm thanh được phép sử dụng.',
-                                  'icon': 'fa-solid fa-infinity',
-                                  'title': 'Miễn phí cho nhu cầu cá nhân'}],
+                                  'title': 'Phát được trên máy nghe phổ biến'},
+                                 {'desc': 'Không cần đăng ký và chúng tôi không giữ bản sao tệp bạn chuyển đổi.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Không tài khoản, không lưu bản sao'}],
                     'h1': 'Chuyển Đổi YouTube sang MP3 Chất Lượng Cao',
                     'meta_desc': 'Chuyển đổi âm thanh YouTube sang MP3 chất lượng lên tới 320 kbps (khi nguồn hỗ trợ) '
                                  'miễn phí. Âm thanh rõ nét, không cần cài app, thuận tiện nghe ngoại tuyến trên điện '
@@ -791,129 +734,177 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp4': {'active_tab': 'yt-mp4',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Chủ Đề Hướng Dẫn Video</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-blue-600"></i>Mục lục</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#chuan-mp4-h264" class="hover:text-rose-600 transition-colors">1. '
-                                    'Chuẩn video MP4 đóng gói H.264/AAC</a></li>\n'
-                                    '  <li><a href="#bang-thong-so-do-phan-giai" class="hover:text-rose-600 '
-                                    'transition-colors">2. Bảng thông số độ phân giải video</a></li>\n'
-                                    '  <li><a href="#dung-clip-capcut" class="hover:text-rose-600 '
-                                    'transition-colors">3. Sẵn sàng dựng clip trên CapCut và Premiere</a></li>\n'
-                                    '  <li><a href="#phat-lai-smart-tv" class="hover:text-rose-600 '
-                                    'transition-colors">4. Phát lại trên Smart TV và màn chiếu</a></li>\n'
+                                    '  <li><a href="#video-resolution-codec-matrix" class="hover:text-blue-600 '
+                                    'transition-colors">1. So sánh độ phân giải video và dung lượng tệp</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp4-guide" class="hover:text-blue-600 '
+                                    'transition-colors">2. Từng bước: chuyển YouTube sang MP4</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp4" class="hover:text-blue-600 '
+                                    'transition-colors">3. Những gì chúng tôi kiểm tra trên tệp MP4 thật</a></li>\n'
+                                    '  <li><a href="#preserving-60fps-fluidity" class="hover:text-blue-600 '
+                                    'transition-colors">4. Video 60 fps và tốc độ khung hình</a></li>\n'
+                                    '  <li><a href="#mp4-container-universality" class="hover:text-blue-600 '
+                                    'transition-colors">5. Vì sao MP4 phát được gần như ở mọi nơi</a></li>\n'
+                                    '  <li><a href="#troubleshooting-video-downloads" class="hover:text-blue-600 '
+                                    'transition-colors">6. Sự cố thường gặp và cách khắc phục</a></li>\n'
+                                    '  <li><a href="#copyright-fair-use-video" class="hover:text-blue-600 '
+                                    'transition-colors">7. Bản quyền: bạn được lưu những gì</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="chuan-mp4-h264">Chuẩn video MP4 đóng gói H.264/AAC</h2>\n'
-                                    '<p>Trong thời đại số hóa, định dạng MP4 cùng bộ giải mã H.264 vẫn giữ vị trí độc '
-                                    'tôn nhờ chất lượng hình ảnh sắc nét và độ nén gọn gàng. Sử dụng công cụ chuyển '
-                                    'YouTube sang MP4 giúp bạn dễ dàng lưu trữ video cá nhân hoặc tư liệu học tập để '
-                                    'xem ngoại tuyến.</p>\n'
-                                    '\n'
-                                    '<h2 id="bang-thong-so-do-phan-giai">Bảng thông số độ phân giải video</h2>\n'
+                                    '<h2 id="video-resolution-codec-matrix">So sánh độ phân giải video và dung lượng '
+                                    'tệp</h2>\n'
+                                    '<p>Độ phân giải phù hợp tùy vào màn hình và bộ nhớ của bạn. 4K chỉ thấy khác biệt '
+                                    'rõ trên TV hoặc màn hình 4K lớn; trên điện thoại, 720p và 1080p trông gần như '
+                                    'nhau. Dung lượng thường gặp của video YouTube:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Độ phân giải</th>\n'
-                                    '<th>Kích thước điểm ảnh</th>\n'
-                                    '<th>Khung hình/giây</th>\n'
-                                    '<th>Codec âm thanh</th>\n'
-                                    '<th>Ứng dụng tối ưu</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Độ phân giải</th><th>Điểm ảnh</th><th>Video 10 phút</th><th>Phù hợp '
+                                    'với</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>4K Ultra HD (khi nguồn hỗ trợ)</strong></td>\n'
-                                    '<td>3840 x 2160</td>\n'
-                                    '<td>60 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>TV 4K kích thước lớn, màn hình chuyên nghiệp</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>1080p Full HD (khi nguồn hỗ trợ)</strong></td>\n'
-                                    '<td>1920 x 1080</td>\n'
-                                    '<td>60 / 30 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Laptop, máy tính bảng, trình chiếu tài liệu</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>720p HD</strong></td>\n'
-                                    '<td>1280 x 720</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC Stereo</td>\n'
-                                    '<td>Điện thoại thông minh, lưu trữ nhanh</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>480p SD</strong></td>\n'
-                                    '<td>854 x 480</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC Cơ bản</td>\n'
-                                    '<td>Thiết bị đời cũ, mạng yếu</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>4K (2160p)</strong></td><td>3840 x 2160</td><td>≈ 0.9–1.8 '
+                                    'GB</td><td>TV và màn hình 4K lớn</td></tr>\n'
+                                    '<tr><td><strong>1440p</strong></td><td>2560 x 1440</td><td>≈ 500–900 '
+                                    'MB</td><td>Màn hình 1440p, máy tính bảng lớn</td></tr>\n'
+                                    '<tr><td><strong>1080p</strong></td><td>1920 x 1080</td><td>≈ 150–450 '
+                                    'MB</td><td>Laptop, TV, dựng video</td></tr>\n'
+                                    '<tr><td><strong>720p</strong></td><td>1280 x 720</td><td>≈ 80–200 MB</td><td>Điện '
+                                    'thoại, ít bộ nhớ</td></tr>\n'
+                                    '<tr><td><strong>480p</strong></td><td>854 x 480</td><td>≈ 40–100 MB</td><td>Bài '
+                                    'giảng và slide, mạng chậm</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>Tệp thử 1080p 60 fps của chúng tôi dùng khoảng 27 MB mỗi phút. <a '
+                                    'href="https://www.yt4mp3.com/blog/video-resolution-guide-360p-to-4k-file-size-and-quality">hướng '
+                                    'dẫn về độ phân giải video (tiếng Anh)</a> của chúng tôi so sánh từng độ phân giải '
+                                    'trên điện thoại, laptop và TV.</p>\n'
                                     '\n'
-                                    '<h2 id="dung-clip-capcut">Sẵn sàng dựng clip trên CapCut và Premiere</h2>\n'
-                                    '<p>Các nhà sáng tạo nội dung cần sao lưu video của chính mình để chỉnh sửa trên '
-                                    'CapCut hoặc Premiere có thể sử dụng tệp MP4 tiêu chuẩn với âm thanh đồng bộ và '
-                                    'hình ảnh ổn định.</p>\n'
+                                    '<h2 id="step-by-step-mp4-guide">Từng bước: chuyển YouTube sang MP4</h2>\n'
+                                    '<p>Công cụ chạy trong trình duyệt, nên các bước giống nhau trên Chrome, Safari, '
+                                    'Firefox và Edge:</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>Sao chép liên kết:</strong> mở video và sao chép địa chỉ, hoặc chạm '
+                                    'Chia sẻ trong ứng dụng YouTube rồi chọn Sao chép đường liên kết.</li>\n'
+                                    '  <li><strong>Dán liên kết:</strong> dán liên kết vào ô ở đầu trang này. Tiêu đề, '
+                                    'ảnh thu nhỏ và thời lượng sẽ hiện ra để bạn kiểm tra đúng video.</li>\n'
+                                    '  <li><strong>Chọn độ phân giải:</strong> chọn 720p, 1080p hoặc mức cao hơn nếu '
+                                    'video có. Nếu chỉ cần âm thanh, hãy dùng <a '
+                                    'href="https://www.yt4mp3.com/vi/youtube-to-mp3">công cụ chuyển YouTube sang '
+                                    'MP3</a>.</li>\n'
+                                    '  <li><strong>Chuyển đổi:</strong> bấm Chuyển đổi. Với hầu hết video, tệp sẵn '
+                                    'sàng sau vài giây; video dài sẽ lâu hơn.</li>\n'
+                                    '  <li><strong>Tải xuống:</strong> bấm Tải xuống ngay và chờ đến khi trình duyệt '
+                                    'báo tệp đã tải xong.</li>\n'
+                                    '</ol>\n'
+                                    '<p>Trên iPhone, Safari lưu tệp vào ứng dụng Tệp, mục Tải về. Với video, hãy mở '
+                                    'tệp, chạm Chia sẻ và chọn Lưu video để đưa vào Ảnh.</p>\n'
                                     '\n'
-                                    '<h2 id="phat-lai-smart-tv">Phát lại trên Smart TV và màn chiếu</h2>\n'
-                                    '<p>Chép các bài giảng, video giáo dục hoặc video gia đình tự quay vào USB để cắm '
-                                    'trực tiếp vào TV phòng khách và phát ngoại tuyến thuận tiện.</p>',
+                                    '<h2 id="what-we-tested-mp4">Những gì chúng tôi kiểm tra trên tệp MP4 thật</h2>\n'
+                                    '<p>Vào tháng 12 năm 2026, chúng tôi chuyển đổi phim Big Buck Bunny của Blender '
+                                    'Foundation (giấy phép Creative Commons Ghi công) ở 1080p và kiểm tra tệp bằng '
+                                    'ffprobe:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Hình:</strong> H.264, 1920 x 1080, 60 khung hình/giây, giống bản '
+                                    'gốc.</li>\n'
+                                    '  <li><strong>Âm thanh:</strong> AAC 48 kHz, nằm sẵn trong tệp MP4.</li>\n'
+                                    '  <li><strong>Cấu trúc tệp:</strong> phần chỉ mục (moov) nằm ở đầu tệp, nên trình '
+                                    'phát có thể bắt đầu mà không cần đọc hết tệp.</li>\n'
+                                    '  <li><strong>Dung lượng:</strong> khoảng 3,6 Mbps, tức khoảng 27 MB mỗi '
+                                    'phút.</li>\n'
+                                    '  <li><strong>Tốc độ:</strong> liên kết sẵn sàng sau khoảng bảy giây; việc tải '
+                                    'một video dài sau đó mất vài phút.</li>\n'
+                                    '</ul>\n'
+                                    '<p>Kết quả phụ thuộc vào bản gốc. Video tải lên ở 720p không thể thành 1080p, và '
+                                    'YouTube chỉ lưu 1440p và 4K ở dạng VP9 hoặc AV1, nên các tệp đó có thể không dùng '
+                                    'H.264.</p>\n'
+                                    '\n'
+                                    '<h2 id="preserving-60fps-fluidity">Video 60 fps và tốc độ khung hình</h2>\n'
+                                    '<p>Phần lớn video được quay ở 24, 25 hoặc 30 khung hình/giây; game, thể thao và '
+                                    'nhiều video quay bằng điện thoại dùng 60 fps. Khi video có bản 60 fps, tệp MP4 '
+                                    'giữ nguyên. Tệp 60 fps nặng hơn khoảng một lần rưỡi, và với bài giảng thì khung '
+                                    'hình thêm không giúp gì.</p>\n'
+                                    '\n'
+                                    '<h2 id="mp4-container-universality">Vì sao MP4 phát được gần như ở mọi nơi</h2>\n'
+                                    '<p>MP4 là một vỏ chứa gồm một luồng hình và một luồng âm thanh. Với video H.264 '
+                                    'và âm thanh AAC, nó phát được trên hầu hết điện thoại, máy tính, smart TV và phần '
+                                    'mềm dựng video, vì các thiết bị này giải mã H.264 bằng phần cứng. Nếu thiết bị '
+                                    'không mở được tệp, nguyên nhân thường là codec mới hơn như VP9 hoặc AV1, không '
+                                    'phải vỏ MP4.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-video-downloads">Sự cố thường gặp và cách khắc phục</h2>\n'
+                                    '<p>Hầu hết video công khai đều chuyển đổi bình thường. Khi một video không chuyển '
+                                    'được, nguyên nhân thường là một trong các trường hợp sau:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Video không có tiếng:</strong> YouTube lưu hình HD và âm thanh '
+                                    'riêng, và một số công cụ chỉ lưu phần hình. Tệp MP4 của chúng tôi đã có sẵn âm '
+                                    'thanh AAC.</li>\n'
+                                    '  <li><strong>Chọn 1080p nhưng nhận 720p:</strong> nếu video chỉ được tải lên ở '
+                                    '720p thì đó là chất lượng cao nhất. Chúng tôi không phóng to độ phân giải vì tệp '
+                                    'sẽ nặng hơn mà không nét hơn.</li>\n'
+                                    '  <li><strong>Tệp lớn tải giữa chừng thì dừng:</strong> tệp 4K có thể nặng vài '
+                                    'trăm megabyte. Hãy giữ trang mở, dùng kết nối ổn định và bấm Tải xuống lại nếu bị '
+                                    'ngắt.</li>\n'
+                                    '  <li><strong>Tệp không phát được trên TV cũ:</strong> hãy chọn 1080p thay vì '
+                                    '1440p hoặc 4K. Độ phân giải cao hơn có thể dùng VP9 hoặc AV1, mà nhiều TV cũ '
+                                    'không phát được.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="copyright-fair-use-video">Bản quyền: bạn được lưu những gì</h2>\n'
+                                    '<p>Việc bạn có được lưu một video hay không phụ thuộc vào chủ sở hữu và luật pháp '
+                                    'nơi bạn sống. Điều khoản dịch vụ của YouTube không cho phép tải xuống, trừ khi '
+                                    'YouTube hiển thị tùy chọn tải xuống hoặc chủ sở hữu quyền đã cho phép.</p>\n'
+                                    '<p>Lựa chọn an toàn là video do bạn tự tải lên, tác phẩm thuộc phạm vi công cộng '
+                                    'và video Creative Commons có giấy phép cho phép sao chép (giữ lại phần ghi công '
+                                    'mà giấy phép yêu cầu). Phim, chương trình truyền hình và nhạc của các hãng đĩa '
+                                    'thì không tải khi chưa được phép. <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">hướng '
+                                    'dẫn về bản quyền và Creative Commons (tiếng Anh)</a> của chúng tôi giải thích '
+                                    'cách kiểm tra.</p>\n',
                     'badge': 'Video Độ Nét Cao',
                     'canonical_url': 'https://www.yt4mp3.com/vi/youtube-to-mp4',
-                    'faq': [{'a': 'Trên YouTube, luồng hình ảnh độ nét cao (khi video nguồn hỗ trợ 1080p trở lên) được '
-                                  'phân tách riêng với luồng âm thanh. Hệ thống YT4MP3 sẽ tự động ghép hai luồng này '
-                                  'lại thành một tệp MP4 có âm thanh đồng bộ.',
-                             'q': 'Làm sao để tải video 1080p có đầy đủ âm thanh đồng bộ?'},
-                            {'a': 'Có, chuẩn MP4 mã hóa H.264 tương thích rộng rãi với các dòng Smart TV của Samsung, '
-                                  'Sony, LG, TCL và Casper.',
-                             'q': 'Video MP4 tải về có xem được trên tivi qua cổng USB không?'},
-                            {'a': 'Chắc chắn rồi. Tệp video được xuất theo cấu trúc chuẩn, bạn chỉ cần kéo thả vào '
-                                  'dòng thời gian của CapCut, Premiere hay DaVinci Resolve để cắt ghép.',
-                             'q': 'Tôi có thể dùng tệp MP4 để dựng clip trên CapCut được không?'},
-                            {'a': 'Video 4K (2160p) có lượng điểm ảnh gấp 4 lần Full HD, dung lượng lên tới hàng '
-                                  'gigabyte. Do đó máy chủ cần thêm một chút thời gian để gộp dữ liệu.',
-                             'q': 'Tại sao video 4K lại mất nhiều thời gian xử lý hơn?'},
-                            {'a': 'Sau khi tải xong trong Safari, bạn bấm vào tệp trong mục Tải về, bấm biểu tượng '
-                                  "'Chia sẻ' ở góc dưới màn hình và chọn 'Lưu video'.",
-                             'q': 'Cách lưu video vào bộ sưu tập ảnh (Cuộn camera) trên iPhone?'},
-                            {'a': 'Có, công cụ giữ nguyên tỉ lệ khung hình dọc 9:16 và độ nét chuẩn của video Shorts '
-                                  'khi tải về.',
-                             'q': 'Có thể tải video YouTube Shorts dạng dọc về máy không?'},
-                            {'a': 'Nền tảng của chúng tôi có thể xử lý mượt mà các video dài từ vài phút đến các bài '
-                                  'giảng kéo dài nhiều tiếng đồng hồ.',
-                             'q': 'Giới hạn độ dài video có thể tải là bao nhiêu?'},
-                            {'a': 'Không. YT4MP3 miễn phí cho nhu cầu sử dụng cá nhân hằng ngày mà không cần đăng ký '
-                                  'tài khoản.',
-                             'q': 'Tôi có cần đăng ký tài khoản hoặc trả phí không?'}],
-                    'features': [{'desc': 'Hỗ trợ xuất ở độ phân giải 1080p Full HD hoặc 4K khi nguồn gốc cung cấp, '
-                                          'giúp hình ảnh rõ ràng trên màn hình TV và máy tính.',
+                    'faq': [{'a': 'Có. YouTube lưu hình 1080p và âm thanh riêng; YT4MP3 ghép lại nên MP4 có tiếng.',
+                             'q': 'Tôi có tải được 1080p có tiếng không?'},
+                            {'a': 'Có, khi video được tải lên ở 4K. Tốc độ khung hình giữ như bản gốc.',
+                             'q': 'Có hỗ trợ 4K 60 fps không?'},
+                            {'a': 'Tệp thử 1080p của chúng tôi dùng video H.264 và âm thanh AAC. Trên YouTube, 1440p '
+                                  'và 4K chỉ có ở VP9 hoặc AV1, nên các tệp đó có thể dùng codec mới hơn mà một số TV '
+                                  'cũ không phát được.',
+                             'q': 'Tệp MP4 dùng codec gì?'},
+                            {'a': 'Chép tệp vào USB rồi cắm vào TV. Hầu hết TV phát được MP4 H.264 ở 1080p.',
+                             'q': 'Xem MP4 trên smart TV thế nào?'},
+                            {'a': 'Tải bằng Safari, mở trong Tệp > Tải về, chạm Chia sẻ rồi chọn Lưu video.',
+                             'q': 'Lưu video vào ứng dụng Ảnh trên iPhone thế nào?'},
+                            {'a': 'Thường từ 150 đến 450 MB cho mười phút. Tệp thử 1080p 60 fps của chúng tôi dùng '
+                                  'khoảng 27 MB mỗi phút.',
+                             'q': 'MP4 1080p nặng bao nhiêu?'},
+                            {'a': 'Chỉ có những độ phân giải mà người sáng tạo đã tải lên. Nếu video được tải lên ở '
+                                  '1080p thì không có bản 4K.',
+                             'q': 'Vì sao một số video không có 4K?'},
+                            {'a': 'Không. Chúng tôi không thêm logo, hình mờ hay biểu ngữ.',
+                             'q': 'Các bạn có thêm gì vào video không?'}],
+                    'features': [{'desc': 'Tải mọi độ phân giải mà video được tải lên, từ 360p đến 4K.',
+                                  'icon': 'fa-solid fa-video',
+                                  'title': 'Video 1080p, 2K & 4K'},
+                                 {'desc': 'Video tải lên ở 60 khung hình/giây vẫn giữ 60 fps.',
+                                  'icon': 'fa-solid fa-gauge-high',
+                                  'title': 'Giữ nguyên 60 fps'},
+                                 {'desc': 'YouTube lưu hình HD và âm thanh riêng; tệp MP4 bạn nhận có cả hai nên không '
+                                          'bị mất tiếng.',
+                                  'icon': 'fa-solid fa-volume-high',
+                                  'title': 'Có kèm âm thanh'},
+                                 {'desc': 'Tệp 1080p dùng video H.264, mà hầu hết smart TV phát được từ USB.',
                                   'icon': 'fa-solid fa-tv',
-                                  'title': 'Hỗ trợ độ phân giải đến 1080p & 4K'},
-                                 {'desc': 'Định dạng đóng gói H.264 và âm thanh AAC phát mượt mà trên hầu hết các '
-                                          'thiết bị mà không cần cài thêm codec.',
-                                  'icon': 'fa-solid fa-file-video',
-                                  'title': 'Chuẩn MP4 phổ biến rộng rãi'},
-                                 {'desc': 'Nhập video trực tiếp vào các phần mềm biên tập mà không gặp lỗi lệch tiếng '
-                                          'hay lỗi định dạng.',
-                                  'icon': 'fa-solid fa-scissors',
-                                  'title': 'Sẵn sàng cho CapCut & Premiere Pro'},
-                                 {'desc': 'Tệp video sạch sẽ: dịch vụ của chúng tôi không tự ý thêm logo hay lớp phủ '
-                                          'lên khung hình của bạn.',
-                                  'icon': 'fa-solid fa-stamp',
-                                  'title': 'Tệp sạch, không gắn thêm logo'},
-                                 {'desc': 'Chép video sang ổ cứng hoặc USB để thưởng thức cùng gia đình trong phòng '
-                                          'khách ấm cúng.',
-                                  'icon': 'fa-solid fa-hard-drive',
-                                  'title': 'Hỗ trợ xem trên Smart TV qua USB'},
-                                 {'desc': 'Máy chủ tiến hành gộp luồng hình ảnh và âm thanh trên đám mây, giúp rút '
-                                          'ngắn thời gian chờ đợi.',
-                                  'icon': 'fa-solid fa-bolt',
-                                  'title': 'Xử lý và xuất video nhanh chóng'}],
+                                  'title': 'Phát được trên hầu hết TV'},
+                                 {'desc': 'Chỉ mục nằm ở đầu tệp MP4, nên có thể phát trước khi đọc hết tệp.',
+                                  'icon': 'fa-solid fa-forward-fast',
+                                  'title': 'Phát nhanh'},
+                                 {'desc': 'Mọi thứ diễn ra trong trình duyệt qua HTTPS. Không có gì phải cài.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Không cần cài đặt'}],
                     'h1': 'Tải Video YouTube MP4 Full HD Trực Tuyến',
                     'meta_desc': 'Chuyển đổi video YouTube sang MP4 Full HD 1080p và 4K (khi nguồn hỗ trợ) miễn phí. '
                                  'Tệp sạch không chèn thêm logo, âm thanh đồng bộ, hỗ trợ xem ngoại tuyến trên máy '

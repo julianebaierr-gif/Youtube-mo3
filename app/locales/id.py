@@ -182,205 +182,169 @@ KEYWORDS_RESEARCH = {'content_gap': ['Pengguna membutuhkan layanan konverter den
                      'perkiraan ukuran file video shorts resolusi hd']}
 
 PAGES = {'home': {'active_tab': 'all',
-          'article_html': '<h2>Panduan Lengkap Konverter YouTube Online: Ubah ke Audio MP3 dan Video MP4 dengan '
-                          'Mudah</h2>\n'
-                          '<p>Kebutuhan untuk menyimpan video dan rekaman audio dari YouTube agar dapat dinikmati '
-                          'secara offline semakin meningkat di Indonesia. Banyak pengguna ingin menghemat kuota '
-                          'internet seluler saat bepergian, menghindari gangguan buffering ketika berada di daerah '
-                          'dengan sinyal internet lemah, atau mendengarkan rekaman audio dan podcast favorit saat '
-                          'berolahraga tanpa perlu menyalakan layar ponsel terus-menerus. Menggunakan '
-                          '<strong>konverter YouTube ke MP3 dan MP4</strong> yang cepat dan terpercaya adalah solusi '
-                          'paling praktis.</p>\n'
+          'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
+                          '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i class="fa-solid '
+                          'fa-list-ul mr-2 text-rose-600"></i>Daftar Isi</p>\n'
+                          '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
+                          '  <li><a href="#media-format-comparison" class="hover:text-rose-600 transition-colors">1. '
+                          'MP3 atau MP4: format mana yang dipilih</a></li>\n'
+                          '  <li><a href="#cross-platform-conversion-process" class="hover:text-rose-600 '
+                          'transition-colors">2. Langkah demi langkah di komputer, Android, dan iPhone</a></li>\n'
+                          '  <li><a href="#bitrate-and-resolution-specs" class="hover:text-rose-600 '
+                          'transition-colors">3. Bitrate audio dan resolusi video</a></li>\n'
+                          '  <li><a href="#troubleshooting-common-issues" class="hover:text-rose-600 '
+                          'transition-colors">4. Masalah umum dan cara mengatasinya</a></li>\n'
+                          '  <li><a href="#safe-browsing-fair-use" class="hover:text-rose-600 transition-colors">5. '
+                          'Privasi, iklan, dan penggunaan yang bertanggung jawab</a></li>\n'
+                          '</ul>\n'
+                          '</div>\n'
                           '\n'
-                          '<p><strong>YT4MP3</strong> hadir sebagai platform konversi media modern yang mengutamakan '
-                          'kecepatan, kemudahan, dan keamanan pengguna. Berbeda dari situs pengunduh lama yang sering '
-                          'mengarahkan pengunjung ke halaman iklan berbahaya atau mengharuskan instalasi aplikasi '
-                          'pihak ketiga, YT4MP3 bekerja seutuhnya melalui peramban web (browser). Cukup dengan '
-                          'menyalin tautan video, sistem cloud kami akan memproses dan menyajikan link unduhan bersih '
-                          'dalam hitungan detik.</p>\n'
-                          '\n'
-                          '<h3>Tabel Perbandingan Format: Memilih Antara MP3 Audio dan MP4 Video</h3>\n'
+                          '<h2 id="media-format-comparison">MP3 atau MP4: format mana yang dipilih</h2>\n'
+                          '<p>Pilih MP3 jika Anda hanya butuh suaranya, misalnya kuliah, podcast, ceramah, atau lagu '
+                          'untuk di mobil. Pilih MP4 jika Anda juga butuh gambarnya. MP3 bisa diputar di hampir semua '
+                          'perangkat audio; MP4 dengan video H.264 bisa diputar di hampir semua HP, komputer, dan '
+                          'TV.</p>\n'
                           '<div style="overflow-x: auto; margin: 24px 0;">\n'
                           '<table>\n'
                           '<thead>\n'
-                          '<tr>\n'
-                          '<th>Format Pilihan</th>\n'
-                          '<th>Kualitas / Bitrate</th>\n'
-                          '<th>Ukuran File Rata-rata (Audio 4 Menit)</th>\n'
-                          '<th>Kebutuhan Kuota</th>\n'
-                          '<th>Perangkat Terbaik</th>\n'
-                          '</tr>\n'
+                          '<tr><th>Format dan kualitas</th><th>Isi</th><th>Ukuran klip 5 menit</th><th>Cocok '
+                          'untuk</th></tr>\n'
                           '</thead>\n'
                           '<tbody>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 Audio (HQ)</strong></td>\n'
-                          '<td>320 kbps (High Quality)</td>\n'
-                          '<td>9.2 MB</td>\n'
-                          '<td>Sangat Hemat</td>\n'
-                          '<td>Headset kabel, sound system mobil, speaker bluetooth</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 Audio (Standar)</strong></td>\n'
-                          '<td>128 kbps (Standard)</td>\n'
-                          '<td>3.8 MB</td>\n'
-                          '<td>Paling Hemat</td>\n'
-                          '<td>HP memori pas-pasan, podcast suara, rekaman ceramah</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (Full HD)</strong></td>\n'
-                          '<td>1080p (1920x1080)</td>\n'
-                          '<td>75 - 140 MB</td>\n'
-                          '<td>Sedang</td>\n'
-                          '<td>Layar Laptop, Smart TV, monitor komputer</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (HD)</strong></td>\n'
-                          '<td>720p (1280x720)</td>\n'
-                          '<td>35 - 65 MB</td>\n'
-                          '<td>Hemat</td>\n'
-                          '<td>Layar HP smartphone, tablet, status WhatsApp</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 Video (Ultra HD)</strong></td>\n'
-                          '<td>4K UHD (3840x2160)</td>\n'
-                          '<td>250 - 600 MB</td>\n'
-                          '<td>Tinggi</td>\n'
-                          '<td>Smart TV 4K layar lebar, bioskop mini keluarga</td>\n'
-                          '</tr>\n'
+                          '<tr><td><strong>MP3, 320 kbps</strong></td><td>Audio saja</td><td>≈ 12 MB</td><td>Musik, '
+                          'headphone bagus</td></tr>\n'
+                          '<tr><td><strong>MP3, 256 kbps</strong></td><td>Audio saja</td><td>≈ 9.6 MB</td><td>Musik di '
+                          'earphone dan mobil</td></tr>\n'
+                          '<tr><td><strong>MP3, 128 kbps</strong></td><td>Audio saja</td><td>≈ 4.8 MB</td><td>Podcast, '
+                          'kuliah, buku audio</td></tr>\n'
+                          '<tr><td><strong>MP4, 720p</strong></td><td>Video H.264 + audio AAC</td><td>≈ 40–100 '
+                          'MB</td><td>HP, penyimpanan terbatas</td></tr>\n'
+                          '<tr><td><strong>MP4, 1080p</strong></td><td>Video H.264 + audio AAC</td><td>≈ 75–225 '
+                          'MB</td><td>Laptop, TV, editing</td></tr>\n'
+                          '<tr><td><strong>MP4, 4K</strong></td><td>Video + audio AAC</td><td>≈ 450–900 '
+                          'MB</td><td>Layar 4K besar</td></tr>\n'
                           '</tbody>\n'
                           '</table>\n'
                           '</div>\n'
+                          '<p>Ukuran MP3 cukup dihitung (bitrate x waktu). Ukuran video bergantung pada banyaknya '
+                          'gerakan: file 1080p 60 fps yang kami uji memakai sekitar 27 MB per menit.</p>\n'
                           '\n'
-                          '<h3>Kelebihan Menggunakan Konverter Berbasis Cloud YT4MP3</h3>\n'
-                          '<ul>\n'
-                          '<li><strong>Hemat Daya Baterai dan Memori RAM:</strong> Seluruh proses kompresi, pemisahan '
-                          'audio, dan penggabungan stream video resolusi tinggi dilakukan pada server cloud kami. '
-                          'Smartphone Anda tidak akan menjadi panas atau lambat saat proses berlangsung.</li>\n'
-                          '<li><strong>Suara Stereo Alami Tanpa Bising:</strong> Kami menjaga frekuensi asli 44.1 kHz '
-                          'dan 48 kHz sehingga suara vokal, petikan gitar, dan dentuman bass terdengar bulat seperti '
-                          'pada rilisan aslinya.</li>\n'
-                          '<li><strong>Dukungan Lintas Platform:</strong> Anda dapat mengakses situs ini dari ponsel '
-                          'pintar Android merek apa pun (Samsung, Xiaomi, Oppo, Vivo, Realme, Infinix), iPhone dengan '
-                          'iOS Safari, tablet, iPad, hingga komputer berbasis Windows, macOS, dan Linux.</li>\n'
-                          '<li><strong>Bebas Iklan Menyesatkan:</strong> Keamanan pengguna adalah komitmen utama kami. '
-                          'Kami tidak menyediakan tautan download jebakan yang sering kali berisi iklan pop-up yang '
-                          'mengganggu.</li>\n'
+                          '<h2 id="cross-platform-conversion-process">Langkah demi langkah di komputer, Android, dan '
+                          'iPhone</h2>\n'
+                          '<p>Tidak ada yang perlu dipasang. Langkahnya sedikit berbeda menurut perangkat:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Komputer:</strong> salin tautan video dari bilah alamat, tempel di kotak '
+                          'bagian atas halaman ini, pilih MP3 atau MP4 beserta kualitasnya, lalu klik Konversi. File '
+                          'masuk ke folder Unduhan.</li>\n'
+                          '  <li><strong>Android:</strong> di aplikasi YouTube ketuk Bagikan, lalu Salin link. Buka '
+                          'situs ini di Chrome atau Samsung Internet, tempel tautan, lalu ketuk Konversi. File '
+                          'tersimpan di folder Download.</li>\n'
+                          '  <li><strong>iPhone dan iPad:</strong> salin tautan di aplikasi YouTube, tempel di sini '
+                          'lewat Safari, pilih format, lalu konfirmasi unduhan. Safari menyimpannya di aplikasi File, '
+                          'folder Unduhan.</li>\n'
+                          '</ul>\n'
+                          '<p>Konversi dilakukan di server kami, jadi HP Anda hanya mengunduh file yang sudah jadi. '
+                          'Video besar tetap butuh waktu jika koneksi lambat.</p>\n'
+                          '\n'
+                          '<h2 id="bitrate-and-resolution-specs">Bitrate audio dan resolusi video</h2>\n'
+                          '<p>Pada MP3, bitrate menentukan berapa banyak data yang dipakai untuk setiap detik suara. '
+                          'Konverter menyediakan tiga pilihan:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>320 kbps:</strong> bitrate MP3 tertinggi. Pilihan baik untuk musik jika ruang '
+                          'penyimpanan tidak jadi soal.</li>\n'
+                          '  <li><strong>256 kbps:</strong> sekitar 20 persen lebih kecil dari 320 kbps; kebanyakan '
+                          'orang tidak bisa membedakannya dengan earphone biasa.</li>\n'
+                          '  <li><strong>128 kbps:</strong> kurang dari separuh ukuran 320 kbps dan cukup untuk suara '
+                          'bicara seperti kuliah dan podcast.</li>\n'
+                          '</ul>\n'
+                          '<p>Bitrate MP3 yang lebih tinggi tidak bisa menambah detail yang tidak ada di video '
+                          'YouTube, jadi untuk suara bicara bitrate rendah tidak mengurangi apa pun. Untuk video, menu '
+                          'hanya menampilkan resolusi yang benar-benar dimiliki video tersebut:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>720p (1280 x 720):</strong> tajam di HP dengan ukuran file kecil.</li>\n'
+                          '  <li><strong>1080p (1920 x 1080):</strong> pilihan umum untuk laptop, TV, dan editing, 30 '
+                          'atau 60 fps sesuai videonya.</li>\n'
+                          '  <li><strong>4K (3840 x 2160):</strong> empat kali piksel 1080p. Hanya berguna di layar 4K '
+                          'besar, dan filenya jauh lebih besar.</li>\n'
                           '</ul>\n'
                           '\n'
-                          '<h3>Panduan Praktis Menyimpan File di Smartphone</h3>\n'
-                          '<div style="overflow-x: auto; margin: 24px 0;">\n'
-                          '<table>\n'
-                          '<thead>\n'
-                          '<tr>\n'
-                          '<th>Tipe Perangkat</th>\n'
-                          '<th>Browser yang Disarankan</th>\n'
-                          '<th>Lokasi Penyimpanan File</th>\n'
-                          '<th>Tips Pemutaran Offline</th>\n'
-                          '</tr>\n'
-                          '</thead>\n'
-                          '<tbody>\n'
-                          '<tr>\n'
-                          '<td><strong>HP Android</strong></td>\n'
-                          '<td>Google Chrome / Samsung Internet</td>\n'
-                          '<td>Penyimpanan Internal > Folder Download</td>\n'
-                          '<td>Putar menggunakan aplikasi musik bawaan, VLC, atau Mi Music.</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>Apple iPhone & iPad</strong></td>\n'
-                          '<td>Safari Bawaan iOS</td>\n'
-                          "<td>Aplikasi 'Files' (File) > Di iPhone Saya > Unduhan</td>\n"
-                          '<td>Dapat langsung diputar di Files atau diimpor ke aplikasi pemutar offline.</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>Laptop Windows</strong></td>\n'
-                          '<td>Chrome, Edge, Firefox</td>\n'
-                          '<td>C:/Users/NamaUser/Downloads</td>\n'
-                          '<td>Kompatibel langsung dengan Windows Media Player dan pemutar musik Anda.</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>Komputer Mac</strong></td>\n'
-                          '<td>Safari / Chrome</td>\n'
-                          '<td>Folder Downloads di Finder</td>\n'
-                          '<td>Buka file melalui pemutar musik atau aplikasi media bawaan di Mac Anda.</td>\n'
-                          '</tr>\n'
-                          '</tbody>\n'
-                          '</table>\n'
-                          '</div>\n'
+                          '<h2 id="troubleshooting-common-issues">Masalah umum dan cara mengatasinya</h2>\n'
+                          '<p>Sebagian besar video publik bisa dikonversi tanpa masalah. Jika ada yang gagal, '
+                          'penyebabnya biasanya salah satu dari ini:</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>Video tidak publik:</strong> video pribadi, khusus anggota, dibatasi usia, '
+                          'dan berbayar memerlukan login, jadi konverter tidak bisa mengaksesnya. Siaran langsung baru '
+                          'bisa setelah selesai.</li>\n'
+                          '  <li><strong>Tautan berisi bagian tambahan:</strong> tautan yang disalin dari aplikasi '
+                          'bisa berisi playlist atau penanda waktu. Persingkat tautan menjadi '
+                          'https://www.youtube.com/watch?v=VIDEO_ID lalu coba lagi.</li>\n'
+                          '  <li><strong>Unduhan besar berhenti di tengah:</strong> file 4K bisa berukuran ratusan '
+                          'megabyte. Biarkan halaman tetap terbuka, gunakan koneksi yang stabil, dan tekan Unduh lagi '
+                          'jika terputus.</li>\n'
+                          '  <li><strong>Tidak terjadi apa-apa saat menekan Unduh:</strong> pastikan masih ada ruang '
+                          'penyimpanan dan browser mengizinkan unduhan untuk situs ini, lalu coba lagi.</li>\n'
+                          '</ul>\n'
+                          '<p>Jika sebuah video terus gagal, tombol laporkan tautan rusak yang muncul bersama pesan '
+                          'galat akan mengirim tautannya kepada kami untuk diperiksa.</p>\n'
                           '\n'
-                          '<h3>Pemanfaatan Positif dan Etika Hak Cipta</h3>\n'
-                          '<p>Teknologi pengunduh video dan audio selayaknya dimanfaatkan untuk keperluan positif yang '
-                          'mempermudah kehidupan sehari-hari. Simpanlah salinan cadangan pribadi untuk video '
-                          'dokumentasi keluarga, materi pelajaran sekolah, resep memasak, atau musik dengan lisensi '
-                          'Creative Commons dan materi domain publik. Dengan mengunduh konten penting, Anda tetap '
-                          'memiliki akses terhadap referensi ilmu pengetahuan yang bermanfaat kapan saja meskipun '
-                          'sedang berada di luar jangkauan jaringan internet.</p>',
+                          '<h2 id="safe-browsing-fair-use">Privasi, iklan, dan penggunaan yang bertanggung jawab</h2>\n'
+                          '<p>Kami tidak menyimpan salinan file yang Anda konversi dan tidak ada akun, jadi tidak ada '
+                          'riwayat unduhan yang terhubung dengan Anda. Seperti kebanyakan situs, YT4MP3 memakai cookie '
+                          'analitik dan iklan serta menyimpan log server biasa; <a href="/privacy-policy">kebijakan '
+                          'privasi</a> kami menjelaskan apa yang dikumpulkan.</p>\n'
+                          '<p>Situs ini gratis karena menampilkan iklan. Kami tidak memakai pop-under, tombol unduh '
+                          'palsu, atau ekstensi browser. Gunakan <a '
+                          'href="https://www.yt4mp3.com/id/youtube-to-mp3">konverter YouTube ke MP3</a> untuk audio, '
+                          '<a href="https://www.yt4mp3.com/id/youtube-to-mp4">konverter YouTube ke MP4</a> untuk '
+                          'video, dan <a href="https://www.yt4mp3.com/id/youtube-shorts-downloader">pengunduh YouTube '
+                          'Shorts</a> untuk klip vertikal, hanya untuk konten yang boleh Anda simpan.</p>\n',
           'badge': 'Konverter Media Online',
           'canonical_url': 'https://www.yt4mp3.com/id/',
-          'faq': [{'a': 'Sangat mudah dalam 3 langkah: 1) Buka YouTube dan salin tautan (URL) video atau Shorts yang '
-                        'ingin diunduh. 2) Tempel tautan tersebut ke kolom input di atas situs YT4MP3. 3) Pilih format '
-                        'MP3 (audio) atau MP4 (video) beserta kualitas yang diinginkan, lalu klik tombol Unduh untuk '
-                        'menyimpan file langsung ke memori perangkat Anda.',
-                   'q': 'Bagaimana cara download video YouTube ke MP3 atau MP4 di situs ini?'},
-                  {'a': 'Tidak perlu. YT4MP3 berbasis situs web online murni. Anda tidak perlu mengunduh aplikasi '
-                        'tambahan atau memasang ekstensi peramban yang memperlambat kinerja HP dan komputer.',
-                   'q': 'Apakah saya harus menginstal aplikasi atau software tertentu?'},
-                  {'a': 'Buka peramban Safari di iPhone Anda, buka YT4MP3, tempel tautan dan klik Unduh. Safari akan '
-                        'menampilkan ikon panah biru tanda unduhan di pojok kanan atas. Setelah selesai, file otomatis '
-                        "tersimpan di folder 'Unduhan' (Downloads) pada aplikasi Bawaan 'File' (Files) iPhone Anda dan "
-                        'siap diputar offline.',
-                   'q': 'Bagaimana cara menyimpan file audio MP3 langsung di iPhone atau iPad?'},
-                  {'a': "Pada sebagian besar smartphone Android, file unduhan otomatis masuk ke folder 'Download' pada "
-                        "memori internal. Anda bisa membukanya melalui aplikasi 'Pengelola File' (File Manager), 'File "
-                        "Saya', atau aplikasi pemutar musik bawaan.",
-                   'q': 'Di mana file hasil unduhan tersimpan pada HP Android?'},
-                  {'a': 'Kualitas 128 kbps menghasilkan ukuran file yang sangat ringan dan hemat kuota data, sangat '
-                        'cocok untuk podcast ceramah atau percakapan suara. Sedangkan 320 kbps menawarkan detail suara '
-                        'yang lebih tinggi dengan bass dan treble jernih, cocok untuk audio berinstrumen kompleks, '
-                        'rekaman konser berlisensi, dan produksi suara beresolusi tinggi.',
-                   'q': 'Apa bedanya kualitas audio 128 kbps dan 320 kbps?'},
-                  {'a': "Tentu saja bisa. Cukup klik tombol 'Bagikan' pada video Shorts di aplikasi YouTube, pilih "
-                        "'Salin Tautan', lalu tempel di kotak konverter kami. Anda bisa mengunduhnya sebagai video MP4 "
-                        'vertikal atau mengambil audionya saja sebagai MP3.',
-                   'q': 'Bisakah saya mendownload video YouTube Shorts di YT4MP3?'},
-                  {'a': 'Situs ini dirancang agar aman digunakan. YT4MP3 tidak pernah meminta Anda menginstal aplikasi '
-                        'pembersih palsu, tidak menampilkan pop-up berlapis, dan menyajikan file media secara langsung '
-                        'tanpa script berbahaya.',
-                   'q': 'Apakah situs ini aman dan bebas pop-up?'},
-                  {'a': 'Sangat bisa. File MP3 yang dihasilkan bersifat standar dan universal dengan format standar '
-                        'universal. Anda cukup mencolokkan flashdisk ke laptop atau menggunakan kabel OTG di HP, lalu '
-                        'salin file MP3 tersebut ke flashdisk untuk diputar di audio tape mobil Anda.',
-                   'q': 'Bisakah file MP3 hasil unduhan dipindahkan ke flashdisk untuk didengarkan di mobil?'},
-                  {'a': 'Server kami mampu memproses video berdurasi pendek hingga rekaman berdurasi panjang seperti '
-                        'podcast 1 hingga 2 jam. Untuk video yang sangat panjang, server membutuhkan waktu beberapa '
-                        'detik lebih lama untuk memproses audio dengan baik.',
-                   'q': 'Apakah ada batasan panjang durasi video yang bisa dikonversi?'},
-                  {'a': 'Ya, YT4MP3 gratis untuk penggunaan pribadi sehari-hari tanpa perlu mendaftar akun, tanpa uji '
-                        'coba berbayar, dan tanpa biaya tersembunyi.',
-                   'q': 'Apakah layanan ini gratis untuk digunakan?'}],
-          'features': [{'desc': 'Didukung server cloud yang memproses pemisahan audio dan video secara efisien tanpa '
-                                'perlu menunggu lama.',
+          'faq': [{'a': 'Ya. Tidak ada paket berbayar dan tidak perlu daftar. Situs ini dibiayai oleh iklan yang '
+                        'ditampilkannya.',
+                   'q': 'Apakah YT4MP3 gratis?'},
+                  {'a': 'Tidak. YT4MP3 berjalan di browser pada HP, tablet, dan komputer.',
+                   'q': 'Apakah saya perlu memasang sesuatu?'},
+                  {'a': '320, 256, atau 128 kbps. Gunakan 320 atau 256 kbps untuk musik dan 128 kbps untuk suara '
+                        'bicara jika ingin hemat ruang.',
+                   'q': 'Kualitas MP3 apa saja yang bisa dipilih?'},
+                  {'a': 'Resolusi yang diunggah, biasanya 360p hingga 1080p, ditambah 1440p dan 4K jika sumbernya '
+                        'punya. MP4 sudah berisi suara.',
+                   'q': 'Resolusi video apa saja yang tersedia?'},
+                  {'a': 'Buka YT4MP3 di Safari, tempel tautan, pilih format, lalu ketuk Unduh. File ada di File > '
+                        'Unduhan; untuk video, ketuk Bagikan lalu Simpan Video agar masuk ke Foto.',
+                   'q': 'Bagaimana cara mengunduh di iPhone?'},
+                  {'a': 'Di folder Download. Aplikasi musik dan galeri menemukannya di sana.',
+                   'q': 'Di mana file disimpan di Android?'},
+                  {'a': 'Tidak. Situs ini menampilkan iklan biasa, tanpa pop-under, pengalihan, tombol palsu, atau '
+                        'installer.',
+                   'q': 'Apakah ada pop-up atau tombol unduh palsu?'},
+                  {'a': 'Tidak. Persyaratan Layanan YouTube hanya mengizinkan pengunduhan jika YouTube menyediakannya '
+                        'atau pemegang hak menyetujuinya. Gunakan YT4MP3 untuk unggahan Anda sendiri, konten domain '
+                        'publik atau Creative Commons, atau konten yang Anda punya izin untuk menyimpannya.',
+                   'q': 'Bolehkah saya mengunduh video YouTube apa saja?'}],
+          'features': [{'desc': 'Konversi dilakukan di server kami; HP atau komputer Anda hanya mengunduh file yang '
+                                'sudah jadi.',
                         'icon': 'fa-solid fa-bolt',
-                        'title': 'Proses Konversi Cepat'},
-                       {'desc': 'Ekstrak audio dari podcast, materi edukasi, atau konten berlisensi hingga bitrate 320 '
-                                'kbps (sesuai sumber) untuk suara stereo yang jernih.',
+                        'title': 'Dikonversi di server kami'},
+                       {'desc': 'Simpan kuliah, podcast, dan musik sebagai MP3 320, 256, atau 128 kbps dengan tag '
+                                'judul dan artis.',
                         'icon': 'fa-solid fa-music',
-                        'title': 'Audio Jernih Hingga 320 kbps'},
-                       {'desc': 'Simpan video dengan resolusi 720p, 1080p, hingga 4K Ultra HD (ketika video sumber '
-                                'menyediakannya) dalam format MP4 yang kompatibel di berbagai layar.',
-                        'icon': 'fa-solid fa-video',
-                        'title': 'Video Hingga 1080p & 4K'},
-                       {'desc': 'Berjalan mulus di browser HP Android (Samsung, Xiaomi, Oppo, Vivo), iPhone Safari, '
-                                'tablet, laptop Windows, dan Mac.',
-                        'icon': 'fa-solid fa-mobile-screen',
-                        'title': 'Dukungan Berbagai HP & Komputer'},
-                       {'desc': 'Kami tidak memasang pop-up mengganggu atau tautan pengalihan. Anda mengunduh file '
-                                'media secara langsung dan nyaman.',
+                        'title': 'Audio MP3 320 kbps'},
+                       {'desc': 'Unduh MP4 720p, 1080p, atau 4K jika video diunggah dalam 4K, lengkap dengan suaranya.',
+                        'icon': 'fa-solid fa-film',
+                        'title': 'Video MP4 1080p & 4K'},
+                       {'desc': 'Berjalan di browser. Tanpa aplikasi, ekstensi, atau akun.',
                         'icon': 'fa-solid fa-shield-halved',
-                        'title': 'Bebas Iklan Jebakan & Aman'},
-                       {'desc': 'Konversi video ceramah, podcast, murottal, dan materi edukasi secara gratis untuk '
-                                'penggunaan pribadi sehari-hari tanpa biaya langganan.',
-                        'icon': 'fa-solid fa-infinity',
-                        'title': 'Gratis untuk Penggunaan Sehari-hari'}],
+                        'title': 'Tanpa aplikasi'},
+                       {'desc': 'Berfungsi di Chrome, Safari, Firefox, dan Edge pada Android, iPhone, Windows, macOS, '
+                                'dan Linux.',
+                        'icon': 'fa-solid fa-mobile-screen',
+                        'title': 'HP & komputer'},
+                       {'desc': 'Untuk kebanyakan video, tautan siap dalam beberapa detik. Video panjang dan 4K butuh '
+                                'waktu lebih lama untuk diunduh.',
+                        'icon': 'fa-solid fa-gauge-high',
+                        'title': 'Tautan siap dalam hitungan detik'}],
           'h1': 'Konverter YouTube ke MP3 dan MP4 Online Gratis',
           'meta_desc': 'Konverter YouTube ke MP3 (hingga 320 kbps) dan MP4 (hingga 1080p/4K bila tersedia dari sumber) '
                        'online gratis untuk penggunaan pribadi. Cepat, tanpa aplikasi, dan kompatibel dengan HP '
@@ -393,242 +357,203 @@ PAGES = {'home': {'active_tab': 'all',
                                'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 '
                                                'rounded-2xl">\n'
                                                '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 '
-                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Daftar Isi '
-                                               'Panduan</p>\n'
+                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-amber-600"></i>Daftar '
+                                               'Isi</p>\n'
                                                '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                               '  <li><a href="#arsitektur-video-vertikal-id" '
-                                               'class="hover:text-rose-600 transition-colors">1. Arsitektur Video '
-                                               'Vertikal 9:16 dan Format Full HD</a></li>\n'
-                                               '  <li><a href="#panduan-tiap-perangkat-id" class="hover:text-rose-600 '
-                                               'transition-colors">2. Panduan Langkah Demi Langkah untuk iPhone, '
-                                               'Android, dan PC</a></li>\n'
-                                               '  <li><a href="#sinkronisasi-aliran-dash-id" '
-                                               'class="hover:text-rose-600 transition-colors">3. Solusi Masalah Suara '
-                                               'Telat dan Penyatuan Aliran DASH</a></li>\n'
+                                               '  <li><a href="#rise-of-short-form-video" class="hover:text-amber-600 '
+                                               'transition-colors">1. Apa yang dilakukan pengunduh YouTube '
+                                               'Shorts</a></li>\n'
+                                               '  <li><a href="#vertical-video-standards" class="hover:text-amber-600 '
+                                               'transition-colors">2. Video vertikal: 9:16 dan 1080 x 1920</a></li>\n'
+                                               '  <li><a href="#shorts-vs-widescreen-matrix" '
+                                               'class="hover:text-amber-600 transition-colors">3. Perbandingan Shorts '
+                                               'dan video biasa</a></li>\n'
+                                               '  <li><a href="#step-by-step-shorts-guide" class="hover:text-amber-600 '
+                                               'transition-colors">4. Langkah demi langkah: menyimpan Short</a></li>\n'
+                                               '  <li><a href="#converting-viral-audio-hooks" '
+                                               'class="hover:text-amber-600 transition-colors">5. Menyimpan suara dari '
+                                               'Short saja</a></li>\n'
+                                               '  <li><a href="#cross-platform-shorts-saving" '
+                                               'class="hover:text-amber-600 transition-colors">6. Lokasi file di '
+                                               'iPhone, Android, dan PC</a></li>\n'
+                                               '  <li><a href="#diagnosing-shorts-issues" class="hover:text-amber-600 '
+                                               'transition-colors">7. Masalah umum dan cara mengatasinya</a></li>\n'
+                                               '  <li><a href="#intellectual-property-shorts" '
+                                               'class="hover:text-amber-600 transition-colors">8. Hak cipta: apa yang '
+                                               'boleh Anda simpan</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
                                                '\n'
-                                               '<h2 id="arsitektur-video-vertikal-id">1. Arsitektur Video Vertikal '
-                                               '9:16 dan Format Full HD</h2>\n'
-                                               '<p>Format video pendek YouTube Shorts telah mengubah cara pengguna '
-                                               'menikmati hiburan di smartphone. Berbeda dengan video horizontal 16:9 '
-                                               'pada umumnya, Shorts sengaja diproduksi dalam orientasi vertikal 9:16 '
-                                               'dengan dimensi 1080x1920 piksel. Rasio ini dirancang pas untuk '
-                                               'memenuhi layar ponsel tanpa menyisakan ruang hitam yang mengganggu. '
-                                               'Ketika Anda ingin <strong>menyimpan video YouTube Shorts</strong> '
-                                               'seperti resep masakan, cuplikan motivasi, atau komedi lucu agar bisa '
-                                               'ditonton tanpa internet, mempertahankan kejernihan resolusi aslinya '
-                                               'sangatlah penting.</p>\n'
+                                               '<h2 id="rise-of-short-form-video">Apa yang dilakukan pengunduh YouTube '
+                                               'Shorts</h2>\n'
+                                               '<p>Shorts mudah ditonton tetapi sulit ditemukan lagi. Pengunduh ini '
+                                               'menyimpan Short sebagai video MP4 vertikal atau sebagai audio MP3, '
+                                               'langsung di browser tanpa aplikasi.</p>\n'
+                                               '<p>Tautan Shorts berbentuk youtube.com/shorts/VIDEO_ID atau '
+                                               'youtu.be/VIDEO_ID; keduanya bisa dipakai di sini. Untuk video panjang '
+                                               'gunakan <a href="https://www.yt4mp3.com/id/youtube-to-mp4">konverter '
+                                               'YouTube ke MP4</a> atau <a '
+                                               'href="https://www.yt4mp3.com/id/youtube-to-mp3">konverter YouTube ke '
+                                               'MP3</a>.</p>\n'
                                                '\n'
-                                               '<p>Banyak situs pengunduh biasa gagal memproses format vertikal dengan '
-                                               'benar. Sering kali gambar tertarik ke samping atau diturunkan '
-                                               'kualitasnya menjadi 360p yang buram. YouTube menyajikan video '
-                                               'berkualitas tinggi dengan memisahkan trek video dan audio melalui '
-                                               'teknologi DASH. Sebuah <strong>alat pengunduh YouTube Shorts</strong> '
-                                               'yang andal harus sanggup mengambil kedua saluran tersebut secara '
-                                               'bersamaan dan menggabungkannya ke dalam kontainer MP4 H.264 standar '
-                                               'tanpa merusak warna maupun kehalusan gerak.</p>\n'
+                                               '<h2 id="vertical-video-standards">Video vertikal: 9:16 dan 1080 x '
+                                               '1920</h2>\n'
+                                               '<p>Video biasa berbentuk horizontal (16:9). Shorts berbentuk vertikal '
+                                               '(9:16), biasanya lebar 1080 piksel dan tinggi 1920 piksel. MP4 '
+                                               'mempertahankan bentuk vertikal itu, jadi memenuhi layar HP tanpa bilah '
+                                               'hitam, dan Short 60 fps tetap 60 fps.</p>\n'
                                                '\n'
-                                               '<p>Di YT4MP3, infrastruktur cloud kami secara otomatis mengenali video '
-                                               'vertikal. Baik itu cuplikan aksi game pada kecepatan 60 frame per '
-                                               'detik maupun tips singkat berdurasi tiga puluh detik, server kami '
-                                               'memprosesnya secara real-time untuk menghasilkan file MP4 yang lancar '
-                                               'diputar di galeri ponsel maupun laptop.</p>\n'
-                                               '\n'
+                                               '<h2 id="shorts-vs-widescreen-matrix">Perbandingan Shorts dan video '
+                                               'biasa</h2>\n'
+                                               '<p>Perbedaan utama dan artinya bagi file yang Anda simpan:</p>\n'
                                                '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                                '<table>\n'
                                                '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>Pilihan Kualitas</th>\n'
-                                               '<th>Resolusi & Format</th>\n'
-                                               '<th>Frame Rate</th>\n'
-                                               '<th>Ukuran Rata-rata (60 detik)</th>\n'
-                                               '<th>Penggunaan Terbaik</th>\n'
-                                               '</tr>\n'
+                                               '<tr><th>Ciri</th><th>YouTube Shorts</th><th>Video biasa</th></tr>\n'
                                                '</thead>\n'
                                                '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>1080p Full HD (Direkomendasikan)</strong></td>\n'
-                                               '<td>1080 x 1920 (9:16)</td>\n'
-                                               '<td>30 / 60 FPS</td>\n'
-                                               '<td>15 MB &ndash; 35 MB</td>\n'
-                                               '<td>Koleksi pribadi, editing video, tampilan tajam layar penuh</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>720p HD Standar</strong></td>\n'
-                                               '<td>720 x 1280 (9:16)</td>\n'
-                                               '<td>30 FPS</td>\n'
-                                               '<td>8 MB &ndash; 16 MB</td>\n'
-                                               '<td>Berbagi di aplikasi chat, hemat memori penyimpanan</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Audio MP3 320kbps</strong></td>\n'
-                                               '<td>Khusus Suara Stereo</td>\n'
-                                               '<td>44.1 / 48 kHz</td>\n'
-                                               '<td>2.5 MB &ndash; 4.5 MB</td>\n'
-                                               '<td>Klip audio, efek suara, kutipan suara inspiratif</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>Audio MP3 128kbps</strong></td>\n'
-                                               '<td>Fokus Suara Bicara</td>\n'
-                                               '<td>44.1 kHz</td>\n'
-                                               '<td>1.0 MB &ndash; 1.8 MB</td>\n'
-                                               '<td>Dialog lucu, rekaman suara, ukuran file sangat kecil</td>\n'
-                                               '</tr>\n'
+                                               '<tr><td><strong>Bentuk</strong></td><td>9:16</td><td>16:9</td></tr>\n'
+                                               '<tr><td><strong>Ukuran Full HD</strong></td><td>1080 x '
+                                               '1920</td><td>1920 x 1080</td></tr>\n'
+                                               '<tr><td><strong>Durasi</strong></td><td>Hingga 3 '
+                                               'menit</td><td>Beberapa menit hingga berjam-jam</td></tr>\n'
+                                               '<tr><td><strong>Ukuran MP4 umum</strong></td><td>≈ 5–35 '
+                                               'MB</td><td>Ratusan MB atau lebih</td></tr>\n'
+                                               '<tr><td><strong>Frame rate</strong></td><td>30 / 60 fps</td><td>24 / '
+                                               '25 / 30 / 60 fps</td></tr>\n'
+                                               '<tr><td><strong>Unduhan audio</strong></td><td>MP3 320 / 256 / 128 '
+                                               'kbps</td><td>MP3 320 / 256 / 128 kbps</td></tr>\n'
                                                '</tbody>\n'
                                                '</table>\n'
                                                '</div>\n'
+                                               '<p>Short 1080p berdurasi satu menit biasanya berukuran 15 sampai 30 MB '
+                                               'sebagai MP4, dan sekitar 2,4 MB sebagai MP3 320 kbps.</p>\n'
                                                '\n'
-                                               '<h2 id="panduan-tiap-perangkat-id">2. Panduan Langkah Demi Langkah '
-                                               'untuk iPhone, Android, dan PC</h2>\n'
-                                               '<p>Menyimpan video pendek favorit ke perangkat tidak boleh menyulitkan '
-                                               'pengguna atau meminta instalasi file aneh. Berikut cara mudah memakai '
-                                               'alat <strong>konverter YouTube Shorts ke MP4</strong> kami di berbagai '
-                                               'perangkat:</p>\n'
+                                               '<h2 id="step-by-step-shorts-guide">Langkah demi langkah: menyimpan '
+                                               'Short</h2>\n'
+                                               '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                               '  <li><strong>Temukan Short-nya:</strong> buka di aplikasi atau situs '
+                                               'YouTube, lalu ketuk ikon Bagikan.</li>\n'
+                                               '  <li><strong>Salin tautan:</strong> pilih Salin link.</li>\n'
+                                               '  <li><strong>Tempel di sini:</strong> buka halaman ini di browser dan '
+                                               'tempel tautan di kotak bagian atas.</li>\n'
+                                               '  <li><strong>Pilih MP4 atau MP3:</strong> MP4 untuk videonya (1080p '
+                                               'jika Short memilikinya) atau MP3 untuk suaranya saja.</li>\n'
+                                               '  <li><strong>Unduh:</strong> tekan Konversi, tunggu beberapa detik, '
+                                               'lalu tekan Unduh Sekarang.</li>\n'
+                                               '</ol>\n'
+                                               '<p>File yang Anda terima adalah Short apa adanya: kami tidak '
+                                               'menambahkan logo, watermark, atau apa pun.</p>\n'
                                                '\n'
-                                               '<h3>Cara Download YouTube Shorts di iPhone dan iPad (iOS)</h3>\n'
-                                               '<p>Sistem keamanan Safari di iPhone cukup ketat, namun Anda tetap bisa '
-                                               'menyimpan video langsung ke galeri Foto dengan langkah ringkas '
-                                               'ini:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Buka aplikasi YouTube di iPhone dan temukan video Shorts yang '
-                                               'ingin disimpan.</li>\n'
-                                               '  <li>Ketuk tombol <strong>Bagikan</strong> di bagian samping video '
-                                               'dan pilih <strong>Salin tautan</strong>.</li>\n'
-                                               '  <li>Buka Safari, kunjungi alamat '
-                                               '<strong>yt4mp3.com/id/youtube-shorts-downloader</strong> dan tempel '
-                                               'tautan di kotak yang tersedia.</li>\n'
-                                               '  <li>Pilih format MP4 untuk video atau MP3 untuk suara, lalu ketuk '
-                                               'tombol <strong>Convert</strong>.</li>\n'
-                                               '  <li>Saat proses selesai, ketuk <strong>Download Now</strong> dan '
-                                               'setujui konfirmasi pengunduhan di Safari.</li>\n'
-                                               '  <li>Untuk memasukkan ke galeri Foto, ketuk ikon unduhan di bilah '
-                                               'Safari, buka videonya, ketuk tombol Bagikan iOS lalu pilih '
-                                               '<strong>Simpan Video</strong>. Klip pendek kini siap diputar offline '
-                                               'di aplikasi Foto Anda.</li>\n'
+                                               '<h2 id="converting-viral-audio-hooks">Menyimpan suara dari Short '
+                                               'saja</h2>\n'
+                                               '<p>Pilih MP3 dan Anda hanya mendapat trek audionya, sebagai MP3 320, '
+                                               '256, atau 128 kbps. Berguna untuk tips lisan, contoh pengucapan, atau '
+                                               'klip milik Anda sendiri yang ingin dijadikan nada dering.</p>\n'
+                                               '<p>Banyak Shorts memakai musik dari label rekaman. Musik itu tetap '
+                                               'dilindungi, dan menyimpannya tidak memberi Anda hak untuk memakainya '
+                                               'lagi. Untuk musik yang boleh dipakai, cari di Pustaka Audio YouTube '
+                                               'atau lagu Creative Commons.</p>\n'
+                                               '\n'
+                                               '<h2 id="cross-platform-shorts-saving">Lokasi file di iPhone, Android, '
+                                               'dan PC</h2>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>iPhone dan iPad:</strong> Safari menyimpan MP4 di '
+                                               'aplikasi File, folder Unduhan. Untuk memindahkannya ke Foto, buka '
+                                               'file, ketuk Bagikan, lalu pilih Simpan Video.</li>\n'
+                                               '  <li><strong>Android:</strong> Chrome dan Samsung Internet '
+                                               'menyimpannya di folder Download; setelah itu file muncul di Google '
+                                               'Foto dan sebagian besar aplikasi galeri.</li>\n'
+                                               '  <li><strong>Windows dan Mac:</strong> file masuk ke folder Unduhan '
+                                               'dan bisa dibuka di pemutar atau editor video apa pun, seperti CapCut '
+                                               'atau DaVinci Resolve. <a '
+                                               'href="https://www.yt4mp3.com/blog/save-youtube-shorts-offline-formats-and-best-practices">panduan '
+                                               'menyimpan Shorts (bahasa Inggris)</a> kami membahas penyimpanan dan '
+                                               'editing.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Cara Download YouTube Shorts di HP Android</h3>\n'
-                                               '<p>Di Android proses unduhan berjalan sangat praktis melalui Google '
-                                               'Chrome:</p>\n'
-                                               '<ul>\n'
-                                               '  <li>Saat menonton Shorts di YouTube, ketuk <strong>Bagikan</strong> '
-                                               'dan salin tautannya.</li>\n'
-                                               '  <li>Buka peramban Chrome dan masuk ke situs YT4MP3.</li>\n'
-                                               '  <li>Tempel alamat video, ketuk <strong>Convert</strong> lalu tekan '
-                                               '<strong>Download Now</strong>.</li>\n'
-                                               '  <li>File MP4 akan masuk langsung ke folder <code>Download</code> dan '
-                                               'otomatis terdeteksi di Google Foto serta Galeri ponsel.</li>\n'
+                                               '<h2 id="diagnosing-shorts-issues">Masalah umum dan cara '
+                                               'mengatasinya</h2>\n'
+                                               '<p>Sebagian besar video publik bisa dikonversi tanpa masalah. Jika ada '
+                                               'yang gagal, penyebabnya biasanya salah satu dari ini:</p>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>Periksa tautannya:</strong> tautan harus mengarah ke '
+                                               'satu Short (youtube.com/shorts/... atau youtu.be/...), bukan ke '
+                                               'halaman kanal.</li>\n'
+                                               '  <li><strong>Video pribadi atau khusus anggota:</strong> jika Anda '
+                                               'harus login atau membayar untuk menontonnya, konverter juga tidak bisa '
+                                               'mengaksesnya.</li>\n'
+                                               '  <li><strong>Tidak terjadi apa-apa saat menekan Unduh:</strong> '
+                                               'pastikan masih ada ruang penyimpanan dan browser mengizinkan unduhan '
+                                               'untuk situs ini, lalu coba lagi.</li>\n'
+                                               '  <li><strong>Galat sementara:</strong> muat ulang halaman, tempel '
+                                               'tautan lagi, lalu tekan Konversi sekali lagi.</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Pasang Aplikasi Web (PWA) di Layar Utama HP</h3>\n'
-                                               '<p>Anda bisa memasang YT4MP3 langsung di layar utama smartphone '
-                                               'layaknya aplikasi resmi. Ketuk tombol <strong>Pasang Aplikasi</strong> '
-                                               'di bagian atas situs kami atau pilih &ldquo;Tambahkan ke Layar '
-                                               'Utama&rdquo; pada menu browser. Pintasan ini akan membuka situs dalam '
-                                               'mode layar penuh tanpa memakan ruang penyimpanan dan tanpa merekam '
-                                               'data privasi Anda.</p>\n'
-                                               '\n'
-                                               '<h2 id="sinkronisasi-aliran-dash-id">3. Solusi Masalah Suara Telat dan '
-                                               'Penyatuan Aliran DASH</h2>\n'
-                                               '<p>Pernahkah Anda mengunduh video dari situs lain dan mendapati bahwa '
-                                               'gerak bibir orang di video tidak pas dengan suaranya? Masalah yang '
-                                               'menyebalkan ini bersumber dari arsitektur distribusi video '
-                                               'YouTube.</p>\n'
-                                               '\n'
-                                               '<p>Untuk video berkualitas tinggi, YouTube membagi saluran gambar dan '
-                                               'suara secara independen menggunakan protokol DASH. Situs downloader '
-                                               'berkualitas rendah menggabungkan kedua saluran ini secara sembarangan. '
-                                               'Akibatnya, pergeseran waktu sekian milidetik saja membuat suara '
-                                               'terdengar telat atau terlalu cepat.</p>\n'
-                                               '\n'
-                                               '<p>Di YT4MP3 kami menerappan proses remuxing presisi tinggi di server '
-                                               'cloud. Kami membaca penanda waktu (PTS) aliran video dan suara AAC '
-                                               'secara akurat, mencocokkannya hingga ketelitian milidetik sebelum '
-                                               'mengunci kontainer MP4. Hasilnya adalah sinkronisasi audio dan video '
-                                               'yang presisi.</p>',
+                                               '<h2 id="intellectual-property-shorts">Hak cipta: apa yang boleh Anda '
+                                               'simpan</h2>\n'
+                                               '<p>Boleh tidaknya Anda menyimpan sebuah video bergantung pada siapa '
+                                               'pemiliknya dan hukum di negara Anda. Persyaratan Layanan YouTube tidak '
+                                               'mengizinkan pengunduhan kecuali YouTube menampilkan opsi unduh atau '
+                                               'pemegang hak telah memberi izin.</p>\n'
+                                               '<p>Pilihan yang aman adalah unggahan Anda sendiri, karya domain '
+                                               'publik, dan video Creative Commons yang lisensinya mengizinkan '
+                                               'penyalinan (tetap cantumkan atribusi yang diminta lisensi). Film, '
+                                               'serial, dan musik dari label rekaman tidak boleh diunduh tanpa izin. '
+                                               '<a '
+                                               'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">panduan '
+                                               'hak cipta dan Creative Commons (bahasa Inggris)</a> kami menjelaskan '
+                                               'cara memeriksanya.</p>\n',
                                'badge': 'Pengunduh YouTube Shorts',
                                'canonical_url': 'https://www.yt4mp3.com/id/youtube-shorts-downloader',
-                               'faq': [{'a': 'Buka video di aplikasi YouTube, ketuk tombol Bagikan lalu pilih Salin '
-                                             'tautan. Buka situs YT4MP3, tempel link ke kolom pencarian, pilih format '
-                                             'MP4 dan klik Unduh untuk menyimpan ke HP.',
-                                        'q': 'Bagaimana cara download video YouTube Shorts di HP?'},
-                                       {'a': 'Unduh file melalui peramban Safari. Ketuk ikon unduhan di Safari, buka '
-                                             "videonya, ketuk ikon Bagikan iOS dan pilih 'Simpan Video'. File akan "
-                                             'langsung muncul di aplikasi Foto Anda.',
-                                        'q': 'Bagaimana cara menyimpan video Shorts ke galeri Foto di iPhone?'},
-                                       {'a': 'Tidak. Anda menerima file bersih karena layanan kami tidak menambahkan '
-                                             'logo, overlay, atau teks promosi pada video.',
-                                        'q': 'Apakah YT4MP3 menambahkan logo atau overlay pada video Shorts?'},
-                                       {'a': 'Tentu saja. Cukup pilih opsi MP3 sebelum mengunduh. Server kami akan '
-                                             'memisahkan audio dan memberikan file MP3 hingga 320 kbps (sesuai sumber) '
-                                             'yang jernih untuk nada dering atau audio pribadi.',
-                                        'q': 'Bisakah saya mengubah YouTube Shorts menjadi file audio MP3?'},
-                                       {'a': 'Kami mendukung resolusi yang ditawarkan oleh video sumber, hingga 1080p '
-                                             'Full HD (1080x1920) pada 60fps atau 30fps bila tersedia, serta opsi '
-                                             'hemat 720p HD.',
-                                        'q': 'Berapa resolusi video Shorts yang didukung?'},
-                                       {'a': 'Ya. YT4MP3 gratis untuk penggunaan pribadi sehari-hari guna keperluan '
-                                             'arsip pribadi, bahan belajar, maupun pemutaran offline.',
-                                        'q': 'Apakah layanan ini gratis untuk digunakan setiap hari?'},
-                                       {'a': 'Tidak perlu aplikasi maupun pendaftaran akun. Semuanya berjalan langsung '
-                                             'melalui browser web di Android, iPhone, Windows, Mac, dan Linux.',
-                                        'q': 'Apakah saya harus memasang aplikasi atau mendaftar akun?'},
-                                       {'a': "Buka menu peramban di ponsel Anda lalu pilih 'Tambahkan ke Layar Utama' "
-                                             'untuk memasang aplikasi web ringan (PWA) dengan akses satu ketukan.',
-                                        'q': 'Bagaimana cara menambahkan YT4MP3 ke layar utama ponsel?'},
-                                       {'a': 'YouTube Shorts direkam dalam format potret 9:16 untuk mengisi layar '
-                                             'ponsel. Kami mempertahankan format asli ini agar tayangan video tetap '
-                                             'utuh tanpa garis hitam di samping.',
-                                        'q': 'Mengapa video yang diunduh berbentuk vertikal?'},
-                                       {'a': 'YouTube mengirimkan gambar dan audio secara terpisah melalui sistem '
-                                             'DASH. Server kami menyelaraskan penanda waktu (PTS) audio dan video '
-                                             'secara akurat sebelum membuat file MP4.',
-                                        'q': 'Bagaimana YT4MP3 menjaga agar suara dan gambar tidak telat?'},
-                                       {'a': 'Bisa. Video disimpan dalam format standar H.264 MP4 dan audio AAC yang '
-                                             'langsung kompatibel dengan CapCut, Adobe Premiere, DaVinci Resolve, dan '
-                                             'aplikasi edit lainnya.',
-                                        'q': 'Bisakah video yang diunduh diedit di CapCut atau Premiere Pro?'},
-                                       {'a': 'Alat kami hanya dapat memproses video Shorts yang terbuka untuk publik '
-                                             'di YouTube. Video yang dikunci atau memerlukan login akun tidak dapat '
-                                             'diunduh.',
-                                        'q': 'Apakah bisa mengunduh Shorts yang bersifat privat?'},
-                                       {'a': 'Video 1080p berdurasi 60 detik rata-rata berukuran antara 15 MB hingga '
-                                             '35 MB. File audio MP3-nya sendiri hanya berukuran sekitar 2,5 MB hingga '
-                                             '4 MB.',
-                                        'q': 'Berapa kapasitas memori yang dibutuhkan untuk satu video Shorts?'},
-                                       {'a': 'Sangat aman. Kami tidak menggunakan iklan pop-up yang menjebak, tombol '
-                                             'download palsu, atau instruksi mencurigakan.',
-                                        'q': 'Apakah YT4MP3 aman dan bebas iklan pop-up?'},
-                                       {'a': 'Mengunduh untuk ditonton secara offline, dipelajari secara pribadi, atau '
-                                             'dijadikan bahan riset termasuk dalam penggunaan wajar (fair use). Harap '
-                                             'tetap menghargai hak cipta pembuat aslinya.',
-                                        'q': 'Apakah legal mendownload YouTube Shorts untuk konsumsi pribadi?'}],
-                               'features': [{'desc': 'File bersih: layanan kami tidak menambahkan logo, stiker, atau '
-                                                     'overlay promosi ke dalam video Anda.',
+                               'faq': [{'a': 'Di aplikasi YouTube ketuk Bagikan, lalu Salin link. Buka YT4MP3 di '
+                                             'browser, tempel tautan, tekan Konversi, pilih MP4, lalu tekan Unduh.',
+                                        'q': 'Bagaimana cara mengunduh Short di HP?'},
+                                       {'a': 'Bisa, dalam dua langkah: Safari menyimpannya di File > Unduhan; buka '
+                                             'file, ketuk Bagikan, lalu pilih Simpan Video.',
+                                        'q': 'Bisakah saya menyimpan Short ke aplikasi Foto iPhone?'},
+                                       {'a': 'Tidak. Anda mendapat Short persis seperti yang diunggah.',
+                                        'q': 'Apakah kalian menambahkan logo ke Shorts?'},
+                                       {'a': 'Bisa. Pilih MP3 (320, 256, atau 128 kbps) dan Anda hanya mendapat trek '
+                                             'audionya.',
+                                        'q': 'Bisakah saya menyimpan suara dari Short saja?'},
+                                       {'a': 'Sesuai yang diunggah, biasanya 1080 x 1920 atau 720 x 1280, pada 30 atau '
+                                             '60 fps.',
+                                        'q': 'Berapa resolusi Shorts?'},
+                                       {'a': 'Ya. MP4 berisi video dan audio.',
+                                        'q': 'Apakah Short yang diunduh ada suaranya?'},
+                                       {'a': 'Short 1080p berdurasi satu menit biasanya 15 sampai 30 MB sebagai MP4, '
+                                             'dan sekitar 2,4 MB sebagai MP3 320 kbps.',
+                                        'q': 'Berapa ruang yang dipakai sebuah Short?'},
+                                       {'a': 'Bergantung pada Short-nya dan negara Anda. Persyaratan Layanan YouTube '
+                                             'hanya mengizinkan pengunduhan jika YouTube menyediakannya atau '
+                                             'pembuatnya menyetujui. Shorts milik Anda sendiri dan klip Creative '
+                                             'Commons adalah pilihan yang aman.',
+                                        'q': 'Apakah mengunduh Shorts itu legal?'}],
+                               'features': [{'desc': 'Kami tidak menambahkan logo, watermark, atau lapisan apa pun '
+                                                     'pada Shorts yang Anda simpan.',
                                              'icon': 'fa-solid fa-wand-magic-sparkles',
-                                             'title': 'File Bersih Tanpa Logo Kami'},
-                                            {'desc': 'Mempertahankan rasio potret 9:16 hingga ketajaman Full HD 60fps '
-                                                     'apabila video sumber menyediakannya, pas di layar smartphone.',
+                                             'title': 'File bersih tanpa logo'},
+                                            {'desc': 'Mempertahankan bentuk 9:16, dalam 1080p dan 60 fps jika Short '
+                                                     'diunggah seperti itu.',
                                              'icon': 'fa-solid fa-mobile-screen',
-                                             'title': 'Video Vertikal Hingga 1080p 60fps'},
-                                            {'desc': 'Ambil trek audio, kutipan kata-kata, dan efek suara dari video '
-                                                     'pendek menjadi file MP3 yang jernih (sesuai kualitas sumber).',
+                                             'title': 'Video vertikal 1080p 60 fps'},
+                                            {'desc': 'Simpan suara dari Short saja sebagai MP3 320, 256, atau 128 '
+                                                     'kbps.',
                                              'icon': 'fa-solid fa-music',
-                                             'title': 'Ekstrak Audio MP3 Hingga 320 kbps'},
-                                            {'desc': 'Pengalaman bersih tanpa pop-up menyesatkan, tanpa jebakan tombol '
-                                                     'palsu, dan tanpa resiko iklan mengganggu.',
+                                             'title': 'Audio MP3 320 kbps'},
+                                            {'desc': 'Satu tombol Konversi dan satu tombol Unduh. Tanpa pengalihan '
+                                                     'atau instalasi aplikasi.',
                                              'icon': 'fa-solid fa-shield-halved',
-                                             'title': 'Bebas Pop-up Menjengkelkan'},
-                                            {'desc': "Di iPhone, Safari menyimpan file ke aplikasi File; pilih 'Simpan "
-                                                     "Video' untuk memindahkannya ke Foto. Di Android dan laptop, file "
-                                                     'masuk ke folder Unduhan.',
+                                             'title': 'Tanpa pop-up atau tombol palsu'},
+                                            {'desc': 'Di iPhone file masuk ke aplikasi File (Simpan Video '
+                                                     'memindahkannya ke Foto); di Android masuk ke Download.',
                                              'icon': 'fa-solid fa-apple-whole',
-                                             'title': 'Cocok untuk iPhone & Android'},
-                                            {'desc': 'Pasang pintasan aplikasi web ringan kami ke layar utama '
-                                                     'perangkat Anda untuk akses cepat satu ketukan.',
+                                             'title': 'iPhone & Android'},
+                                            {'desc': 'Tambahkan YT4MP3 ke layar utama lewat menu browser agar bisa '
+                                                     'dibuka dengan satu ketukan.',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'Aplikasi Web Cepat (PWA)'}],
+                                             'title': 'Web app di layar utama'}],
                                'h1': 'Download YouTube Shorts Online',
                                'meta_desc': 'Simpan video YouTube Shorts ke MP4 hingga 1080p Full HD dan audio MP3 '
                                             'hingga 320 kbps (bila tersedia dari sumber) secara gratis. File bersih '
@@ -641,142 +566,191 @@ PAGES = {'home': {'active_tab': 'all',
                                            'file bersih tanpa overlay tambahan dari layanan kami.',
                                'title': 'Download YouTube Shorts (Hingga 1080p MP4 & MP3) | YT4MP3'},
  'youtube-to-mp3': {'active_tab': 'yt-mp3',
-                    'article_html': '<h2>Panduan Lengkap Ekstraksi Audio YouTube ke MP3 Hingga 320 kbps</h2>\n'
-                                    '<p>Mendengarkan rekaman podcast, bincang-bincang santai, maupun kajian keilmuan '
-                                    'melalui YouTube sudah menjadi bagian dari gaya hidup modern masyarakat Indonesia. '
-                                    'Namun, keharusan menjaga layar ponsel tetap aktif saat memutar YouTube sering '
-                                    'kali menguras daya baterai dan menghabiskan kuota internet dengan cepat. Dengan '
-                                    'mengonversi video YouTube ke format audio MP3 murni, Anda dapat memutar rekaman '
-                                    'tersebut kapan saja dalam mode layar mati, saat berkendara, atau ketika sedang '
-                                    'berolahraga di luar ruangan.</p>\n'
+                    'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
+                                    '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
+                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>Daftar Isi</p>\n'
+                                    '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
+                                    '  <li><a href="#audio-codec-dynamics" class="hover:text-rose-600 '
+                                    'transition-colors">1. Bagaimana audio YouTube menjadi file MP3</a></li>\n'
+                                    '  <li><a href="#bitrate-frequency-matrix" class="hover:text-rose-600 '
+                                    'transition-colors">2. Perbandingan bitrate MP3 dan ukuran file</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp3-guide" class="hover:text-rose-600 '
+                                    'transition-colors">3. Langkah demi langkah: YouTube ke MP3</a></li>\n'
+                                    '  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 '
+                                    'transition-colors">4. Tag ID3 otomatis: judul dan artis</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp3" class="hover:text-rose-600 '
+                                    'transition-colors">5. Apa yang kami periksa pada file MP3 sungguhan</a></li>\n'
+                                    '  <li><a href="#hardware-player-transfer" class="hover:text-rose-600 '
+                                    'transition-colors">6. Menyalin MP3 ke tape mobil atau pemutar MP3</a></li>\n'
+                                    '  <li><a href="#troubleshooting-audio-issues" class="hover:text-rose-600 '
+                                    'transition-colors">7. Masalah umum dan cara mengatasinya</a></li>\n'
+                                    '  <li><a href="#legal-fair-use-audio" class="hover:text-rose-600 '
+                                    'transition-colors">8. Hak cipta: apa yang boleh Anda simpan</a></li>\n'
+                                    '</ul>\n'
+                                    '</div>\n'
                                     '\n'
-                                    '<p><strong>YT4MP3</strong> mengadopsi standar kompresi audio terkini yang '
-                                    'memastikan transisi dari stream video ke format MP3 berlangsung tanpa kehilangan '
-                                    'detail harmonik instrumen. Kami berupaya menjaga kualitas suara tetap seimbang '
-                                    'agar vokal terdengar jernih, bass terasa rapi, dan treble tetap nyaman di '
-                                    'telinga.</p>\n'
+                                    '<h2 id="audio-codec-dynamics">Bagaimana audio YouTube menjadi file MP3</h2>\n'
+                                    '<p>YouTube tidak menyimpan file MP3. Suara sebuah video disimpan dalam format '
+                                    'Opus atau AAC, biasanya sekitar 128-160 kbps. Keduanya bisa diputar di browser, '
+                                    'tetapi banyak tape mobil dan pemutar MP3 lama tidak bisa membuka Opus.</p>\n'
+                                    '<p>Konverter mendekode audio itu lalu mengodekannya lagi menjadi MP3, format yang '
+                                    'bisa diputar hampir semua perangkat. Bitrate tinggi seperti 320 kbps membuat '
+                                    'kehilangan tambahan sekecil mungkin, tetapi tidak bisa menambah detail yang '
+                                    'memang tidak ada di video.</p>\n'
                                     '\n'
-                                    '<h3>Tabel Pilihan Bitrate MP3: Kapan Harus Memilih 320 kbps atau 128 kbps?</h3>\n'
+                                    '<h2 id="bitrate-frequency-matrix">Perbandingan bitrate MP3 dan ukuran file</h2>\n'
+                                    '<p>Ukuran di bawah ini hanya hitungan sederhana (bitrate x durasi), jadi berlaku '
+                                    'untuk semua file MP3:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Tingkat Bitrate</th>\n'
-                                    '<th>Karakter Suara</th>\n'
-                                    '<th>Ukuran File (Audio 3.5 Menit)</th>\n'
-                                    '<th>Tingkat Pemakaian Kuota</th>\n'
-                                    '<th>Rekomendasi Pemakaian</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Bitrate MP3</th><th>Per menit</th><th>Lagu 4 menit</th><th>Kuliah 1 '
+                                    'jam</th><th>Penggunaan yang wajar</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>320 kbps</strong></td>\n'
-                                    '<td>Jernih & Detail (Sesuai Sumber)</td>\n'
-                                    '<td>8.4 MB</td>\n'
-                                    '<td>Sedang</td>\n'
-                                    '<td>Penikmat audio berdetail tinggi, audio mobil, dan headset berkualitas</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>256 kbps</strong></td>\n'
-                                    '<td>Sangat Bagus (High Quality)</td>\n'
-                                    '<td>6.7 MB</td>\n'
-                                    '<td>Efisien</td>\n'
-                                    '<td>Rekaman audio harian di smartphone, daftar putar pribadi</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>192 kbps</strong></td>\n'
-                                    '<td>Standar Musik Jernih</td>\n'
-                                    '<td>5.0 MB</td>\n'
-                                    '<td>Hemat</td>\n'
-                                    '<td>Siaran radio online, podcast edukasi dengan latar musik</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>128 kbps</strong></td>\n'
-                                    '<td>Cukup & Sangat Ringan</td>\n'
-                                    '<td>3.3 MB</td>\n'
-                                    '<td>Paling Hemat</td>\n'
-                                    '<td>Rekaman suara ceramah, buku audio, memori HP terbatas</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>320 kbps</strong></td><td>2.4 MB</td><td>9.6 MB</td><td>144 '
+                                    'MB</td><td>Musik yang Anda pedulikan</td></tr>\n'
+                                    '<tr><td><strong>256 kbps</strong></td><td>1.9 MB</td><td>7.7 MB</td><td>115 '
+                                    'MB</td><td>Musik di earphone dan mobil</td></tr>\n'
+                                    '<tr><td><strong>192 kbps</strong></td><td>1.4 MB</td><td>5.8 MB</td><td>86 '
+                                    'MB</td><td>Dengar sehari-hari</td></tr>\n'
+                                    '<tr><td><strong>128 kbps</strong></td><td>0.96 MB</td><td>3.8 MB</td><td>58 '
+                                    'MB</td><td>Podcast, kuliah, ceramah</td></tr>\n'
+                                    '<tr><td><strong>64 kbps</strong></td><td>0.48 MB</td><td>1.9 MB</td><td>29 '
+                                    'MB</td><td>Suara bicara saja</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>Konverter menyediakan 320 kbps, 256 kbps, dan 128 kbps. Untuk musik biasanya '
+                                    'dipilih 320 atau 256 kbps; untuk suara bicara, 128 kbps terdengar sama bagi '
+                                    'kebanyakan orang dan memakai kurang dari separuh ruang. <a '
+                                    'href="https://www.yt4mp3.com/blog/mp3-bitrate-explained-128-192-256-320-kbps">panduan '
+                                    'bitrate MP3 (bahasa Inggris)</a> kami membahasnya lebih rinci.</p>\n'
                                     '\n'
-                                    '<h3>Alasan Banyak Orang Memilih Format MP3 Dibandingkan Streaming Langsung</h3>\n'
-                                    '<ul>\n'
-                                    '<li><strong>Pemutaran Stabil Tanpa Sinyal:</strong> Menyimpan audio secara '
-                                    'offline membuat pemutaran tetap lancar di daerah dengan sinyal lemah tanpa '
-                                    'terganggu buffering.</li>\n'
-                                    '<li><strong>Bisa Diputar di Tape Mobil Tua & Speaker Murah:</strong> Berbeda '
-                                    'dengan format khusus seperti AAC atau Opus yang kadang tidak dikenali oleh '
-                                    'pemutar flashdisk mobil, format MP3 didukung secara luas oleh sebagian besar '
-                                    'pemutar audio.</li>\n'
-                                    '<li><strong>Hemat Kuota Saat Perjalanan Jauh:</strong> Memutar rekaman audio '
-                                    'berulang kali dari memori internal HP tidak memakan kuota sepeser pun, sangat '
-                                    'cocok untuk perjalanan mudik ke kampung halaman atau penerbangan pesawat.</li>\n'
-                                    '<li><strong>Membuat Nada Dering & Alarm Sendiri:</strong> Anda bisa memotong '
-                                    'bagian audio favorit hasil unduhan untuk dijadikan nada dering pesan WhatsApp '
-                                    'atau nada alarm bangun pagi.</li>\n'
-                                    '</ul>',
+                                    '<h2 id="step-by-step-mp3-guide">Langkah demi langkah: YouTube ke MP3</h2>\n'
+                                    '<p>Konverter berjalan di browser, jadi langkahnya sama di Chrome, Safari, '
+                                    'Firefox, dan Edge:</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>Salin tautan:</strong> buka video dan salin alamatnya, atau ketuk '
+                                    'Bagikan di aplikasi YouTube lalu pilih Salin link.</li>\n'
+                                    '  <li><strong>Tempel:</strong> tempel tautan di kotak bagian atas halaman ini. '
+                                    'Judul, thumbnail, dan durasi akan tampil supaya Anda bisa memastikan videonya '
+                                    'benar.</li>\n'
+                                    '  <li><strong>Pilih kualitas MP3:</strong> di bagian Audio, pilih 320, 256, atau '
+                                    '128 kbps. Jika juga ingin gambarnya, gunakan <a '
+                                    'href="https://www.yt4mp3.com/id/youtube-to-mp4">konverter YouTube ke '
+                                    'MP4</a>.</li>\n'
+                                    '  <li><strong>Konversi:</strong> tekan Konversi. Untuk kebanyakan video, file '
+                                    'siap dalam beberapa detik; video panjang butuh waktu lebih lama.</li>\n'
+                                    '  <li><strong>Unduh:</strong> tekan Unduh Sekarang dan tunggu sampai browser '
+                                    'menunjukkan file sudah selesai.</li>\n'
+                                    '</ol>\n'
+                                    '<p>Di iPhone, Safari menyimpan file di aplikasi File, folder Unduhan. Untuk '
+                                    'video, buka file, ketuk Bagikan, lalu pilih Simpan Video agar masuk ke Foto.</p>\n'
+                                    '\n'
+                                    '<h2 id="automated-id3-metadata">Tag ID3 otomatis: judul dan artis</h2>\n'
+                                    '<p>Setiap MP3 diberi nama sesuai video dan memiliki tag ID3 berisi judul video '
+                                    'serta nama kanal sebagai artis, sehingga aplikasi musik bisa menampilkannya '
+                                    'dengan benar.</p>\n'
+                                    '<p>MP3 tidak memiliki sampul. Jika ingin gambar, gunakan Simpan Thumbnail (HD) di '
+                                    'samping pratinjau video, lalu tambahkan gambarnya dengan editor tag gratis '
+                                    'seperti Mp3tag.</p>\n'
+                                    '\n'
+                                    '<h2 id="what-we-tested-mp3">Apa yang kami periksa pada file MP3 sungguhan</h2>\n'
+                                    '<p>Pada Desember 2026 kami mengonversi beberapa video publik dan membuka file '
+                                    'MP3-nya di editor tag dan ffprobe:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Tag:</strong> judul dan artis (nama kanal) terisi.</li>\n'
+                                    '  <li><strong>Sampul:</strong> tidak ada.</li>\n'
+                                    '  <li><strong>Pengodean:</strong> bitrate konstan (CBR), 48 kHz stereo; bisa '
+                                    'diputar di HP, komputer, dan tape mobil yang kami coba.</li>\n'
+                                    '  <li><strong>Volume:</strong> konverter tidak mengubah kerasnya suara; gunakan '
+                                    'fitur penyeimbang volume di pemutar Anda jika lagu terdengar berbeda.</li>\n'
+                                    '  <li><strong>Kecepatan:</strong> untuk video beberapa menit, tautan siap dalam '
+                                    'waktu kurang dari sepuluh detik.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="hardware-player-transfer">Menyalin MP3 ke tape mobil atau pemutar '
+                                    'MP3</h2>\n'
+                                    '<p>Hubungkan pemutar atau flashdisk ke komputer, buka folder Unduhan, lalu seret '
+                                    'file MP3 ke folder Music di pemutar (atau ke folder utama flashdisk). Sebagian '
+                                    'tape mobil hanya membaca flashdisk FAT32 dan mengurutkan lagu menurut nama file, '
+                                    'jadi nama pendek bernomor seperti "01 Kuliah.mp3" membantu.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-audio-issues">Masalah umum dan cara mengatasinya</h2>\n'
+                                    '<p>Sebagian besar video publik bisa dikonversi tanpa masalah. Jika ada yang '
+                                    'gagal, penyebabnya biasanya salah satu dari ini:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Siaran langsung:</strong> siaran yang masih berlangsung tidak bisa '
+                                    'dikonversi. Coba lagi setelah siaran selesai.</li>\n'
+                                    '  <li><strong>Video pribadi atau khusus anggota:</strong> jika Anda harus login '
+                                    'atau membayar untuk menontonnya, konverter juga tidak bisa mengaksesnya.</li>\n'
+                                    '  <li><strong>Video dengan batasan usia:</strong> video ini memerlukan akun yang '
+                                    'sudah login, jadi tidak didukung.</li>\n'
+                                    '  <li><strong>Tautan berisi bagian tambahan:</strong> tautan yang disalin dari '
+                                    'aplikasi bisa berisi playlist atau penanda waktu. Persingkat tautan menjadi '
+                                    'https://www.youtube.com/watch?v=VIDEO_ID lalu coba lagi.</li>\n'
+                                    '  <li><strong>Galat sementara:</strong> muat ulang halaman, tempel tautan lagi, '
+                                    'lalu tekan Konversi sekali lagi.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="legal-fair-use-audio">Hak cipta: apa yang boleh Anda simpan</h2>\n'
+                                    '<p>Boleh tidaknya Anda menyimpan sebuah video bergantung pada siapa pemiliknya '
+                                    'dan hukum di negara Anda. Persyaratan Layanan YouTube tidak mengizinkan '
+                                    'pengunduhan kecuali YouTube menampilkan opsi unduh atau pemegang hak telah '
+                                    'memberi izin.</p>\n'
+                                    '<p>Pilihan yang aman adalah unggahan Anda sendiri, karya domain publik, dan video '
+                                    'Creative Commons yang lisensinya mengizinkan penyalinan (tetap cantumkan atribusi '
+                                    'yang diminta lisensi). Film, serial, dan musik dari label rekaman tidak boleh '
+                                    'diunduh tanpa izin. <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">panduan '
+                                    'hak cipta dan Creative Commons (bahasa Inggris)</a> kami menjelaskan cara '
+                                    'memeriksanya.</p>\n',
                     'badge': 'Konversi Audio Berkualitas',
                     'canonical_url': 'https://www.yt4mp3.com/id/youtube-to-mp3',
-                    'faq': [{'a': 'Sistem kami mengambil aliran audio terbaik yang disediakan oleh video sumber dan '
-                                  'mengonversinya hingga bitrate 320 kbps apabila kualitas sumber mendukungnya, '
-                                  'sehingga kejernihan suara tetap terjaga.',
-                             'q': 'Apakah hasil MP3 dari situs ini benar-benar berkualitas 320 kbps?'},
-                            {'a': 'Setelah file MP3 selesai diunduh di laptop, colokkan flashdisk ke port USB. Buka '
-                                  'folder Unduhan, lalu salin (copy) file audio tersebut dan tempel (paste) ke dalam '
-                                  'flashdisk. Cabut flashdisk dengan aman dan tancappan ke tape mobil Anda.',
-                             'q': 'Bagaimana cara memindahkan file audio MP3 hasil unduhan ke flashdisk untuk '
-                                  'didengarkan di mobil?'},
-                            {'a': 'Sangat bisa. Di HP Android, masuk ke Pengaturan > Suara & Getaran > Nada Dering, '
-                                  "lalu pilih opsi 'Pilih dari File' untuk memilih file MP3 yang baru saja Anda unduh. "
-                                  'File audio tersebut akan langsung aktif sebagai ringtone panggilan.',
-                             'q': 'Bisakah saya menjadikan klip audio hasil unduhan sebagai nada dering panggilan atau '
-                                  'WhatsApp di HP?'},
-                            {'a': 'Bisa. Cukup salin tautan video Shorts yang audionya ingin Anda simpan, tempel ke '
-                                  'kolom di situs kami, dan klik tombol konversi MP3. Anda akan mendapatkan file audio '
-                                  'utuh dalam beberapa detik.',
-                             'q': 'Apakah bisa mendownload audio dari video YouTube Shorts?'},
-                            {'a': 'Layanan ini gratis untuk penggunaan pribadi sehari-hari. Anda dapat mengonversi '
-                                  'rekaman murottal, materi belajar, atau podcast untuk kebutuhan personal tanpa biaya '
-                                  'langganan.',
-                             'q': 'Apakah ada batasan penggunaan layanan ini setiap hari?'},
-                            {'a': 'Ya. Setelah file MP3 tersimpan di memori perangkat, Anda dapat memutarnya melalui '
-                                  'pemutar media bawaan ponsel dengan layar mati atau sambil membuka aplikasi lain '
-                                  'untuk menghemat baterai.',
-                             'q': 'Bisakah file MP3 hasil konversi diputar saat layar HP mati?'},
-                            {'a': 'Ya, sistem kami secara otomatis menamai file unduhan sesuai dengan judul asli video '
-                                  'di YouTube sehingga Anda mudah merapikan daftar putar (playlist) di HP.',
-                             'q': 'Apakah file MP3 yang diunduh sudah diberi nama secara rapi?'},
-                            {'a': 'Anda cukup me-refresh halaman atau menekan kembali tombol unduh. Tautan unduhan '
-                                  'tetap aktif di server kami sehingga Anda tidak perlu mengulang proses pencarian '
-                                  'dari awal.',
-                             'q': 'Bagaimana jika koneksi internet terputus saat proses download berlangsung?'}],
-                    'features': [{'desc': 'Ekstrak audio hingga bitrate 320 kbps (bila tersedia dari sumber) agar '
-                                          'detail vokal dan instrumen terdengar jernih di earphone Anda.',
-                                  'icon': 'fa-solid fa-headphones',
-                                  'title': 'Bitrate Hingga 320 kbps'},
-                                 {'desc': 'Tersedia opsi hingga 320 kbps (sesuai sumber) untuk detail suara lebih '
-                                          'tinggi, atau 128 kbps untuk ukuran file yang ringan dan hemat penyimpanan.',
-                                  'icon': 'fa-solid fa-sliders',
-                                  'title': 'Pilihan Bitrate Fleksibel'},
-                                 {'desc': 'Format MP3 standar kompatibel dengan berbagai pemutar musik, sistem audio '
-                                          'mobil, speaker portabel, dan perangkat audio lainnya tanpa aplikasi '
-                                          'tambahan.',
-                                  'icon': 'fa-solid fa-compact-disc',
-                                  'title': 'Kompatibilitas Luas'},
-                                 {'desc': 'Tidak perlu repot mengunduh aplikasi asing yang rawan membawa iklan '
-                                          'menjengkelkan. Cukup konversi langsung dari peramban Anda.',
-                                  'icon': 'fa-solid fa-shield-halved',
-                                  'title': 'Aman Tanpa Aplikasi Tambahan'},
-                                 {'desc': 'Server kami langsung mengambil stream audio tanpa harus mengunduh data '
-                                          'video yang berat, menghemat waktu tunggu Anda.',
-                                  'icon': 'fa-solid fa-cloud-arrow-down',
-                                  'title': 'Pemisahan Audio di Cloud'},
-                                 {'desc': 'Simpan rekaman podcast, ceramah, atau audio pribadi ke USB drive untuk '
-                                          'menemani perjalanan jauh dan mudik tanpa khawatir kehabisan kuota.',
+                    'faq': [{'a': '320 kbps adalah bitrate MP3 tertinggi, jadi konversi kehilangan sesedikit mungkin. '
+                                  'Bitrate ini tidak bisa menambah detail yang tidak ada di video, sehingga untuk '
+                                  'suara bicara 128 kbps terdengar sama dan memakai lebih sedikit ruang.',
+                             'q': 'Mengapa memilih 320 kbps?'},
+                            {'a': 'Ya. Judul video menjadi judul lagu dan nama kanal menjadi artis.',
+                             'q': 'Apakah MP3 punya tag judul dan artis?'},
+                            {'a': 'Tidak. Simpan thumbnail dengan Simpan Thumbnail (HD) dan tambahkan dengan editor '
+                                  'tag jika ingin gambar.',
+                             'q': 'Apakah MP3 punya sampul?'},
+                            {'a': 'Tidak. MP3 sekeras video aslinya. Jika lagu terdengar berbeda, aktifkan penyeimbang '
+                                  'volume di pemutar musik Anda.',
+                             'q': 'Apakah konverter mengubah volume?'},
+                            {'a': 'Tidak sekaligus. Konversi video satu per satu; masing-masing mendapat tag sendiri.',
+                             'q': 'Bisakah saya mengonversi seluruh playlist?'},
+                            {'a': 'Tidak, seluruh trek audio yang dikonversi. Potong MP3 setelahnya dengan editor '
+                                  'gratis seperti Audacity.',
+                             'q': 'Bisakah saya mengonversi sebagian video saja?'},
+                            {'a': 'Sekitar 12 MB. Pada 256 kbps sekitar 9,6 MB dan pada 128 kbps sekitar 4,8 MB.',
+                             'q': 'Berapa ukuran MP3 5 menit 320 kbps?'},
+                            {'a': 'Di folder Download; Samsung Music, VLC, dan Files by Google menampilkannya secara '
+                                  'otomatis.',
+                             'q': 'Di mana file MP3 disimpan di Android?'}],
+                    'features': [{'desc': 'Pilih MP3 320, 256, atau 128 kbps sebelum mengonversi.',
+                                  'icon': 'fa-solid fa-music',
+                                  'title': 'Kualitas MP3 320 kbps'},
+                                 {'desc': 'Judul video dan nama kanal disimpan sebagai judul dan artis ID3.',
+                                  'icon': 'fa-solid fa-tags',
+                                  'title': 'Tag lagu otomatis'},
+                                 {'desc': 'Konversi video biasa, lagu YouTube Music, dan Shorts ke MP3.',
+                                  'icon': 'fa-solid fa-bolt',
+                                  'title': 'Audio Shorts dan musik'},
+                                 {'desc': 'MP3 tidak punya sampul, tetapi Anda bisa menyimpan thumbnail lalu '
+                                          'menambahkannya dengan editor tag.',
+                                  'icon': 'fa-solid fa-image',
+                                  'title': 'Thumbnail terpisah'},
+                                 {'desc': 'MP3 bitrate konstan bisa diputar di HP, komputer, tape mobil, dan pemutar '
+                                          'MP3.',
                                   'icon': 'fa-solid fa-car',
-                                  'title': 'Cocok untuk Flashdisk Mobil'}],
+                                  'title': 'Bisa diputar di pemutar umum'},
+                                 {'desc': 'Tidak perlu daftar, dan kami tidak menyimpan salinan file yang Anda '
+                                          'konversi.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Tanpa akun, tanpa salinan tersimpan'}],
                     'h1': 'Konverter YouTube ke MP3 Hingga 320 kbps',
                     'meta_desc': 'Ubah video YouTube menjadi file audio MP3 hingga 320 kbps (sesuai ketersediaan '
                                  'sumber) gratis untuk penggunaan pribadi tanpa aplikasi. Ekstrak audio jernih, hemat '
@@ -786,144 +760,184 @@ PAGES = {'home': {'active_tab': 'all',
                                 'format MP3 yang jernih dan praktis.',
                     'title': 'Konverter YouTube ke MP3 Hingga 320 kbps | YT4MP3'},
  'youtube-to-mp4': {'active_tab': 'yt-mp4',
-                    'article_html': '<h2>Panduan Pengunduh Video YouTube ke MP4 Kualitas Full HD & 4K</h2>\n'
-                                    '<p>Konsumsi konten video di era digital masa kini mencakup berbagai kebutuhan '
-                                    'penting, mulai dari materi pembelajaran akademis, resep masakan, tutorial '
-                                    'pemrograman komputer, hingga dokumenter sejarah dan hiburan keluarga. Namun, '
-                                    'ketergantungan pada koneksi internet berkecepatan tinggi sering menjadi kendala '
-                                    'ketika kita harus melakukan presentasi di ruang kelas tanpa WiFi, bepergian di '
-                                    'dalam kereta atau pesawat, atau saat jaringan internet rumah mengalami gangguan '
-                                    'pemeliharaan berkala.</p>\n'
+                    'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
+                                    '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
+                                    'class="fa-solid fa-list-ul mr-2 text-blue-600"></i>Daftar Isi</p>\n'
+                                    '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
+                                    '  <li><a href="#video-resolution-codec-matrix" class="hover:text-blue-600 '
+                                    'transition-colors">1. Perbandingan resolusi video dan ukuran file</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp4-guide" class="hover:text-blue-600 '
+                                    'transition-colors">2. Langkah demi langkah: YouTube ke MP4</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp4" class="hover:text-blue-600 '
+                                    'transition-colors">3. Apa yang kami periksa pada file MP4 sungguhan</a></li>\n'
+                                    '  <li><a href="#preserving-60fps-fluidity" class="hover:text-blue-600 '
+                                    'transition-colors">4. Video 60 fps dan frame rate</a></li>\n'
+                                    '  <li><a href="#mp4-container-universality" class="hover:text-blue-600 '
+                                    'transition-colors">5. Mengapa MP4 bisa diputar hampir di mana saja</a></li>\n'
+                                    '  <li><a href="#troubleshooting-video-downloads" class="hover:text-blue-600 '
+                                    'transition-colors">6. Masalah umum dan cara mengatasinya</a></li>\n'
+                                    '  <li><a href="#copyright-fair-use-video" class="hover:text-blue-600 '
+                                    'transition-colors">7. Hak cipta: apa yang boleh Anda simpan</a></li>\n'
+                                    '</ul>\n'
+                                    '</div>\n'
                                     '\n'
-                                    '<p><strong>Pengunduh YouTube ke MP4</strong> dari <strong>YT4MP3</strong> '
-                                    'memberikan kemudahan penuh untuk mengarsipkan video favorit Anda dalam resolusi '
-                                    'definisi tinggi (High Definition). Format kontainer MP4 dengan kompresi H.264 dan '
-                                    'audio AAC stereo membuat video Anda kompatibel dengan berbagai jenis layar '
-                                    'monitor, ponsel pintar, tablet, maupun layar proyektor presentasi tanpa perlu '
-                                    'memasang aplikasi pemutar video tambahan.</p>\n'
-                                    '\n'
-                                    '<h3>Tabel Rekomendasi Resolusi Video MP4 Berdasarkan Kebutuhan</h3>\n'
+                                    '<h2 id="video-resolution-codec-matrix">Perbandingan resolusi video dan ukuran '
+                                    'file</h2>\n'
+                                    '<p>Resolusi yang tepat bergantung pada layar dan ruang penyimpanan Anda. 4K hanya '
+                                    'terlihat bedanya di TV atau monitor 4K yang besar; di HP, 720p dan 1080p tampak '
+                                    'hampir sama. Ukuran umum video YouTube:</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>Pilihan Resolusi</th>\n'
-                                    '<th>Dimensi Piksel</th>\n'
-                                    '<th>Kecepatan Frame (fps)</th>\n'
-                                    '<th>Kecocokan Layar</th>\n'
-                                    '<th>Estimasi Ukuran (10 Menit)</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>Resolusi</th><th>Piksel</th><th>Video 10 menit</th><th>Cocok '
+                                    'untuk</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>4K Ultra HD</strong></td>\n'
-                                    '<td>3840 x 2160</td>\n'
-                                    '<td>60 fps / 30 fps</td>\n'
-                                    '<td>Smart TV 4K Layar Lebar, Monitor Desain Grafis</td>\n'
-                                    '<td>350 - 750 MB</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>1080p Full HD</strong></td>\n'
-                                    '<td>1920 x 1080</td>\n'
-                                    '<td>60 fps / 30 fps</td>\n'
-                                    '<td>Laptop Kerja, PC Desktop, iPad / Tablet Layar Besar</td>\n'
-                                    '<td>140 - 280 MB</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>720p HD</strong></td>\n'
-                                    '<td>1280 x 720</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>Layar Smartphone Android & iPhone (Paling Seimbang)</td>\n'
-                                    '<td>60 - 130 MB</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>480p SD</strong></td>\n'
-                                    '<td>854 x 480</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>HP Hemat Memori, Preview Cepat, Status Medsos</td>\n'
-                                    '<td>30 - 60 MB</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>4K (2160p)</strong></td><td>3840 x 2160</td><td>≈ 0.9–1.8 '
+                                    'GB</td><td>TV dan monitor 4K besar</td></tr>\n'
+                                    '<tr><td><strong>1440p</strong></td><td>2560 x 1440</td><td>≈ 500–900 '
+                                    'MB</td><td>Monitor 1440p, tablet besar</td></tr>\n'
+                                    '<tr><td><strong>1080p</strong></td><td>1920 x 1080</td><td>≈ 150–450 '
+                                    'MB</td><td>Laptop, TV, editing</td></tr>\n'
+                                    '<tr><td><strong>720p</strong></td><td>1280 x 720</td><td>≈ 80–200 MB</td><td>HP, '
+                                    'penyimpanan terbatas</td></tr>\n'
+                                    '<tr><td><strong>480p</strong></td><td>854 x 480</td><td>≈ 40–100 '
+                                    'MB</td><td>Kuliah dan slide, koneksi lambat</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>File uji 1080p 60 fps kami berukuran sekitar 27 MB per menit. <a '
+                                    'href="https://www.yt4mp3.com/blog/video-resolution-guide-360p-to-4k-file-size-and-quality">panduan '
+                                    'resolusi video (bahasa Inggris)</a> kami membandingkan setiap resolusi di HP, '
+                                    'laptop, dan TV.</p>\n'
                                     '\n'
-                                    '<h3>Pemanfaatan Video MP4 untuk Kebutuhan Produktif</h3>\n'
-                                    '<ul>\n'
-                                    '<li><strong>Materi Edukasi dan Presentasi Kuliah:</strong> Guru, dosen, dan '
-                                    'mahasiswa dapat mengunduh video animasi sains, bedah kasus bisnis, atau video '
-                                    'sejarah untuk ditampilkan pada proyektor seminar tanpa risiko macet karena '
-                                    'buffering sinyal WiFi kampus yang padat.</li>\n'
-                                    '<li><strong>Bahan Edit Konten Kreator:</strong> Konten kreator yang memerlukan '
-                                    'potongan video berlisensi Creative Commons dapat langsung mengimpor file MP4 ke '
-                                    'software editing seperti CapCut, Premiere Pro, atau VN Editor tanpa masalah '
-                                    'format yang tidak dikenali.</li>\n'
-                                    '<li><strong>Hiburan Mandiri Saat Traveling:</strong> Siappan tontonan serial '
-                                    'video kesukaan Anda di dalam tablet atau laptop sebelum naik kereta jarak jauh '
-                                    'atau pesawat terbang agar perjalanan Anda terasa menyenangkan tanpa bosan.</li>\n'
-                                    '<li><strong>Dokumentasi dan Pengarsipan Pribadi:</strong> Simpan salinan cadangan '
-                                    'untuk video dokumentasi pribadi, rekaman webinar berharga, atau panduan kerja '
-                                    'agar tetap mudah diakses kapan saja di masa depan.</li>\n'
-                                    '</ul>',
+                                    '<h2 id="step-by-step-mp4-guide">Langkah demi langkah: YouTube ke MP4</h2>\n'
+                                    '<p>Konverter berjalan di browser, jadi langkahnya sama di Chrome, Safari, '
+                                    'Firefox, dan Edge:</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>Salin tautan:</strong> buka video dan salin alamatnya, atau ketuk '
+                                    'Bagikan di aplikasi YouTube lalu pilih Salin link.</li>\n'
+                                    '  <li><strong>Tempel:</strong> tempel tautan di kotak bagian atas halaman ini. '
+                                    'Judul, thumbnail, dan durasi akan tampil supaya Anda bisa memastikan videonya '
+                                    'benar.</li>\n'
+                                    '  <li><strong>Pilih resolusi:</strong> pilih 720p, 1080p, atau opsi lebih tinggi '
+                                    'jika video menyediakannya. Jika hanya butuh suaranya, gunakan <a '
+                                    'href="https://www.yt4mp3.com/id/youtube-to-mp3">konverter YouTube ke '
+                                    'MP3</a>.</li>\n'
+                                    '  <li><strong>Konversi:</strong> tekan Konversi. Untuk kebanyakan video, file '
+                                    'siap dalam beberapa detik; video panjang butuh waktu lebih lama.</li>\n'
+                                    '  <li><strong>Unduh:</strong> tekan Unduh Sekarang dan tunggu sampai browser '
+                                    'menunjukkan file sudah selesai.</li>\n'
+                                    '</ol>\n'
+                                    '<p>Di iPhone, Safari menyimpan file di aplikasi File, folder Unduhan. Untuk '
+                                    'video, buka file, ketuk Bagikan, lalu pilih Simpan Video agar masuk ke Foto.</p>\n'
+                                    '\n'
+                                    '<h2 id="what-we-tested-mp4">Apa yang kami periksa pada file MP4 sungguhan</h2>\n'
+                                    '<p>Pada Desember 2026 kami mengonversi film Big Buck Bunny dari Blender '
+                                    'Foundation (lisensi Creative Commons Atribusi) dalam 1080p dan memeriksa filenya '
+                                    'dengan ffprobe:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Video:</strong> H.264, 1920 x 1080, 60 frame per detik, sama dengan '
+                                    'aslinya.</li>\n'
+                                    '  <li><strong>Audio:</strong> AAC 48 kHz, sudah ada di dalam MP4.</li>\n'
+                                    '  <li><strong>Struktur file:</strong> indeks (moov) ada di awal file, jadi '
+                                    'pemutar bisa mulai tanpa membaca seluruh file.</li>\n'
+                                    '  <li><strong>Ukuran:</strong> sekitar 3,6 Mbps, kira-kira 27 MB per menit.</li>\n'
+                                    '  <li><strong>Kecepatan:</strong> tautan siap dalam sekitar tujuh detik; unduhan '
+                                    'video panjang kemudian butuh beberapa menit.</li>\n'
+                                    '</ul>\n'
+                                    '<p>Hasilnya bergantung pada sumbernya. Video yang diunggah dalam 720p tidak bisa '
+                                    'menjadi 1080p, dan YouTube menyimpan 1440p dan 4K hanya dalam VP9 atau AV1, '
+                                    'sehingga file tersebut mungkin tidak memakai H.264.</p>\n'
+                                    '\n'
+                                    '<h2 id="preserving-60fps-fluidity">Video 60 fps dan frame rate</h2>\n'
+                                    '<p>Sebagian besar video direkam pada 24, 25, atau 30 frame per detik; game, '
+                                    'olahraga, dan banyak video HP memakai 60 fps. Jika video punya versi 60 fps, MP4 '
+                                    'akan mempertahankannya. File 60 fps sekitar satu setengah kali lebih besar, dan '
+                                    'untuk kuliah frame tambahan itu tidak menambah apa-apa.</p>\n'
+                                    '\n'
+                                    '<h2 id="mp4-container-universality">Mengapa MP4 bisa diputar hampir di mana '
+                                    'saja</h2>\n'
+                                    '<p>MP4 adalah wadah yang berisi satu aliran video dan satu aliran audio. Dengan '
+                                    'video H.264 dan audio AAC, MP4 bisa diputar di hampir semua HP, komputer, smart '
+                                    'TV, dan aplikasi edit video, karena perangkat-perangkat itu mendekode H.264 '
+                                    'dengan perangkat keras. Jika sebuah perangkat menolak file, penyebabnya biasanya '
+                                    'codec yang lebih baru seperti VP9 atau AV1, bukan wadah MP4.</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-video-downloads">Masalah umum dan cara mengatasinya</h2>\n'
+                                    '<p>Sebagian besar video publik bisa dikonversi tanpa masalah. Jika ada yang '
+                                    'gagal, penyebabnya biasanya salah satu dari ini:</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>Video tidak ada suaranya:</strong> YouTube menyimpan video HD dan '
+                                    'audio secara terpisah, dan sebagian alat hanya menyimpan videonya. File MP4 kami '
+                                    'sudah berisi audio AAC.</li>\n'
+                                    '  <li><strong>Memilih 1080p tetapi mendapat 720p:</strong> jika video hanya '
+                                    'diunggah dalam 720p, itulah kualitas tertinggi yang tersedia. Kami tidak '
+                                    'memperbesar resolusi, karena file jadi lebih besar tanpa lebih tajam.</li>\n'
+                                    '  <li><strong>Unduhan besar berhenti di tengah:</strong> file 4K bisa berukuran '
+                                    'ratusan megabyte. Biarkan halaman tetap terbuka, gunakan koneksi yang stabil, dan '
+                                    'tekan Unduh lagi jika terputus.</li>\n'
+                                    '  <li><strong>File tidak bisa diputar di TV lama:</strong> pilih 1080p, bukan '
+                                    '1440p atau 4K. Resolusi yang lebih tinggi bisa memakai VP9 atau AV1, yang tidak '
+                                    'bisa diputar banyak TV lama.</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="copyright-fair-use-video">Hak cipta: apa yang boleh Anda simpan</h2>\n'
+                                    '<p>Boleh tidaknya Anda menyimpan sebuah video bergantung pada siapa pemiliknya '
+                                    'dan hukum di negara Anda. Persyaratan Layanan YouTube tidak mengizinkan '
+                                    'pengunduhan kecuali YouTube menampilkan opsi unduh atau pemegang hak telah '
+                                    'memberi izin.</p>\n'
+                                    '<p>Pilihan yang aman adalah unggahan Anda sendiri, karya domain publik, dan video '
+                                    'Creative Commons yang lisensinya mengizinkan penyalinan (tetap cantumkan atribusi '
+                                    'yang diminta lisensi). Film, serial, dan musik dari label rekaman tidak boleh '
+                                    'diunduh tanpa izin. <a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">panduan '
+                                    'hak cipta dan Creative Commons (bahasa Inggris)</a> kami menjelaskan cara '
+                                    'memeriksanya.</p>\n',
                     'badge': 'Video Resolusi Tajam',
                     'canonical_url': 'https://www.yt4mp3.com/id/youtube-to-mp4',
-                    'faq': [{'a': 'Di YouTube, stream video 1080p ke atas dipisahkan dari audionya secara sistem. '
-                                  'Ketika Anda memilih resolusi 1080p di YT4MP3, server kami secara otomatis '
-                                  'menggabungkan (remux) trek video tajam dan trek audio stereo menjadi satu file MP4 '
-                                  'utuh sebelum diserahkan kepada Anda.',
-                             'q': 'Bagaimana cara download video YouTube 1080p agar suaranya tidak hilang?'},
-                            {'a': 'Bisa sekali. Salin file MP4 yang sudah diunduh ke flashdisk USB, lalu tancappan ke '
-                                  'port USB di TV pintar Anda (Samsung, LG, Polytron, Xiaomi, dll.). Format MP4 H.264 '
-                                  'terbaca mulus oleh pemutar media bawaan televisi.',
-                             'q': 'Apakah video hasil unduhan bisa diputar di Smart TV lewat USB flashdisk?'},
-                            {'a': 'Sangat bisa. File MP4 yang kami hasilkan menggunakan format standar industri, '
-                                  'sehingga Anda bisa langsung mengimpornya ke aplikasi CapCut, Kinemaster, Premiere '
-                                  'Pro, atau DaVinci Resolve untuk mengedit proyek pribadi atau konten berlisensi '
-                                  'terbuka.',
-                             'q': 'Bisa tidak video MP4 ini dipakai untuk bahan editan di CapCut atau VN Editor?'},
-                            {'a': 'Ukuran video 10 menit pada resolusi 1080p berkisar antara 150 MB hingga 280 MB, '
-                                  'tergantung pada tingkat gerakan visual dan frame rate (30fps atau 60fps). Jika '
-                                  'ingin lebih hemat memori HP, resolusi 720p hanya membutuhkan sekitar 70-120 MB '
-                                  'dengan ketajaman yang tetap sangat memuaskan.',
-                             'q': 'Berapa perkiraan ukuran file untuk video 10 menit dengan kualitas 1080p?'},
-                            {'a': 'Ya. Anda cukup menempelkan link Shorts ke kolom YT4MP3 dan memilih opsi MP4. Video '
-                                  'vertikal 9:16 akan tersimpan rapi lengkap dengan suara aslinya.',
-                             'q': 'Apakah bisa mendownload video Shorts dalam bentuk video MP4?'},
-                            {'a': 'Tidak. Anda mendapatkan file bersih karena layanan kami tidak menambahkan logo, '
-                                  'overlay, atau teks promosi apa pun.',
-                             'q': 'Apakah YT4MP3 menambahkan logo atau overlay pada video yang diunduh?'},
-                            {'a': 'Resolusi 4K memiliki jumlah piksel 4 kali lipat lebih banyak dibandingkan 1080p '
-                                  'sehingga ukuran filenya jauh lebih besar. Server kami memerlukan waktu beberapa '
-                                  'saat untuk mengunduh stream masif tersebut dan menggabungkannya dengan audio '
-                                  'resolusi tinggi.',
-                             'q': 'Kenapa download video beresolusi 4K membutuhkan waktu lebih lama?'},
-                            {'a': 'Sangat aman. Kami tidak menyediakan tombol download palsu yang menjebak pengguna ke '
-                                  'situs mencurigakan. File yang Anda unduh adalah file video murni.',
-                             'q': 'Apakah nyaman mendownload video YouTube di situs ini tanpa aplikasi?'}],
-                    'features': [{'desc': 'Simpan video dengan ketajaman hingga 1080p atau 4K ketika video sumber '
-                                          'menyediakannya, siap ditonton di layar monitor laptop maupun Smart TV ruang '
-                                          'keluarga.',
+                    'faq': [{'a': 'Bisa. YouTube menyimpan video 1080p dan audio secara terpisah; YT4MP3 '
+                                  'menggabungkannya, jadi MP4 ada suaranya.',
+                             'q': 'Bisakah saya mengunduh 1080p dengan suara?'},
+                            {'a': 'Ya, jika video diunggah dalam 4K. Frame rate tetap sama dengan aslinya.',
+                             'q': 'Apakah 4K 60 fps didukung?'},
+                            {'a': 'File uji 1080p kami memakai video H.264 dan audio AAC. Di YouTube, 1440p dan 4K '
+                                  'hanya ada dalam VP9 atau AV1, jadi file tersebut mungkin memakai codec yang lebih '
+                                  'baru yang tidak bisa diputar sebagian TV lama.',
+                             'q': 'Codec apa yang dipakai file MP4?'},
+                            {'a': 'Salin ke flashdisk lalu colokkan ke TV. Kebanyakan TV bisa memutar MP4 H.264 1080p.',
+                             'q': 'Bagaimana menonton MP4 di smart TV?'},
+                            {'a': 'Unduh di Safari, buka di File > Unduhan, ketuk Bagikan, lalu pilih Simpan Video.',
+                             'q': 'Bagaimana menyimpan video ke aplikasi Foto iPhone?'},
+                            {'a': 'Biasanya 150 hingga 450 MB untuk sepuluh menit. File uji 1080p 60 fps kami memakai '
+                                  'sekitar 27 MB per menit.',
+                             'q': 'Berapa ukuran MP4 1080p?'},
+                            {'a': 'Hanya resolusi yang diunggah pembuat video yang tersedia. Jika video diunggah dalam '
+                                  '1080p, versi 4K tidak ada.',
+                             'q': 'Mengapa sebagian video tidak ada pilihan 4K?'},
+                            {'a': 'Tidak. Kami tidak menambahkan logo, watermark, atau banner.',
+                             'q': 'Apakah kalian menambahkan sesuatu ke video?'}],
+                    'features': [{'desc': 'Unduh setiap resolusi yang diunggah, dari 360p hingga 4K.',
+                                  'icon': 'fa-solid fa-video',
+                                  'title': 'Video 1080p, 2K & 4K'},
+                                 {'desc': 'Video yang diunggah pada 60 frame per detik tetap 60 fps.',
+                                  'icon': 'fa-solid fa-gauge-high',
+                                  'title': '60 fps tetap terjaga'},
+                                 {'desc': 'YouTube menyimpan video HD dan audio secara terpisah; MP4 yang Anda terima '
+                                          'berisi keduanya, jadi tidak bisu.',
+                                  'icon': 'fa-solid fa-volume-high',
+                                  'title': 'Lengkap dengan suara'},
+                                 {'desc': 'File 1080p memakai video H.264, yang bisa diputar kebanyakan smart TV dari '
+                                          'flashdisk.',
                                   'icon': 'fa-solid fa-tv',
-                                  'title': 'Resolusi Hingga 1080p & 4K'},
-                                 {'desc': 'Menggunakan kompresi video H.264 dan audio AAC stereo yang kompatibel '
-                                          'dengan berbagai pemutar media dan perangkat modern.',
-                                  'icon': 'fa-solid fa-file-video',
-                                  'title': 'Format MP4 Standar Industri'},
-                                 {'desc': 'Server kami secara cerdas menggabungkan video HD dan audio berkualitas '
-                                          'tinggi menjadi satu file utuh yang sinkron.',
-                                  'icon': 'fa-solid fa-bolt',
-                                  'title': 'Penggabungan Audio-Video Otomatis'},
-                                 {'desc': 'File MP4 standar yang kompatibel sehingga dapat langsung diimpor ke '
-                                          'timeline aplikasi editor video untuk konten kreatif.',
-                                  'icon': 'fa-solid fa-scissors',
-                                  'title': 'Siap Diedit di CapCut & Premiere'},
-                                 {'desc': 'Simpan video panduan, kuliah online, atau dokumenter edukasi untuk ditonton '
-                                          'saat berada di pesawat atau daerah tanpa sinyal 4G.',
-                                  'icon': 'fa-solid fa-plane',
-                                  'title': 'Nonton Nyaman Tanpa Internet'},
-                                 {'desc': 'Layanan kami menghasilkan file bersih tanpa menambahkan logo, overlay, atau '
-                                          'teks promosi di atas video Anda.',
-                                  'icon': 'fa-solid fa-stamp',
-                                  'title': 'File Bersih Tanpa Logo Tambahan'}],
+                                  'title': 'Bisa diputar di kebanyakan TV'},
+                                 {'desc': 'Indeks file ada di awal MP4, jadi pemutaran bisa dimulai sebelum seluruh '
+                                          'file terbaca.',
+                                  'icon': 'fa-solid fa-forward-fast',
+                                  'title': 'Cepat mulai diputar'},
+                                 {'desc': 'Semua berlangsung di browser lewat HTTPS. Tidak ada yang perlu dipasang.',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'Tanpa instalasi'}],
                     'h1': 'Download Video YouTube ke MP4 Hingga Full HD dan 4K',
                     'meta_desc': 'Simpan video YouTube ke format MP4 hingga 1080p Full HD dan 4K (bila tersedia dari '
                                  'sumber) secara gratis. File bersih tanpa logo tambahan dari kami dan siap diedit di '

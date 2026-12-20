@@ -169,116 +169,128 @@ KEYWORDS_RESEARCH = {'content_gap': ['元動画が対応している場合は最
 PAGES = {'home': {'active_tab': 'all',
           'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                           '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i class="fa-solid '
-                          'fa-list-ul mr-2 text-rose-600"></i>目次ガイド</p>\n'
+                          'fa-list-ul mr-2 text-rose-600"></i>目次</p>\n'
                           '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                          '  <li><a href="#naze-online-converter" class="hover:text-rose-600 transition-colors">1. '
-                          'オンライン変換ツールが選ばれる理由</a></li>\n'
-                          '  <li><a href="#format-hikaku-hyo" class="hover:text-rose-600 transition-colors">2. '
-                          'MP3とMP4フォーマット比較表</a></li>\n'
-                          '  <li><a href="#kantan-step-hoho" class="hover:text-rose-600 transition-colors">3. '
-                          'インストール不要の3ステップ手順</a></li>\n'
-                          '  <li><a href="#device-taiou-jokyo" class="hover:text-rose-600 transition-colors">4. '
-                          'スマホ・パソコン対応状況</a></li>\n'
+                          '  <li><a href="#media-format-comparison" class="hover:text-rose-600 transition-colors">1. '
+                          'MP3とMP4、どちらを選ぶか</a></li>\n'
+                          '  <li><a href="#cross-platform-conversion-process" class="hover:text-rose-600 '
+                          'transition-colors">2. パソコン、Android、iPhoneでの手順</a></li>\n'
+                          '  <li><a href="#bitrate-and-resolution-specs" class="hover:text-rose-600 '
+                          'transition-colors">3. 音声ビットレートと動画解像度</a></li>\n'
+                          '  <li><a href="#troubleshooting-common-issues" class="hover:text-rose-600 '
+                          'transition-colors">4. よくあるトラブルと対処法</a></li>\n'
+                          '  <li><a href="#safe-browsing-fair-use" class="hover:text-rose-600 transition-colors">5. '
+                          'プライバシー、広告、責任ある利用</a></li>\n'
                           '</ul>\n'
                           '</div>\n'
                           '\n'
-                          '<h2 id="naze-online-converter">オンライン変換ツールが選ばれる理由</h2>\n'
-                          '<p>YouTubeには学習教材やビジネス講義、ポッドキャストなど多様な公開動画が揃っています。しかし、地下鉄や飛行機での移動中、あるいは通信制限が気になる場面では、オフラインで視聴できる環境が便利です。YouTube '
-                          'MP3 & MP4変換ツールを活用すれば、お気に入りのコンテンツを手元に安全に保存できます。</p>\n'
-                          '<p><strong>YT4MP3</strong>は、煩わしいポップアップ広告を排除し、誰もが安心して利用できる高速クラウド変換システムを採用しています。</p>\n'
-                          '\n'
-                          '<h2 id="format-hikaku-hyo">MP3とMP4フォーマット比較表</h2>\n'
+                          '<h2 id="media-format-comparison">MP3とMP4、どちらを選ぶか</h2>\n'
+                          '<p>講義、ポッドキャスト、車で聴く曲など、音だけが必要ならMP3を選びます。映像も必要ならMP4を選びます。MP3はほぼすべての音声機器で再生でき、H.264映像のMP4はほぼすべてのスマホ、パソコン、テレビで再生できます。</p>\n'
                           '<div style="overflow-x: auto; margin: 24px 0;">\n'
                           '<table>\n'
                           '<thead>\n'
-                          '<tr>\n'
-                          '<th>形式</th>\n'
-                          '<th>音質 / 画質</th>\n'
-                          '<th>平均サイズ (4分)</th>\n'
-                          '<th>主な用途</th>\n'
-                          '<th>互換性</th>\n'
-                          '</tr>\n'
+                          '<tr><th>形式と品質</th><th>中身</th><th>5分間のファイルサイズ</th><th>向いている用途</th></tr>\n'
                           '</thead>\n'
                           '<tbody>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 音声（高音質）</strong></td>\n'
-                          '<td>320 kbps（元音源対応時）</td>\n'
-                          '<td>9.2 MB</td>\n'
-                          '<td>ポッドキャスト、音声コンテンツ、イヤホン再生</td>\n'
-                          '<td>幅広い機器で再生可能</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP3 音声（標準）</strong></td>\n'
-                          '<td>128 kbps（軽量）</td>\n'
-                          '<td>3.8 MB</td>\n'
-                          '<td>講義、英会話、ポッドキャスト</td>\n'
-                          '<td>多くの機器に対応（ストレージ節約）</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 動画（Full HD・対応時）</strong></td>\n'
-                          '<td>1080p (1920x1080)</td>\n'
-                          '<td>80 - 150 MB</td>\n'
-                          '<td>パソコン、大画面TV、教材資料</td>\n'
-                          '<td>パソコン・タブレット</td>\n'
-                          '</tr>\n'
-                          '<tr>\n'
-                          '<td><strong>MP4 動画（HD）</strong></td>\n'
-                          '<td>720p (1280x720)</td>\n'
-                          '<td>40 - 75 MB</td>\n'
-                          '<td>スマートフォン、高速ダウンロード</td>\n'
-                          '<td>主なスマホ端末</td>\n'
-                          '</tr>\n'
+                          '<tr><td><strong>MP3, 320 kbps</strong></td><td>音声のみ</td><td>≈ 12 '
+                          'MB</td><td>音楽、良いヘッドホン</td></tr>\n'
+                          '<tr><td><strong>MP3, 256 kbps</strong></td><td>音声のみ</td><td>≈ 9.6 '
+                          'MB</td><td>イヤホンや車での音楽</td></tr>\n'
+                          '<tr><td><strong>MP3, 128 kbps</strong></td><td>音声のみ</td><td>≈ 4.8 '
+                          'MB</td><td>ポッドキャスト、講義、オーディオブック</td></tr>\n'
+                          '<tr><td><strong>MP4, 720p</strong></td><td>H.264映像 + AAC音声</td><td>≈ 40–100 '
+                          'MB</td><td>スマホ、空き容量が少ない場合</td></tr>\n'
+                          '<tr><td><strong>MP4, 1080p</strong></td><td>H.264映像 + AAC音声</td><td>≈ 75–225 '
+                          'MB</td><td>ノートPC、テレビ、動画編集</td></tr>\n'
+                          '<tr><td><strong>MP4, 4K</strong></td><td>映像 + AAC音声</td><td>≈ 450–900 '
+                          'MB</td><td>大きな4K画面</td></tr>\n'
                           '</tbody>\n'
                           '</table>\n'
                           '</div>\n'
+                          '<p>MP3のサイズは単純な計算（ビットレート × '
+                          '時間）で決まります。動画のサイズは動きの多さで変わり、当サイトで試した1080p・60fpsのファイルは1分あたり約27MBでした。</p>\n'
                           '\n'
-                          '<h2 id="kantan-step-hoho">インストール不要の3ステップ手順</h2>\n'
-                          '<p>専門的な操作は一切ありません。誰でも手軽に保存できます：</p>\n'
-                          '<ul>\n'
-                          '<li><strong>URLをコピー：</strong> YouTubeアプリまたはブラウザで共有ボタンを押し、リンクをコピーします。</li>\n'
-                          '<li><strong>入力欄に貼り付け：</strong> 上部のフォームにURLを貼り付け、希望の品質を選択します。</li>\n'
-                          '<li><strong>ワンクリック保存：</strong> 変換ボタンを押して、生成されたファイルを端末へ保存します。</li>\n'
+                          '<h2 id="cross-platform-conversion-process">パソコン、Android、iPhoneでの手順</h2>\n'
+                          '<p>インストールは不要です。端末によって手順が少し違います。</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>パソコン:</strong> '
+                          'アドレスバーから動画のリンクをコピーし、このページ上部の入力欄に貼り付け、MP3かMP4と品質を選んで変換を押します。ファイルは「ダウンロード」フォルダに保存されます。</li>\n'
+                          '  <li><strong>Android:</strong> YouTubeアプリで共有をタップし、リンクをコピーを選びます。ChromeまたはSamsung '
+                          'Internetでこのサイトを開き、リンクを貼り付けて変換を押すと、ファイルは「ダウンロード」に保存されます。</li>\n'
+                          '  <li><strong>iPhone・iPad:</strong> '
+                          'YouTubeアプリでリンクをコピーし、Safariでここに貼り付けて形式を選び、ダウンロードを確定します。Safariは「ファイル」アプリの「ダウンロード」に保存します。</li>\n'
+                          '</ul>\n'
+                          '<p>変換は当サイトのサーバーで行うため、スマホは完成したファイルをダウンロードするだけです。ただし回線が遅いと、大きな動画には時間がかかります。</p>\n'
+                          '\n'
+                          '<h2 id="bitrate-and-resolution-specs">音声ビットレートと動画解像度</h2>\n'
+                          '<p>MP3では、ビットレートが音声1秒あたりのデータ量を決めます。変換ツールでは次の3つを選べます。</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>320kbps:</strong> MP3で最も高いビットレート。容量を気にしないなら音楽に向いています。</li>\n'
+                          '  <li><strong>256kbps:</strong> 320kbpsより約20%小さく、普通のイヤホンでは多くの人が違いを聞き分けられません。</li>\n'
+                          '  <li><strong>128kbps:</strong> 320kbpsの半分以下のサイズで、講義やポッドキャストなどの話し声には十分です。</li>\n'
+                          '</ul>\n'
+                          '<p>MP3のビットレートを上げても、YouTubeの元の動画にない音を加えることはできません。話し声なら低めのビットレートでも何も失いません。動画では、その動画に実際にある解像度だけがメニューに表示されます。</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>720p（1280 x 720）:</strong> スマホでは十分に鮮明で、ファイルも小さめです。</li>\n'
+                          '  <li><strong>1080p（1920 x 1080）:</strong> '
+                          'ノートPC、テレビ、編集でよく選ばれる解像度で、動画に応じて30fpsまたは60fpsです。</li>\n'
+                          '  <li><strong>4K（3840 x 2160）:</strong> '
+                          '1080pの4倍の画素数です。大きな4K画面でなければ違いは分かりにくく、ファイルもかなり大きくなります。</li>\n'
                           '</ul>\n'
                           '\n'
-                          '<h2 id="device-taiou-jokyo">スマホ・パソコン対応状況</h2>\n'
-                          '<p>iPhone（Safari）、Androidスマホ（Chrome等）、Windows PC、Macなど、主要なOS・ブラウザ環境すべてでスムーズにご利用いただけます。</p>',
+                          '<h2 id="troubleshooting-common-issues">よくあるトラブルと対処法</h2>\n'
+                          '<p>公開されている動画の多くは問題なく変換できます。うまくいかない場合、原因はたいてい次のいずれかです。</p>\n'
+                          '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                          '  <li><strong>動画が公開されていない:</strong> '
+                          '非公開、メンバー限定、年齢制限付き、有料の動画はログインが必要なため、変換ツールからはアクセスできません。ライブ配信は終了後に変換できます。</li>\n'
+                          '  <li><strong>リンクに余分な部分がある:</strong> '
+                          'アプリからコピーしたリンクには再生リストや再生位置が含まれることがあります。https://www.youtube.com/watch?v=VIDEO_ID '
+                          'の形に短くしてから、もう一度お試しください。</li>\n'
+                          '  <li><strong>大きなファイルのダウンロードが止まる:</strong> '
+                          '4Kのファイルは数百MBになることがあります。ページを開いたまま安定した回線を使い、途切れたらもう一度ダウンロードを押してください。</li>\n'
+                          '  <li><strong>ダウンロードを押しても何も起きない:</strong> '
+                          '空き容量があるか、ブラウザがこのサイトからのダウンロードを許可しているかを確認して、もう一度お試しください。</li>\n'
+                          '</ul>\n'
+                          '<p>それでも失敗する動画は、エラーと一緒に表示されるリンク不具合の報告ボタンから、確認のためにリンクを送ってください。</p>\n'
+                          '\n'
+                          '<h2 id="safe-browsing-fair-use">プライバシー、広告、責任ある利用</h2>\n'
+                          '<p>変換したファイルのコピーは保存せず、アカウントもないため、あなたに結びつくダウンロード履歴はありません。多くのサイトと同じく、YT4MP3は分析用・広告用のCookieを使い、通常のサーバーログを記録しています。収集する内容は<a '
+                          'href="/privacy-policy">プライバシーポリシー</a>で説明しています。</p>\n'
+                          '<p>このサイトは広告を表示することで無料で運営しています。ポップアンダー、偽のダウンロードボタン、ブラウザ拡張機能は使いません。音声には<a '
+                          'href="https://www.yt4mp3.com/ja/youtube-to-mp3">YouTube MP3変換ツール</a>、動画には<a '
+                          'href="https://www.yt4mp3.com/ja/youtube-to-mp4">YouTube MP4変換ツール</a>、縦型の短い動画には<a '
+                          'href="https://www.yt4mp3.com/ja/youtube-shorts-downloader">YouTubeショート保存ツール</a>を、保存が認められたコンテンツにだけお使いください。</p>\n',
           'badge': '手軽なWebメディア変換ツール',
           'canonical_url': 'https://www.yt4mp3.com/ja/',
-          'faq': [{'a': '手順は3ステップです：1) YouTube動画の共有ボタンからURLをコピーします。2) YT4MP3の入力欄にURLを貼り付けます。3) '
-                        '元動画が対応する範囲から希望のフォーマット（MP3またはMP4）を選び「ダウンロード」をクリックします。',
-                   'q': 'YouTube動画をMP3やMP4で保存する方法は？'},
-                  {'a': 'いいえ、一切不要です。YT4MP3はSafariやChromeなどの標準ブラウザ上で完結して動作するため、不審なソフトウェアをインストールするリスクがありません。',
-                   'q': 'パソコンやスマートフォンに専用ソフトを導入する必要がありますか？'},
-                  {'a': 'iPhoneのSafariで当サイトを開き、URLを貼り付けてダウンロードします。確認画面で「ダウンロード」をタップすると、標準の「ファイル」アプリ内の「ダウンロード」フォルダに保存されます。',
-                   'q': 'iPhoneやiPadで音声ファイルを保存するにはどうすればいいですか？'},
-                  {'a': 'Androidでは本体ストレージの「Download」フォルダに自動保存されます。「Files」アプリや各種音楽プレーヤーからすぐに再生可能です。',
-                   'q': 'Android端末で保存したファイルはどこに格納されますか？'},
-                  {'a': '128kbpsは容量が小さくポッドキャストや語学学習向けです。一方、320kbpsはMP3規格の上限ビットレートで、元の音声が十分な品質であればより豊かなサウンドを保てます。',
-                   'q': '128kbpsと320kbpsの違いは何ですか？'},
-                  {'a': 'はい、可能です。出力されるMP3は汎用的な標準形式ですので、USBメモリに保存して車載オーディオに接続すればオフラインで再生できます。',
-                   'q': '保存した音声ファイルを車のUSBメモリにコピーして聴けますか？'},
-                  {'a': 'はい。ショート動画のURLを貼り付けることで、縦型のMP4動画として保存したり、BGMだけをMP3として抽出したりすることができます。',
-                   'q': 'YouTube Shorts（ショート動画）もダウンロードできますか？'},
-                  {'a': 'はい。端末内に保存されたMP3ファイルを再生するため、画面をスリープさせても途切れることなくBGMとして再生可能で、バッテリーの節約になります。',
-                   'q': 'スマートフォンの画面をオフにした状態で音声を再生できますか？'}],
-          'features': [{'desc': 'サーバー側で動画と音声のストリームを処理するため、お使いの端末への負荷を抑えられます。',
+          'faq': [{'a': 'はい。有料プランや登録はありません。サイトは表示される広告で運営しています。', 'q': 'YT4MP3は無料ですか？'},
+                  {'a': 'いいえ。YT4MP3はスマホ、タブレット、パソコンのブラウザで動きます。', 'q': '何かをインストールする必要はありますか？'},
+                  {'a': '320kbps、256kbps、128kbpsです。音楽には320kbpsか256kbps、容量を節約したい話し声には128kbpsがおすすめです。',
+                   'q': 'MP3の品質は何を選べますか？'},
+                  {'a': '動画がアップロードされた解像度で、通常は360pから1080p、元の動画にあれば1440pと4Kも選べます。MP4には音声が含まれます。', 'q': '動画はどの解像度を選べますか？'},
+                  {'a': 'SafariでYT4MP3を開き、リンクを貼り付けて形式を選び、ダウンロードをタップします。ファイルは「ファイル」>「ダウンロード」にあり、動画は共有から「ビデオを保存」で写真に追加できます。',
+                   'q': 'iPhoneではどうやってダウンロードしますか？'},
+                  {'a': '「ダウンロード」フォルダです。音楽アプリやギャラリーアプリはそこからファイルを見つけます。', 'q': 'Androidではどこに保存されますか？'},
+                  {'a': 'いいえ。通常の広告は表示されますが、ポップアンダー、リダイレクト、偽のボタン、インストーラーはありません。', 'q': 'ポップアップや偽のダウンロードボタンはありますか？'},
+                  {'a': 'いいえ。YouTubeの利用規約では、YouTubeが提供している場合か権利者が許可した場合にのみダウンロードが認められています。YT4MP3は、自分の動画、パブリックドメインやクリエイティブ・コモンズの作品、保存の許可を得たコンテンツにお使いください。',
+                   'q': 'YouTubeの動画は何でもダウンロードしてよいですか？'}],
+          'features': [{'desc': '変換は当サイトのサーバーで行い、スマホやパソコンは完成したファイルをダウンロードするだけです。',
                         'icon': 'fa-solid fa-bolt',
-                        'title': 'クラウドによるスムーズな変換'},
-                       {'desc': '元動画の音声品質に応じて最大320kbpsまで対応。イヤホンや車載オーディオでも聞き取りやすい音質を保てます。',
+                        'title': 'サーバーで変換'},
+                       {'desc': '講義、ポッドキャスト、音楽を320kbps、256kbps、128kbpsのMP3で、タイトルとアーティストのタグ付きで保存できます。',
                         'icon': 'fa-solid fa-music',
-                        'title': '最大320kbpsステレオ音質'},
-                       {'desc': '元の動画が対応している場合は1080pや4K・60fpsの高解像度で出力でき、大画面ディスプレイでも鮮明に再生できます。',
+                        'title': '320kbpsのMP3音声'},
+                       {'desc': '720p、1080p、4Kでアップロードされた動画なら4KのMP4を、音声付きでダウンロードできます。',
                         'icon': 'fa-solid fa-film',
-                        'title': '元動画に応じた1080p・4K対応'},
-                       {'desc': 'iPhoneのSafari、Androidスマートフォンの各種ブラウザ、WindowsやMacで快適に動作します。',
-                        'icon': 'fa-solid fa-mobile-screen',
-                        'title': 'スマホ・PCマルチデバイス対応'},
-                       {'desc': '偽の警告画面や不審なアプリのダウンロード誘導は一切ありません。安心してご利用いただけます。',
+                        'title': '1080p・4KのMP4動画'},
+                       {'desc': 'ブラウザで動きます。アプリ、拡張機能、アカウントは不要です。',
                         'icon': 'fa-solid fa-shield-halved',
-                        'title': 'ポップアップ広告なしの快適設計'},
-                       {'desc': '個人の学習用メモやオフライン視聴など、日常的な個人利用向けに無料でご利用いただけます。',
-                        'icon': 'fa-solid fa-infinity',
-                        'title': '日常的な個人利用に無料対応'}],
+                        'title': 'ソフト不要'},
+                       {'desc': 'Android、iPhone、Windows、macOS、LinuxのChrome、Safari、Firefox、Edgeで使えます。',
+                        'icon': 'fa-solid fa-mobile-screen',
+                        'title': 'スマホとパソコンに対応'},
+                       {'desc': '多くの動画は数秒でリンクの準備ができます。長い動画や4Kはダウンロードに時間がかかります。',
+                        'icon': 'fa-solid fa-gauge-high',
+                        'title': '数秒でリンクを準備'}],
           'h1': 'YouTube MP3 & MP4 オンライン変換ツール',
           'meta_desc': 'YouTubeの公開動画をMP3（最大320kbps）やMP4（元動画が対応している場合は1080p/4K）へオンラインで無料変換。専用アプリや登録は不要で、iPhone、Android、PCのブラウザから手軽にご利用いただけます。',
           'placeholder': 'ここにYouTubeのURLを貼り付け...',
@@ -288,158 +300,145 @@ PAGES = {'home': {'active_tab': 'all',
                                'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 '
                                                'rounded-2xl">\n'
                                                '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 '
-                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-rose-600"></i>ガイド目次</p>\n'
+                                               'mb-3"><i class="fa-solid fa-list-ul mr-2 text-amber-600"></i>目次</p>\n'
                                                '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                               '  <li><a href="#tategata-video-kougashitsu-ja" '
-                                               'class="hover:text-rose-600 transition-colors">1. '
-                                               '9:16縦型動画の設計構造とフルHD高画質エンコード</a></li>\n'
-                                               '  <li><a href="#kizubetsu-hozon-tejun-ja" class="hover:text-rose-600 '
-                                               'transition-colors">2. iPhone・Android・PC別 簡単保存ステップ</a></li>\n'
-                                               '  <li><a href="#dash-otozure-kaishou-ja" class="hover:text-rose-600 '
-                                               'transition-colors">3. 音ズレを防ぐDASH個別ストリームの高精度同期技術</a></li>\n'
+                                               '  <li><a href="#rise-of-short-form-video" class="hover:text-amber-600 '
+                                               'transition-colors">1. YouTubeショート保存ツールでできること</a></li>\n'
+                                               '  <li><a href="#vertical-video-standards" class="hover:text-amber-600 '
+                                               'transition-colors">2. 縦型動画：9:16と1080 x 1920</a></li>\n'
+                                               '  <li><a href="#shorts-vs-widescreen-matrix" '
+                                               'class="hover:text-amber-600 transition-colors">3. '
+                                               'ショートと通常の動画の比較</a></li>\n'
+                                               '  <li><a href="#step-by-step-shorts-guide" class="hover:text-amber-600 '
+                                               'transition-colors">4. 手順：ショートを保存する</a></li>\n'
+                                               '  <li><a href="#converting-viral-audio-hooks" '
+                                               'class="hover:text-amber-600 transition-colors">5. '
+                                               'ショートの音声だけを保存する</a></li>\n'
+                                               '  <li><a href="#cross-platform-shorts-saving" '
+                                               'class="hover:text-amber-600 transition-colors">6. '
+                                               'iPhone、Android、パソコンでの保存先</a></li>\n'
+                                               '  <li><a href="#diagnosing-shorts-issues" class="hover:text-amber-600 '
+                                               'transition-colors">7. よくあるトラブルと対処法</a></li>\n'
+                                               '  <li><a href="#intellectual-property-shorts" '
+                                               'class="hover:text-amber-600 transition-colors">8. '
+                                               '著作権：保存してよいもの</a></li>\n'
                                                '</ul>\n'
                                                '</div>\n'
                                                '\n'
-                                               '<h2 id="tategata-video-kougashitsu-ja">1. '
-                                               '9:16縦型動画の設計構造とフルHD高画質エンコード</h2>\n'
-                                               '<p>YouTubeショートの登場により、スマートフォンにおける動画視聴体験は劇的に進化しました。従来の16:9横長動画とは異なり、ショート動画はスマホ画面に特化した9:16の縦型（標準1080x1920ピクセル）で制作されます。画面の左右に無駄な黒帯を生じさせることなく、親指ひとつのスワイプで没入感あふれる映像が広がります。お気に入りの料理レシピ、トレーニング解説、お笑いコントなどを通信制限を気にせず楽しむために<strong>YouTubeショート保存</strong>を行う際、この縦型の解像度を損なわずにそのまま保存することが最も重要です。</p>\n'
+                                               '<h2 id="rise-of-short-form-video">YouTubeショート保存ツールでできること</h2>\n'
+                                               '<p>ショートは見るのは簡単でも、あとで探し直すのは大変です。このツールは、ショートを縦型のMP4動画またはMP3音声として、アプリなしでブラウザ上で保存します。</p>\n'
+                                               '<p>ショートのリンクは youtube.com/shorts/VIDEO_ID または youtu.be/VIDEO_ID '
+                                               'の形式で、どちらも使えます。長い動画には<a '
+                                               'href="https://www.yt4mp3.com/ja/youtube-to-mp4">YouTube '
+                                               'MP4変換ツール</a>か<a '
+                                               'href="https://www.yt4mp3.com/ja/youtube-to-mp3">YouTube '
+                                               'MP3変換ツール</a>を使ってください。</p>\n'
                                                '\n'
-                                               '<p>一般的な動画変換ツールの多くは縦長動画の処理に弱く、映像を不自然に横へ引き延ばしたり、画質を荒い360pに圧縮してしまいがちです。YouTubeでは高精細な映像ストリームと音声ストリームをDASH規格により別々に配信しています。優れた<strong>YouTube '
-                                               'Shorts ダウンロード</strong>ツールは、これら2つのデータを瞬時に取得し、画質の劣化やフレーム落ちを起こすことなくH.264 '
-                                               'MP4コンテナへ綺麗に再結合できなければなりません。</p>\n'
+                                               '<h2 id="vertical-video-standards">縦型動画：9:16と1080 x 1920</h2>\n'
+                                               '<p>通常の動画は横長（16:9）ですが、ショートは縦長（9:16）で、多くは幅1080ピクセル、高さ1920ピクセルです。MP4はこの縦長の形を保つため、スマホの画面に黒い帯なしで表示され、60fpsのショートは60fpsのままです。</p>\n'
                                                '\n'
-                                               '<p>YT4MP3のクラウドサーバーは、縦型動画のメタデータを即座に検知します。滑らかな60fpsのゲームプレイ動画でも、30秒の役立つライフハックでも、元の滑らかさと色合いを忠実に保ったまま、スマホの写真アプリやPCで即座に再生できる標準MP4ファイルとして仕上げます。</p>\n'
-                                               '\n'
+                                               '<h2 id="shorts-vs-widescreen-matrix">ショートと通常の動画の比較</h2>\n'
+                                               '<p>主な違いと、保存するファイルへの影響は次のとおりです。</p>\n'
                                                '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                                '<table>\n'
                                                '<thead>\n'
-                                               '<tr>\n'
-                                               '<th>品質プロファイル</th>\n'
-                                               '<th>解像度・アスペクト比</th>\n'
-                                               '<th>フレームレート</th>\n'
-                                               '<th>平均容量（60秒）</th>\n'
-                                               '<th>推奨用途</th>\n'
-                                               '</tr>\n'
+                                               '<tr><th>項目</th><th>YouTubeショート</th><th>通常の動画</th></tr>\n'
                                                '</thead>\n'
                                                '<tbody>\n'
-                                               '<tr>\n'
-                                               '<td><strong>1080p フルHD（元動画対応時）</strong></td>\n'
-                                               '<td>1080 x 1920（9:16）</td>\n'
-                                               '<td>30 / 60 FPS</td>\n'
-                                               '<td>15 MB &ndash; 35 MB</td>\n'
-                                               '<td>個人保存、動画編集、大画面での美麗な再生</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>720p HD 標準</strong></td>\n'
-                                               '<td>720 x 1280（9:16）</td>\n'
-                                               '<td>30 FPS</td>\n'
-                                               '<td>8 MB &ndash; 16 MB</td>\n'
-                                               '<td>メッセージ共有、端末の容量節約</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>MP3 音声 320kbps</strong></td>\n'
-                                               '<td>ステレオ音声のみ</td>\n'
-                                               '<td>44.1 / 48 kHz</td>\n'
-                                               '<td>2.5 MB &ndash; 4.5 MB</td>\n'
-                                               '<td>流行りのBGM、バズ音源、効果音、名言</td>\n'
-                                               '</tr>\n'
-                                               '<tr>\n'
-                                               '<td><strong>MP3 音声 128kbps</strong></td>\n'
-                                               '<td>会話・トーク重視</td>\n'
-                                               '<td>44.1 kHz</td>\n'
-                                               '<td>1.0 MB &ndash; 1.8 MB</td>\n'
-                                               '<td>英会話リスニング、トーク音声、超軽量保存</td>\n'
-                                               '</tr>\n'
+                                               '<tr><td><strong>形</strong></td><td>9:16</td><td>16:9</td></tr>\n'
+                                               '<tr><td><strong>フルHDのサイズ</strong></td><td>1080 x 1920</td><td>1920 x '
+                                               '1080</td></tr>\n'
+                                               '<tr><td><strong>長さ</strong></td><td>最長3分</td><td>数分から数時間</td></tr>\n'
+                                               '<tr><td><strong>MP4の一般的なサイズ</strong></td><td>≈ 5–35 '
+                                               'MB</td><td>数百MB以上</td></tr>\n'
+                                               '<tr><td><strong>フレームレート</strong></td><td>30 / 60 fps</td><td>24 / 25 / '
+                                               '30 / 60 fps</td></tr>\n'
+                                               '<tr><td><strong>音声の保存</strong></td><td>MP3 320 / 256 / 128 '
+                                               'kbps</td><td>MP3 320 / 256 / 128 kbps</td></tr>\n'
                                                '</tbody>\n'
                                                '</table>\n'
                                                '</div>\n'
+                                               '<p>1分間の1080pのショートは、MP4で通常15〜30MB、320kbpsのMP3なら約2.4MBです。</p>\n'
                                                '\n'
-                                               '<h2 id="kizubetsu-hozon-tejun-ja">2. iPhone・Android・PC別 簡単保存ステップ</h2>\n'
-                                               '<p>ショート動画の保存には、外部アプリや個人情報の入力などは必要ありません。各端末でのシンプルな操作手順をご紹介します：</p>\n'
+                                               '<h2 id="step-by-step-shorts-guide">手順：ショートを保存する</h2>\n'
+                                               '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                               '  <li><strong>ショートを開く:</strong> '
+                                               'YouTubeアプリまたはサイトで開き、共有アイコンをタップします。</li>\n'
+                                               '  <li><strong>リンクをコピー:</strong> リンクをコピーを選びます。</li>\n'
+                                               '  <li><strong>ここに貼り付け:</strong> ブラウザでこのページを開き、上部の入力欄にリンクを貼り付けます。</li>\n'
+                                               '  <li><strong>MP4かMP3を選ぶ:</strong> '
+                                               '動画ならMP4（ショートにあれば1080p）、音声だけならMP3を選びます。</li>\n'
+                                               '  <li><strong>ダウンロード:</strong> 変換を押して数秒待ち、今すぐダウンロードを押します。</li>\n'
+                                               '</ol>\n'
+                                               '<p>保存されるのはアップロードされたままのショートです。ロゴや透かしなどは一切追加しません。</p>\n'
                                                '\n'
-                                               '<h3>iPhone・iPad（iOS Safari）での保存手順</h3>\n'
-                                               '<p>iOSのSafariはセキュリティが強固ですが、以下の手順で「写真」アプリへ簡単に保存できます：</p>\n'
-                                               '<ul>\n'
-                                               '  <li>YouTubeアプリで保存したいショート動画を開き、「共有」アイコンから「リンクをコピー」をタップします。</li>\n'
-                                               '  '
-                                               '<li>Safariを起動し、<strong>yt4mp3.com/ja/youtube-shorts-downloader</strong> '
-                                               'を開いて枠内に貼り付けます。</li>\n'
-                                               '  <li>MP4（動画）またはMP3（音声）を選択し、「変換」をタップします。</li>\n'
-                                               '  <li>変換が完了したら「今すぐダウンロード」を押し、Safariの確認画面で「ダウンロード」を許可します。</li>\n'
-                                               '  '
-                                               '<li>Safariのアドレスバーにある青いダウンロード矢印をタップして動画を開き、左下の共有ボタンから「ビデオを保存」を選択します。これでiPhoneの写真（カメラロール）内に直接保存されます。</li>\n'
+                                               '<h2 id="converting-viral-audio-hooks">ショートの音声だけを保存する</h2>\n'
+                                               '<p>MP3を選ぶと、音声トラックだけを320kbps、256kbps、128kbpsのMP3で保存できます。話し言葉のコツ、発音の例、着信音にしたい自分のクリップなどに便利です。</p>\n'
+                                               '<p>多くのショートではレコード会社の音楽が使われています。その音楽は保存しても保護されたままで、再利用する権利は得られません。使ってよい音楽は、YouTubeオーディオライブラリやクリエイティブ・コモンズの曲から探してください。</p>\n'
+                                               '\n'
+                                               '<h2 id="cross-platform-shorts-saving">iPhone、Android、パソコンでの保存先</h2>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>iPhone・iPad:</strong> '
+                                               'SafariはMP4を「ファイル」アプリの「ダウンロード」に保存します。写真アプリに移すには、ファイルを開いて共有をタップし、「ビデオを保存」を選びます。</li>\n'
+                                               '  <li><strong>Android:</strong> ChromeやSamsung '
+                                               'Internetでは「ダウンロード」に保存され、その後Googleフォトや多くのギャラリーアプリに表示されます。</li>\n'
+                                               '  <li><strong>Windows・Mac:</strong> ファイルは「ダウンロード」に保存され、CapCutやDaVinci '
+                                               'Resolveなど、どのプレーヤーや編集ソフトでも開けます。保存と編集については<a '
+                                               'href="https://www.yt4mp3.com/blog/save-youtube-shorts-offline-formats-and-best-practices">ショート保存のガイド（英語）</a>で説明しています。</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>Androidスマートフォンでの保存手順</h3>\n'
-                                               '<p>Android端末ではGoogle Chromeを使って直感的に端末ストレージへ保存できます：</p>\n'
-                                               '<ul>\n'
-                                               '  <li>YouTubeで動画再生中に「共有」からリンクをコピーします。</li>\n'
-                                               '  <li>ChromeブラウザでYT4MP3を開き、コピーしたリンクを貼り付けます。</li>\n'
-                                               '  <li>「変換」を押して「今すぐダウンロード」をタップします。</li>\n'
-                                               '  <li>ファイルは端末の <code>Download</code> '
-                                               'フォルダに保存され、Googleフォトやギャラリーアプリですぐに視聴できます。</li>\n'
+                                               '<h2 id="diagnosing-shorts-issues">よくあるトラブルと対処法</h2>\n'
+                                               '<p>公開されている動画の多くは問題なく変換できます。うまくいかない場合、原因はたいてい次のいずれかです。</p>\n'
+                                               '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                               '  <li><strong>リンクを確認する:</strong> '
+                                               'チャンネルページではなく、1本のショート（youtube.com/shorts/... または '
+                                               'youtu.be/...）のリンクである必要があります。</li>\n'
+                                               '  <li><strong>非公開またはメンバー限定の動画:</strong> '
+                                               '視聴にログインや支払いが必要な動画は、変換ツールからもアクセスできません。</li>\n'
+                                               '  <li><strong>ダウンロードを押しても何も起きない:</strong> '
+                                               '空き容量があるか、ブラウザがこのサイトからのダウンロードを許可しているかを確認して、もう一度お試しください。</li>\n'
+                                               '  <li><strong>一時的なエラー:</strong> '
+                                               'ページを再読み込みし、リンクをもう一度貼り付けて、変換を押し直してください。</li>\n'
                                                '</ul>\n'
                                                '\n'
-                                               '<h3>1タップで起動するPWAホーム画面アプリ</h3>\n'
-                                               '<p>YT4MP3はスマートフォンのホーム画面にネイティブアプリのように常駐させることができます。ページ上部の<strong>「アプリをインストール」</strong>ボタンを押すか、ブラウザメニューから「ホーム画面に追加」を選択するだけです。本体ストレージを消費することなく、フルスクリーンでサクサク動く専用アプリとしていつでも呼び出せます。</p>\n'
-                                               '\n'
-                                               '<h2 id="dash-otozure-kaishou-ja">3. 音ズレを防ぐDASH個別ストリームの高精度同期技術</h2>\n'
-                                               '<p>過去に別のダウンロードサイトを使って、「動画内の人物の口の動きと声が数秒ずれている」という不快な経験をしたことはないでしょうか。これはYouTubeの最新配信システムに起因する問題です。</p>\n'
-                                               '\n'
-                                               '<p>YouTubeの高精細ストリーミングでは、映像データと音声データがDASH技術によって別々のパケットとして送信されています。技術力の低いツールはこれらを大雑把に結合するため、パケットの欠落や微細なタイムコードのズレによって致命的な音ズレが発生します。</p>\n'
-                                               '\n'
-                                               '<p>YT4MP3のサーバー群では、高度な再多重化（Remux）プロセスを実行しています。映像とAAC音声それぞれの表示タイムスタンプ（PTS）をミリ秒単位で厳密に照合し、ぴったり重ね合わせてからMP4ファイルを完成させます。最初から最後まで映像と音声が自然に同期した状態でご視聴いただけます。</p>',
+                                               '<h2 id="intellectual-property-shorts">著作権：保存してよいもの</h2>\n'
+                                               '<p>動画を保存してよいかどうかは、その動画の権利者とお住まいの国の法律によって決まります。YouTubeの利用規約では、YouTubeがダウンロードの機能を表示している場合か、権利者が許可している場合を除き、ダウンロードは認められていません。</p>\n'
+                                               '<p>安心して保存できるのは、自分でアップロードした動画、パブリックドメインの作品、コピーを認めるライセンスのクリエイティブ・コモンズ動画です（ライセンスが求めるクレジット表記は残してください）。映画、テレビ番組、レコード会社の音楽は許可なくダウンロードしないでください。確認方法は<a '
+                                               'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">著作権とクリエイティブ・コモンズのガイド（英語）</a>で説明しています。</p>\n',
                                'badge': 'YouTubeショート保存ツール',
                                'canonical_url': 'https://www.yt4mp3.com/ja/youtube-shorts-downloader',
-                               'faq': [{'a': 'YouTubeアプリで動画を開き、「共有」をタップして「リンクをコピー」を選択します。次にYT4MP3の検索枠に貼り付け、MP4を選択して「ダウンロード」をタップするだけで保存できます。',
-                                        'q': 'スマホでYouTubeショート動画を保存するにはどうすればいいですか？'},
-                                       {'a': 'はい、可能です。Safariでダウンロード後、アドレスバーのダウンロード矢印をタップして動画を開き、左下の共有アイコンから「ビデオを保存」を選択すると写真アプリに入ります。',
-                                        'q': 'iPhoneの写真アプリ（カメラロール）に動画を直接保存できますか？'},
-                                       {'a': 'いいえ。当サービスではファイルに独自のロゴやオーバーレイを追加せず、クリーンな状態で出力します（元動画自体に含まれている表示はそのまま残ります）。',
-                                        'q': '保存した動画にYT4MP3のロゴや装飾が追加されますか？'},
-                                       {'a': 'はい。「MP3」を選択すると、動画から音声トラックを抽出し、元動画の品質に応じて最大320kbpsのMP3ファイルとして変換できます。',
-                                        'q': 'YouTubeショートから音声だけをMP3で抽出できますか？'},
-                                       {'a': '元動画が提供している画質に準じます。動画側が対応している場合は1080p フルHD（1080x1920・30/60fps）や720p '
-                                             'HDでの出力が可能です。',
-                                        'q': '対応しているショート動画の画質解像度はどれくらいですか？'},
-                                       {'a': '個人の学習やオフライン視聴など、日常的な個人利用向けに無料でご提供しています。', 'q': '日常的に使う場合の回数制限はありますか？'},
-                                       {'a': '一切不要です。ブラウザ上で完結するため、Android、iPhone、Mac、Windowsのどの端末でもソフトウェアを導入することなく即座に使えます。',
-                                        'q': 'アプリのインストールや会員登録は必要ですか？'},
-                                       {'a': 'ブラウザのメニューから「ホーム画面に追加」を選択すると、YT4MP3を軽量なWebアプリ（PWA）として1タップで起動できるようになります。',
-                                        'q': 'スマホのホーム画面にYT4MP3を追加するにはどうすればいいですか？'},
-                                       {'a': 'YouTubeショートはスマートフォンの画面全体にぴったりフィットするよう9:16の縦型で撮影されているためです。横長に歪めることなくオリジナルの比率を維持しています。',
-                                        'q': 'なぜ保存した動画は縦長なのですか？'},
-                                       {'a': 'YouTubeの高画質ストリームは映像と音声がDASH規格で別々に配信されています。当サーバーは両方の正確なタイムスタンプ（PTS）をミリ秒単位で同期させてMP4化しています。',
-                                        'q': '音声と映像のタイミングがずれない（音ズレしない）仕組みは？'},
-                                       {'a': 'はい。標準的なH.264 MP4形式およびAAC音声で保存されるため、CapCut、Adobe Premiere Pro、DaVinci '
-                                             'Resolveなどでエラーなく読み込めます。',
-                                        'q': '保存した動画をCapCutやPremiereなどの編集ソフトで使えますか？'},
-                                       {'a': '当ツールはYouTube上で一般公開されているショート動画のみに対応しています。ログインが必要なプライベート動画は保存できません。',
-                                        'q': '非公開動画や年齢制限動画も保存できますか？'},
-                                       {'a': '60秒の1080p縦型動画でおよそ15MB〜35MB程度です。MP3の音声のみであれば約2.5MB〜4MBと非常に軽量です。',
-                                        'q': '1本のショート動画でどれくらいのデータ容量を消費しますか？'},
-                                       {'a': '安心してお使いいただけます。不要なポップアップや不審なファイルのダウンロード誘導は徹底して排除しており、安全なクラウド上で処理されます。',
-                                        'q': '迷惑なポップアップ広告なしで安全に使えますか？'},
-                                       {'a': '私的使用のためのオフライン視聴や個人的なバックアップ目的での保存は私的複製の範囲内です。クリエイターの著作権を尊重してご活用ください。',
-                                        'q': 'YouTubeショートを個人でダウンロードして見るのは合法ですか？'}],
-                               'features': [{'desc': '当サービスがロゴやオーバーレイを追加しないクリーンなファイルとして出力され、元動画の見た目をそのまま保てます。',
+                               'faq': [{'a': 'YouTubeアプリで共有をタップし、リンクをコピーを選びます。ブラウザでYT4MP3を開いてリンクを貼り付け、変換を押してMP4を選び、ダウンロードを押します。',
+                                        'q': 'スマホにショートを保存するには？'},
+                                       {'a': 'はい、2つの手順でできます。Safariが「ファイル」>「ダウンロード」に保存するので、それを開いて共有をタップし、「ビデオを保存」を選びます。',
+                                        'q': 'ショートをiPhoneの写真アプリに保存できますか？'},
+                                       {'a': 'いいえ。アップロードされたままのショートを受け取れます。', 'q': '保存したショートにロゴは付きますか？'},
+                                       {'a': 'はい。MP3（320kbps、256kbps、128kbps）を選ぶと、音声トラックだけを保存できます。',
+                                        'q': 'ショートの音声だけを保存できますか？'},
+                                       {'a': 'アップロードされた解像度で、通常は1080 x 1920または720 x 1280、30fpsまたは60fpsです。',
+                                        'q': 'ショートの解像度はどのくらいですか？'},
+                                       {'a': 'はい。MP4には映像と音声の両方が入っています。', 'q': 'ダウンロードしたショートに音は入っていますか？'},
+                                       {'a': '1分間の1080pのショートは、MP4で通常15〜30MB、320kbpsのMP3なら約2.4MBです。',
+                                        'q': 'ショート1本でどのくらいの容量になりますか？'},
+                                       {'a': 'ショートの内容とお住まいの国によります。YouTubeの利用規約では、YouTubeが提供している場合か投稿者が許可した場合にのみダウンロードが認められています。自分のショートやクリエイティブ・コモンズのクリップなら安心です。',
+                                        'q': 'ショートのダウンロードは合法ですか？'}],
+                               'features': [{'desc': '保存したショートにロゴ、透かし、重ね表示は追加しません。',
                                              'icon': 'fa-solid fa-wand-magic-sparkles',
-                                             'title': 'ロゴ・オーバーレイ追加なし'},
-                                            {'desc': '元動画が対応している場合、9:16の縦長比率のまま1080p・60fpsの滑らかな画質で出力します。',
+                                             'title': 'ロゴなしのきれいなファイル'},
+                                            {'desc': 'ショートがそのようにアップロードされていれば、9:16の形を1080p・60fpsで保ちます。',
                                              'icon': 'fa-solid fa-mobile-screen',
-                                             'title': '縦型 1080p 60fps対応（元動画対応時）'},
-                                            {'desc': '話題の音声やBGM、セリフなどを元の品質に応じて最大320kbpsのクリアなMP3音声として抽出できます。',
+                                             'title': '1080p・60fpsの縦型動画'},
+                                            {'desc': 'ショートの音声だけを320kbps、256kbps、128kbpsのMP3で保存できます。',
                                              'icon': 'fa-solid fa-music',
-                                             'title': '最大320kbps MP3音声抽出'},
-                                            {'desc': '迷惑なポップアップ広告や不要なアプリインストールの誘導が一切ない安心のクリーン環境。',
+                                             'title': '320kbpsのMP3音声'},
+                                            {'desc': '変換ボタンとダウンロードボタンが1つずつ。リダイレクトやアプリのインストールはありません。',
                                              'icon': 'fa-solid fa-shield-halved',
-                                             'title': '邪魔な広告・ポップアップなし'},
-                                            {'desc': 'iPhoneではSafariが「ファイル」アプリに保存し、「ビデオを保存」で写真アプリへ移せます。AndroidやPCでは「ダウンロード」フォルダに保存されます。',
+                                             'title': 'ポップアップや偽ボタンなし'},
+                                            {'desc': 'iPhoneでは「ファイル」アプリに保存され（「ビデオを保存」で写真へ移動）、Androidでは「ダウンロード」に保存されます。',
                                              'icon': 'fa-solid fa-apple-whole',
-                                             'title': 'iPhone＆Android 主要ブラウザ対応'},
-                                            {'desc': 'スマホやPCのホーム画面に軽量なWebアプリ（PWA）を追加して、1タップですぐに起動できます。',
+                                             'title': 'iPhone・Android対応'},
+                                            {'desc': 'ブラウザのメニューからYT4MP3をホーム画面に追加すれば、ワンタップで開けます。',
                                              'icon': 'fa-solid fa-bolt',
-                                             'title': 'ホーム画面PWAアプリ'}],
+                                             'title': 'ホーム画面のWebアプリ'}],
                                'h1': 'YouTubeショート動画をオンライン保存',
                                'meta_desc': 'YouTubeショート動画をMP4動画（元動画が対応している場合は1080pフルHD）やMP3音声（最大320kbps）に変換。当サービス側でロゴやオーバーレイを追加しないクリーンな出力で、iPhone、Android、PCのブラウザから手軽にご利用いただけます。',
                                'placeholder': 'YouTubeショートのリンクを貼り付け（例: youtube.com/shorts/...）...',
@@ -449,104 +448,138 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp3': {'active_tab': 'yt-mp3',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>音声変換ガイド目次</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>目次</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#merit-320kbps" class="hover:text-rose-600 transition-colors">1. '
-                                    '高音質320kbps MP3の特徴</a></li>\n'
-                                    '  <li><a href="#bitrate-hikaku-hyo" class="hover:text-rose-600 '
-                                    'transition-colors">2. 音質・ビットレート比較表</a></li>\n'
-                                    '  <li><a href="#car-audio-offline" class="hover:text-rose-600 '
-                                    'transition-colors">3. ドライブや通勤時のオフライン再生</a></li>\n'
-                                    '  <li><a href="#safe-cloud-chushutsu" class="hover:text-rose-600 '
-                                    'transition-colors">4. 安全なクラウド音声抽出技術</a></li>\n'
+                                    '  <li><a href="#audio-codec-dynamics" class="hover:text-rose-600 '
+                                    'transition-colors">1. YouTubeの音声がMP3になるしくみ</a></li>\n'
+                                    '  <li><a href="#bitrate-frequency-matrix" class="hover:text-rose-600 '
+                                    'transition-colors">2. MP3のビットレートとファイルサイズ</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp3-guide" class="hover:text-rose-600 '
+                                    'transition-colors">3. 手順：YouTubeをMP3に変換</a></li>\n'
+                                    '  <li><a href="#automated-id3-metadata" class="hover:text-rose-600 '
+                                    'transition-colors">4. ID3タグの自動設定：タイトルとアーティスト</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp3" class="hover:text-rose-600 '
+                                    'transition-colors">5. 実際のMP3ファイルで確認したこと</a></li>\n'
+                                    '  <li><a href="#hardware-player-transfer" class="hover:text-rose-600 '
+                                    'transition-colors">6. MP3をカーオーディオやMP3プレーヤーにコピーする</a></li>\n'
+                                    '  <li><a href="#troubleshooting-audio-issues" class="hover:text-rose-600 '
+                                    'transition-colors">7. よくあるトラブルと対処法</a></li>\n'
+                                    '  <li><a href="#legal-fair-use-audio" class="hover:text-rose-600 '
+                                    'transition-colors">8. 著作権：保存してよいもの</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="merit-320kbps">高音質320kbps MP3の特徴</h2>\n'
-                                    '<p>音声コンテンツを楽しむ上で、手軽さと音質のバランスに優れたMP3は広く使われているフォーマットです。YouTube '
-                                    'MP3変換機能は、元動画が対応している場合に最大320kbpsのMP3ファイルとして変換します。</p>\n'
-                                    '<p>低レートのファイルにありがちな高音域のこもり感がなく、20kHz付近まで豊かな音の伸びを実感できます。</p>\n'
+                                    '<h2 id="audio-codec-dynamics">YouTubeの音声がMP3になるしくみ</h2>\n'
+                                    '<p>YouTubeはMP3ファイルを保存していません。動画の音声はOpusまたはAACで、通常は128〜160kbps程度です。どちらもブラウザでは再生できますが、カーオーディオや古いMP3プレーヤーの多くはOpusを開けません。</p>\n'
+                                    '<p>変換ツールはその音声をデコードし、ほぼすべての機器で再生できるMP3に再エンコードします。320kbpsのような高いビットレートなら追加の劣化を小さく抑えられますが、元の動画になかった音を足すことはできません。</p>\n'
                                     '\n'
-                                    '<h2 id="bitrate-hikaku-hyo">音質・ビットレート比較表</h2>\n'
+                                    '<h2 id="bitrate-frequency-matrix">MP3のビットレートとファイルサイズ</h2>\n'
+                                    '<p>下のサイズは単純な計算（ビットレート × 時間）なので、どのMP3ファイルにも当てはまります。</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>ビットレート</th>\n'
-                                    '<th>音響クオリティ</th>\n'
-                                    '<th>平均サイズ (4分)</th>\n'
-                                    '<th>推奨用途</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>MP3ビットレート</th><th>1分あたり</th><th>4分の曲</th><th>1時間の講義</th><th>おすすめの用途</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>320 kbps</strong></td>\n'
-                                    '<td>高音質（元音源対応時）</td>\n'
-                                    '<td>~9.2 MB</td>\n'
-                                    '<td>音声コンテンツ鑑賞、Hi-Fiイヤホン、カーオーディオ</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>256 kbps</strong></td>\n'
-                                    '<td>極めて高品質</td>\n'
-                                    '<td>~7.4 MB</td>\n'
-                                    '<td>ライブ音源、アコースティックセッション</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>192 kbps</strong></td>\n'
-                                    '<td>バランス重視</td>\n'
-                                    '<td>~5.5 MB</td>\n'
-                                    '<td>日常的なBGM再生、容量節約</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>128 kbps</strong></td>\n'
-                                    '<td>軽量フォーマット</td>\n'
-                                    '<td>~3.7 MB</td>\n'
-                                    '<td>英会話学習、ニュース、対談ポッドキャスト</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>320 kbps</strong></td><td>2.4 MB</td><td>9.6 MB</td><td>144 '
+                                    'MB</td><td>大切な音楽</td></tr>\n'
+                                    '<tr><td><strong>256 kbps</strong></td><td>1.9 MB</td><td>7.7 MB</td><td>115 '
+                                    'MB</td><td>イヤホンや車での音楽</td></tr>\n'
+                                    '<tr><td><strong>192 kbps</strong></td><td>1.4 MB</td><td>5.8 MB</td><td>86 '
+                                    'MB</td><td>普段の視聴</td></tr>\n'
+                                    '<tr><td><strong>128 kbps</strong></td><td>0.96 MB</td><td>3.8 MB</td><td>58 '
+                                    'MB</td><td>ポッドキャスト、講義</td></tr>\n'
+                                    '<tr><td><strong>64 kbps</strong></td><td>0.48 MB</td><td>1.9 MB</td><td>29 '
+                                    'MB</td><td>話し声のみ</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>変換ツールでは320kbps、256kbps、128kbpsを選べます。音楽なら320kbpsか256kbps、話し声なら128kbpsでもほとんどの人には同じに聞こえ、容量は半分以下で済みます。詳しくは<a '
+                                    'href="https://www.yt4mp3.com/blog/mp3-bitrate-explained-128-192-256-320-kbps">MP3ビットレートのガイド（英語）</a>をご覧ください。</p>\n'
                                     '\n'
-                                    '<h2 id="car-audio-offline">ドライブや通勤時のオフライン再生</h2>\n'
-                                    '<p>トンネルや地下鉄、郊外のドライブコースなど、電波の途切れやすい場所でも端末ローカルに保存した音声ファイルなら途切れず再生できます。スマートフォンの通信量（ギガ）を消費しない点も大きなメリットです。</p>\n'
+                                    '<h2 id="step-by-step-mp3-guide">手順：YouTubeをMP3に変換</h2>\n'
+                                    '<p>変換ツールはブラウザで動くため、Chrome、Safari、Firefox、Edgeのどれでも手順は同じです。</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>リンクをコピー:</strong> '
+                                    '動画を開いてアドレスをコピーするか、YouTubeアプリで共有をタップしてリンクをコピーを選びます。</li>\n'
+                                    '  <li><strong>貼り付け:</strong> '
+                                    'このページ上部の入力欄にリンクを貼り付けます。タイトル、サムネイル、再生時間が表示されるので、正しい動画か確認できます。</li>\n'
+                                    '  <li><strong>MP3の品質を選ぶ:</strong> '
+                                    '「音声」で320kbps、256kbps、128kbpsのいずれかを選びます。映像も必要な場合は<a '
+                                    'href="https://www.yt4mp3.com/ja/youtube-to-mp4">YouTube '
+                                    'MP4変換ツール</a>を使ってください。</li>\n'
+                                    '  <li><strong>変換:</strong> 変換を押します。多くの動画は数秒でファイルの準備ができます。長い動画はもう少し時間がかかります。</li>\n'
+                                    '  <li><strong>ダウンロード:</strong> 今すぐダウンロードを押し、ブラウザでダウンロード完了と表示されるまで待ちます。</li>\n'
+                                    '</ol>\n'
+                                    '<p>iPhoneでは、Safariがファイルを「ファイル」アプリの「ダウンロード」に保存します。動画の場合は開いて共有をタップし、「ビデオを保存」を選ぶと写真アプリに追加されます。</p>\n'
                                     '\n'
-                                    '<h2 id="safe-cloud-chushutsu">安全なクラウド音声抽出技術</h2>\n'
-                                    '<p>変換処理は当サイトの専用サーバー群で行われます。利用者の端末に未知のコーデックや不審なプログラムを導入する必要は一切ありません。</p>',
+                                    '<h2 id="automated-id3-metadata">ID3タグの自動設定：タイトルとアーティスト</h2>\n'
+                                    '<p>MP3のファイル名は動画のタイトルになり、ID3タグには動画のタイトルとアーティストとしてチャンネル名が入るため、音楽アプリで正しく表示されます。</p>\n'
+                                    '<p>MP3にはジャケット画像は入っていません。必要な場合は、動画プレビューの横にある「サムネイルを保存（HD）」で画像を保存し、Mp3tagなどの無料タグ編集ソフトで追加してください。</p>\n'
+                                    '\n'
+                                    '<h2 id="what-we-tested-mp3">実際のMP3ファイルで確認したこと</h2>\n'
+                                    '<p>2026年12月に公開動画をいくつか変換し、MP3ファイルをタグ編集ソフトとffprobeで確認しました。</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>タグ:</strong> タイトルとアーティスト（チャンネル名）が入っています。</li>\n'
+                                    '  <li><strong>ジャケット画像:</strong> なし。</li>\n'
+                                    '  <li><strong>エンコード:</strong> '
+                                    '固定ビットレート（CBR）、48kHzステレオ。試したスマホ、パソコン、カーオーディオで再生できました。</li>\n'
+                                    '  <li><strong>音量:</strong> '
+                                    '変換ツールは音量を変えません。曲ごとに音量が違う場合は、プレーヤーの音量平準化機能を使ってください。</li>\n'
+                                    '  <li><strong>速さ:</strong> 数分の動画なら、10秒以内にリンクの準備ができました。</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="hardware-player-transfer">MP3をカーオーディオやMP3プレーヤーにコピーする</h2>\n'
+                                    '<p>プレーヤーまたはUSBメモリをパソコンにつなぎ、「ダウンロード」フォルダを開いて、MP3ファイルをプレーヤーの「Music」フォルダ（またはUSBメモリの一番上の階層）にドラッグします。カーオーディオにはFAT32のUSBメモリしか読めず、ファイル名順に並べる機種もあるため、「01 '
+                                    'Lecture.mp3」のような短い番号付きの名前にすると便利です。</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-audio-issues">よくあるトラブルと対処法</h2>\n'
+                                    '<p>公開されている動画の多くは問題なく変換できます。うまくいかない場合、原因はたいてい次のいずれかです。</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>ライブ配信:</strong> 配信中のライブは変換できません。終了してからもう一度お試しください。</li>\n'
+                                    '  <li><strong>非公開またはメンバー限定の動画:</strong> '
+                                    '視聴にログインや支払いが必要な動画は、変換ツールからもアクセスできません。</li>\n'
+                                    '  <li><strong>年齢制限付きの動画:</strong> ログインしたアカウントが必要なため、対応していません。</li>\n'
+                                    '  <li><strong>リンクに余分な部分がある:</strong> '
+                                    'アプリからコピーしたリンクには再生リストや再生位置が含まれることがあります。https://www.youtube.com/watch?v=VIDEO_ID '
+                                    'の形に短くしてから、もう一度お試しください。</li>\n'
+                                    '  <li><strong>一時的なエラー:</strong> ページを再読み込みし、リンクをもう一度貼り付けて、変換を押し直してください。</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="legal-fair-use-audio">著作権：保存してよいもの</h2>\n'
+                                    '<p>動画を保存してよいかどうかは、その動画の権利者とお住まいの国の法律によって決まります。YouTubeの利用規約では、YouTubeがダウンロードの機能を表示している場合か、権利者が許可している場合を除き、ダウンロードは認められていません。</p>\n'
+                                    '<p>安心して保存できるのは、自分でアップロードした動画、パブリックドメインの作品、コピーを認めるライセンスのクリエイティブ・コモンズ動画です（ライセンスが求めるクレジット表記は残してください）。映画、テレビ番組、レコード会社の音楽は許可なくダウンロードしないでください。確認方法は<a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">著作権とクリエイティブ・コモンズのガイド（英語）</a>で説明しています。</p>\n',
                     'badge': '高音質ステレオサウンド',
                     'canonical_url': 'https://www.yt4mp3.com/ja/youtube-to-mp3',
-                    'faq': [{'a': '320kbpsはMP3フォーマットにおける高ビットレート設定です（元動画の音声品質に依存します）。圧縮による高域の減衰を抑え、クリアな音質で再生できます。',
-                             'q': '320kbpsのビットレートを選ぶメリットは何ですか？'},
-                            {'a': 'はい。ダウンロードされたMP3は一般的なFAT32形式のUSBメモリにコピーするだけで、車載オーディオやナビゲーション画面からそのまま認識・再生されます。',
-                             'q': '車のUSBメモリにMP3ファイルを入れて再生できますか？'},
-                            {'a': '可能です。Androidでは設定の「音とバイブレーション」から指定できます。iPhoneではGarageBandアプリ経由で着信音（m4r）へ簡単に変換設定できます。',
-                             'q': '保存した音声ファイルをスマートフォンの着信音に設定できますか？'},
-                            {'a': 'Safariでダウンロードした場合、iOS標準の「ファイル」アプリ内の「ダウンロード」項目に保管されます。',
-                             'q': 'iPhoneで保存したMP3ファイルはどこにありますか？'},
-                            {'a': 'はい、AndroidのメディアスキャナーがDownloadフォルダ内の新着MP3を自動認識し、ミュージックライブラリへ反映します。',
-                             'q': 'Androidの標準音楽アプリでMP3ファイルは自動検出されますか？'},
-                            {'a': 'はい、ショート動画の共有URLを入力フォームに貼り付けることで、BGMや音声をMP3として取り出すことが可能です。',
-                             'q': 'YouTube Shorts（ショート動画）の音源も保存できますか？'},
-                            {'a': '当サーバーは元の音声ストリームのレベルを可能な限り維持して変換するため、自然な音量バランスを保ちやすくなっています。',
-                             'q': '変換によって音量が下がったりノイズが入ることはありますか？'},
-                            {'a': '日常的な個人利用の範囲であれば、無料でお使いいただけます。', 'q': '1日に利用できる回数に決まりはありますか？'}],
-                    'features': [{'desc': '元の音声ソースが対応している場合に最大320kbpsまで変換でき、原音に近いクリアな音質を保ちます。',
-                                  'icon': 'fa-solid fa-headphones',
-                                  'title': '最大320kbpsの高音質MP3'},
-                                 {'desc': '元動画の品質に応じて選べる320kbpsと、データ容量を抑えられる128kbpsを用意しています。',
-                                  'icon': 'fa-solid fa-sliders',
-                                  'title': '用途に合わせた音質選択'},
-                                 {'desc': 'お使いの音楽プレーヤー、車載オーディオ、スマートスピーカーなど多くの機器で再生できます。',
-                                  'icon': 'fa-solid fa-compact-disc',
-                                  'title': '汎用性の高いMP3フォーマット'},
-                                 {'desc': 'デバイスに外部アプリやプラグインを導入することなく、ブラウザ上で音声を抽出できます。',
-                                  'icon': 'fa-solid fa-shield-halved',
-                                  'title': 'アプリ不要でブラウザ完結'},
-                                 {'desc': 'USBメモリに転送すれば、トンネル内や山間部のドライブでも電波を気にせず保存した音声を聴けます。',
+                    'faq': [{'a': '320kbpsはMP3で最も高いビットレートなので、変換による劣化が最も少なくなります。ただし元の動画にない音は加えられないため、話し声なら128kbpsでも同じように聞こえ、容量も少なく済みます。',
+                             'q': 'なぜ320kbpsを選ぶのですか？'},
+                            {'a': 'はい。動画のタイトルが曲名に、チャンネル名がアーティスト名になります。', 'q': 'MP3にタイトルとアーティストのタグは入りますか？'},
+                            {'a': 'いいえ。画像が欲しい場合は「サムネイルを保存（HD）」で保存し、タグ編集ソフトで追加してください。', 'q': 'MP3にジャケット画像はありますか？'},
+                            {'a': 'いいえ。MP3の音量は元の動画と同じです。曲ごとに音量が違う場合は、プレーヤーの音量平準化をオンにしてください。', 'q': '変換で音量は変わりますか？'},
+                            {'a': '一度にはできません。1本ずつ変換してください。それぞれに個別のタグが付きます。', 'q': '再生リストをまとめて変換できますか？'},
+                            {'a': 'いいえ、音声トラック全体が変換されます。あとからAudacityなどの無料ソフトでMP3をカットしてください。', 'q': '動画の一部だけを変換できますか？'},
+                            {'a': '約12MBです。256kbpsなら約9.6MB、128kbpsなら約4.8MBです。', 'q': '5分間の320kbpsのMP3はどのくらいの大きさですか？'},
+                            {'a': '「ダウンロード」フォルダです。Samsung Music、VLC、Files by Googleで自動的に表示されます。',
+                             'q': 'AndroidではMP3はどこに保存されますか？'}],
+                    'features': [{'desc': '変換前に320kbps、256kbps、128kbpsのMP3を選べます。',
+                                  'icon': 'fa-solid fa-music',
+                                  'title': '320kbpsのMP3品質'},
+                                 {'desc': '動画のタイトルとチャンネル名がID3のタイトルとアーティストとして保存されます。',
+                                  'icon': 'fa-solid fa-tags',
+                                  'title': '曲のタグを自動設定'},
+                                 {'desc': '通常の動画、YouTube Musicの曲、ショートをMP3に変換できます。',
+                                  'icon': 'fa-solid fa-bolt',
+                                  'title': 'ショートや音楽の音声'},
+                                 {'desc': 'MP3にジャケット画像はありませんが、サムネイルを保存してタグ編集ソフトで追加できます。',
+                                  'icon': 'fa-solid fa-image',
+                                  'title': 'サムネイルは別に保存'},
+                                 {'desc': '固定ビットレートのMP3は、スマホ、パソコン、カーオーディオ、MP3プレーヤーで再生できます。',
                                   'icon': 'fa-solid fa-car',
-                                  'title': '車載USBオーディオに最適'},
-                                 {'desc': 'ログインや個人情報の入力は不要で、日常的な個人利用の範囲でいつでも無料でご利用いただけます。',
-                                  'icon': 'fa-solid fa-infinity',
-                                  'title': '登録不要・個人利用無料'}],
+                                  'title': '一般的なプレーヤーで再生'},
+                                 {'desc': '登録は不要で、変換したファイルのコピーは保存しません。',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'アカウント不要・コピーは保存しない'}],
                     'h1': 'YouTube MP3 高音質変換ツール',
                     'meta_desc': 'YouTubeの公開動画からステレオMP3音声（元動画が対応している場合は最大320kbps）を無料で抽出。専用ソフトや会員登録は不要で、ブラウザから手軽にオフライン用音声ファイルを作成できます。',
                     'placeholder': 'ここにYouTube動画のURLを貼り付け...',
@@ -555,106 +588,132 @@ PAGES = {'home': {'active_tab': 'all',
  'youtube-to-mp4': {'active_tab': 'yt-mp4',
                     'article_html': '<div class="toc-box mb-8 p-6 bg-gray-50 border border-gray-200 rounded-2xl">\n'
                                     '<p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3"><i '
-                                    'class="fa-solid fa-list-ul mr-2 text-rose-600"></i>動画保存ガイド目次</p>\n'
+                                    'class="fa-solid fa-list-ul mr-2 text-blue-600"></i>目次</p>\n'
                                     '<ul class="space-y-1.5 text-xs sm:text-sm text-gray-700">\n'
-                                    '  <li><a href="#mp4-h264-merit" class="hover:text-rose-600 transition-colors">1. '
-                                    'MP4（H.264/AAC）コンテナのメリット</a></li>\n'
-                                    '  <li><a href="#kaizoudo-spec-hyo" class="hover:text-rose-600 '
-                                    'transition-colors">2. 解像度・フレームレート比較表</a></li>\n'
-                                    '  <li><a href="#video-editing-material" class="hover:text-rose-600 '
-                                    'transition-colors">3. CapCutやPremiereでの動画編集素材として活用</a></li>\n'
-                                    '  <li><a href="#smart-tv-playback" class="hover:text-rose-600 '
-                                    'transition-colors">4. スマートTV・大画面モニター再生</a></li>\n'
+                                    '  <li><a href="#video-resolution-codec-matrix" class="hover:text-blue-600 '
+                                    'transition-colors">1. 動画の解像度とファイルサイズ</a></li>\n'
+                                    '  <li><a href="#step-by-step-mp4-guide" class="hover:text-blue-600 '
+                                    'transition-colors">2. 手順：YouTubeをMP4に変換</a></li>\n'
+                                    '  <li><a href="#what-we-tested-mp4" class="hover:text-blue-600 '
+                                    'transition-colors">3. 実際のMP4ファイルで確認したこと</a></li>\n'
+                                    '  <li><a href="#preserving-60fps-fluidity" class="hover:text-blue-600 '
+                                    'transition-colors">4. 60fpsの動画とフレームレート</a></li>\n'
+                                    '  <li><a href="#mp4-container-universality" class="hover:text-blue-600 '
+                                    'transition-colors">5. MP4がほとんどの機器で再生できる理由</a></li>\n'
+                                    '  <li><a href="#troubleshooting-video-downloads" class="hover:text-blue-600 '
+                                    'transition-colors">6. よくあるトラブルと対処法</a></li>\n'
+                                    '  <li><a href="#copyright-fair-use-video" class="hover:text-blue-600 '
+                                    'transition-colors">7. 著作権：保存してよいもの</a></li>\n'
                                     '</ul>\n'
                                     '</div>\n'
                                     '\n'
-                                    '<h2 id="mp4-h264-merit">MP4（H.264/AAC）コンテナのメリット</h2>\n'
-                                    '<p>映像コンテンツの共有や保存において、H.264エンコードによるMP4形式は世界中で最も信頼されている組み合わせです。YouTube '
-                                    'MP4動画変換ツールなら、多くの一般的なメディアプレイヤーで再生しやすいファイルを出力できます。</p>\n'
-                                    '\n'
-                                    '<h2 id="kaizoudo-spec-hyo">解像度・フレームレート比較表</h2>\n'
+                                    '<h2 id="video-resolution-codec-matrix">動画の解像度とファイルサイズ</h2>\n'
+                                    '<p>適した解像度は画面と空き容量によって変わります。4Kの違いが分かるのは大きな4Kテレビやモニターだけで、スマホでは720pと1080pはほとんど同じに見えます。YouTube動画の一般的なサイズは次のとおりです。</p>\n'
                                     '<div style="overflow-x: auto; margin: 24px 0;">\n'
                                     '<table>\n'
                                     '<thead>\n'
-                                    '<tr>\n'
-                                    '<th>解像度</th>\n'
-                                    '<th>ピクセル数</th>\n'
-                                    '<th>フレームレート</th>\n'
-                                    '<th>音声コーデック</th>\n'
-                                    '<th>推奨デバイス</th>\n'
-                                    '</tr>\n'
+                                    '<tr><th>解像度</th><th>画素数</th><th>10分の動画</th><th>向いている用途</th></tr>\n'
                                     '</thead>\n'
                                     '<tbody>\n'
-                                    '<tr>\n'
-                                    '<td><strong>4K Ultra HD（元動画対応時）</strong></td>\n'
-                                    '<td>3840 x 2160</td>\n'
-                                    '<td>60 fps</td>\n'
-                                    '<td>AAC ステレオ</td>\n'
-                                    '<td>4K大画面テレビ、プロ用ディスプレイ</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>1080p Full HD（元動画対応時）</strong></td>\n'
-                                    '<td>1920 x 1080</td>\n'
-                                    '<td>60 / 30 fps</td>\n'
-                                    '<td>AAC ステレオ</td>\n'
-                                    '<td>ノートPC、iPad、資料作成・アーカイブ</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>720p HD</strong></td>\n'
-                                    '<td>1280 x 720</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC ステレオ</td>\n'
-                                    '<td>スマホ視聴、スピーディーな保存</td>\n'
-                                    '</tr>\n'
-                                    '<tr>\n'
-                                    '<td><strong>480p SD</strong></td>\n'
-                                    '<td>854 x 480</td>\n'
-                                    '<td>30 fps</td>\n'
-                                    '<td>AAC 標準</td>\n'
-                                    '<td>旧型端末、ストレージ空き容量が少ない場合</td>\n'
-                                    '</tr>\n'
+                                    '<tr><td><strong>4K (2160p)</strong></td><td>3840 x 2160</td><td>≈ 0.9–1.8 '
+                                    'GB</td><td>大きな4Kテレビ・モニター</td></tr>\n'
+                                    '<tr><td><strong>1440p</strong></td><td>2560 x 1440</td><td>≈ 500–900 '
+                                    'MB</td><td>1440pモニター、大型タブレット</td></tr>\n'
+                                    '<tr><td><strong>1080p</strong></td><td>1920 x 1080</td><td>≈ 150–450 '
+                                    'MB</td><td>ノートPC、テレビ、動画編集</td></tr>\n'
+                                    '<tr><td><strong>720p</strong></td><td>1280 x 720</td><td>≈ 80–200 '
+                                    'MB</td><td>スマホ、空き容量が少ない場合</td></tr>\n'
+                                    '<tr><td><strong>480p</strong></td><td>854 x 480</td><td>≈ 40–100 '
+                                    'MB</td><td>講義やスライド、遅い回線</td></tr>\n'
                                     '</tbody>\n'
                                     '</table>\n'
                                     '</div>\n'
+                                    '<p>当サイトの1080p・60fpsのテストファイルは1分あたり約27MBでした。スマホ、ノートPC、テレビでの見え方の比較は<a '
+                                    'href="https://www.yt4mp3.com/blog/video-resolution-guide-360p-to-4k-file-size-and-quality">動画の解像度ガイド（英語）</a>をご覧ください。</p>\n'
                                     '\n'
-                                    '<h2 id="video-editing-material">CapCutやPremiereでの動画編集素材として活用</h2>\n'
-                                    '<p>動画クリエイターにとって素材ファイルの安定性は不可欠です。本ツールは標準的なMP4構造で出力するため、多くの動画編集ソフトでも扱いやすくなっています。</p>\n'
+                                    '<h2 id="step-by-step-mp4-guide">手順：YouTubeをMP4に変換</h2>\n'
+                                    '<p>変換ツールはブラウザで動くため、Chrome、Safari、Firefox、Edgeのどれでも手順は同じです。</p>\n'
+                                    '<ol class="space-y-2.5 my-4 pl-6 list-decimal text-gray-700">\n'
+                                    '  <li><strong>リンクをコピー:</strong> '
+                                    '動画を開いてアドレスをコピーするか、YouTubeアプリで共有をタップしてリンクをコピーを選びます。</li>\n'
+                                    '  <li><strong>貼り付け:</strong> '
+                                    'このページ上部の入力欄にリンクを貼り付けます。タイトル、サムネイル、再生時間が表示されるので、正しい動画か確認できます。</li>\n'
+                                    '  <li><strong>解像度を選ぶ:</strong> 720p、1080p、または動画にあればそれ以上の解像度を選びます。音声だけ必要なら<a '
+                                    'href="https://www.yt4mp3.com/ja/youtube-to-mp3">YouTube '
+                                    'MP3変換ツール</a>を使ってください。</li>\n'
+                                    '  <li><strong>変換:</strong> 変換を押します。多くの動画は数秒でファイルの準備ができます。長い動画はもう少し時間がかかります。</li>\n'
+                                    '  <li><strong>ダウンロード:</strong> 今すぐダウンロードを押し、ブラウザでダウンロード完了と表示されるまで待ちます。</li>\n'
+                                    '</ol>\n'
+                                    '<p>iPhoneでは、Safariがファイルを「ファイル」アプリの「ダウンロード」に保存します。動画の場合は開いて共有をタップし、「ビデオを保存」を選ぶと写真アプリに追加されます。</p>\n'
                                     '\n'
-                                    '<h2 id="smart-tv-playback">スマートTV・大画面モニター再生</h2>\n'
-                                    '<p>お気に入りの旅行ドキュメンタリーや自然音映像をUSBメモリにまとめてテレビに接続すれば、リラックスタイムのお供に最適です。</p>',
+                                    '<h2 id="what-we-tested-mp4">実際のMP4ファイルで確認したこと</h2>\n'
+                                    '<p>2026年12月に、Blender Foundationの映画『Big Buck Bunny』（クリエイティブ・コモンズ '
+                                    '表示ライセンス）を1080pで変換し、ffprobeでファイルを調べました。</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>映像:</strong> H.264、1920 x 1080、毎秒60フレームで、元の動画と同じです。</li>\n'
+                                    '  <li><strong>音声:</strong> 48kHzのAACで、MP4の中に含まれています。</li>\n'
+                                    '  <li><strong>ファイル構造:</strong> '
+                                    'インデックス（moov）がファイルの先頭にあるため、プレーヤーはファイル全体を読まなくても再生を始められます。</li>\n'
+                                    '  <li><strong>サイズ:</strong> 約3.6Mbps、1分あたり約27MBです。</li>\n'
+                                    '  <li><strong>速さ:</strong> リンクは約7秒で準備できましたが、長い動画のダウンロードにはその後数分かかりました。</li>\n'
+                                    '</ul>\n'
+                                    '<p>結果は元の動画によって変わります。720pでアップロードされた動画が1080pになることはなく、YouTubeは1440pと4KをVP9またはAV1でしか保存していないため、それらのファイルはH.264にならない場合があります。</p>\n'
+                                    '\n'
+                                    '<h2 id="preserving-60fps-fluidity">60fpsの動画とフレームレート</h2>\n'
+                                    '<p>ほとんどの動画は毎秒24、25、30フレームで撮影されますが、ゲーム、スポーツ、スマホで撮った動画の多くは60fpsです。動画に60fps版がある場合、MP4でもそのまま保たれます。60fpsのファイルは約1.5倍大きくなり、講義動画ではフレームが増えても利点はありません。</p>\n'
+                                    '\n'
+                                    '<h2 id="mp4-container-universality">MP4がほとんどの機器で再生できる理由</h2>\n'
+                                    '<p>MP4は映像と音声を1つにまとめる入れ物（コンテナ）です。H.264映像とAAC音声なら、ほぼすべてのスマホ、パソコン、スマートテレビ、動画編集ソフトで再生できます。これらの機器はH.264をハードウェアで処理できるからです。再生できない場合、原因はたいていMP4という形式ではなく、VP9やAV1のような新しいコーデックです。</p>\n'
+                                    '\n'
+                                    '<h2 id="troubleshooting-video-downloads">よくあるトラブルと対処法</h2>\n'
+                                    '<p>公開されている動画の多くは問題なく変換できます。うまくいかない場合、原因はたいてい次のいずれかです。</p>\n'
+                                    '<ul class="space-y-2.5 my-4 pl-6 list-disc text-gray-700">\n'
+                                    '  <li><strong>動画に音が入っていない:</strong> '
+                                    'YouTubeはHD映像と音声を別々に保存しており、映像だけを保存するツールもあります。当サイトのMP4にはAAC音声があらかじめ含まれています。</li>\n'
+                                    '  <li><strong>1080pを選んだのに720pになった:</strong> '
+                                    '動画が720pでしかアップロードされていない場合、それが最高画質です。拡大してもファイルが大きくなるだけで鮮明にはならないため、アップスケールはしません。</li>\n'
+                                    '  <li><strong>大きなファイルのダウンロードが止まる:</strong> '
+                                    '4Kのファイルは数百MBになることがあります。ページを開いたまま安定した回線を使い、途切れたらもう一度ダウンロードを押してください。</li>\n'
+                                    '  <li><strong>古いテレビで再生できない:</strong> '
+                                    '1440pや4Kではなく1080pを選んでください。高い解像度ではVP9やAV1が使われることがあり、古いテレビの多くは再生できません。</li>\n'
+                                    '</ul>\n'
+                                    '\n'
+                                    '<h2 id="copyright-fair-use-video">著作権：保存してよいもの</h2>\n'
+                                    '<p>動画を保存してよいかどうかは、その動画の権利者とお住まいの国の法律によって決まります。YouTubeの利用規約では、YouTubeがダウンロードの機能を表示している場合か、権利者が許可している場合を除き、ダウンロードは認められていません。</p>\n'
+                                    '<p>安心して保存できるのは、自分でアップロードした動画、パブリックドメインの作品、コピーを認めるライセンスのクリエイティブ・コモンズ動画です（ライセンスが求めるクレジット表記は残してください）。映画、テレビ番組、レコード会社の音楽は許可なくダウンロードしないでください。確認方法は<a '
+                                    'href="https://www.yt4mp3.com/blog/youtube-copyright-fair-use-creative-commons-guide">著作権とクリエイティブ・コモンズのガイド（英語）</a>で説明しています。</p>\n',
                     'badge': '高解像度ビデオ',
                     'canonical_url': 'https://www.yt4mp3.com/ja/youtube-to-mp4',
-                    'faq': [{'a': 'はい（元動画が1080pに対応している場合）。高画質映像と音声を自動で結合し、音ズレを抑えた1本のMP4ファイルとして出力します。',
-                             'q': '1080p動画を音声付きで保存できますか？'},
-                            {'a': 'はい。H.264コーデックで作成されたMP4ファイルは、ソニー、パナソニック、シャープ、東芝などの主要な液晶テレビでそのまま再生できます。',
-                             'q': '保存した動画をテレビのUSB端子に挿して再生できますか？'},
-                            {'a': '問題ありません。業界標準のコンテナ設計となっており、動画編集アプリへのドラッグ＆ドロップでスムーズにインポートできます。',
-                             'q': 'CapCutやPremiereなどの編集ソフトに読み込めますか？'},
-                            {'a': '4K（2160p）は1080pの4倍の画素数を持つ巨大なデータです。サーバーが高ビットレートのストリームを合成するため、数十秒程度の時間を要する場合があります。',
-                             'q': '4K動画の処理に少し時間がかかるのはなぜですか？'},
-                            {'a': 'Safariでダウンロード完了後、ファイルを開いて左下の「共有」アイコンをタップし、「ビデオを保存」を選択すると写真アプリへ移動します。',
-                             'q': 'iPhoneの写真アプリ（カメラロール）に動画を保存するには？'},
-                            {'a': 'はい、9:16のアスペクト比を維持したまま鮮明なMP4動画として保存可能です。', 'q': '縦型のYouTube ShortsもMP4形式で保存できますか？'},
-                            {'a': '数時間に及ぶ長編セミナーやライブ配信アーカイブでも変換可能です。', 'q': '長時間の動画でもダウンロードできますか？'},
-                            {'a': '利用料金はかかりません。日常的な個人利用の範囲で無料でご利用いただけます。', 'q': '利用料金や月額課金は発生しますか？'}],
-                    'features': [{'desc': '元の動画が1080pや4Kに対応している場合、高解像度のまま出力して大画面でも鮮明に再生できます。',
+                    'faq': [{'a': 'はい。YouTubeは1080pの映像と音声を別々に保存していますが、YT4MP3が1つにまとめるので、MP4には音声が入ります。',
+                             'q': '1080pを音声付きでダウンロードできますか？'},
+                            {'a': 'はい。動画が4Kでアップロードされていれば対応しています。フレームレートは元の動画と同じです。', 'q': '4K・60fpsに対応していますか？'},
+                            {'a': '当サイトの1080pのテストファイルはH.264映像とAAC音声でした。YouTubeでは1440pと4KはVP9またはAV1でしか提供されないため、それらのファイルは一部の古いテレビでは再生できない新しいコーデックになる場合があります。',
+                             'q': 'MP4はどのコーデックですか？'},
+                            {'a': 'USBメモリにコピーしてテレビに差し込んでください。多くのテレビは1080pのH.264 MP4を再生できます。', 'q': 'スマートテレビでMP4を見るには？'},
+                            {'a': 'Safariでダウンロードし、「ファイル」>「ダウンロード」で開いて共有をタップし、「ビデオを保存」を選びます。',
+                             'q': 'iPhoneの写真アプリに動画を保存するには？'},
+                            {'a': '10分で通常150〜450MBです。当サイトの1080p・60fpsのテストファイルは1分あたり約27MBでした。',
+                             'q': '1080pのMP4はどのくらいの大きさですか？'},
+                            {'a': '選べるのは投稿者がアップロードした解像度だけです。1080pでアップロードされた動画に4K版はありません。', 'q': '4Kを選べない動画があるのはなぜですか？'},
+                            {'a': 'いいえ。ロゴ、透かし、バナーは追加しません。', 'q': '動画に何か追加しますか？'}],
+                    'features': [{'desc': '360pから4Kまで、動画がアップロードされたすべての解像度をダウンロードできます。',
+                                  'icon': 'fa-solid fa-video',
+                                  'title': '1080p・2K・4Kの動画'},
+                                 {'desc': '毎秒60フレームでアップロードされた動画は60fpsのまま保存されます。',
+                                  'icon': 'fa-solid fa-gauge-high',
+                                  'title': '60fpsを維持'},
+                                 {'desc': 'YouTubeはHD映像と音声を別々に保存していますが、受け取るMP4には両方が入っているので無音にはなりません。',
+                                  'icon': 'fa-solid fa-volume-high',
+                                  'title': '音声入り'},
+                                 {'desc': '1080pのファイルはH.264映像なので、多くのスマートテレビでUSBメモリから再生できます。',
                                   'icon': 'fa-solid fa-tv',
-                                  'title': '1080p・4K高解像度出力（元動画対応時）'},
-                                 {'desc': '世界共通規格のビデオ形式のため、特別なプレイヤーを追加することなく再生可能です。',
-                                  'icon': 'fa-solid fa-file-video',
-                                  'title': '標準MP4形式（H.264/AAC）'},
-                                 {'desc': 'CapCut、Premiere Pro、DaVinci Resolveのタイムラインにそのまま読み込めます。',
-                                  'icon': 'fa-solid fa-scissors',
-                                  'title': '動画編集素材に即座に対応'},
-                                 {'desc': '変換後のファイルに当サービス独自のロゴやオーバーレイが追加されることはなく、元動画の見た目をそのまま保持します。',
-                                  'icon': 'fa-solid fa-stamp',
-                                  'title': 'クリーンな出力ファイル'},
-                                 {'desc': 'USBストレージに動画を書き出せば、リビングのテレビで家族みんなで楽しめます。',
-                                  'icon': 'fa-solid fa-hard-drive',
-                                  'title': 'スマートTV・USB再生にも対応'},
-                                 {'desc': '分離された映像と音声のストリームをサーバー側で高速合成し、素早くダウンロードできます。',
-                                  'icon': 'fa-solid fa-bolt',
-                                  'title': '高速クラウド多重化処理'}],
+                                  'title': '多くのテレビで再生'},
+                                 {'desc': 'インデックスがMP4の先頭にあるため、ファイル全体を読む前に再生を始められます。',
+                                  'icon': 'fa-solid fa-forward-fast',
+                                  'title': 'すぐに再生開始'},
+                                 {'desc': 'すべてブラウザ上でHTTPS通信で行われ、インストールするものはありません。',
+                                  'icon': 'fa-solid fa-shield-halved',
+                                  'title': 'インストール不要'}],
                     'h1': 'YouTube MP4 動画ダウンロード Full HD',
                     'meta_desc': 'YouTubeの公開動画をMP4ファイル（元動画が対応している場合は1080pや4K）へ無料変換。当サービス側でロゴやオーバーレイを追加しないクリーンな出力で、動画編集やオフライン視聴に便利です。',
                     'placeholder': 'ここに保存したいYouTube動画URLを貼り付け...',
