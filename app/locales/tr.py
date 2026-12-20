@@ -644,8 +644,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'yönlendirmeler olmadan güvenle işlem yapın.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Rahatsız Edici Açılır Pencere Yok'},
-                                            {'desc': 'iOS Safari üzerinden doğrudan Fotoğraflar uygulamasına, Android '
-                                                     "Chrome ve PC'de ise İndirilenler klasörüne kaydeder.",
+                                            {'desc': "iPhone'da Safari dosyayı Dosyalar uygulamasına kaydeder; "
+                                                     "'Videoyu Kaydet' ile Fotoğraflar'a taşıyabilirsiniz. Android ve "
+                                                     "PC'de dosya İndirilenler klasörüne iner.",
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'iPhone ve Android Uyumlu'},
                                             {'desc': 'Tek dokunuşla hızlı erişim için hafif web uygulamamızı '
@@ -761,8 +762,9 @@ PAGES = {'home': {'active_tab': 'all',
                             {'a': 'Evet. Shorts bağlantısını kopyalayıp arama kutusuna yapıştırarak içerisindeki arka '
                                   'plan müziğini veya konuşmayı MP3 olarak kaydedebilirsiniz.',
                              'q': 'YouTube Shorts videolarının sesini MP3 olarak alabilir miyim?'},
-                            {'a': 'Hayır. Sunucularımız ses normalizasyonunu orijinal seviyede tutar; seste patlama, '
-                                  'cızırtı ya da duyulmayacak kadar kısılma yaşanmaz.',
+                            {'a': 'Dönüştürücü ses seviyesini değiştirmez; MP3, yüklenen videonun ses seviyesini '
+                                  'korur. Parçalar arasında ses farkı varsa müzik çalarınızdaki ses dengeleme '
+                                  'özelliğini kullanın.',
                              'q': 'Dönüştürme sırasında ses seviyesinde azalma veya bozulma olur mu?'},
                             {'a': 'YT4MP3 günlük kişisel kullanım için ücretsizdir; olağan bireysel kullanımlarınızda '
                                   'ek bir abonelik gerektirmez.',

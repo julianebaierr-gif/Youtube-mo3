@@ -95,7 +95,7 @@ def test_sitemap_has_clean_xsl_stylesheet():
 def test_rss_xml_parsing_and_structure():
     res = client.get("/feed.xml")
     assert res.status_code == 200
-    assert ("application/rss+xml" in res.headers.get("content-type", "") or 
+    assert ("application/rss+xml" in res.headers.get("content-type", "") or
             "application/xml" in res.headers.get("content-type", ""))
 
     root = ET.fromstring(res.text)
@@ -104,54 +104,30 @@ def test_rss_xml_parsing_and_structure():
 
     channel = root.find("channel")
     assert channel is not None
-    assert channel.find("title").text == "YT4MP3 - YouTube Media Converter Tools & Updates"
-    assert channel.find("link").text == "https://www.yt4mp3.com/"
-    assert "converting YouTube videos to MP3 and MP4" in channel.find("description").text
-    assert channel.find("language").text == "en-us"
-    assert "Nov 2026" in channel.find("lastBuildDate").text
+    assert channel.find("title").text == "YT4MP3 Guides"
+    assert channel.find("link").text == "https://www.yt4mp3.com/blog"
+    assert channel.find("language").text == "en"
+    datetime.strptime(channel.find("lastBuildDate").text, "%a, %d %b %Y %H:%M:%S %z")
 
 
-def test_rss_feed_contains_60_items_with_stable_guids_and_3_month_dates():
+def test_rss_feed_lists_guides_with_real_publish_dates():
+    """The feed lists the English guides only, each with the date in its Article schema."""
+    from app.articles_data import BLOG_ARTICLES
     res = client.get("/feed.xml")
-    root = ET.fromstring(res.text)
-    channel = root.find("channel")
-    items = channel.findall("item")
+    items = ET.fromstring(res.text).find("channel").findall("item")
+    assert len(items) == len(BLOG_ARTICLES)
 
-    # 71 items (60 tools + English blog hub + 10 English articles)
-    assert len(items) == 71, f"Expected 71 RSS feed items, found {len(items)}"
-
-    guids = set()
-    links = set()
-    found_months = set()
-    
+    published = {f"https://www.yt4mp3.com/blog/{a['slug']}": a["iso_published"] for a in BLOG_ARTICLES}
+    seen = set()
     for item in items:
         link = item.find("link").text.strip()
-        guid = item.find("guid").text.strip()
-        title = item.find("title").text.strip()
-        desc = item.find("description").text.strip()
-        pub_date = item.find("pubDate").text.strip()
-
-        assert link.startswith("https://www.yt4mp3.com/"), f"Invalid link: {link}"
-        assert guid == link, f"GUID is not stable permalink for {link}"
-        assert title, f"Empty title in {link}"
-        assert desc, f"Empty description in {link}"
-        assert pub_date, f"Empty pubDate in {link}"
-
-        # Verify dates without time component
-        parsed_date = datetime.strptime(pub_date, "%a, %d %b %Y")
-        found_months.add(parsed_date.strftime("%b %Y"))
-
-        assert "Cepat, cepat" not in desc, f"Repeated words 'Cepat, cepat' found in {link}"
-
-        guids.add(guid)
-        links.add(link)
-
-    assert len(guids) == 71, "Duplicate GUIDs found in feed"
-    assert len(links) == 71, "Duplicate links found in feed"
-    
-    # Must contain dates spanning the last 3 months (Aug, Sep, Oct, Nov 2026)
-    expected_months = {"Aug 2026", "Sep 2026", "Oct 2026", "Nov 2026"}
-    assert found_months == expected_months, f"Expected {expected_months}, got {found_months}"
+        assert item.find("guid").text.strip() == link
+        assert item.find("title").text.strip()
+        assert item.find("description").text.strip()
+        pub = datetime.strptime(item.find("pubDate").text.strip(), "%a, %d %b %Y %H:%M:%S %z")
+        assert pub.strftime("%Y-%m-%d") == published[link], link
+        seen.add(link)
+    assert seen == set(published)
 
 
 def test_rss_dates_stable_and_not_dynamically_changing():

@@ -349,7 +349,7 @@ PAGES = {'home': {'active_tab': 'all',
                    'q': '¿Puedo guardar archivos de audio y video en mi iPhone o iPad con iOS?'},
                   {'a': 'Si buscas la máxima fidelidad auditiva para escuchar en auriculares de calidad o sistemas de '
                         'sonido para automóviles, recomendamos seleccionar 320 kbps. Si deseas ahorrar espacio en tu '
-                        'memoria interna o plan de datos, 128 kbps o 192 kbps ofrecen un equilibrio excelente entre '
+                        'memoria interna o plan de datos, 256 kbps o 128 kbps ofrecen un equilibrio excelente entre '
                         'tamaño ligero y nitidez musical.',
                    'q': '¿Qué calidad de audio MP3 es recomendable elegir?'},
                   {'a': 'YT4MP3 prioriza la seguridad del usuario. A diferencia de otros portales convencionales que '
@@ -578,11 +578,11 @@ PAGES = {'home': {'active_tab': 'all',
                                                'en los tiempos, el audio se desfasa por completo respecto al '
                                                'video.</p>\n'
                                                '\n'
-                                               '<p>En YT4MP3 implementamos un sistema riguroso de remuxing en nuestros '
-                                               'servidores. Examinamos las marcas de tiempo de presentación (PTS) de '
-                                               'cada pista y las alineamos al milisegundo exacto antes de sellar el '
-                                               'archivo MP4 definitivo. De este modo facilitamos una reproducción '
-                                               'fluida y una buena sincronización entre audio y video.</p>',
+                                               '<p>En YT4MP3 el servidor une la pista de video y la de audio en un '
+                                               'solo archivo MP4, usando las marcas de tiempo que ya traen los flujos '
+                                               'de YouTube. Así recibes un único archivo con imagen y sonido. Si '
+                                               'alguna vez notas un desfase, usa el botón de reporte para que '
+                                               'revisemos ese video.</p>',
                                'badge': 'Descargador de YouTube Shorts',
                                'canonical_url': 'https://www.yt4mp3.com/es/youtube-shorts-downloader',
                                'faq': [{'a': 'Abre el video en la app de YouTube, toca el botón Compartir y elige '
@@ -620,10 +620,10 @@ PAGES = {'home': {'active_tab': 'all',
                                              'toda la pantalla de los teléfonos móviles. Conservamos esta orientación '
                                              'para que la reproducción sea idéntica a la experiencia original.',
                                         'q': '¿Por qué los videos descargados se ven en formato vertical?'},
-                                       {'a': 'YouTube transmite audio y video en pistas separadas mediante tecnología '
-                                             'DASH. Nuestros servidores alinean las marcas de tiempo de cada flujo '
-                                             'antes de empaquetar el contenedor MP4 para lograr una reproducción '
-                                             'sincronizada.',
+                                       {'a': 'YouTube transmite audio y video en pistas separadas mediante DASH. '
+                                             'Nuestro servidor une ambas pistas en un solo archivo MP4, así que '
+                                             'recibes un único archivo con imagen y sonido. Si notas un desfase, '
+                                             'avísanos con el botón de reporte.',
                                         'q': '¿Cómo mantiene YT4MP3 la sincronización entre audio y video?'},
                                        {'a': 'Sí. Los archivos se entregan en formato estándar MP4 con codificación '
                                              'H.264 y audio AAC, lo que permite importarlos sin problemas en CapCut, '
@@ -663,8 +663,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'aplicaciones.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Navegación Limpia sin Pop-ups'},
-                                            {'desc': 'Descarga directa a la app Fotos y Archivos en iOS Safari y a la '
-                                                     'carpeta de descargas en Android Chrome y Windows.',
+                                            {'desc': 'En iPhone, Safari guarda el archivo en la app Archivos; con '
+                                                     '«Guardar video» pasa a Fotos. En Android y Windows va a la '
+                                                     'carpeta de descargas.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Compatible con iPhone y Android'},
                                             {'desc': 'Añade nuestra aplicación web progresiva a tu pantalla de inicio '

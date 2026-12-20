@@ -613,8 +613,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      "intrusives ni téléchargements d'applications douteuses.",
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Zéro Publicité Intrusive'},
-                                            {'desc': 'Enregistrement direct dans la pellicule Photos sur iOS Safari et '
-                                                     'dans le dossier Téléchargements sur Android et PC.',
+                                            {'desc': "Sur iPhone, Safari enregistre le fichier dans l'app Fichiers ; « "
+                                                     "Enregistrer la vidéo » l'ajoute ensuite à Photos. Sur Android et "
+                                                     'PC, il va dans Téléchargements.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Compatible iPhone et Android'},
                                             {'desc': "Ajoutez notre application web légère sur votre écran d'accueil "

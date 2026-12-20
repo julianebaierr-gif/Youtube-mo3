@@ -29,3 +29,89 @@ try:
     BLOG_ARTICLES.extend(_EXTRA)
 except ImportError:
     pass
+
+# --- Authoritative dates for the English guides ---------------------------------
+# One source of truth so the date shown on the page and the dates in the
+# Article schema always agree. Published = first release (git history);
+# modified = last content change.
+_PUBLISHED = {
+    "youtube-to-mp3-converter-free-guide": "2026-11-12",
+    "youtube-to-mp4-converter-free-guide": "2026-11-12",
+}
+_DEFAULT_PUBLISHED = "2026-11-19"
+_MODIFIED = "2026-12-20"
+
+
+def _human(iso: str) -> str:
+    import datetime as _dt
+    d = _dt.date.fromisoformat(iso)
+    return f"{d.strftime('%B')} {d.day}, {d.year}"
+
+
+for _a in BLOG_ARTICLES:
+    _pub = _PUBLISHED.get(_a.get("slug"), _DEFAULT_PUBLISHED)
+    _a["iso_published"] = _pub
+    _a["published_date"] = _human(_pub)
+    _a["iso_modified"] = _MODIFIED
+    _a["modified_date"] = _human(_MODIFIED)
+    # Reading time from the real word count (about 230 words a minute).
+    import re as _re
+    _words = len(_re.sub(r"<[^>]+>", " ", _a.get("content_html", "")).split())
+    if _words:
+        _a["reading_time"] = f"{max(1, round(_words / 230))} min read"
+
+
+def _plain_dashes(s: str) -> str:
+    """Replace em dashes: a pair inside one sentence becomes brackets,
+    a single one becomes a colon."""
+    out, i = [], 0
+    while True:
+        j = s.find("\u2014", i)
+        if j < 0:
+            out.append(s[i:])
+            break
+        out.append(s[i:j].rstrip())
+        k = s.find("\u2014", j + 1)
+        ends = [x for x in (s.find(". ", j), s.find("</p>", j), s.find("</li>", j)) if x >= 0]
+        stop = min(ends) if ends else len(s)
+        if 0 <= k < stop:
+            out.append(" (" + s[j + 1:k].strip() + ") ")
+            i = k + 1
+            while i < len(s) and s[i] == " ":
+                i += 1
+        else:
+            out.append(": ")
+            i = j + 1
+            while i < len(s) and s[i] == " ":
+                i += 1
+    return "".join(out)
+
+
+for _a in BLOG_ARTICLES:
+    for _k in ("content_html", "excerpt", "meta_desc", "title"):
+        if isinstance(_a.get(_k), str) and "\u2014" in _a[_k]:
+            _a[_k] = _plain_dashes(_a[_k])
+
+
+# Each guide uses its own header image when one exists in static/blog/<slug>.jpg.
+import os as _os
+_BLOG_IMG_DIR = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "static", "blog")
+for _a in BLOG_ARTICLES:
+    if _os.path.exists(_os.path.join(_BLOG_IMG_DIR, _a["slug"] + ".jpg")):
+        _a["thumbnail"] = f"/static/blog/{_a['slug']}.jpg"
+
+_IMG_ALT = {
+    "youtube-to-mp3-converter-free-guide": "Screenshot of the YT4MP3 MP3 converter showing 320, 256 and 128 kbps download options for a Creative Commons film",
+    "youtube-to-mp4-converter-free-guide": "Screenshot of the YT4MP3 MP4 converter listing 4K, 1440p, 1080p, 720p, 480p and 360p for a Creative Commons film",
+    "youtube-to-mp3-on-iphone-and-android-guide": "Phone screenshot of the YT4MP3 MP3 converter next to the four steps: copy, paste, pick quality, find the file",
+    "save-youtube-shorts-offline-formats-and-best-practices": "Phone screenshot of the YT4MP3 Shorts downloader with notes on vertical MP4, MP3 audio and permission",
+    "mp3-bitrate-explained-128-192-256-320-kbps": "Bar chart: one hour of MP3 is 144 MB at 320 kbps, 115 MB at 256, 86 MB at 192, 58 MB at 128 and 29 MB at 64 kbps",
+    "video-resolution-guide-360p-to-4k-file-size-and-quality": "480p, 720p, 1080p, 1440p and 4K video frames drawn to scale with their pixel counts",
+    "mp4-vs-webm-mkv-m4a-mp3-format-guide": "Table comparing MP4, WebM, MKV, M4A and MP3: what each contains and where it plays",
+    "youtube-copyright-fair-use-creative-commons-guide": "Flowchart: save a video only if it is your own, Creative Commons, public domain or you have permission",
+    "find-creative-commons-and-royalty-free-music-on-youtube": "The TASL credit rule: Title, Author, Source, Licence, with an example credit line",
+    "archive-your-own-youtube-uploads-and-lectures-offline": "The 3-2-1 backup rule: three copies, two kinds of storage, one copy off-site, with an example folder layout",
+}
+for _a in BLOG_ARTICLES:
+    if _a["slug"] in _IMG_ALT:
+        _a["thumbnail_alt"] = _IMG_ALT[_a["slug"]]

@@ -603,8 +603,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'gefälschte Warnungen oder erzwungene App-Installationen.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Keine Aufdringliche Werbung'},
-                                            {'desc': 'Direktes Speichern in die Fotos-App auf iOS Safari sowie in den '
-                                                     'Downloads-Ordner unter Android Chrome und PC.',
+                                            {'desc': 'Auf dem iPhone speichert Safari die Datei in der Dateien-App; '
+                                                     'mit „Video sichern“ landet sie in Fotos. Unter Android und am PC '
+                                                     'geht sie in den Downloads-Ordner.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'iPhone & Android Kompatibel'},
                                             {'desc': 'Fügen Sie unsere schlanke Web-App mit einem Tipp zum '

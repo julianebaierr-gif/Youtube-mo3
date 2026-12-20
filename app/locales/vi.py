@@ -640,8 +640,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'nút tải giả mạo và miễn phí cho nhu cầu cá nhân.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Giao Diện Gọn Nhẹ & An Toàn'},
-                                            {'desc': 'Lưu trực tiếp vào album Ảnh trên Safari iOS và thư mục Tệp tải '
-                                                     'về trên Chrome Android cũng như máy tính.',
+                                            {'desc': "Trên iPhone, Safari lưu tệp vào ứng dụng Tệp; chọn 'Lưu video' "
+                                                     'để chuyển vào Ảnh. Trên Android và máy tính, tệp nằm trong thư '
+                                                     'mục Tải xuống.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Tương Thích iPhone & Android'},
                                             {'desc': 'Cài đặt ứng dụng web nhẹ ngay trên màn hình chính để mở nhanh '

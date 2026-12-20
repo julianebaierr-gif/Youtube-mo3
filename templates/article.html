@@ -582,12 +582,16 @@
 
             <!-- Article Header -->
             <header class="mb-8 sm:mb-10">
-                <div class="flex items-center gap-2.5 text-xs text-gray-500 mb-4">
+                <div class="flex flex-wrap items-center gap-2.5 text-xs text-gray-500 mb-4">
                     <span class="px-3 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-bold uppercase text-[11px]">
                         {{ article.category | default('Audio Guide') }}
                     </span>
                     <span>•</span>
-                    <span>{{ article.published_date | default('November 12, 2026') }}</span>
+                    <span>Published <time datetime="{{ article.iso_published }}">{{ article.published_date }}</time></span>
+                    {% if article.iso_modified and article.iso_modified != article.iso_published %}
+                    <span>•</span>
+                    <span>Updated <time datetime="{{ article.iso_modified }}">{{ article.modified_date }}</time></span>
+                    {% endif %}
                     <span>•</span>
                     <span>{{ article.reading_time | default('12 min read') }}</span>
                 </div>
@@ -601,7 +605,7 @@
 
             {% if article.thumbnail %}
             <figure class="mb-8 sm:mb-10 rounded-2xl overflow-hidden border border-gray-200 shadow-sm bg-slate-900">
-                <img src="{{ article.thumbnail }}" alt="{{ article.title }}" width="1536" height="864" class="w-full h-auto block" fetchpriority="high">
+                <img src="{{ article.thumbnail }}" alt="{{ article.thumbnail_alt | default(article.title) }}" width="1536" height="864" class="w-full h-auto block" fetchpriority="high">
             </figure>
             {% endif %}
 

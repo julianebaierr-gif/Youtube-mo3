@@ -559,101 +559,39 @@ def get_authoritative_feed_xml() -> str:
         except Exception:
             pass
     import html
-    pages = ["home", "youtube-to-mp3", "youtube-to-mp4", "youtube-shorts-downloader"]
-    release_dates = {
-        "home": "Sat, 01 Aug 2026",
-        "youtube-to-mp3": "Tue, 18 Aug 2026",
-        "youtube-to-mp4": "Tue, 15 Sep 2026",
-        "youtube-shorts-downloader": "Thu, 15 Oct 2026",
-        "blog": "Thu, 12 Nov 2026",
-        "article": "Thu, 12 Nov 2026",
-    }
-    urls = []
-    # 1. Main Tools
-    for lang in SUPPORTED_LANGUAGES:
-        for p in pages:
-            data = get_page_content(lang, p)
-            if lang == "en":
-                link = "https://www.yt4mp3.com/" if p == "home" else f"https://www.yt4mp3.com/{p}"
-            else:
-                link = f"https://www.yt4mp3.com/{lang}/" if p == "home" else f"https://www.yt4mp3.com/{lang}/{p}"
-            title = data.get("title") or "YT4MP3"
-            desc = data.get("meta_desc") or "YouTube converter tool"
-            desc = desc.replace("Cepat, cepat", "Cepat")
-            pub_date = release_dates.get(p, "Sat, 01 Aug 2026")
-            urls.append((link, title, desc, lang, pub_date))
-            
-    # 2. Blog Hub Pages
-    from app.blog_data import BLOG_I18N_PAGES
-    for lang in ["en"]:  # English-only blog
-        blog_meta = BLOG_I18N_PAGES.get(lang, BLOG_I18N_PAGES["en"])
-        if lang == "en":
-            link = "https://www.yt4mp3.com/blog"
-        else:
-            link = f"https://www.yt4mp3.com/{lang}/blog/"
-        title = blog_meta.get("title", "YT4MP3 Blog")
-        desc = blog_meta.get("meta_desc", "Expert guides and tutorials on media conversion.")
-        pub_date = release_dates["blog"]
-        urls.append((link, title, desc, lang, pub_date))
-
-    # 3. Blog Article Pages (all articles across all languages)
+    import datetime as _dt
     from app.articles_data import BLOG_ARTICLES
-    for art in BLOG_ARTICLES:
-        slug = art.get("slug")
-        for lang in ["en"]:  # English-only blog
-            if lang == "en":
-                link = f"https://www.yt4mp3.com/blog/{slug}"
-                title = art.get("title", "YouTube Audio Extraction and Free MP3 Guide")
-                desc = art.get("meta_desc") or art.get("excerpt") or ""
-            else:
-                link = f"https://www.yt4mp3.com/{lang}/blog/{slug}"
-                trans = art.get("translations", {}).get(lang, {})
-                title = trans.get("title", art.get("title"))
-                desc = trans.get("meta_desc") or trans.get("excerpt") or art.get("meta_desc", "")
-            try:
-                from app.articles_extra import NEW_SLUGS as _NEW_SLUGS
-            except Exception:
-                _NEW_SLUGS = []
-            pub_date = "Thu, 19 Nov 2026" if slug in _NEW_SLUGS else release_dates["article"]
-            urls.append((link, title, desc, lang, pub_date))
-            
-    # Read sitemap dates so feed lastmod matches sitemap.xml exactly
-    sitemap_file = os.path.join(BASE_DIR, "public", "sitemap.xml")
-    sitemap_dates = {}
-    if os.path.exists(sitemap_file):
-        try:
-            import xml.etree.ElementTree as ET
-            stree = ET.parse(sitemap_file)
-            ns = {'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
-            for u in stree.getroot().findall('sm:url', ns):
-                loc = u.find('sm:loc', ns)
-                lm = u.find('sm:lastmod', ns)
-                if loc is not None and loc.text:
-                    sitemap_dates[loc.text.strip()] = lm.text.strip() if lm is not None and lm.text else "2026-11-11"
-        except Exception:
-            pass
 
-    items_xml = "".join([
-        f"""    <item>
-      <title>{html.escape(title, quote=True)}</title>
+    def _rfc822(iso: str) -> str:
+        d = _dt.date.fromisoformat(iso)
+        return d.strftime("%a, %d %b %Y 00:00:00 +0000")
+
+    # An RSS feed lists the guides, newest first, with their real publish dates.
+    arts = sorted(BLOG_ARTICLES, key=lambda a: (a.get("iso_published", ""), a.get("slug", "")), reverse=True)
+    items = []
+    for art in arts:
+        link = f"https://www.yt4mp3.com/blog/{art['slug']}"
+        desc = art.get("meta_desc") or art.get("excerpt") or ""
+        items.append(f"""    <item>
+      <title>{html.escape(art.get("title", ""), quote=True)}</title>
       <link>{link}</link>
       <guid isPermaLink="true">{link}</guid>
       <description>{html.escape(desc, quote=True)}</description>
-      <dc:language>{item_lang}</dc:language>
-      <pubDate>{pub_date}</pubDate>
-      <lastmod>{sitemap_dates.get(link, "2026-11-29")}</lastmod>
-    </item>\n""" for link, title, desc, item_lang, pub_date in urls
-    ])
+      <category>{html.escape(art.get("category", "Guide"), quote=True)}</category>
+      <pubDate>{_rfc822(art.get("iso_published", "2026-11-12"))}</pubDate>
+    </item>
+""")
+    last_build = max((a.get("iso_modified", "2026-11-12") for a in BLOG_ARTICLES), default="2026-11-12")
     _FEED_CACHE_XML = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>YT4MP3 - YouTube Media Converter Tools &amp; Updates</title>
-    <link>https://www.yt4mp3.com/</link>
-    <description>Latest tools, guides, and multilingual updates for converting YouTube videos to MP3 and MP4.</description>
-    <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026</lastBuildDate>
+    <title>YT4MP3 Guides</title>
+    <link>https://www.yt4mp3.com/blog</link>
+    <description>Guides on MP3 bitrates, MP4 formats, video resolution, copyright and saving media you are allowed to keep.</description>
+    <language>en</language>
+    <lastBuildDate>{_rfc822(last_build)}</lastBuildDate>
     <atom:link href="https://www.yt4mp3.com/feed.xml" rel="self" type="application/rss+xml" />
-{items_xml}  </channel>
+{"".join(items)}  </channel>
 </rss>"""
     return _FEED_CACHE_XML
 

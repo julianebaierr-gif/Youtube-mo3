@@ -389,6 +389,10 @@ for _lang, (_p1, _p2, _b2) in _UI_PATCH_3.items():
 # English-only: these keys already have good translations in the other languages, so they must not
 # go into UI_PATCH["en"] (that dict is the fallback for every language).
 EN_ONLY_PATCH = {
+    "features_subtitle": "What you get in each file.",
+    "pwa_ios_desc": "Add YT4MP3 to your Home Screen for one-tap access:",
+    "more_tools_subtitle": "Converters for audio, video and Shorts.",
+    "tool_home_desc": "One converter for MP3 and MP4, in every quality the video offers.",
     "benefits_subtitle": "Why an offline audio copy is useful for lectures, podcasts and your own recordings.",
     "benefit3_desc": "A saved audio file keeps playing with the screen locked or while you use other apps.",
     "benefit4_title": "Shorts, Podcasts & Long Lectures",

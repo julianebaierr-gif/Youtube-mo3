@@ -620,8 +620,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'palsu, dan tanpa resiko iklan mengganggu.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Bebas Pop-up Menjengkelkan'},
-                                            {'desc': 'Simpan langsung ke galeri Foto di Safari iOS serta ke folder '
-                                                     'Unduhan di Android Chrome dan laptop.',
+                                            {'desc': "Di iPhone, Safari menyimpan file ke aplikasi File; pilih 'Simpan "
+                                                     "Video' untuk memindahkannya ke Foto. Di Android dan laptop, file "
+                                                     'masuk ke folder Unduhan.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Cocok untuk iPhone & Android'},
                                             {'desc': 'Pasang pintasan aplikasi web ringan kami ke layar utama '

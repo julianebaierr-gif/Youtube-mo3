@@ -557,8 +557,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'इंटरफ़ेस।',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'साफ़ और सरल इंटरफ़ेस'},
-                                            {'desc': 'iOS सफारी में सीधे फोटो ऐप गैलरी में और एंड्रॉयड क्रोम व विंडोज '
-                                                     'पीसी पर डाउनलोड्स फोल्डर में सेव करें।',
+                                            {'desc': "iPhone पर Safari फ़ाइल को Files ऐप में सेव करता है; वहाँ 'Save "
+                                                     "Video' चुनकर इसे Photos में डालें। Android और विंडोज़ पीसी पर "
+                                                     'फ़ाइल Downloads फ़ोल्डर में जाती है।',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'iPhone और Android सपोर्ट'},
                                             {'desc': 'तेज़ एक्सेस के लिए अपनी होम स्क्रीन पर वन-टैप वेब ऐप आइकन जोड़ें '

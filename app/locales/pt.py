@@ -630,11 +630,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                'descompasso nos pacotes de dados para o som ficar completamente '
                                                'atrasado ou adiantado.</p>\n'
                                                '\n'
-                                               '<p>No YT4MP3 aplicamos um processo rigoroso de remultiplexação em '
-                                               'nossos servidores. Alinhamos os carimbos de tempo (PTS) das faixas de '
-                                               'vídeo e áudio AAC com precisão de milissegundos antes de concluir o '
-                                               'MP4 final. O resultado é um vídeo fluido com áudio e imagem '
-                                               'devidamente sincronizados.</p>',
+                                               '<p>No YT4MP3 o servidor junta a faixa de vídeo e a de áudio em um '
+                                               'único arquivo MP4, usando as marcas de tempo que já vêm nos streams do '
+                                               'YouTube. Assim você recebe um só arquivo com imagem e som. Se notar '
+                                               'algum atraso, use o botão de reportar para analisarmos o vídeo.</p>',
                                'badge': 'Baixador de YouTube Shorts',
                                'canonical_url': 'https://www.yt4mp3.com/pt/youtube-shorts-downloader',
                                'faq': [{'a': 'Abra o vídeo no app do YouTube, toque em Compartilhar e selecione Copiar '
@@ -671,10 +670,10 @@ PAGES = {'home': {'active_tab': 'all',
                                              'dos smartphones. Preservamos esse formato original para manter a '
                                              'proporção adequada em telas verticais.',
                                         'q': 'Por que o vídeo baixado é vertical?'},
-                                       {'a': 'O YouTube transmite som e imagem em canais separados via streaming DASH. '
-                                             'Nossos servidores alinham com precisão as marcas de tempo de cada faixa '
-                                             'antes de gerar o MP4, buscando manter áudio e vídeo devidamente '
-                                             'sincronizados.',
+                                       {'a': 'O YouTube transmite som e imagem em canais separados via DASH. Nosso '
+                                             'servidor junta as duas faixas em um único arquivo MP4, então você recebe '
+                                             'um só arquivo com imagem e som. Se notar atraso, avise-nos pelo botão de '
+                                             'reportar.',
                                         'q': 'Como o YT4MP3 mantém o áudio sincronizado com o vídeo?'},
                                        {'a': 'Sim. Os arquivos são disponibilizados em MP4 padrão (H.264 e áudio AAC), '
                                              'compatível de fábrica com CapCut, Adobe Premiere, DaVinci Resolve e '
@@ -709,8 +708,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'redirecionamentos chatos e sem pedidos de instalação de Apps.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Sem Anúncios Invasivos'},
-                                            {'desc': 'Download direto para o rolo da câmera no iOS Safari e para a '
-                                                     'pasta de downloads no Android Chrome e PC.',
+                                            {'desc': 'No iPhone, o Safari salva o arquivo no app Arquivos; toque em '
+                                                     '«Salvar Vídeo» para levá-lo às Fotos. No Android e no PC, ele '
+                                                     'vai para a pasta de downloads.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Funciona no iPhone e Android'},
                                             {'desc': 'Adicione nosso aplicativo web leve à tela inicial do celular ou '

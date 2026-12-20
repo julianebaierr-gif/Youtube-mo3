@@ -487,11 +487,10 @@ PAGES = {'home': {'active_tab': 'all',
                                                'nei tempi basta a generare un fastidioso sfasamento temporale tra '
                                                'parole e gesti.</p>\n'
                                                '\n'
-                                               '<p>Su YT4MP3 adottiamo un controllo serrato di multiplexing nei nostri '
-                                               'server. Riconosciamo i timestamp (PTS) del filmato e della traccia '
-                                               'audio AAC, calibrandoli con rigore millimetrico prima di creare il '
-                                               'file MP4 definitivo. Il risultato è una sincronizzazione accurata tra '
-                                               "audio e video dall'inizio alla fine.</p>",
+                                               '<p>Su YT4MP3 il server unisce la traccia video e quella audio in un '
+                                               'unico file MP4, usando i timestamp già presenti nei flussi di YouTube. '
+                                               'Ricevi così un solo file con immagine e audio. Se noti uno sfasamento, '
+                                               'usa il pulsante di segnalazione e controlleremo quel video.</p>',
                                'badge': 'Downloader YouTube Shorts',
                                'canonical_url': 'https://www.yt4mp3.com/it/youtube-shorts-downloader',
                                'faq': [{'a': "Apri il video nell'app di YouTube, tocca Condividi e seleziona Copia "
@@ -528,9 +527,9 @@ PAGES = {'home': {'active_tab': 'all',
                                              'visione immersiva a tutto schermo.',
                                         'q': 'Perché i video scaricati hanno un orientamento verticale?'},
                                        {'a': 'YouTube trasmette audio e video ad alta definizione su flussi DASH '
-                                             'separati. I nostri server allineano i timestamp (PTS) di entrambi i '
-                                             'canali prima di sigillare il file MP4, favorendo una sincronizzazione '
-                                             'accurata.',
+                                             'separati. Il nostro server unisce le due tracce in un unico file MP4, '
+                                             'così ricevi un solo file con immagine e audio. Se noti uno sfasamento, '
+                                             'segnalacelo con il pulsante di segnalazione.',
                                         'q': 'In che modo YT4MP3 mantiene audio e video sincronizzati?'},
                                        {'a': 'Certamente. I file vengono generati nello standard MP4 H.264 con audio '
                                              'AAC, compatibile nativamente con CapCut, Adobe Premiere, DaVinci Resolve '
@@ -567,8 +566,9 @@ PAGES = {'home': {'active_tab': 'all',
                                                      'banner invadenti o richieste di installazione app.',
                                              'icon': 'fa-solid fa-shield-halved',
                                              'title': 'Interfaccia Pulita e Chiara'},
-                                            {'desc': 'Salvataggio diretto nel rullino Foto su Safari per iOS e nella '
-                                                     'cartella Download su Android Chrome e PC.',
+                                            {'desc': "Su iPhone Safari salva il file nell'app File; con «Salva video» "
+                                                     'lo sposti in Foto. Su Android e PC finisce nella cartella '
+                                                     'Download.',
                                              'icon': 'fa-solid fa-apple-whole',
                                              'title': 'Compatibile con iPhone e Android'},
                                             {'desc': "Installa l'icona della nostra web app leggera sulla schermata "
